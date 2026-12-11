@@ -1,0 +1,11 @@
+{
+  "source_cache_sha256": "f8d72cf31a97603e153317bab77ad38dbf4e7690fb5d9005470f5c83a5d9580f",
+  "seed": 402,
+  "variant": "untied",
+  "device": "cpu",
+  "stage": "validation",
+  "manifest_sha256": "c2b278588fefd0d830a729c1e2790fbda900ec2b9ddbea15357ce51e85e3f33c",
+  "placement_manifest_sha256": "bfb6d3ea31638ebb06c4fc40ac55139b71c9c97c4bcc18fb03896568d95973b4",
+  "git_commit": "0f79ba71769a0b05b52a591cfaea2bc93d5e010f",
+  "torch": "2.15.0+cpu"
+}

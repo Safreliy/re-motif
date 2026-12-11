@@ -1,0 +1,13 @@
+{
+  "prior_total": 5827,
+  "adaptation": 2560,
+  "affine_macs_per_example": 5676,
+  "wall_seconds": 28.722932827000477,
+  "training_seconds": 6.7263855670007615,
+  "peak_rss_kib": 355740,
+  "training_query_forwards": 300,
+  "training_support_forwards": 900,
+  "evaluation_model_forwards": 1500,
+  "feature_encoder_parameters": 0,
+  "training_forward_affine_macs": 255420000
+}

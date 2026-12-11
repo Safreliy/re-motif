@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "scope": "Frozen Omniglot independent-family comparison, conditional on the Level I gate",
+  "selection_evidence": "benchmarks/results/omniglot-validation/REPORT.md",
+  "selection": {
+    "primary_contrast": ["coherent", "compact"],
+    "rationale": "Compact had the lowest pilot validation AUC among controls with matched active adaptation and similar unique parameter budgets. Pilot used a single shared optimizer setting.",
+    "relative_reduction_target_for_external_direction": 0,
+    "report_all": ["coherent", "compact", "independent", "closed", "untied", "head", "prototype"]
+  },
+  "configuration": {
+    "updates": 300,
+    "episodes": 120,
+    "inner_steps": 3,
+    "inner_lr": 0.5,
+    "outer_lr": 0.002,
+    "gradient": "full",
+    "device": "cpu",
+    "threads": 1
+  },
+  "seeds": [201, 202, 203, 204, 205],
+  "placement_families": {
+    "train": {"ids": [111, 112, 113, 114], "chain_sizes": [1, 1, 4, 4]},
+    "valid": {"ids": [121, 122], "chain_sizes": [1, 2, 3, 4]},
+    "test": {"ids": [131, 132], "chain_sizes": [2, 2, 2, 4]}
+  },
+  "pairing": {
+    "train_episode_seed_formula": "310 + 1000 * training_seed",
+    "valid_episode_seed": 320,
+    "test_episode_seed": 330
+  },
+  "analysis": {
+    "metric": "error AUC, trapezoidal on log(1+steps), normalized by log(21)",
+    "steps": [0, 1, 5, 10, 20],
+    "bootstrap": "4000 draws, paired seeds and alphabets with episodes nested within alphabet; seed 613",
+    "scope": "Evidence for direction requires lower test error AUC for coherent, with uncertainty reported. No cross-family metric pooling."
+  },
+  "test_gate": "A separate authorization artifact naming this manifest SHA-256 and the passed Level I gate is required. Do not create it before the Conductor opens external test."
+}

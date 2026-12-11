@@ -1,0 +1,1194 @@
+{
+  "version": "v1",
+  "q": 3,
+  "m": 32,
+  "placements": [
+    {
+      "name": "grid_2x4_q3_s0",
+      "family": "grid",
+      "occurrences": [
+        {
+          "occ_id": 0,
+          "type_id": 0,
+          "start": 0,
+          "slot": 0,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 1,
+          "type_id": 1,
+          "start": 0,
+          "slot": 1,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 2,
+          "type_id": 2,
+          "start": 0,
+          "slot": 2,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 3,
+          "type_id": 3,
+          "start": 0,
+          "slot": 3,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 4,
+          "type_id": 4,
+          "start": 0,
+          "slot": 10,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 5,
+          "type_id": 5,
+          "start": 0,
+          "slot": 11,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 6,
+          "type_id": 6,
+          "start": 0,
+          "slot": 12,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 7,
+          "type_id": 7,
+          "start": 0,
+          "slot": 13,
+          "width_m": 32,
+          "q": 3
+        }
+      ],
+      "edges": [
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 0,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 1,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 1,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 1,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 3,
+          "src_phase": 2,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        }
+      ],
+      "readouts": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "metadata": {
+        "rows": 2,
+        "cols": 4,
+        "q": 3,
+        "m": 32,
+        "closed": false,
+        "start_offset": 0,
+        "staggered": false,
+        "sparse": false
+      }
+    },
+    {
+      "name": "grid_2x4_q3_s1",
+      "family": "grid",
+      "occurrences": [
+        {
+          "occ_id": 0,
+          "type_id": 0,
+          "start": 1,
+          "slot": 0,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 1,
+          "type_id": 1,
+          "start": 1,
+          "slot": 1,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 2,
+          "type_id": 2,
+          "start": 1,
+          "slot": 2,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 3,
+          "type_id": 3,
+          "start": 1,
+          "slot": 3,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 4,
+          "type_id": 4,
+          "start": 1,
+          "slot": 10,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 5,
+          "type_id": 5,
+          "start": 1,
+          "slot": 11,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 6,
+          "type_id": 6,
+          "start": 1,
+          "slot": 12,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 7,
+          "type_id": 7,
+          "start": 1,
+          "slot": 13,
+          "width_m": 32,
+          "q": 3
+        }
+      ],
+      "edges": [
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 0,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 1,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 1,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 1,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 3,
+          "src_phase": 2,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        }
+      ],
+      "readouts": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "metadata": {
+        "rows": 2,
+        "cols": 4,
+        "q": 3,
+        "m": 32,
+        "closed": false,
+        "start_offset": 1,
+        "staggered": false,
+        "sparse": false
+      }
+    },
+    {
+      "name": "staggered_2x4_q3",
+      "family": "staggered",
+      "occurrences": [
+        {
+          "occ_id": 0,
+          "type_id": 0,
+          "start": 0,
+          "slot": 0,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 1,
+          "type_id": 1,
+          "start": 1,
+          "slot": 1,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 2,
+          "type_id": 2,
+          "start": 0,
+          "slot": 2,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 3,
+          "type_id": 3,
+          "start": 1,
+          "slot": 3,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 4,
+          "type_id": 4,
+          "start": 0,
+          "slot": 10,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 5,
+          "type_id": 5,
+          "start": 1,
+          "slot": 11,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 6,
+          "type_id": 6,
+          "start": 0,
+          "slot": 12,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 7,
+          "type_id": 7,
+          "start": 1,
+          "slot": 13,
+          "width_m": 32,
+          "q": 3
+        }
+      ],
+      "edges": [
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 0,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 1,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 1,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 1,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 3,
+          "src_phase": 2,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        }
+      ],
+      "readouts": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "metadata": {
+        "rows": 2,
+        "cols": 4,
+        "q": 3,
+        "m": 32,
+        "closed": false,
+        "start_offset": 0,
+        "staggered": true,
+        "sparse": false
+      }
+    },
+    {
+      "name": "sparse_2x4_q3",
+      "family": "sparse",
+      "occurrences": [
+        {
+          "occ_id": 0,
+          "type_id": 0,
+          "start": 0,
+          "slot": 0,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 1,
+          "type_id": 1,
+          "start": 0,
+          "slot": 2,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 2,
+          "type_id": 2,
+          "start": 0,
+          "slot": 3,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 3,
+          "type_id": 3,
+          "start": 0,
+          "slot": 10,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 4,
+          "type_id": 4,
+          "start": 0,
+          "slot": 11,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 5,
+          "type_id": 5,
+          "start": 0,
+          "slot": 12,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 6,
+          "type_id": 6,
+          "start": 0,
+          "slot": 13,
+          "width_m": 32,
+          "q": 3
+        }
+      ],
+      "edges": [
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 0,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 1,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 1,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        }
+      ],
+      "readouts": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "metadata": {
+        "rows": 2,
+        "cols": 4,
+        "q": 3,
+        "m": 32,
+        "closed": false,
+        "start_offset": 0,
+        "staggered": false,
+        "sparse": true
+      }
+    },
+    {
+      "name": "chain_4_q3",
+      "family": "chain",
+      "occurrences": [
+        {
+          "occ_id": 0,
+          "type_id": 0,
+          "start": 0,
+          "slot": 0,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 1,
+          "type_id": 1,
+          "start": 0,
+          "slot": 1,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 2,
+          "type_id": 2,
+          "start": 0,
+          "slot": 2,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 3,
+          "type_id": 3,
+          "start": 0,
+          "slot": 3,
+          "width_m": 32,
+          "q": 3
+        }
+      ],
+      "edges": [
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 0,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "encoder"
+        }
+      ],
+      "readouts": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "metadata": {
+        "rows": 1,
+        "cols": 4,
+        "q": 3,
+        "m": 32,
+        "closed": false,
+        "start_offset": 0,
+        "staggered": false,
+        "sparse": false
+      }
+    }
+  ],
+  "closed_placements": [
+    {
+      "name": "grid_2x4_q3_s0_closed",
+      "family": "grid_closed",
+      "occurrences": [
+        {
+          "occ_id": 0,
+          "type_id": 0,
+          "start": 0,
+          "slot": 0,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 1,
+          "type_id": 1,
+          "start": 0,
+          "slot": 1,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 2,
+          "type_id": 2,
+          "start": 0,
+          "slot": 2,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 3,
+          "type_id": 3,
+          "start": 0,
+          "slot": 3,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 4,
+          "type_id": 4,
+          "start": 0,
+          "slot": 10,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 5,
+          "type_id": 5,
+          "start": 0,
+          "slot": 11,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 6,
+          "type_id": 6,
+          "start": 0,
+          "slot": 12,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 7,
+          "type_id": 7,
+          "start": 0,
+          "slot": 13,
+          "width_m": 32,
+          "q": 3
+        }
+      ],
+      "edges": [
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 0,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 3,
+          "src_phase": 2,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 3,
+          "src_phase": 2,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 4,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 5,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 6,
+          "src_phase": 2,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        }
+      ],
+      "readouts": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "metadata": {
+        "rows": 2,
+        "cols": 4,
+        "q": 3,
+        "m": 32,
+        "closed": true,
+        "start_offset": 0,
+        "staggered": false,
+        "sparse": false
+      }
+    },
+    {
+      "name": "grid_2x4_q3_s1_closed",
+      "family": "grid_closed",
+      "occurrences": [
+        {
+          "occ_id": 0,
+          "type_id": 0,
+          "start": 1,
+          "slot": 0,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 1,
+          "type_id": 1,
+          "start": 1,
+          "slot": 1,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 2,
+          "type_id": 2,
+          "start": 1,
+          "slot": 2,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 3,
+          "type_id": 3,
+          "start": 1,
+          "slot": 3,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 4,
+          "type_id": 4,
+          "start": 1,
+          "slot": 10,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 5,
+          "type_id": 5,
+          "start": 1,
+          "slot": 11,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 6,
+          "type_id": 6,
+          "start": 1,
+          "slot": 12,
+          "width_m": 32,
+          "q": 3
+        },
+        {
+          "occ_id": 7,
+          "type_id": 7,
+          "start": 1,
+          "slot": 13,
+          "width_m": 32,
+          "q": 3
+        }
+      ],
+      "edges": [
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 0,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": -1,
+          "src_phase": 0,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "encoder"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 3,
+          "src_phase": 2,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 0,
+          "src_phase": 2,
+          "dst_occ": 1,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 1,
+          "src_phase": 2,
+          "dst_occ": 2,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 2,
+          "src_phase": 2,
+          "dst_occ": 3,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 3,
+          "src_phase": 2,
+          "dst_occ": 4,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 4,
+          "src_phase": 2,
+          "dst_occ": 5,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 5,
+          "src_phase": 2,
+          "dst_occ": 6,
+          "dst_phase": 0,
+          "kind": "msg"
+        },
+        {
+          "src_occ": 6,
+          "src_phase": 2,
+          "dst_occ": 7,
+          "dst_phase": 0,
+          "kind": "msg"
+        }
+      ],
+      "readouts": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "metadata": {
+        "rows": 2,
+        "cols": 4,
+        "q": 3,
+        "m": 32,
+        "closed": true,
+        "start_offset": 1,
+        "staggered": false,
+        "sparse": false
+      }
+    }
+  ]
+}

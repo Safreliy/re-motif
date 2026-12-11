@@ -1,0 +1,151 @@
+{
+  "protocol_version": 1,
+  "proposal_sections": [
+    "9.2",
+    "9.3",
+    "11.1",
+    "12"
+  ],
+  "omniglot": {
+    "meta_dataset_revision": "167609505780a3dc604f50206253d65839093be9",
+    "source_revision": "057f034baf2ecb8530bc5710e5a23584d2a519cc",
+    "source_url_prefix": "https://raw.githubusercontent.com/brendenlake/omniglot/057f034baf2ecb8530bc5710e5a23584d2a519cc/python/",
+    "sha256": {
+      "images_background": "ad41ab679c8b5d90b271ef46be6987cc81211774a695c29dcc5367b2b26ee640",
+      "images_evaluation": "1f61a8f3366785b057fc117d9228e78a16e3d976c8953b2a10fcc74cf0609cee"
+    },
+    "validation_alphabets": [
+      "Blackfoot_(Canadian_Aboriginal_Syllabics)",
+      "Ojibwe_(Canadian_Aboriginal_Syllabics)",
+      "Inuktitut_(Canadian_Aboriginal_Syllabics)",
+      "Tagalog",
+      "Alphabet_of_the_Magi"
+    ],
+    "split_counts": {
+      "train": [
+        25,
+        883
+      ],
+      "valid": [
+        5,
+        81
+      ],
+      "test": [
+        20,
+        659
+      ]
+    },
+    "ways": 5,
+    "shots": 5,
+    "queries_per_class": 15,
+    "episode_scope": "single alphabet",
+    "rotation_augmentation": false,
+    "encoder": "parameter-free 14x14 area resize of grayscale inverted pixels",
+    "steps": [
+      0,
+      1,
+      5,
+      10,
+      20
+    ],
+    "primary": "classification error trapezoid AUC normalized by log(21), on log(1+steps)",
+    "secondary": [
+      "accuracy",
+      "cross_entropy",
+      "active_parameters",
+      "model_calls",
+      "affine_macs",
+      "wall_seconds",
+      "peak_rss"
+    ],
+    "train_objective": "shared boundary meta-learner, MSE on one-hot labels",
+    "pilot_seeds": [
+      101,
+      102,
+      103
+    ],
+    "main_seeds": [
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "pilot_config": {
+      "split": "valid",
+      "updates": 300,
+      "episodes": 60,
+      "inner_steps": 3,
+      "inner_lr": 0.5,
+      "outer_lr": 0.002,
+      "gradient": "full",
+      "device": "cpu",
+      "threads": 1,
+      "train_graphs": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "valid_graphs": [
+        21,
+        22
+      ],
+      "test_graphs": [
+        31,
+        32
+      ],
+      "valid_episode_seed": 320,
+      "test_episode_seed": 330
+    }
+  },
+  "aircraft": {
+    "archive_url": "https://www.robots.ox.ac.uk/~vgg/data/fgvc-aircraft/archives/fgvc-aircraft-2013b.tar.gz",
+    "split_path": "meta_dataset/dataset_conversion/splits/aircraft_splits.json",
+    "meta_dataset_revision": "167609505780a3dc604f50206253d65839093be9",
+    "split_counts": {
+      "train": 70,
+      "valid": 15,
+      "test": 15
+    },
+    "download_bytes": 2753340328,
+    "converted_size_mib": 470,
+    "protocol": "5-way 5-shot, 15 query per class, uniformly sampled across split-specific variant classes",
+    "split_sha256": "cf646d22e213a25ff52da4b4f33ca0145a9c09232ac1ee73fbe14aa3c68eb7e6"
+  },
+  "clrs": {
+    "source_revision": "876167ac9db53b8c353965d75015269b2d837e3e",
+    "archive_url": "https://storage.googleapis.com/dm-clrs/CLRS30_v1.0.0.tar.gz",
+    "download_bytes": 85628509,
+    "algorithms": {
+      "minimum": "min",
+      "quickselect": "median",
+      "binary_search": "return"
+    },
+    "official_splits": {
+      "train": [
+        1000,
+        16
+      ],
+      "val": [
+        2048,
+        16
+      ],
+      "test": [
+        2048,
+        64
+      ]
+    },
+    "held_out_algorithm": "binary_search",
+    "official_metric": "CLRS MASK_ONE accuracy, averaged over examples within each algorithm",
+    "custom_meta_test": "binary_search, length 16, support/query disjoint within official validation trajectories, new placement",
+    "hint_policy": "no intermediate hints for any architecture",
+    "processor_policy": "same number of finite shared processor iterations for all architectures",
+    "sha256": "7743b2f14459c34eb25f1eb6a70047924634bfd00f2ddf5872456b75f73c93b3",
+    "processor_iterations": 4
+  },
+  "source_dependencies": {
+    "model_commit": "4e54462bf503d2d56291b465cde5f44db34b4e12",
+    "training_commit": "6facb74a766a1f5ac08d8954f0d7120b92faa81e"
+  }
+}

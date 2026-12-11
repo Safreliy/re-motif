@@ -1,0 +1,22 @@
+{
+  "data": "/data/swarm/a998afc9-21da-48c7-8d78-c2932da5f77f/ref/external-omniglot",
+  "output": "/tmp/external-main-test/closed-202",
+  "seed": 202,
+  "variant": "closed",
+  "split": "test",
+  "checkpoint": "benchmarks/results/omniglot-main-validation/closed-202/checkpoint.pt",
+  "design": "staged",
+  "gate_file": "benchmarks/omniglot_test_authorization.json",
+  "updates": 300,
+  "episodes": 120,
+  "inner_steps": 3,
+  "inner_lr": 0.5,
+  "outer_lr": 0.002,
+  "gradient": "full",
+  "device": "cpu",
+  "threads": 1,
+  "git_commit": "6ce4b64bc7870aa9e03b17e40a5fb66a971dcae9",
+  "torch": "2.15.0+cpu",
+  "protocol_sha256": "3d344eb53ffc67e8a08c7cda50520583d758c310501ec567cfc4563433683efb",
+  "main_manifest_sha256": "bfb6d3ea31638ebb06c4fc40ac55139b71c9c97c4bcc18fb03896568d95973b4"
+}

@@ -1,0 +1,22 @@
+{
+  "data": "/data/swarm/a998afc9-21da-48c7-8d78-c2932da5f77f/ref/external-omniglot",
+  "output": "/tmp/external-main-valid/closed-204",
+  "seed": 204,
+  "variant": "closed",
+  "split": "valid",
+  "checkpoint": null,
+  "design": "staged",
+  "gate_file": null,
+  "updates": 300,
+  "episodes": 120,
+  "inner_steps": 3,
+  "inner_lr": 0.5,
+  "outer_lr": 0.002,
+  "gradient": "full",
+  "device": "cpu",
+  "threads": 1,
+  "git_commit": "f92d898ce53deb960069919eb5bb455441f40c73",
+  "torch": "2.15.0+cpu",
+  "protocol_sha256": "3d344eb53ffc67e8a08c7cda50520583d758c310501ec567cfc4563433683efb",
+  "main_manifest_sha256": "bfb6d3ea31638ebb06c4fc40ac55139b71c9c97c4bcc18fb03896568d95973b4"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "scope": "CPU-only two-source CLRS validation comparison",
+  "source_algorithms": ["minimum", "quickselect"],
+  "held_out_algorithm": "binary_search",
+  "outer_train": {"split": "train", "updates": 160, "support": 32, "query": 32, "inner_steps": 1, "inner_lr": 0.1, "outer_lr": 0.002, "gradient": "full"},
+  "official_validation": {"split": "val", "trajectories_per_algorithm": 2048, "length": 16, "graph": 121, "batch_size": 64, "steps": 0, "metric": "CLRS MASK_ONE accuracy"},
+  "custom_validation": {"split": "val", "length": 16, "graphs": [121, 122], "support": 32, "query": 128, "episodes_per_algorithm": 6, "checkpoints": [0, 1, 5, 10, 20], "seed": 741, "metric": "MASK_ONE error trapezoid AUC on log(1+step), divided by log(21)"},
+  "train_graphs": [111, 112, 113, 114],
+  "iterations": 4,
+  "seeds": [401, 402, 403, 404, 405],
+  "variants": ["coherent", "independent", "closed", "untied", "compact"],
+  "primary_descriptive_contrast": ["coherent", "compact"],
+  "placement_manifest": "omniglot_main.json",
+  "test_access": "Official test and all held-out algorithm splits are unavailable to this runner"
+}

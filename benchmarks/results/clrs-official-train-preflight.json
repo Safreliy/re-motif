@@ -1,0 +1,43 @@
+{
+  "device": "cpu",
+  "split": "train",
+  "versions": {
+    "dm-clrs": "2.0.3",
+    "tensorflow": "2.22.0",
+    "tfds-nightly": "4.9.9.dev202510250044",
+    "numpy": "2.5.5",
+    "protobuf": "6.33.6"
+  },
+  "results": {
+    "binary_search": {
+      "input_shape": [
+        1000,
+        16,
+        4
+      ],
+      "last_batch_size": 8,
+      "direct_record_prefix_matches": true,
+      "controlled_half_correct_accuracy": 0.5
+    },
+    "quickselect": {
+      "input_shape": [
+        1000,
+        16,
+        4
+      ],
+      "last_batch_size": 8,
+      "direct_record_prefix_matches": true,
+      "controlled_half_correct_accuracy": 0.5
+    },
+    "minimum": {
+      "input_shape": [
+        1000,
+        16,
+        4
+      ],
+      "last_batch_size": 8,
+      "direct_record_prefix_matches": true,
+      "controlled_half_correct_accuracy": 0.5
+    }
+  }
+}

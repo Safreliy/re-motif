@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "authorization": "Conductor notice #101",
+  "level1_gate": "passed",
+  "source_manifest_sha256": "c2b278588fefd0d830a729c1e2790fbda900ec2b9ddbea15357ce51e85e3f33c",
+  "placement_manifest_sha256": "bfb6d3ea31638ebb06c4fc40ac55139b71c9c97c4bcc18fb03896568d95973b4",
+  "validation_summary_sha256": "736463e19671dff1eb0f9a15a2cff9c4462fa6a3aeee23b57eb8650b8c4c2c6a",
+  "checkpoints_sha256": {
+    "closed-401": "d8770cc3f651892752c1faff351dfcea2871641b50374cf65d9661dd4f69660a",
+    "closed-402": "565262cf7750ad4903fc16d6fab610fc8e9e0cd187c9644f933d87b7e4b2499f",
+    "closed-403": "b3b99e374844d80f81541cb9c5438e5ce5703e1e8fabecb93cf31e8759c290b1",
+    "closed-404": "ff4bd06e2e90ea2ddcad4b3dbc7e2a4fd9c961540ff512c8b86546695214ba4c",
+    "closed-405": "f0bc27597addf8247d5b46043b761ba26fd0a994ff5de7071b1389764173aba9",
+    "coherent-401": "4549120493cd762043045b5d77ace348d2d5562476edf22b554ee2e432a639a6",
+    "coherent-402": "f9dcebcc7298ed56173293390555383fe120601c7cdc13bf2c3fc432b3c27641",
+    "coherent-403": "ae3c40606df8ae97b76bbc1d3c838108d8dd6a5ea399ab032f6d6ef205005c07",
+    "coherent-404": "e3cfea8a142a05dbe84a9805d5a64b0c5912bcc1abb24599a4eb20230b178a73",
+    "coherent-405": "c0f4298ea5327bfb480b726a4c816bb59927d680eeac7b8eaf41e44c2fd3d452",
+    "compact-401": "9d09b3bb1dc35892b4cff7a467a0db1eb7cc1205d251d6eb64a8b3007cbcd07d",
+    "compact-402": "98f770dac69439801f03c13cf3994820bd2a48dc30b1283f1ea4bb461b5978e6",
+    "compact-403": "bb286bfc51c84b5364e36cdf83a4f568d6be4e7af1acf74fd5f8ddb6542261c6",
+    "compact-404": "56bad915fc4ea5ae26e662e69e9e5f9fa86607dfbd28b6d3be951fefca1207db",
+    "compact-405": "ba53c0331567013b10833fc8d06ec8904b174f6894762b685d5cdfd637be17c2",
+    "independent-401": "32b5acad4c4bbb2eeb1216d7ce213821040502f99095e2ca577ec3d622a80843",
+    "independent-402": "15a9c77613a7984beba4e0de51e41727aac6f1830d750b5fc245d8a955d90895",
+    "independent-403": "0d8af22e6a0e38ed3ac82941fedad2024a667555306e60375fd327c2fc5e4a74",
+    "independent-404": "5fba8b9af31b70c28c8084268d6827595a344aed7958cc1806d10244aba6269d",
+    "independent-405": "282fe673ed3c3c5f300f38c56ac1c189eba988326a2456c3317b6e8eee5835b3",
+    "untied-401": "41e09a694cd7c5cd1bec10bb6cd087211026a85431679922d318746c30301363",
+    "untied-402": "0ab1c40043d1fe5f56eb78f4e314b041cebf45aefcd7ec560c474fa91dceb508",
+    "untied-403": "dd0b3ecaeee0b71556177c184629241135d36442e8680dcdef721917d308e4b5",
+    "untied-404": "fc1be61dcb507446b3d3e06e8ccdcee7424852827bafb9e8dbd93c8c39b117f4",
+    "untied-405": "376a37088f2665531f20916c832e9e3adc847e01c973f105824d232720c78d5d"
+  },
+  "selection": {
+    "rule": "Lowest equally weighted source-validation custom error AUC across the two source algorithms among controls with matched active and similar unique parameter budgets",
+    "source_validation_macros": {
+      "compact": 0.620703125,
+      "closed": 0.9574980591330688,
+      "independent": 0.6973461430309402
+    },
+    "selected": "compact",
+    "all_variants_retained": true
+  },
+  "official_source_test": {
+    "algorithms": [
+      "minimum",
+      "quickselect"
+    ],
+    "split": "test",
+    "length": 64,
+    "trajectories_per_algorithm": 2048,
+    "graph": 121,
+    "batch_size": 64,
+    "steps": 0
+  },
+  "custom_held_out_algorithm": {
+    "algorithms": [
+      "binary_search"
+    ],
+    "split": "val",
+    "length": 16,
+    "trajectories_per_algorithm": 2048,
+    "graphs": [
+      131,
+      132
+    ],
+    "support": 32,
+    "query": 128,
+    "episodes_per_algorithm": 12,
+    "checkpoints": [
+      0,
+      1,
+      5,
+      10,
+      20
+    ],
+    "seed": 821
+  },
+  "analysis": {
+    "bootstrap_seed": 742,
+    "bootstrap_draws": 4000,
+    "paired_units": "training seeds and exact shared trajectories or episodes",
+    "primary_custom_contrast": [
+      "coherent",
+      "compact"
+    ],
+    "metrics_reported_separately": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "prior_total": 0,
+  "adaptation": 0,
+  "wall_seconds": 1.4005853239996213,
+  "training_seconds": 0.0,
+  "peak_rss_kib": 252792,
+  "training_query_forwards": 0,
+  "training_support_forwards": 0,
+  "evaluation_model_forwards": 0,
+  "feature_encoder_parameters": 0,
+  "training_forward_affine_macs": 0
+}

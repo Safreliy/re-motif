@@ -1,0 +1,16 @@
+{
+  "prior_total": 9390,
+  "adaptation": 5632,
+  "affine_macs_per_example": 9136,
+  "decoder": 5,
+  "iterations": 4,
+  "length": 64,
+  "affine_macs_per_trajectory": 2339072,
+  "training_seconds": 0,
+  "training_forward_affine_macs": 0,
+  "wall_seconds": 18.207908207999935,
+  "peak_rss_kib": 260724,
+  "official_eval_forward_trajectories": 4096,
+  "custom_eval_forward_trajectories": 15360,
+  "evaluation_forward_affine_macs": 18562875392
+}

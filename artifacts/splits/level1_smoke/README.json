@@ -1,0 +1,16 @@
+{
+  "primary_h1_cell": "joint_new_program_new_placement",
+  "support_sizes": [
+    8,
+    32,
+    128
+  ],
+  "eval_steps": [
+    0,
+    1,
+    5,
+    10,
+    20
+  ],
+  "notes": "Fixed manifests. Use same episode index/streams for paired evaluation."
+}

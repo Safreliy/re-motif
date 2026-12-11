@@ -1,0 +1,219 @@
+{
+  "closed": {
+    "mean_auc": 0.799013456857776,
+    "auc_by_seed": {
+      "201": 0.8,
+      "202": 0.7997187382086481,
+      "203": 0.7932722234517326,
+      "204": 0.7999193814033125,
+      "205": 0.8021569412251865
+    },
+    "relative_auc_reduction_coherent": 0.03727083894703298,
+    "paired_coherent_minus_method_ci95": [
+      -0.05262403411975513,
+      -0.009530075146415809
+    ],
+    "accuracy_at_steps": {
+      "0": 0.20219999999999994,
+      "1": 0.2016,
+      "5": 0.2011777777777778,
+      "10": 0.19975555555555558,
+      "20": 0.19986666666666664
+    },
+    "cross_entropy_at_20": 1.6096074936787288,
+    "resources": {
+      "prior_total": 10217,
+      "adaptation": 5632,
+      "affine_macs_per_example": 26976,
+      "sum_training_forward_affine_macs": 6069600000,
+      "median_train_seconds": 29.64322833299957,
+      "max_peak_rss_kib": 359636
+    }
+  },
+  "coherent": {
+    "mean_auc": 0.7692335549907178,
+    "auc_by_seed": {
+      "201": 0.7950715018008371,
+      "202": 0.7431788748848832,
+      "203": 0.767452137106613,
+      "204": 0.7904141248951673,
+      "205": 0.7500511362660882
+    },
+    "relative_auc_reduction_coherent": 0.0,
+    "paired_coherent_minus_method_ci95": [
+      0,
+      0
+    ],
+    "accuracy_at_steps": {
+      "0": 0.20099999999999996,
+      "1": 0.2081777777777778,
+      "5": 0.23493333333333333,
+      "10": 0.2518444444444444,
+      "20": 0.2734444444444445
+    },
+    "cross_entropy_at_20": 1.5894052896896997,
+    "resources": {
+      "prior_total": 10217,
+      "adaptation": 5632,
+      "affine_macs_per_example": 26976,
+      "sum_training_forward_affine_macs": 6069600000,
+      "median_train_seconds": 29.71771396300028,
+      "max_peak_rss_kib": 359112
+    }
+  },
+  "compact": {
+    "mean_auc": 0.7981501512788777,
+    "auc_by_seed": {
+      "201": 0.7885773004787799,
+      "202": 0.8027779242988069,
+      "203": 0.7941124462586062,
+      "204": 0.7982997581053425,
+      "205": 0.806983327252853
+    },
+    "relative_auc_reduction_coherent": 0.036229519272566416,
+    "paired_coherent_minus_method_ci95": [
+      -0.056097642227815984,
+      0.001441103412368059
+    ],
+    "accuracy_at_steps": {
+      "0": 0.2015555555555556,
+      "1": 0.2016444444444444,
+      "5": 0.20179999999999998,
+      "10": 0.20204444444444447,
+      "20": 0.20248888888888894
+    },
+    "cross_entropy_at_20": 1.6094537947575251,
+    "resources": {
+      "prior_total": 10138,
+      "adaptation": 5632,
+      "affine_macs_per_example": 9888,
+      "sum_training_forward_affine_macs": 2224800000,
+      "median_train_seconds": 5.19720296199921,
+      "max_peak_rss_kib": 356620
+    }
+  },
+  "head": {
+    "mean_auc": 0.44395736262273156,
+    "auc_by_seed": {
+      "201": 0.45023368842360467,
+      "202": 0.4395094736835253,
+      "203": 0.44491968258605386,
+      "204": 0.43858496145483367,
+      "205": 0.44653900696564036
+    },
+    "relative_auc_reduction_coherent": -0.7326743956815537,
+    "paired_coherent_minus_method_ci95": [
+      0.28134907247505686,
+      0.3699128611253178
+    ],
+    "accuracy_at_steps": {
+      "0": 0.20413333333333328,
+      "1": 0.4258666666666666,
+      "5": 0.6709333333333334,
+      "10": 0.6999111111111112,
+      "20": 0.7123555555555556
+    },
+    "cross_entropy_at_20": 1.3512591948111852,
+    "resources": {
+      "prior_total": 985,
+      "adaptation": 985,
+      "affine_macs_per_example": 980,
+      "sum_training_forward_affine_macs": 220500000,
+      "median_train_seconds": 1.7653398160000506,
+      "max_peak_rss_kib": 353156
+    }
+  },
+  "independent": {
+    "mean_auc": 0.7756207075204956,
+    "auc_by_seed": {
+      "201": 0.7784722197341378,
+      "202": 0.7695489539745,
+      "203": 0.7703506212814326,
+      "204": 0.7858040560858109,
+      "205": 0.7739276865265966
+    },
+    "relative_auc_reduction_coherent": 0.008234891703957067,
+    "paired_coherent_minus_method_ci95": [
+      -0.02503466212521122,
+      0.011140337012781889
+    ],
+    "accuracy_at_steps": {
+      "0": 0.19984444444444438,
+      "1": 0.20813333333333328,
+      "5": 0.22695555555555558,
+      "10": 0.23864444444444444,
+      "20": 0.26126666666666665
+    },
+    "cross_entropy_at_20": 1.5904915686448415,
+    "resources": {
+      "prior_total": 10217,
+      "adaptation": 5632,
+      "affine_macs_per_example": 26976,
+      "sum_training_forward_affine_macs": 6069600000,
+      "median_train_seconds": 51.70511459699992,
+      "max_peak_rss_kib": 359292
+    }
+  },
+  "prototype": {
+    "mean_auc": 0.2866666666666667,
+    "auc_by_seed": {
+      "201": 0.2866666666666667,
+      "202": 0.2866666666666667,
+      "203": 0.2866666666666667,
+      "204": 0.2866666666666667,
+      "205": 0.2866666666666667
+    },
+    "relative_auc_reduction_coherent": -1.6833728662466898,
+    "paired_coherent_minus_method_ci95": [
+      0.4358619424796654,
+      0.5346717342045977
+    ],
+    "accuracy_at_steps": {
+      "0": 0.7133333333333334,
+      "1": 0.7133333333333334,
+      "5": 0.7133333333333334,
+      "10": 0.7133333333333334,
+      "20": 0.7133333333333334
+    },
+    "cross_entropy_at_20": 0.8210998470584552,
+    "resources": {
+      "prior_total": 0,
+      "adaptation": 0,
+      "affine_macs_per_example": null,
+      "sum_training_forward_affine_macs": 0,
+      "median_train_seconds": 0.0,
+      "max_peak_rss_kib": 255276
+    }
+  },
+  "untied": {
+    "mean_auc": 0.7668778535784234,
+    "auc_by_seed": {
+      "201": 0.7694768799584272,
+      "202": 0.7775365935420018,
+      "203": 0.7905707426863584,
+      "204": 0.7579003263184493,
+      "205": 0.7389047253868806
+    },
+    "relative_auc_reduction_coherent": -0.003071807852192007,
+    "paired_coherent_minus_method_ci95": [
+      -0.023580606103415766,
+      0.027667636177022493
+    ],
+    "accuracy_at_steps": {
+      "0": 0.19948888888888883,
+      "1": 0.21137777777777778,
+      "5": 0.23939999999999995,
+      "10": 0.25106666666666666,
+      "20": 0.2781111111111111
+    },
+    "cross_entropy_at_20": 1.586424582004547,
+    "resources": {
+      "prior_total": 23081,
+      "adaptation": 5632,
+      "affine_macs_per_example": 26976,
+      "sum_training_forward_affine_macs": 6069600000,
+      "median_train_seconds": 23.525499782001134,
+      "max_peak_rss_kib": 359508
+    }
+  }
+}

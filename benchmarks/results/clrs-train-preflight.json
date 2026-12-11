@@ -1,0 +1,152 @@
+{
+  "archive_sha256": "7743b2f14459c34eb25f1eb6a70047924634bfd00f2ddf5872456b75f73c93b3",
+  "split": "train",
+  "device": "cpu",
+  "purpose": "adapter and full meta-gradient preflight",
+  "results": {
+    "binary_search": {
+      "trajectories_read": 16,
+      "length": 16,
+      "trajectory_ids": {
+        "support_ids": [
+          14,
+          0,
+          4,
+          3,
+          9,
+          2,
+          10,
+          7
+        ],
+        "query_ids": [
+          1,
+          8,
+          5,
+          15,
+          12,
+          13,
+          6,
+          11
+        ]
+      },
+      "variants": {
+        "coherent": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "independent": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "closed": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "untied": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "compact": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        }
+      }
+    },
+    "quickselect": {
+      "trajectories_read": 16,
+      "length": 16,
+      "trajectory_ids": {
+        "support_ids": [
+          14,
+          0,
+          4,
+          3,
+          9,
+          2,
+          10,
+          7
+        ],
+        "query_ids": [
+          1,
+          8,
+          5,
+          15,
+          12,
+          13,
+          6,
+          11
+        ]
+      },
+      "variants": {
+        "coherent": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "independent": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "closed": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "untied": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "compact": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        }
+      }
+    },
+    "minimum": {
+      "trajectories_read": 16,
+      "length": 16,
+      "trajectory_ids": {
+        "support_ids": [
+          14,
+          0,
+          4,
+          3,
+          9,
+          2,
+          10,
+          7
+        ],
+        "query_ids": [
+          1,
+          8,
+          5,
+          15,
+          12,
+          13,
+          6,
+          11
+        ]
+      },
+      "variants": {
+        "coherent": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "independent": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "closed": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "untied": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        },
+        "compact": {
+          "finite_full_meta_update": true,
+          "adaptation_parameters": 2560
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "seed": 401,
+  "variant": "coherent",
+  "device": "cpu",
+  "stage": "test",
+  "manifest_sha256": "bd0e38caf1776ba454d43ceb9a67ea767d619de4723e1f984c16b835b38e68fe",
+  "placement_manifest_sha256": "bfb6d3ea31638ebb06c4fc40ac55139b71c9c97c4bcc18fb03896568d95973b4",
+  "source_cache_sha256": "8619d604ac289a79cac6228e7b9eea8e1ba4ec49f1aa424f3f855f8024d08c8a",
+  "checkpoint_sha256": "4549120493cd762043045b5d77ace348d2d5562476edf22b554ee2e432a639a6",
+  "git_commit": "e29fe4d94b6f17c77ea350d0921ec861285c519a"
+}
