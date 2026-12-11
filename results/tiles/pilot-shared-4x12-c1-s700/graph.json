@@ -1,0 +1,176 @@
+{
+  "depth": 4,
+  "width": 12,
+  "dim": 16,
+  "homogeneous": false,
+  "parameters": 19296,
+  "macs": 39936,
+  "types": [
+    {
+      "name": "A0",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "D0",
+      "d": 2,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",
+      "parameters": 8320,
+      "macs": 8192
+    },
+    {
+      "name": "C0",
+      "d": 1,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",
+      "parameters": 4160,
+      "macs": 4096
+    },
+    {
+      "name": "B0",
+      "d": 2,
+      "w": 3,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",
+      "parameters": 4704,
+      "macs": 4608
+    }
+  ],
+  "outputs": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8
+  ],
+  "placements": [
+    {
+      "id": 0,
+      "type": "A0",
+      "level": 0,
+      "lane": 0,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 1,
+      "type": "A0",
+      "level": 0,
+      "lane": 2,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 2,
+      "type": "D0",
+      "level": 0,
+      "lane": 4,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 3,
+      "type": "C0",
+      "level": 0,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 4,
+      "type": "C0",
+      "level": 1,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "type": "B0",
+      "level": 2,
+      "lane": 0,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "type": "D0",
+      "level": 2,
+      "lane": 3,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": 7,
+      "type": "B0",
+      "level": 2,
+      "lane": 7,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": 8,
+      "type": "A0",
+      "level": 2,
+      "lane": 10,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        4,
+        4
+      ]
+    }
+  ]
+}
