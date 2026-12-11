@@ -1,0 +1,307 @@
+model,name,d,w,graph,parameters,macs,uses,distinct_levels,distinct_lane_starts,level_and_lanes
+pilot,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,3,2,3,1:1-2 1:3-4 3:11-12
+pilot,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,2,2,2,1:5-8 3:4-7
+pilot,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,2,2,1,1:9-12 2:9-12
+pilot,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,2,1,2,3:1-3 3:8-10
+S4,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,4,4,1:1-2 1:3-4 3:11-12 5:9-10 5:11-12 7:1-2
+S4,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,4,4,3,1:5-8 3:4-7 5:5-8 7:6-9
+S4,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,4,4,2,1:9-12 2:9-12 5:1-4 6:1-4
+S4,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,4,2,4,3:1-3 3:8-10 7:3-5 7:10-12
+U4,A0_0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:1-2
+U4,A0_1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:3-4
+U4,D0_2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+U4,C0_3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:9-12
+U4,C0_4,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:9-12
+U4,B0_5,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:1-3
+U4,D0_6,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+U4,B0_7,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:8-10
+U4,A0_8,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:11-12
+U4,C0_9,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:1-4
+U4,D0_10,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+U4,A0_11,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+U4,A0_12,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:11-12
+U4,C0_13,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:1-4
+U4,A0_14,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:1-2
+U4,B0_15,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:3-5
+U4,D0_16,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+U4,B0_17,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:10-12
+H4,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,4,4,1:1-2 1:3-4 3:11-12 5:9-10 5:11-12 7:1-2
+H4,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,4,4,3,1:5-8 3:4-7 5:5-8 7:6-9
+H4,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,4,4,2,1:9-12 2:9-12 5:1-4 6:1-4
+H4,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,4,2,4,3:1-3 3:8-10 7:3-5 7:10-12
+S8,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,3,3,2,1:1-2 3:11-12 5:11-12
+S8,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,3,3,3,1:3-4 5:9-10 7:1-2
+S8,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,2,2,1,1:5-8 5:5-8
+S8,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,2,2,2,1:9-12 5:1-4
+S8,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,2,2,2,2:9-12 6:1-4
+S8,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,2,2,2,3:1-3 7:3-5
+S8,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,2,2,2,3:4-7 7:6-9
+S8,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,2,2,2,3:8-10 7:10-12
+U8,A0_0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:1-2
+U8,A1_1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:3-4
+U8,D0_2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+U8,C0_3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:9-12
+U8,C1_4,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:9-12
+U8,B0_5,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:1-3
+U8,D1_6,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+U8,B1_7,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:8-10
+U8,A0_8,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:11-12
+U8,C0_9,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:1-4
+U8,D0_10,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+U8,A1_11,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+U8,A0_12,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:11-12
+U8,C1_13,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:1-4
+U8,A1_14,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:1-2
+U8,B0_15,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:3-5
+U8,D1_16,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+U8,B1_17,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:10-12
+H8,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,3,3,2,1:1-2 3:11-12 5:11-12
+H8,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,3,3,3,1:3-4 5:9-10 7:1-2
+H8,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,2,2,1,1:5-8 5:5-8
+H8,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,2,2,2,1:9-12 5:1-4
+H8,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,2,2,2,2:9-12 6:1-4
+H8,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,2,2,2,3:1-3 7:3-5
+H8,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,2,2,2,3:4-7 7:6-9
+H8,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,2,2,2,3:8-10 7:10-12
+S16,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,2,2,2,1:1-2 5:11-12
+S16,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,2,2,2,1:3-4 7:1-2
+S16,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+S16,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:9-12
+S16,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:9-12
+S16,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:1-3
+S16,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+S16,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:8-10
+S16,A2,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:11-12
+S16,C2,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:1-4
+S16,D2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+S16,A3,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+S16,C3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:1-4
+S16,B2,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:3-5
+S16,D3,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+S16,B3,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:10-12
+U16,A0_0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:1-2
+U16,A1_1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:3-4
+U16,D0_2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+U16,C0_3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:9-12
+U16,C1_4,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:9-12
+U16,B0_5,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:1-3
+U16,D1_6,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+U16,B1_7,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:8-10
+U16,A2_8,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:11-12
+U16,C2_9,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:1-4
+U16,D2_10,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+U16,A3_11,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+U16,A0_12,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:11-12
+U16,C3_13,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:1-4
+U16,A1_14,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:1-2
+U16,B2_15,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:3-5
+U16,D3_16,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+U16,B3_17,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:10-12
+H16,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,2,2,2,1:1-2 5:11-12
+H16,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,2,2,2,1:3-4 7:1-2
+H16,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+H16,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,1,1,1,1:9-12
+H16,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,1,1,1,2:9-12
+H16,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,1,1,1,3:1-3
+H16,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+H16,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,1,1,1,3:8-10
+H16,A2,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:11-12
+H16,C2,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,1,1,1,5:1-4
+H16,D2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+H16,A3,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+H16,C3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,1,1,1,6:1-4
+H16,B2,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,1,1,1,7:3-5
+H16,D3,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+H16,B3,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,1,1,1,7:10-12
+S8-16x12,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,6,2,1:1-2 3:11-12 5:11-12 9:1-2 11:11-12 13:11-12
+S8-16x12,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,6,3,1:3-4 5:9-10 7:1-2 9:3-4 13:9-10 15:1-2
+S8-16x12,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,4,4,1,1:5-8 5:5-8 9:5-8 13:5-8
+S8-16x12,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,4,4,2,1:9-12 5:1-4 9:9-12 13:1-4
+S8-16x12,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,4,4,2,2:9-12 6:1-4 10:9-12 14:1-4
+S8-16x12,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,4,4,2,3:1-3 7:3-5 11:1-3 15:3-5
+S8-16x12,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,4,4,2,3:4-7 7:6-9 11:4-7 15:6-9
+S8-16x12,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,4,4,2,3:8-10 7:10-12 11:8-10 15:10-12
+U8-16x12,A0_0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:1-2
+U8-16x12,A1_1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:3-4
+U8-16x12,D0_2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+U8-16x12,C0_3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:9-12
+U8-16x12,C1_4,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:9-12
+U8-16x12,B0_5,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:1-3
+U8-16x12,D1_6,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+U8-16x12,B1_7,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:8-10
+U8-16x12,A0_8,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:11-12
+U8-16x12,C0_9,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:1-4
+U8-16x12,D0_10,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+U8-16x12,A1_11,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+U8-16x12,A0_12,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:11-12
+U8-16x12,C1_13,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:1-4
+U8-16x12,A1_14,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:1-2
+U8-16x12,B0_15,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:3-5
+U8-16x12,D1_16,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+U8-16x12,B1_17,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:10-12
+U8-16x12,A0_18,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,9:1-2
+U8-16x12,A1_19,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,9:3-4
+U8-16x12,D0_20,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,9:5-8
+U8-16x12,C0_21,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,9:9-12
+U8-16x12,C1_22,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,10:9-12
+U8-16x12,B0_23,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,11:1-3
+U8-16x12,D1_24,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,11:4-7
+U8-16x12,B1_25,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,11:8-10
+U8-16x12,A0_26,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,11:11-12
+U8-16x12,C0_27,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,13:1-4
+U8-16x12,D0_28,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,13:5-8
+U8-16x12,A1_29,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,13:9-10
+U8-16x12,A0_30,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,13:11-12
+U8-16x12,C1_31,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,14:1-4
+U8-16x12,A1_32,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,15:1-2
+U8-16x12,B0_33,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,15:3-5
+U8-16x12,D1_34,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,15:6-9
+U8-16x12,B1_35,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,15:10-12
+H8-16x12,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,6,2,1:1-2 3:11-12 5:11-12 9:1-2 11:11-12 13:11-12
+H8-16x12,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,6,3,1:3-4 5:9-10 7:1-2 9:3-4 13:9-10 15:1-2
+H8-16x12,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,4,4,1,1:5-8 5:5-8 9:5-8 13:5-8
+H8-16x12,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,4,4,2,1:9-12 5:1-4 9:9-12 13:1-4
+H8-16x12,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,4,4,2,2:9-12 6:1-4 10:9-12 14:1-4
+H8-16x12,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,4,4,2,3:1-3 7:3-5 11:1-3 15:3-5
+H8-16x12,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,4,4,2,3:4-7 7:6-9 11:4-7 15:6-9
+H8-16x12,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,4,4,2,3:8-10 7:10-12 11:8-10 15:10-12
+S8-8x24,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,4,5,1:1-2 1:13-14 3:14-15 5:9-10 5:21-22 7:1-2
+S8-8x24,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,4,5,1:3-4 1:15-16 3:23-24 5:11-12 5:23-24 7:10-11
+S8-8x24,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,4,4,3,1:5-8 3:4-7 5:5-8 7:6-9
+S8-8x24,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,4,2,4,1:9-12 1:21-24 5:1-4 5:13-16
+S8-8x24,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,4,4,3,1:17-20 3:16-19 5:17-20 7:18-21
+S8-8x24,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,4,2,4,2:9-12 2:21-24 6:1-4 6:13-16
+S8-8x24,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,4,2,4,3:1-3 3:11-13 7:3-5 7:15-17
+S8-8x24,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,4,2,4,3:8-10 3:20-22 7:12-14 7:22-24
+U8-8x24,A0_0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:1-2
+U8-8x24,A1_1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:3-4
+U8-8x24,D0_2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+U8-8x24,C0_3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:9-12
+U8-8x24,A0_4,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:13-14
+U8-8x24,A1_5,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:15-16
+U8-8x24,D1_6,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:17-20
+U8-8x24,C0_7,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:21-24
+U8-8x24,C1_8,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:9-12
+U8-8x24,C1_9,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:21-24
+U8-8x24,B0_10,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:1-3
+U8-8x24,D0_11,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+U8-8x24,B1_12,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:8-10
+U8-8x24,B0_13,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:11-13
+U8-8x24,A0_14,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:14-15
+U8-8x24,D1_15,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:16-19
+U8-8x24,B1_16,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:20-22
+U8-8x24,A1_17,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:23-24
+U8-8x24,C0_18,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:1-4
+U8-8x24,D0_19,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+U8-8x24,A0_20,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+U8-8x24,A1_21,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:11-12
+U8-8x24,C0_22,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:13-16
+U8-8x24,D1_23,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:17-20
+U8-8x24,A0_24,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:21-22
+U8-8x24,A1_25,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:23-24
+U8-8x24,C1_26,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:1-4
+U8-8x24,C1_27,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:13-16
+U8-8x24,A0_28,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:1-2
+U8-8x24,B0_29,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:3-5
+U8-8x24,D0_30,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+U8-8x24,A1_31,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:10-11
+U8-8x24,B1_32,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:12-14
+U8-8x24,B0_33,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:15-17
+U8-8x24,D1_34,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:18-21
+U8-8x24,B1_35,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:22-24
+H8-8x24,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,4,5,1:1-2 1:13-14 3:14-15 5:9-10 5:21-22 7:1-2
+H8-8x24,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,6,4,5,1:3-4 1:15-16 3:23-24 5:11-12 5:23-24 7:10-11
+H8-8x24,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,4,4,3,1:5-8 3:4-7 5:5-8 7:6-9
+H8-8x24,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,4,2,4,1:9-12 1:21-24 5:1-4 5:13-16
+H8-8x24,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,4,4,3,1:17-20 3:16-19 5:17-20 7:18-21
+H8-8x24,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,4,2,4,2:9-12 2:21-24 6:1-4 6:13-16
+H8-8x24,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,4,2,4,3:1-3 3:11-13 7:3-5 7:15-17
+H8-8x24,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,4,2,4,3:8-10 3:20-22 7:12-14 7:22-24
+S8-16x24,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,12,8,5,1:1-2 1:13-14 3:14-15 5:9-10 5:21-22 7:1-2 9:1-2 9:13-14 11:14-15 13:9-10 13:21-22 15:1-2
+S8-16x24,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,12,8,5,1:3-4 1:15-16 3:23-24 5:11-12 5:23-24 7:10-11 9:3-4 9:15-16 11:23-24 13:11-12 13:23-24 15:10-11
+S8-16x24,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,8,8,3,1:5-8 3:4-7 5:5-8 7:6-9 9:5-8 11:4-7 13:5-8 15:6-9
+S8-16x24,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,8,4,4,1:9-12 1:21-24 5:1-4 5:13-16 9:9-12 9:21-24 13:1-4 13:13-16
+S8-16x24,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,8,8,3,1:17-20 3:16-19 5:17-20 7:18-21 9:17-20 11:16-19 13:17-20 15:18-21
+S8-16x24,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,8,4,4,2:9-12 2:21-24 6:1-4 6:13-16 10:9-12 10:21-24 14:1-4 14:13-16
+S8-16x24,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,8,4,4,3:1-3 3:11-13 7:3-5 7:15-17 11:1-3 11:11-13 15:3-5 15:15-17
+S8-16x24,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,8,4,4,3:8-10 3:20-22 7:12-14 7:22-24 11:8-10 11:20-22 15:12-14 15:22-24
+U8-16x24,A0_0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:1-2
+U8-16x24,A1_1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:3-4
+U8-16x24,D0_2,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:5-8
+U8-16x24,C0_3,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:9-12
+U8-16x24,A0_4,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:13-14
+U8-16x24,A1_5,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,1:15-16
+U8-16x24,D1_6,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,1:17-20
+U8-16x24,C0_7,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,1:21-24
+U8-16x24,C1_8,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:9-12
+U8-16x24,C1_9,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,2:21-24
+U8-16x24,B0_10,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:1-3
+U8-16x24,D0_11,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:4-7
+U8-16x24,B1_12,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:8-10
+U8-16x24,B0_13,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:11-13
+U8-16x24,A0_14,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:14-15
+U8-16x24,D1_15,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,3:16-19
+U8-16x24,B1_16,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,3:20-22
+U8-16x24,A1_17,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,3:23-24
+U8-16x24,C0_18,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:1-4
+U8-16x24,D0_19,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:5-8
+U8-16x24,A0_20,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:9-10
+U8-16x24,A1_21,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:11-12
+U8-16x24,C0_22,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,5:13-16
+U8-16x24,D1_23,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,5:17-20
+U8-16x24,A0_24,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:21-22
+U8-16x24,A1_25,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,5:23-24
+U8-16x24,C1_26,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:1-4
+U8-16x24,C1_27,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,6:13-16
+U8-16x24,A0_28,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:1-2
+U8-16x24,B0_29,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:3-5
+U8-16x24,D0_30,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:6-9
+U8-16x24,A1_31,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,7:10-11
+U8-16x24,B1_32,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:12-14
+U8-16x24,B0_33,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:15-17
+U8-16x24,D1_34,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,7:18-21
+U8-16x24,B1_35,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,7:22-24
+U8-16x24,A0_36,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,9:1-2
+U8-16x24,A1_37,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,9:3-4
+U8-16x24,D0_38,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,9:5-8
+U8-16x24,C0_39,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,9:9-12
+U8-16x24,A0_40,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,9:13-14
+U8-16x24,A1_41,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,9:15-16
+U8-16x24,D1_42,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,9:17-20
+U8-16x24,C0_43,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,9:21-24
+U8-16x24,C1_44,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,10:9-12
+U8-16x24,C1_45,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,10:21-24
+U8-16x24,B0_46,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,11:1-3
+U8-16x24,D0_47,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,11:4-7
+U8-16x24,B1_48,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,11:8-10
+U8-16x24,B0_49,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,11:11-13
+U8-16x24,A0_50,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,11:14-15
+U8-16x24,D1_51,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,11:16-19
+U8-16x24,B1_52,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,11:20-22
+U8-16x24,A1_53,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,11:23-24
+U8-16x24,C0_54,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,13:1-4
+U8-16x24,D0_55,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,13:5-8
+U8-16x24,A0_56,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,13:9-10
+U8-16x24,A1_57,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,13:11-12
+U8-16x24,C0_58,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,13:13-16
+U8-16x24,D1_59,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,13:17-20
+U8-16x24,A0_60,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,13:21-22
+U8-16x24,A1_61,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,13:23-24
+U8-16x24,C1_62,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,14:1-4
+U8-16x24,C1_63,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",4160,4096,1,1,1,14:13-16
+U8-16x24,A0_64,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,15:1-2
+U8-16x24,B0_65,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,15:3-5
+U8-16x24,D0_66,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,15:6-9
+U8-16x24,A1_67,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,1,1,1,15:10-11
+U8-16x24,B1_68,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,15:12-14
+U8-16x24,B0_69,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,15:15-17
+U8-16x24,D1_70,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",8320,8192,1,1,1,15:18-21
+U8-16x24,B1_71,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",4704,4608,1,1,1,15:22-24
+H8-16x24,A0,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,12,8,5,1:1-2 1:13-14 3:14-15 5:9-10 5:21-22 7:1-2 9:1-2 9:13-14 11:14-15 13:9-10 13:21-22 15:1-2
+H8-16x24,A1,2,2,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",2112,2048,12,8,5,1:3-4 1:15-16 3:23-24 5:11-12 5:23-24 7:10-11 9:3-4 9:15-16 11:23-24 13:11-12 13:23-24 15:10-11
+H8-16x24,D0,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,8,8,3,1:5-8 3:4-7 5:5-8 7:6-9 9:5-8 11:4-7 13:5-8 15:6-9
+H8-16x24,C0,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,8,4,4,1:9-12 1:21-24 5:1-4 5:13-16 9:9-12 9:21-24 13:1-4 13:13-16
+H8-16x24,D1,2,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",8320,8192,8,8,3,1:17-20 3:16-19 5:17-20 7:18-21 9:17-20 11:16-19 13:17-20 15:18-21
+H8-16x24,C1,1,4,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",4160,4096,8,4,4,2:9-12 2:21-24 6:1-4 6:13-16 10:9-12 10:21-24 14:1-4 14:13-16
+H8-16x24,B0,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,8,4,4,3:1-3 3:11-13 7:3-5 7:15-17 11:1-3 11:11-13 15:3-5 15:15-17
+H8-16x24,B1,2,3,"z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",4704,4608,8,4,4,3:8-10 3:20-22 7:12-14 7:22-24 11:8-10 11:20-22 15:12-14 15:22-24

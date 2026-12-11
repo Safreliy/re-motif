@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 407" width="656" height="407">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#16304a" text-anchor="middle">
+<text x="328.0" y="25" font-size="16">S8 · 8×12 · 8 тип. · 18 вх.</text>
+<text x="328.0" y="47" font-size="13">Дорожки →</text>
+<text x="24" y="68" font-size="18">↓</text>
+<text x="72.5" y="69" font-size="13">1</text>
+<text x="121.5" y="69" font-size="13">2</text>
+<text x="170.5" y="69" font-size="13">3</text>
+<text x="219.5" y="69" font-size="13">4</text>
+<text x="268.5" y="69" font-size="13">5</text>
+<text x="317.5" y="69" font-size="13">6</text>
+<text x="366.5" y="69" font-size="13">7</text>
+<text x="415.5" y="69" font-size="13">8</text>
+<text x="464.5" y="69" font-size="13">9</text>
+<text x="513.5" y="69" font-size="13">10</text>
+<text x="562.5" y="69" font-size="13">11</text>
+<text x="611.5" y="69" font-size="13">12</text>
+<text x="24" y="103.5" font-size="13">1</text>
+<text x="24" y="142.5" font-size="13">2</text>
+<text x="24" y="181.5" font-size="13">3</text>
+<text x="24" y="220.5" font-size="13">4</text>
+<text x="24" y="259.5" font-size="13">5</text>
+<text x="24" y="298.5" font-size="13">6</text>
+<text x="24" y="337.5" font-size="13">7</text>
+<text x="24" y="376.5" font-size="13">8</text>
+<rect x="49" y="80" width="96" height="76" rx="4" fill="#9cdbd1" stroke="#394e66"/>
+<text x="97.0" y="123.0" font-size="16">A0</text>
+<path d="M68.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M117.5 77h8l-4 6Z" fill="#16304a"/>
+<rect x="147" y="80" width="96" height="76" rx="4" fill="#9cdbd1" stroke="#394e66"/>
+<text x="195.0" y="123.0" font-size="16">A1</text>
+<path d="M166.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M215.5 77h8l-4 6Z" fill="#16304a"/>
+<rect x="245" y="80" width="194" height="76" rx="4" fill="#e8bada" stroke="#394e66"/>
+<text x="342.0" y="123.0" font-size="16">D0</text>
+<path d="M264.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M313.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M362.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M411.5 77h8l-4 6Z" fill="#16304a"/>
+<rect x="441" y="80" width="194" height="37" rx="4" fill="#bfcaf7" stroke="#394e66"/>
+<text x="538.0" y="103.5" font-size="16">C0</text>
+<path d="M460.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M509.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M558.5 77h8l-4 6Z" fill="#16304a"/>
+<path d="M607.5 77h8l-4 6Z" fill="#16304a"/>
+<rect x="441" y="119" width="194" height="37" rx="4" fill="#bfcaf7" stroke="#394e66"/>
+<text x="538.0" y="142.5" font-size="16">C1</text>
+<path d="M460.5 116h8l-4 6Z" fill="#16304a"/>
+<path d="M509.5 116h8l-4 6Z" fill="#16304a"/>
+<path d="M558.5 116h8l-4 6Z" fill="#16304a"/>
+<path d="M607.5 116h8l-4 6Z" fill="#16304a"/>
+<rect x="49" y="158" width="145" height="76" rx="4" fill="#ffcb8f" stroke="#394e66"/>
+<text x="121.5" y="201.0" font-size="16">B0</text>
+<path d="M68.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M117.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M166.5 155h8l-4 6Z" fill="#16304a"/>
+<rect x="196" y="158" width="194" height="76" rx="4" fill="#e8bada" stroke="#394e66"/>
+<text x="293.0" y="201.0" font-size="16">D1</text>
+<path d="M215.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M264.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M313.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M362.5 155h8l-4 6Z" fill="#16304a"/>
+<rect x="392" y="158" width="145" height="76" rx="4" fill="#ffcb8f" stroke="#394e66"/>
+<text x="464.5" y="201.0" font-size="16">B1</text>
+<path d="M411.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M460.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M509.5 155h8l-4 6Z" fill="#16304a"/>
+<rect x="539" y="158" width="96" height="76" rx="4" fill="#9cdbd1" stroke="#394e66"/>
+<text x="587.0" y="201.0" font-size="16">A0</text>
+<path d="M558.5 155h8l-4 6Z" fill="#16304a"/>
+<path d="M607.5 155h8l-4 6Z" fill="#16304a"/>
+<rect x="49" y="236" width="194" height="37" rx="4" fill="#bfcaf7" stroke="#394e66"/>
+<text x="146.0" y="259.5" font-size="16">C0</text>
+<path d="M68.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M117.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M166.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M215.5 233h8l-4 6Z" fill="#16304a"/>
+<rect x="245" y="236" width="194" height="76" rx="4" fill="#e8bada" stroke="#394e66"/>
+<text x="342.0" y="279.0" font-size="16">D0</text>
+<path d="M264.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M313.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M362.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M411.5 233h8l-4 6Z" fill="#16304a"/>
+<rect x="441" y="236" width="96" height="76" rx="4" fill="#9cdbd1" stroke="#394e66"/>
+<text x="489.0" y="279.0" font-size="16">A1</text>
+<path d="M460.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M509.5 233h8l-4 6Z" fill="#16304a"/>
+<rect x="539" y="236" width="96" height="76" rx="4" fill="#9cdbd1" stroke="#394e66"/>
+<text x="587.0" y="279.0" font-size="16">A0</text>
+<path d="M558.5 233h8l-4 6Z" fill="#16304a"/>
+<path d="M607.5 233h8l-4 6Z" fill="#16304a"/>
+<rect x="49" y="275" width="194" height="37" rx="4" fill="#bfcaf7" stroke="#394e66"/>
+<text x="146.0" y="298.5" font-size="16">C1</text>
+<path d="M68.5 272h8l-4 6Z" fill="#16304a"/>
+<path d="M117.5 272h8l-4 6Z" fill="#16304a"/>
+<path d="M166.5 272h8l-4 6Z" fill="#16304a"/>
+<path d="M215.5 272h8l-4 6Z" fill="#16304a"/>
+<rect x="49" y="314" width="96" height="76" rx="4" fill="#9cdbd1" stroke="#394e66"/>
+<text x="97.0" y="357.0" font-size="16">A1</text>
+<path d="M68.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M117.5 311h8l-4 6Z" fill="#16304a"/>
+<rect x="147" y="314" width="145" height="76" rx="4" fill="#ffcb8f" stroke="#394e66"/>
+<text x="219.5" y="357.0" font-size="16">B0</text>
+<path d="M166.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M215.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M264.5 311h8l-4 6Z" fill="#16304a"/>
+<rect x="294" y="314" width="194" height="76" rx="4" fill="#e8bada" stroke="#394e66"/>
+<text x="391.0" y="357.0" font-size="16">D1</text>
+<path d="M313.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M362.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M411.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M460.5 311h8l-4 6Z" fill="#16304a"/>
+<rect x="490" y="314" width="145" height="76" rx="4" fill="#ffcb8f" stroke="#394e66"/>
+<text x="562.5" y="357.0" font-size="16">B1</text>
+<path d="M509.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M558.5 311h8l-4 6Z" fill="#16304a"/>
+<path d="M607.5 311h8l-4 6Z" fill="#16304a"/>
+</g></svg>
