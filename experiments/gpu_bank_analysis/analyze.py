@@ -70,7 +70,7 @@ def verify_pairs(runs):
             for key in ("splits", "cuda_name", "gpu_memory_bytes", "task_rows"):
                 if run[key] != first[key]:
                     raise ValueError(f"seed {seed}: {key} mismatch in {run['log']}")
-            for key in ("epochs", "batch_size", "lr"):
+            for key in ("epochs", "batch_size", "learning_rate", "max_updates"):
                 if run["args"].get(key) != first["args"].get(key):
                     raise ValueError(f"seed {seed}: training {key} mismatch in {run['log']}")
             if [p["updates"] for p in run["curve"]] != [p["updates"] for p in first["curve"]]:
