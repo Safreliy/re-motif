@@ -1,0 +1,1907 @@
+[
+  {
+    "log": "dense-match-16-601.jsonl",
+    "seed": 601,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 601,
+      "variant": "dense"
+    },
+    "bank_entries": 0,
+    "parameters": 81091,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "e14da58b98c78b66c87cd396fc55e00abf8b28f43bc7003c2f54a523f74d75b7"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "20167c02b1a20b069e2f965fc88ce3a914b38c8568a8f8694893a89e74273158"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "fce2efae927a99ed3e3fadc1a565cef5839e2f0851a535acb8572a1684259280"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 1.8925298270000042,
+    "peak_allocated_bytes": 20490240,
+    "peak_reserved_bytes": 25165824,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.45069992542266846,
+        "rows": 131072,
+        "seconds": 0.6872857150000016,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.3145679831504822,
+        "rows": 131072,
+        "seconds": 0.597019438000018,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.11433982104063034,
+        "rows": 131072,
+        "seconds": 0.6082246739999846,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2506.6985816955566,
+        "mse": 0.6119869584217668
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 1574.6013069152832,
+        "mse": 0.38442414719611406
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 741.8560948371887,
+        "mse": 0.18111721065361053
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 306.24444460868835,
+        "mse": 0.07476671010954306
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "dense-match-16-602.jsonl",
+    "seed": 602,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 602,
+      "variant": "dense"
+    },
+    "bank_entries": 0,
+    "parameters": 81091,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "4096db050b3812e67924db174bb43f1979571d1755c882a81cb696f75bc4db01"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "e137589bcf0df53e0830cb39be77aa38302b7be8b02046a0c39b40fd87caed97"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "6d482f27f5ba17b113fa0a9f62ca8b5e046b85c5fe20e46ffa4f3c20e185d749"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 1.9959476559999985,
+    "peak_allocated_bytes": 20490240,
+    "peak_reserved_bytes": 25165824,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5077889561653137,
+        "rows": 131072,
+        "seconds": 0.7419449939999936,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.36883121728897095,
+        "rows": 131072,
+        "seconds": 0.6251640770000222,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.14478661119937897,
+        "rows": 131072,
+        "seconds": 0.6288385849999827,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2581.891716003418,
+        "mse": 0.630344657227397
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 1726.490062713623,
+        "mse": 0.4215063629671931
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 858.9100794792175,
+        "mse": 0.20969484362285584
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 386.87401938438416,
+        "mse": 0.09445166488876566
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "dense-match-16-603.jsonl",
+    "seed": 603,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 603,
+      "variant": "dense"
+    },
+    "bank_entries": 0,
+    "parameters": 81091,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "486f606699f7b29af2e563942e39d532755fa6ace087233f408510f3e65057a5"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "73ce4306bb310f0e28a5227273d8b7d91d6b074fe2201e2189a4d1eb0d2443c0"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "7f3434d88e9d5d7a7b389dea9fe9bd5b5617a2d42739d0af729a137a00f36278"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 1.8253547349999053,
+    "peak_allocated_bytes": 20490240,
+    "peak_reserved_bytes": 25165824,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.3588741421699524,
+        "rows": 131072,
+        "seconds": 0.7368704119999165,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.2510853111743927,
+        "rows": 131072,
+        "seconds": 0.5632271780000337,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.1044924259185791,
+        "rows": 131072,
+        "seconds": 0.525257144999955,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 1979.144443511963,
+        "mse": 0.4831895614042878
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 1238.968385219574,
+        "mse": 0.30248251592274755
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 692.8697519302368,
+        "mse": 0.16915765427984297
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 257.12238216400146,
+        "mse": 0.06277401908300817
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-16-601.jsonl",
+    "seed": 601,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 601,
+      "variant": "motif"
+    },
+    "bank_entries": 16,
+    "parameters": 81335,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "e14da58b98c78b66c87cd396fc55e00abf8b28f43bc7003c2f54a523f74d75b7"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "20167c02b1a20b069e2f965fc88ce3a914b38c8568a8f8694893a89e74273158"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "fce2efae927a99ed3e3fadc1a565cef5839e2f0851a535acb8572a1684259280"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 42.636635587,
+    "peak_allocated_bytes": 31348736,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5477709174156189,
+        "rows": 131072,
+        "seconds": 16.05111323,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.530627429485321,
+        "rows": 131072,
+        "seconds": 15.14139748400001,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 2.258132219314575,
+        "rows": 131072,
+        "seconds": 11.444124872999993,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2458.7310791015625,
+        "mse": 0.6002761423587799
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2137.6400260925293,
+        "mse": 0.5218847719952464
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 2141.0015621185303,
+        "mse": 0.5227054595015943
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 2194.291774749756,
+        "mse": 0.5357157653197646
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-16-602.jsonl",
+    "seed": 602,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 602,
+      "variant": "motif"
+    },
+    "bank_entries": 16,
+    "parameters": 81335,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "4096db050b3812e67924db174bb43f1979571d1755c882a81cb696f75bc4db01"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "e137589bcf0df53e0830cb39be77aa38302b7be8b02046a0c39b40fd87caed97"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "6d482f27f5ba17b113fa0a9f62ca8b5e046b85c5fe20e46ffa4f3c20e185d749"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 43.39028608299998,
+    "peak_allocated_bytes": 31348736,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5673410296440125,
+        "rows": 131072,
+        "seconds": 13.371554548999995,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.52545565366745,
+        "rows": 131072,
+        "seconds": 16.092843055999992,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.4580446779727936,
+        "rows": 131072,
+        "seconds": 13.92588847799999,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2659.3006134033203,
+        "mse": 0.64924331381917
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2148.772304534912,
+        "mse": 0.5246026134118438
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 2212.421848297119,
+        "mse": 0.5401420528069139
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 1570.2455625534058,
+        "mse": 0.3833607330452651
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-16-603.jsonl",
+    "seed": 603,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 603,
+      "variant": "motif"
+    },
+    "bank_entries": 16,
+    "parameters": 81335,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "486f606699f7b29af2e563942e39d532755fa6ace087233f408510f3e65057a5"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "73ce4306bb310f0e28a5227273d8b7d91d6b074fe2201e2189a4d1eb0d2443c0"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "7f3434d88e9d5d7a7b389dea9fe9bd5b5617a2d42739d0af729a137a00f36278"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 45.30482600399989,
+    "peak_allocated_bytes": 31348736,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.39118266105651855,
+        "rows": 131072,
+        "seconds": 17.386058854999987,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.36583182215690613,
+        "rows": 131072,
+        "seconds": 12.557414928999947,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.3653005063533783,
+        "rows": 131072,
+        "seconds": 15.361352219999958,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 1987.98415184021,
+        "mse": 0.48534769332036376
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 1485.0335893630981,
+        "mse": 0.36255702865310013
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1482.1910943984985,
+        "mse": 0.36186306015588343
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 1487.6899108886719,
+        "mse": 0.36320554465055466
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-4-601.jsonl",
+    "seed": 601,
+    "args": {
+      "banks": 4,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 601,
+      "variant": "motif"
+    },
+    "bank_entries": 4,
+    "parameters": 24311,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "e14da58b98c78b66c87cd396fc55e00abf8b28f43bc7003c2f54a523f74d75b7"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "20167c02b1a20b069e2f965fc88ce3a914b38c8568a8f8694893a89e74273158"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "fce2efae927a99ed3e3fadc1a565cef5839e2f0851a535acb8572a1684259280"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 40.20984920700001,
+    "peak_allocated_bytes": 30623744,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5689465403556824,
+        "rows": 131072,
+        "seconds": 13.28900116900001,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.4897831976413727,
+        "rows": 131072,
+        "seconds": 13.31129325100001,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.3033813238143921,
+        "rows": 131072,
+        "seconds": 13.609554786999993,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2469.9870433807373,
+        "mse": 0.6030241805128753
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2177.565233230591,
+        "mse": 0.5316321370191872
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1466.380558013916,
+        "mse": 0.3580030659213662
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 773.8341045379639,
+        "mse": 0.18892434192821383
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-4-602.jsonl",
+    "seed": 602,
+    "args": {
+      "banks": 4,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 602,
+      "variant": "motif"
+    },
+    "bank_entries": 4,
+    "parameters": 24311,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "4096db050b3812e67924db174bb43f1979571d1755c882a81cb696f75bc4db01"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "e137589bcf0df53e0830cb39be77aa38302b7be8b02046a0c39b40fd87caed97"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "6d482f27f5ba17b113fa0a9f62ca8b5e046b85c5fe20e46ffa4f3c20e185d749"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 50.13081026500009,
+    "peak_allocated_bytes": 30623744,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5847561359405518,
+        "rows": 131072,
+        "seconds": 16.560288629000013,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.49111536145210266,
+        "rows": 131072,
+        "seconds": 12.676322434000042,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.27228713035583496,
+        "rows": 131072,
+        "seconds": 20.89419920200004,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2475.568126678467,
+        "mse": 0.6043867496773601
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2214.252674102783,
+        "mse": 0.5405890317633748
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1606.7850513458252,
+        "mse": 0.39228150667622685
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 888.6199669837952,
+        "mse": 0.21694823412690312
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-4-603.jsonl",
+    "seed": 603,
+    "args": {
+      "banks": 4,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 603,
+      "variant": "motif"
+    },
+    "bank_entries": 4,
+    "parameters": 24311,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "486f606699f7b29af2e563942e39d532755fa6ace087233f408510f3e65057a5"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "73ce4306bb310f0e28a5227273d8b7d91d6b074fe2201e2189a4d1eb0d2443c0"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "7f3434d88e9d5d7a7b389dea9fe9bd5b5617a2d42739d0af729a137a00f36278"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 46.77841063900007,
+    "peak_allocated_bytes": 30623744,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.4336514472961426,
+        "rows": 131072,
+        "seconds": 14.37010078000003,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.348331093788147,
+        "rows": 131072,
+        "seconds": 17.661012314000004,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.20460112392902374,
+        "rows": 131072,
+        "seconds": 14.747297545000038,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2011.6781616210938,
+        "mse": 0.49113236367702484
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 1572.9295082092285,
+        "mse": 0.3840159932151437
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1000.71479845047,
+        "mse": 0.24431513634044677
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 654.7923707962036,
+        "mse": 0.1598614186514169
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-8-601.jsonl",
+    "seed": 601,
+    "args": {
+      "banks": 8,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 601,
+      "variant": "motif"
+    },
+    "bank_entries": 8,
+    "parameters": 43319,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "e14da58b98c78b66c87cd396fc55e00abf8b28f43bc7003c2f54a523f74d75b7"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "20167c02b1a20b069e2f965fc88ce3a914b38c8568a8f8694893a89e74273158"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "fce2efae927a99ed3e3fadc1a565cef5839e2f0851a535acb8572a1684259280"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 40.158430948,
+    "peak_allocated_bytes": 30865408,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5589001774787903,
+        "rows": 131072,
+        "seconds": 12.251955568,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.4907880127429962,
+        "rows": 131072,
+        "seconds": 13.98313761,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.2980290949344635,
+        "rows": 131072,
+        "seconds": 13.923337770000003,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2463.909969329834,
+        "mse": 0.6015405198559165
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2121.365993499756,
+        "mse": 0.5179116195067763
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1704.6983432769775,
+        "mse": 0.41618611896410584
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 771.83021068573,
+        "mse": 0.1884351100306958
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-8-602.jsonl",
+    "seed": 602,
+    "args": {
+      "banks": 8,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 602,
+      "variant": "motif"
+    },
+    "bank_entries": 8,
+    "parameters": 43319,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "4096db050b3812e67924db174bb43f1979571d1755c882a81cb696f75bc4db01"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "e137589bcf0df53e0830cb39be77aa38302b7be8b02046a0c39b40fd87caed97"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "6d482f27f5ba17b113fa0a9f62ca8b5e046b85c5fe20e46ffa4f3c20e185d749"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 55.326326600000016,
+    "peak_allocated_bytes": 30865408,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5853655338287354,
+        "rows": 131072,
+        "seconds": 17.51710449000001,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.5004190802574158,
+        "rows": 131072,
+        "seconds": 20.375187102999973,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.3343349099159241,
+        "rows": 131072,
+        "seconds": 17.434035007000034,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2613.706344604492,
+        "mse": 0.6381119005382061
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2209.217950820923,
+        "mse": 0.5393598512746394
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1572.3742923736572,
+        "mse": 0.3838804424740374
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 1147.052474975586,
+        "mse": 0.2800421081483364
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "motif-8-603.jsonl",
+    "seed": 603,
+    "args": {
+      "banks": 8,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 603,
+      "variant": "motif"
+    },
+    "bank_entries": 8,
+    "parameters": 43319,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "486f606699f7b29af2e563942e39d532755fa6ace087233f408510f3e65057a5"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "73ce4306bb310f0e28a5227273d8b7d91d6b074fe2201e2189a4d1eb0d2443c0"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "7f3434d88e9d5d7a7b389dea9fe9bd5b5617a2d42739d0af729a137a00f36278"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 40.09229424599994,
+    "peak_allocated_bytes": 30865408,
+    "peak_reserved_bytes": 35651584,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.4127810001373291,
+        "rows": 131072,
+        "seconds": 13.698312316999932,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.360904335975647,
+        "rows": 131072,
+        "seconds": 11.557538296999951,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.330025851726532,
+        "rows": 131072,
+        "seconds": 14.836443632000055,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2009.848445892334,
+        "mse": 0.4906856557354331
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 1442.6628785133362,
+        "mse": 0.35221261682454497
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1547.7987575531006,
+        "mse": 0.37788055604323745
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 949.1846442222595,
+        "mse": 0.23173453228082508
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "untied-32-601.jsonl",
+    "seed": 601,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 601,
+      "variant": "untied"
+    },
+    "bank_entries": 32,
+    "parameters": 157367,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "e14da58b98c78b66c87cd396fc55e00abf8b28f43bc7003c2f54a523f74d75b7"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "20167c02b1a20b069e2f965fc88ce3a914b38c8568a8f8694893a89e74273158"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "fce2efae927a99ed3e3fadc1a565cef5839e2f0851a535acb8572a1684259280"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 59.83648557599997,
+    "peak_allocated_bytes": 32315392,
+    "peak_reserved_bytes": 37748736,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.5998691916465759,
+        "rows": 131072,
+        "seconds": 16.279747928999996,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.5993090867996216,
+        "rows": 131072,
+        "seconds": 24.139887209999983,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.5987963080406189,
+        "rows": 131072,
+        "seconds": 19.416850436999994,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2478.4740257263184,
+        "mse": 0.6050961976870894
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2455.432773590088,
+        "mse": 0.5994708919897676
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 2457.45955657959,
+        "mse": 0.5999657120555639
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 2459.7825775146484,
+        "mse": 0.6005328558385372
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "untied-32-602.jsonl",
+    "seed": 602,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 602,
+      "variant": "untied"
+    },
+    "bank_entries": 32,
+    "parameters": 157367,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "4096db050b3812e67924db174bb43f1979571d1755c882a81cb696f75bc4db01"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "e137589bcf0df53e0830cb39be77aa38302b7be8b02046a0c39b40fd87caed97"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "6d482f27f5ba17b113fa0a9f62ca8b5e046b85c5fe20e46ffa4f3c20e185d749"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 49.84877404300005,
+    "peak_allocated_bytes": 32315392,
+    "peak_reserved_bytes": 37748736,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.6161646842956543,
+        "rows": 131072,
+        "seconds": 16.46851807400003,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.6151211261749268,
+        "rows": 131072,
+        "seconds": 18.39807533999999,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.6150601506233215,
+        "rows": 131072,
+        "seconds": 14.982180629000027,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2480.308961868286,
+        "mse": 0.6055441801436245
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 2461.248920440674,
+        "mse": 0.6008908497169614
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 2459.016201019287,
+        "mse": 0.6003457522019744
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 2462.1345195770264,
+        "mse": 0.60110706044361
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  },
+  {
+    "log": "untied-32-603.jsonl",
+    "seed": 603,
+    "args": {
+      "banks": 16,
+      "batch_size": 256,
+      "device": "cuda",
+      "epochs": 3,
+      "learning_rate": 0.001,
+      "max_updates": 0,
+      "occurrences": 32,
+      "seed": 603,
+      "variant": "untied"
+    },
+    "bank_entries": 32,
+    "parameters": 157367,
+    "topology_sha256": "21ac806eb0015d15a2ef36ebc2a841c3717d41ad8854ed463e84f37652698227",
+    "splits": {
+      "eval": {
+        "examples": 4096,
+        "sha256": "486f606699f7b29af2e563942e39d532755fa6ace087233f408510f3e65057a5"
+      },
+      "rl": {
+        "examples": 32768,
+        "sha256": "73ce4306bb310f0e28a5227273d8b7d91d6b074fe2201e2189a4d1eb0d2443c0"
+      },
+      "sft": {
+        "examples": 131072,
+        "sha256": "7f3434d88e9d5d7a7b389dea9fe9bd5b5617a2d42739d0af729a137a00f36278"
+      }
+    },
+    "cuda_name": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_memory_bytes": 17094475776,
+    "train_seconds": 43.55088678599998,
+    "peak_allocated_bytes": 32315392,
+    "peak_reserved_bytes": 37748736,
+    "train": [
+      {
+        "epoch": 1,
+        "kind": "train",
+        "mse": 0.48204272985458374,
+        "rows": 131072,
+        "seconds": 14.576898359999973,
+        "updates": 512
+      },
+      {
+        "epoch": 2,
+        "kind": "train",
+        "mse": 0.4805159270763397,
+        "rows": 131072,
+        "seconds": 16.596852588999923,
+        "updates": 1024
+      },
+      {
+        "epoch": 3,
+        "kind": "train",
+        "mse": 0.4796700179576874,
+        "rows": 131072,
+        "seconds": 12.377135837000083,
+        "updates": 1536
+      }
+    ],
+    "curve": [
+      {
+        "epoch": 0,
+        "updates": 0,
+        "rows": 4096,
+        "sse": 2077.3511924743652,
+        "mse": 0.5071658184751868
+      },
+      {
+        "epoch": 1,
+        "updates": 512,
+        "rows": 4096,
+        "sse": 1969.7773399353027,
+        "mse": 0.48090267088264227
+      },
+      {
+        "epoch": 2,
+        "updates": 1024,
+        "rows": 4096,
+        "sse": 1966.2970924377441,
+        "mse": 0.48005300108343363
+      },
+      {
+        "epoch": 3,
+        "updates": 1536,
+        "rows": 4096,
+        "sse": 1960.819938659668,
+        "mse": 0.478715805336833
+      }
+    ],
+    "task_rows": {
+      "0": 128,
+      "1": 128,
+      "2": 128,
+      "3": 128,
+      "4": 128,
+      "5": 128,
+      "6": 128,
+      "7": 128,
+      "8": 128,
+      "9": 128,
+      "10": 128,
+      "11": 128,
+      "12": 128,
+      "13": 128,
+      "14": 128,
+      "15": 128,
+      "16": 128,
+      "17": 128,
+      "18": 128,
+      "19": 128,
+      "20": 128,
+      "21": 128,
+      "22": 128,
+      "23": 128,
+      "24": 128,
+      "25": 128,
+      "26": 128,
+      "27": 128,
+      "28": 128,
+      "29": 128,
+      "30": 128,
+      "31": 128
+    }
+  }
+]
