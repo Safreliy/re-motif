@@ -1,0 +1,115 @@
+{
+  "seed": 9623,
+  "torch": "2.7.1+cu128",
+  "graph": {
+    "depth": 4,
+    "width": 6,
+    "dim": 5,
+    "homogeneous": false,
+    "parameters": 1060,
+    "macs": 1600,
+    "types": [
+      {
+        "name": "A",
+        "d": 2,
+        "w": 2,
+        "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+        "parameters": 220,
+        "macs": 200
+      },
+      {
+        "name": "B",
+        "d": 2,
+        "w": 4,
+        "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",
+        "parameters": 840,
+        "macs": 800
+      }
+    ],
+    "outputs": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "placements": [
+      {
+        "id": 0,
+        "type": "A",
+        "level": 0,
+        "lane": 0,
+        "d": 2,
+        "w": 2,
+        "inputs": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "id": 1,
+        "type": "A",
+        "level": 0,
+        "lane": 2,
+        "d": 2,
+        "w": 2,
+        "inputs": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "id": 2,
+        "type": "A",
+        "level": 0,
+        "lane": 4,
+        "d": 2,
+        "w": 2,
+        "inputs": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "id": 3,
+        "type": "B",
+        "level": 2,
+        "lane": 0,
+        "d": 2,
+        "w": 4,
+        "inputs": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "id": 4,
+        "type": "A",
+        "level": 2,
+        "lane": 4,
+        "d": 2,
+        "w": 2,
+        "inputs": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "A_parameter_ids_equal": true,
+  "A_distinct_storage": 4,
+  "A_grad_norms": [
+    0.35535757291851944,
+    0.24692501646943313,
+    0.41883910836147986,
+    0.4187989295849842
+  ],
+  "A_total_grad_norm": 1.0038648567928705,
+  "A_grad_max_abs_error": 2.7755575615628914e-17,
+  "B_grad_max_abs_error": 0.0,
+  "x_grad_max_abs_error": 0.0,
+  "output_max_abs_error": 0.0
+}
