@@ -1,0 +1,45 @@
+{
+  "rule": "Exclude whole train articles sharing a title or exact row >=128 characters with validation or test.",
+  "removed_articles": [
+    " = The Hustler ( film ) = \n"
+  ],
+  "removed_rows": 56,
+  "removed_bytes": 17875,
+  "removed_vs_val": {
+    "shared_titles": [],
+    "distinct_shared_rows": 6,
+    "max_shared_row_chars": 21,
+    "shared_rows_at_least_128_chars": 0
+  },
+  "removed_vs_test": {
+    "shared_titles": [
+      " = The Hustler ( film ) = \n"
+    ],
+    "distinct_shared_rows": 42,
+    "max_shared_row_chars": 1460,
+    "shared_rows_at_least_128_chars": 24
+  },
+  "distinct_titles": [
+    5380,
+    60,
+    60
+  ],
+  "train_val": {
+    "shared_titles": [],
+    "distinct_shared_rows": 214,
+    "max_shared_row_chars": 44,
+    "shared_rows_at_least_128_chars": 0
+  },
+  "train_test": {
+    "shared_titles": [],
+    "distinct_shared_rows": 295,
+    "max_shared_row_chars": 125,
+    "shared_rows_at_least_128_chars": 0
+  },
+  "val_test": {
+    "shared_titles": [],
+    "distinct_shared_rows": 65,
+    "max_shared_row_chars": 34,
+    "shared_rows_at_least_128_chars": 0
+  }
+}
