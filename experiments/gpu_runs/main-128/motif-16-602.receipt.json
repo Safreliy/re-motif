@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "-u",
+    "-m",
+    "experiments.bank_scaling",
+    "--variant",
+    "motif",
+    "--banks",
+    "16",
+    "--occurrences",
+    "128",
+    "--device",
+    "cuda",
+    "--seed",
+    "602",
+    "--epochs",
+    "3",
+    "--max-updates",
+    "0"
+  ],
+  "returncode": 0,
+  "wall_seconds": 208.70400566399996
+}
