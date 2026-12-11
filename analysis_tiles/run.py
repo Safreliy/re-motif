@@ -5,7 +5,7 @@ import json
 from .graph import budget, render, signals, topology, usage
 from pathlib import Path
 
-from .metrics import compare, load_run, plot, require, table
+from .metrics import compare, load_run, plot, plot_effects, require, table
 from .tables import summaries
 
 FIELDS = {"4": (8, 12, 1), "8": (8, 12, 2), "16": (8, 12, 4),
@@ -91,6 +91,7 @@ def main(root, out):
     summaries(out, all_groups, graphs, effects)
     table(out / "pairs.csv", pairs)
     table(out / "effects.csv", effects)
+    plot_effects(out / "effects.png", pairs, FIELDS)
     for name, fields in (("bank", list(FIELDS)[:3]), ("growth", list(FIELDS)[3:])):
         selected = {k+s: groups[k+s] for k in VARIANTS for s in fields}
         plot(out / f"{name}.png", selected, curves)

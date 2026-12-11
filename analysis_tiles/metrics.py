@@ -120,3 +120,38 @@ def plot(path, groups, curves):
                title="Тонкие линии — повторы, толстые — среднее" if cols > 1 else None, frameon=False)
     fig.tight_layout(rect=(0, 0, 1, 1 - .65 / fig.get_figheight()))
     fig.savefig(path)
+
+
+def plot_effects(path, pairs, suffixes):
+    """Within-seed contrasts, with no independence assumption between fields."""
+    from matplotlib.figure import Figure
+    from matplotlib.ticker import MaxNLocator
+    fig = Figure(figsize=(11, 6), dpi=150)
+    axes = fig.subplots(1, 2, sharex=True, sharey=True)
+    for ax, key, title in zip(axes, ("test_mse", "ood_mse"), ("Знакомые тройки", "Новые тройки")):
+        ax.set_title(title, fontsize=12)
+        ax.axvline(0, color="#263947", linewidth=1.3)
+        ax.grid(axis="x", alpha=.25)
+        ax.spines[:].set_visible(False)
+        ax.xaxis.set_major_locator(MaxNLocator(5))
+        for i, suffix in enumerate(suffixes):
+            if i % 2 == 0:
+                ax.axhspan(-i-.5, -i+.5, color="#f1f5f9", zorder=-1)
+            for j, (control, name, color) in enumerate((
+                ("U", "Независимые веса", "#154d87"),
+                ("H", "Однородные", "#b64c20"),
+                ("M", "Плотная сеть", "#007e66"),
+            )):
+                y = -i + (1-j)*.27
+                xs = [p[key] for p in pairs if p["reference"] == "S"+suffix and p["candidate"] == control+suffix]
+                ax.plot([min(xs), max(xs)], [y, y], linewidth=1.2, color=color)
+                ax.scatter(xs, [y]*len(xs), facecolors="white", edgecolors=color, s=20, zorder=3)
+                ax.scatter(fmean(xs), y, marker="D", color=color, label=name if i == 0 else None, s=28, zorder=4)
+        ax.set_yticks([-i for i in range(len(suffixes))], labels=["S"+s for s in suffixes])
+        ax.tick_params(length=0, pad=6)
+        ax.set_ylim(-len(suffixes)+.5, .5)
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center", ncol=3,
+               title="Разность MSE · контроль минус S     ○ повтор     ◆ среднее", frameon=False)
+    fig.supxlabel("← ниже ошибка контроля                         ниже ошибка S →", fontsize=11)
+    fig.tight_layout(rect=(0, 0, 1, .89))
+    fig.savefig(path)
