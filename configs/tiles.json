@@ -22,7 +22,22 @@
       ["shared",8,12,4],
       ["shared",16,12,2],
       ["shared",8,24,2],
-      ["shared",16,24,2]
+      ["shared",16,24,2],
+      ["untied",8,12,1],
+      ["homogeneous",8,12,1],
+      ["dense",8,12,1],
+      ["untied",8,12,4],
+      ["homogeneous",8,12,4],
+      ["dense",8,12,4],
+      ["untied",16,12,2],
+      ["homogeneous",16,12,2],
+      ["dense",16,12,2],
+      ["untied",8,24,2],
+      ["homogeneous",8,24,2],
+      ["dense",8,24,2],
+      ["untied",16,24,2],
+      ["homogeneous",16,24,2],
+      ["dense",16,24,2]
     ]
   }
 }

@@ -1,0 +1,406 @@
+{
+  "depth": 8,
+  "width": 12,
+  "dim": 16,
+  "homogeneous": false,
+  "parameters": 81408,
+  "macs": 79872,
+  "types": [
+    {
+      "name": "A0_0",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "A1_1",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "D0_2",
+      "d": 2,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",
+      "parameters": 8320,
+      "macs": 8192
+    },
+    {
+      "name": "C0_3",
+      "d": 1,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",
+      "parameters": 4160,
+      "macs": 4096
+    },
+    {
+      "name": "C1_4",
+      "d": 1,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",
+      "parameters": 4160,
+      "macs": 4096
+    },
+    {
+      "name": "B0_5",
+      "d": 2,
+      "w": 3,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",
+      "parameters": 4704,
+      "macs": 4608
+    },
+    {
+      "name": "D1_6",
+      "d": 2,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",
+      "parameters": 8320,
+      "macs": 8192
+    },
+    {
+      "name": "B1_7",
+      "d": 2,
+      "w": 3,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",
+      "parameters": 4704,
+      "macs": 4608
+    },
+    {
+      "name": "A0_8",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "C0_9",
+      "d": 1,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",
+      "parameters": 4160,
+      "macs": 4096
+    },
+    {
+      "name": "D0_10",
+      "d": 2,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",
+      "parameters": 8320,
+      "macs": 8192
+    },
+    {
+      "name": "A1_11",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "A0_12",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "C1_13",
+      "d": 1,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + tanh(L1(z)))",
+      "parameters": 4160,
+      "macs": 4096
+    },
+    {
+      "name": "A1_14",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "B0_15",
+      "d": 2,
+      "w": 3,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",
+      "parameters": 4704,
+      "macs": 4608
+    },
+    {
+      "name": "D1_16",
+      "d": 2,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(z + GELU(L1(z))))",
+      "parameters": 8320,
+      "macs": 8192
+    },
+    {
+      "name": "B1_17",
+      "d": 2,
+      "w": 3,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(L1(z) * sigmoid(z)))",
+      "parameters": 4704,
+      "macs": 4608
+    }
+  ],
+  "outputs": [
+    14,
+    14,
+    15,
+    15,
+    15,
+    16,
+    16,
+    16,
+    16,
+    17,
+    17,
+    17
+  ],
+  "placements": [
+    {
+      "id": 0,
+      "type": "A0_0",
+      "level": 0,
+      "lane": 0,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 1,
+      "type": "A1_1",
+      "level": 0,
+      "lane": 2,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 2,
+      "type": "D0_2",
+      "level": 0,
+      "lane": 4,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 3,
+      "type": "C0_3",
+      "level": 0,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 4,
+      "type": "C1_4",
+      "level": 1,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": 5,
+      "type": "B0_5",
+      "level": 2,
+      "lane": 0,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "type": "D1_6",
+      "level": 2,
+      "lane": 3,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": 7,
+      "type": "B1_7",
+      "level": 2,
+      "lane": 7,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": 8,
+      "type": "A0_8",
+      "level": 2,
+      "lane": 10,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": 9,
+      "type": "C0_9",
+      "level": 4,
+      "lane": 0,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        5,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 10,
+      "type": "D0_10",
+      "level": 4,
+      "lane": 4,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        6,
+        6,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 11,
+      "type": "A1_11",
+      "level": 4,
+      "lane": 8,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": 12,
+      "type": "A0_12",
+      "level": 4,
+      "lane": 10,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": 13,
+      "type": "C1_13",
+      "level": 5,
+      "lane": 0,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "id": 14,
+      "type": "A1_14",
+      "level": 6,
+      "lane": 0,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": 15,
+      "type": "B0_15",
+      "level": 6,
+      "lane": 2,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        13,
+        13,
+        10
+      ]
+    },
+    {
+      "id": 16,
+      "type": "D1_16",
+      "level": 6,
+      "lane": 5,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        10,
+        10,
+        10,
+        11
+      ]
+    },
+    {
+      "id": 17,
+      "type": "B1_17",
+      "level": 6,
+      "lane": 9,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        11,
+        12,
+        12
+      ]
+    }
+  ]
+}
