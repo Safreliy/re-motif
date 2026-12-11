@@ -41,6 +41,7 @@ def read_run(path):
             raise ValueError(f"{path}: incomplete training epoch")
 
     bank_entries = metadata["bank_entries"]
+    bank_diagnostics = {}
     if bank_entries:
         placements = records["placement"]
         if sorted(row["task"] for row in placements) != list(range(tasks)):
@@ -53,10 +54,25 @@ def read_run(path):
             ):
                 raise ValueError(f"{path}: inconsistent motif reuse")
         gradients, = records["first_update"]
-        if len(gradients["bank_gradient_norms"]) != bank_entries or not all(
-            norm > 0 and math.isfinite(norm) for norm in gradients["bank_gradient_norms"]
-        ):
-            raise ValueError(f"{path}: missing finite, nonzero gradients for a motif bank")
+        norms = gradients["bank_gradient_norms"]
+        if len(norms) != bank_entries or not all(norm >= 0 and math.isfinite(norm) for norm in norms):
+            raise ValueError(f"{path}: missing finite gradients for a motif bank")
+        zeros = [bank for bank, norm in enumerate(norms) if norm == 0]
+        if gradients.get("zero_gradient_bank_ids", []) != zeros:
+            raise ValueError(f"{path}: inconsistent zero-gradient diagnostics")
+        bank_diagnostics["first_update"] = gradients
+        if "zero_gradient_bank_ids" in gradients:
+            changes, = records["bank_updates"]
+            deltas = changes["bank_weight_delta_norms"]
+            if len(deltas) != bank_entries or not all(delta >= 0 and math.isfinite(delta) for delta in deltas):
+                raise ValueError(f"{path}: missing finite weight changes for a motif bank")
+            changed = [bank for bank, delta in enumerate(deltas) if delta > 0]
+            unchanged = [bank for bank, delta in enumerate(deltas) if delta == 0]
+            if (changes["updates"] != evaluations[-1]["updates"]
+                    or changes["changed_bank_ids"] != changed
+                    or changes["unchanged_bank_ids"] != unchanged):
+                raise ValueError(f"{path}: inconsistent bank weight diagnostics")
+            bank_diagnostics["bank_updates"] = changes
 
     curve = []
     for checkpoint in evaluations:
@@ -82,7 +98,7 @@ def read_run(path):
         "train_seconds": resources["train_seconds"],
         "peak_allocated_bytes": resources["peak_allocated_bytes"],
         "peak_reserved_bytes": resources["peak_reserved_bytes"],
-        "train": train, "curve": curve,
+        "train": train, "curve": curve, "bank_diagnostics": bank_diagnostics,
         "task_rows": {
             task: value[1]
             for task, value in evaluations[-1]["by_task_sse_and_rows"].items()
