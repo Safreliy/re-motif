@@ -1,0 +1,42 @@
+{
+  "model": {
+    "variant": "dense",
+    "vocab_size": 256,
+    "context_length": 256,
+    "width": 256,
+    "heads": 4,
+    "depth": 8,
+    "ffn_width": 1088,
+    "parameters": 6693376,
+    "tied_embeddings": true,
+    "basis_types": 0,
+    "basis_parameters": 0,
+    "slots_per_layer": 0,
+    "occurrences": 0,
+    "phases": 0,
+    "slot_width": 0,
+    "layout": [],
+    "uses_per_type": []
+  },
+  "final": {
+    "step": 1332,
+    "tokens": 10911744,
+    "lr": 0.00010000000000000003,
+    "train_nats": 1.605573058128357,
+    "seconds": 14.464887399997679,
+    "tokens_per_second": 754360.7978588033,
+    "val": {
+      "tokens": 1144247,
+      "nats": 1.5860926323845508,
+      "bpb": 2.2882479751317133,
+      "perplexity": 4.884625563907725
+    }
+  },
+  "test": {
+    "tokens": 1287655,
+    "nats": 1.605107978240059,
+    "bpb": 2.3156813202982436,
+    "perplexity": 4.978397132279074
+  },
+  "peak_allocated_bytes": 791940608
+}
