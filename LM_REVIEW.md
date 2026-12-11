@@ -47,4 +47,4 @@ for root in data data_large_clean; do
 done
 ```
 
-The optional third path receives one binary byte per held-out byte (1 for covered, 0 otherwise). For a sensitivity analysis, omit covered target positions using the same one-byte shift as the labels while preserving the input context. The saved aggregate losses cannot recover this metric and the trainer did not retain model weights.
+The optional third path receives one binary byte per held-out byte (1 for covered, 0 otherwise). For a sensitivity analysis, omit covered target positions using the same one-byte shift as the labels while preserving the input context. The original trainer retained only aggregate losses. For the longer runs with seeds 43 and 44, the capture script adds one checkpoint write after test evaluation and JSON output, outside the timing interval. The separate evaluator checks the mask hash, preserves input contexts and excludes padding from both subsets. It checks that their weighted mean recovers the original full test BPB within 0.00001.
