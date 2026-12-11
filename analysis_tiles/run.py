@@ -5,20 +5,26 @@ import json
 from .graph import budget, render, signals, topology, usage
 from pathlib import Path
 
-from .metrics import aggregate, compare, load_run, plot, require, table
+from .metrics import compare, load_run, plot, require, table
+from .tables import summaries
 
-DESIGN = {
-    "S4": ("shared", 8, 12, 1),
-    "S8": ("shared", 8, 12, 2),
-    "S16": ("shared", 8, 12, 4),
-    "U": ("untied", 8, 12, 2),
-    "H": ("homogeneous", 8, 12, 2),
-    "MLP": ("dense", 8, 12, 2),
-    "S8-16x12": ("shared", 16, 12, 2),
-    "S8-8x24": ("shared", 8, 24, 2),
-    "S8-16x24": ("shared", 16, 24, 2),
-}
+FIELDS = {"4": (8, 12, 1), "8": (8, 12, 2), "16": (8, 12, 4),
+          "8-16x12": (16, 12, 2), "8-8x24": (8, 24, 2), "8-16x24": (16, 24, 2)}
+VARIANTS = {"S": "shared", "U": "untied", "H": "homogeneous", "M": "dense"}
+DESIGN = {prefix + suffix: (v, *spec) for suffix, spec in FIELDS.items()
+          for prefix, v in VARIANTS.items()}
 SEEDS = {701, 702, 703}
+
+
+def comparisons():
+    for suffix in FIELDS:
+        for control in "UHM":
+            yield "S" + suffix, control + suffix
+    for variant in VARIANTS:
+        for start, end in (("4", "8"), ("8", "16"), ("4", "16"), ("8", "8-16x12"),
+                           ("8", "8-8x24"), ("8", "8-16x24"),
+                           ("8-16x12", "8-16x24"), ("8-8x24", "8-16x24")):
+            yield variant + start, variant + end
 
 
 def main(root, out):
@@ -36,18 +42,18 @@ def main(root, out):
             group = groups[names[row["variant"], row["depth"], row["width"], row["copies"]]]
         require(row["seed"] not in group, path)
         group[row["seed"]] = row
-    require(pilot, "Missing pilot")
+    require(pilot.keys() == {700}, "Unexpected pilot")
     for label, group in groups.items():
         require(group.keys() == SEEDS, (label, group.keys()))
     pairs, effects = [], []
-    for label in groups:
-        if label != "S8":
-            rows, effect = compare(groups, "S8", label)
-            pairs.extend(rows)
-            effects.append(effect)
+    for left, right in comparisons():
+        rows, effect = compare(groups, left, right)
+        pairs.extend(rows)
+        effects.append(effect)
     all_groups = {"pilot": pilot, **groups}
     graphs, runs, types = {}, [], []
     for label, group in all_groups.items():
+        base = "S" + label[1:]
         for row in group.values():
             folder = root / row["run_id"]
             graph = json.loads((folder / "graph.json").read_text())
@@ -56,15 +62,23 @@ def main(root, out):
             require(min(row["delta_norm"].values()) > 0, folder)
             if label == "pilot":
                 signals(graph, json.loads((folder / "signals.json").read_text()))
-            if label == "U":
-                require(row["initial_val_mse"] == groups["S8"][row["seed"]]["initial_val_mse"], folder)
+            if label.startswith("U"):
+                require(row["initial_val_mse"] == groups[base][row["seed"]]["initial_val_mse"], folder)
             runs.append(dict(model=label, **{k: row[k] for k in (
                 "run_id", "seed", "initial_val_mse", "val_mse", "test_mse", "ood_mse",
                 "params", "macs", "train_s", "wall_s", "peak_allocated_bytes", "peak_reserved_bytes",
                 "data_sha256", "batch_sha256")}))
-        if label == "MLP":
-            require(graph["target_params"] == groups["S8"][701]["params"], graph)
+        if label.startswith("M"):
+            require(graph["target_params"] == groups[base][701]["params"], graph)
             continue
+        if label.startswith(("U", "H")):
+            shared = graphs[base]
+            require(topology(graph) == topology(shared), label)
+            for p, q in zip(graph["placements"], shared["placements"]):
+                name = q["type"] + ("_" + str(p["id"]) if label.startswith("U") else "")
+                require(p["type"] == name, label)
+            if label.startswith("H"):
+                require(graph["parameters"] == shared["parameters"], label)
         if (graph["depth"], graph["width"]) == (8, 12):
             require(topology(graph) == topology(graphs["S4"]), label)
         render(out / f"{label}.svg", label, graph)
@@ -74,10 +88,12 @@ def main(root, out):
                 sorted(graphs["S8"]["types"], key=lambda t: t["name"]), label)
     table(out / "runs.csv", runs)
     table(out / "types.csv", types)
-    table(out / "summary.csv", [aggregate(k, v) for k, v in all_groups.items()])
+    summaries(out, all_groups, graphs, effects)
     table(out / "pairs.csv", pairs)
     table(out / "effects.csv", effects)
-    plot(out / "curves.png", groups, curves)
+    for name, fields in (("bank", list(FIELDS)[:3]), ("growth", list(FIELDS)[3:])):
+        selected = {k+s: groups[k+s] for k in VARIANTS for s in fields}
+        plot(out / f"{name}.png", selected, curves)
     plot(out / "pilot.png", {"pilot": pilot}, curves)
 
 

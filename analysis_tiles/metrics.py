@@ -96,6 +96,9 @@ def plot(path, groups, curves):
         ax.grid(True, alpha=.25)
         ax.set_yscale("log")
         ax.yaxis.set_major_formatter(StrMethodFormatter("{x:g}"))
+        ax.yaxis.set_minor_formatter(StrMethodFormatter("{x:g}") if cols == 1 else "")
+        steps = next(iter(cohort.values()))["steps"]
+        ax.set_xticks([i * steps // 4 for i in range(5)])
         ax.tick_params(labelbottom=True)
         for key, color, name in keys:
             means = defaultdict(list)
@@ -114,6 +117,6 @@ def plot(path, groups, curves):
     fig.supylabel("MSE · логарифмическая шкала", fontsize=11)
     fig.supxlabel("Шаг оптимизатора", fontsize=11)
     fig.legend(*axes[0, 0].get_legend_handles_labels(), loc="upper center", ncol=2,
-               title="Тонкие линии — повторы, толстые — среднее", frameon=False)
+               title="Тонкие линии — повторы, толстые — среднее" if cols > 1 else None, frameon=False)
     fig.tight_layout(rect=(0, 0, 1, 1 - .65 / fig.get_figheight()))
     fig.savefig(path)
