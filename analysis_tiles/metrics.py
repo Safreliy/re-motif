@@ -27,6 +27,9 @@ def load_run(folder):
     curve = [json.loads(line) for line in (folder / "curve.jsonl").read_text().splitlines()]
     steps = [c["step"] for c in curve]
     require(steps == sorted(set(steps)) and steps[-1] == row["steps"], folder)
+    require(steps == list(range(0, row["steps"]+1, row["log_every"])), folder)
+    require(curve[0]["val_mse"] == row["initial_val_mse"], folder)
+    require(curve[-1]["elapsed_s"] == row["train_s"], folder)
     for point in curve:
         for key in ("train_mse", "val_mse", "elapsed_s"):
             if key == "train_mse" and point["step"] == 0 and point.get(key) is None:
@@ -59,7 +62,8 @@ def compare(groups, reference, candidate):
     pairs = []
     for seed in sorted(a):
         left, right = a[seed], b[seed]
-        for key in ("seed", "data_seed", "batch_seed", "steps", "batch_size", "device", "lr", "data_sha256", "batch_sha256"):
+        for key in ("seed", "data_seed", "batch_seed", "steps", "batch_size", "device", "lr", "data_sha256", "batch_sha256",
+                    "source_sha256", "optimizer", "n_train", "n_eval", "dim"):
             require(left[key] == right[key], (reference, candidate, seed, key))
         delta = dict(reference=reference, candidate=candidate, seed=seed,
                      left=left["run_id"], right=right["run_id"])

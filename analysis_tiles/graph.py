@@ -76,3 +76,45 @@ def render(path, label, graph):
             cx = x + (offset+.5)*dx
             parts.append(f'<path d="M{cx-4} {y-2}h8l-4 6Z" fill="#16304a"/>')
     path.write_text("\n".join(parts + ["</g></svg>\n"]), encoding="utf-8")
+
+
+def signals(graph, edges):
+    """Count nonzero loss gradients for every inter-tile port of the pilot."""
+    expected = set()
+    for p in graph["placements"]:
+        for i, src in enumerate(p["inputs"]):
+            if src >= 0:
+                expected.add((src, p["id"], p["lane"] + i - graph["placements"][src]["lane"]))
+    actual = []
+    for edge in edges:
+        require(0 < edge["grad_norm"] < float("inf"), edge)
+        for i in range(edge["start"], edge["stop"]):
+            actual.append((edge["src"], edge["dst"], i))
+    require(sorted(expected) == sorted(actual), "Incomplete pilot probe")
+
+
+def budget(graph, row):
+    if row["variant"] == "dense":
+        h = graph["hidden_dim"]
+        macs = h * (36 + h)
+        params = macs + 2*h + 4
+        require(h == min(range(1, 1000), key=lambda i: abs(i*(38+i)+4-graph["target_params"])), h)
+    else:
+        audit(graph)
+        for key in ("width", "depth", "dim"):
+            require(row[key] == graph[key], key)
+        require(graph["homogeneous"] == (row["variant"] == "homogeneous"), row["run_id"])
+        shapes = {(t["d"], t["w"]) for t in graph["types"]}
+        require(shapes == set(COLORS), shapes)
+        if row["variant"] == "untied":
+            require(len(graph["types"]) == len(graph["placements"]), "Untied types")
+        else:
+            require(len(graph["types"]) == 4 * row["copies"], "Dictionary size")
+        size = graph["dim"] * graph["width"]
+        macs = graph["macs"] + size * 36
+        params = graph["parameters"] + size * 37 + 4
+    require((row["macs"], row["params"]) == (macs, params), row["run_id"])
+
+
+def topology(graph):
+    return [(p["level"], p["lane"], p["d"], p["w"], p["inputs"]) for p in graph["placements"]]
