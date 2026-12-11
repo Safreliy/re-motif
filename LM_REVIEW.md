@@ -20,3 +20,18 @@ At 10,911,744 training targets each, the 32-type model beat dense on test for al
 - Logged steps, target counts and learning rates matched within each seed. AdamW, clipping, precision and the warmup/cosine schedule were common. Equal seeds do not guarantee identical common weights after a differently sized layer consumes random draws. Shared tensors accumulate gradients from multiple uses before global clipping and AdamW. Effective updates may differ even under identical optimizer settings.
 - The 32-type basis has 268,288 parameters (4.0% of the model). Each type occurs in four slots across four layers. The 8-type basis uses each type 16 times. Both variants retain private input and output projections per layer. The 128 slots are fixed by construction, so counts demonstrate structural reuse but cannot establish functional specialization.
 - Dense uses one SiLU at width 1,088. Both basis variants use width 1,024 and add two residual SiLU transformations inside each slot. The comparison therefore measures the entire architecture at similar parameter counts. Isolating sharing would require a control with the same slot computations and independent weights per slot, reporting the additional parameters separately. Neither test BPB nor training time here establishes a causal advantage of sharing alone.
+
+## Independent split checks
+
+I reconstructed the byte streams from the checksum-pinned raw Parquet files for both runs. The original WikiText-103 prefix included the test article *The Hustler (film)*, with 24 shared rows at least 128 characters long. The reported large experiment starts over after removing train rows [239010, 239066) and taking the first 100,663,297 remaining bytes. The reconstructed SHA-256 matches the clean manifest (`15d17cf86059f28c31d6fcd044a68450be642a24c0d82f2839c3ede93e8c2e45`). The prefix is a subset of WikiText-103. The two series use **byte-identical validation and test streams**, so results across budgets do not represent independent replications on new held-out texts.
+
+For both final training streams I found zero shared article titles with either held-out split using the blank-row heading heuristic. The longest identical whole rows were shorter than 128 characters. Longer exact substrings remain, including recurring descriptions of similar events.
+
+| Training stream | Held-out split | Longest whole row shared (characters) | Longest shared substring (bytes) | Held-out bytes in shared spans ≥128 bytes |
+|---|---|---:|---:|---:|
+| WikiText-2 | Validation | 44 | 616 | 2,958 / 1,144,248 (0.259%) |
+| WikiText-2 | Test | 57 | 308 | 623 / 1,287,656 (0.048%) |
+| WikiText-103 cleaned prefix | Validation | 44 | 1,159 | 11,893 / 1,144,248 (1.039%) |
+| WikiText-103 cleaned prefix | Test | 125 | 502 | 7,496 / 1,287,656 (0.582%) |
+
+To reproduce the substring audit, partition the held-out stream into aligned 64-byte blocks. Scan every training offset with a rolling hash, verify candidate matches byte for byte, then extend in both directions to the first mismatch or stream boundary. Every span of 128 bytes contains a full aligned block. Count the union of held-out intervals from matches of at least 128 bytes, including matches that cross rows. Coverage measures repeated text only. The effect on BPB is unknown because the evaluation includes those positions for all models.
