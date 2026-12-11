@@ -8,7 +8,11 @@ from nsgraph.composition_data import PROGRAMS, make_arrays, make_data, scores
 
 class CompositionDataTest(unittest.TestCase):
     def test_isolation_and_coverage(self):
-        splits = make_arrays()
+        for seed in (0, 700, 701, 702, 703):
+            with self.subTest(seed=seed):
+                self.check_split(make_arrays(seed))
+
+    def check_split(self, splits):
         self.assertEqual(set(splits), {"train", "val", "test", "ood"})
         all_sites = []
         programs = {}
