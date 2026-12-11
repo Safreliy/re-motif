@@ -1,0 +1,1046 @@
+{
+  "depth": 16,
+  "width": 24,
+  "dim": 16,
+  "homogeneous": true,
+  "parameters": 38592,
+  "macs": 319488,
+  "types": [
+    {
+      "name": "A0",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "A1",
+      "d": 2,
+      "w": 2,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 2112,
+      "macs": 2048
+    },
+    {
+      "name": "D0",
+      "d": 2,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 8320,
+      "macs": 8192
+    },
+    {
+      "name": "C0",
+      "d": 1,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",
+      "parameters": 4160,
+      "macs": 4096
+    },
+    {
+      "name": "D1",
+      "d": 2,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 8320,
+      "macs": 8192
+    },
+    {
+      "name": "C1",
+      "d": 1,
+      "w": 4,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + GELU(L1(z)))",
+      "parameters": 4160,
+      "macs": 4096
+    },
+    {
+      "name": "B0",
+      "d": 2,
+      "w": 3,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 4704,
+      "macs": 4608
+    },
+    {
+      "name": "B1",
+      "d": 2,
+      "w": 3,
+      "graph": "z = LayerNorm(flatten(x)), y = reshape(flatten(x) + L2(GELU(L1(z))))",
+      "parameters": 4704,
+      "macs": 4608
+    }
+  ],
+  "outputs": [
+    64,
+    64,
+    65,
+    65,
+    65,
+    66,
+    66,
+    66,
+    66,
+    67,
+    67,
+    68,
+    68,
+    68,
+    69,
+    69,
+    69,
+    70,
+    70,
+    70,
+    70,
+    71,
+    71,
+    71
+  ],
+  "placements": [
+    {
+      "id": 0,
+      "type": "A0",
+      "level": 0,
+      "lane": 0,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 1,
+      "type": "A1",
+      "level": 0,
+      "lane": 2,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 2,
+      "type": "D0",
+      "level": 0,
+      "lane": 4,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 3,
+      "type": "C0",
+      "level": 0,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 4,
+      "type": "A0",
+      "level": 0,
+      "lane": 12,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 5,
+      "type": "A1",
+      "level": 0,
+      "lane": 14,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 6,
+      "type": "D1",
+      "level": 0,
+      "lane": 16,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 7,
+      "type": "C0",
+      "level": 0,
+      "lane": 20,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "id": 8,
+      "type": "C1",
+      "level": 1,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": 9,
+      "type": "C1",
+      "level": 1,
+      "lane": 20,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "id": 10,
+      "type": "B0",
+      "level": 2,
+      "lane": 0,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "type": "D0",
+      "level": 2,
+      "lane": 3,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": 12,
+      "type": "B1",
+      "level": 2,
+      "lane": 7,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        2,
+        8,
+        8
+      ]
+    },
+    {
+      "id": 13,
+      "type": "B0",
+      "level": 2,
+      "lane": 10,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        8,
+        8,
+        4
+      ]
+    },
+    {
+      "id": 14,
+      "type": "A0",
+      "level": 2,
+      "lane": 13,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": 15,
+      "type": "D1",
+      "level": 2,
+      "lane": 15,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": 16,
+      "type": "B1",
+      "level": 2,
+      "lane": 19,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        6,
+        9,
+        9
+      ]
+    },
+    {
+      "id": 17,
+      "type": "A1",
+      "level": 2,
+      "lane": 22,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        9,
+        9
+      ]
+    },
+    {
+      "id": 18,
+      "type": "C0",
+      "level": 4,
+      "lane": 0,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        10,
+        10,
+        10,
+        11
+      ]
+    },
+    {
+      "id": 19,
+      "type": "D0",
+      "level": 4,
+      "lane": 4,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        11,
+        11,
+        11,
+        12
+      ]
+    },
+    {
+      "id": 20,
+      "type": "A0",
+      "level": 4,
+      "lane": 8,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": 21,
+      "type": "A1",
+      "level": 4,
+      "lane": 10,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        13,
+        13
+      ]
+    },
+    {
+      "id": 22,
+      "type": "C0",
+      "level": 4,
+      "lane": 12,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        13,
+        14,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 23,
+      "type": "D1",
+      "level": 4,
+      "lane": 16,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        15,
+        15,
+        15,
+        16
+      ]
+    },
+    {
+      "id": 24,
+      "type": "A0",
+      "level": 4,
+      "lane": 20,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": 25,
+      "type": "A1",
+      "level": 4,
+      "lane": 22,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        17,
+        17
+      ]
+    },
+    {
+      "id": 26,
+      "type": "C1",
+      "level": 5,
+      "lane": 0,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "id": 27,
+      "type": "C1",
+      "level": 5,
+      "lane": 12,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        22,
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "id": 28,
+      "type": "A0",
+      "level": 6,
+      "lane": 0,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        26,
+        26
+      ]
+    },
+    {
+      "id": 29,
+      "type": "B0",
+      "level": 6,
+      "lane": 2,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        26,
+        26,
+        19
+      ]
+    },
+    {
+      "id": 30,
+      "type": "D0",
+      "level": 6,
+      "lane": 5,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        19,
+        19,
+        19,
+        20
+      ]
+    },
+    {
+      "id": 31,
+      "type": "A1",
+      "level": 6,
+      "lane": 9,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        20,
+        21
+      ]
+    },
+    {
+      "id": 32,
+      "type": "B1",
+      "level": 6,
+      "lane": 11,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        21,
+        27,
+        27
+      ]
+    },
+    {
+      "id": 33,
+      "type": "B0",
+      "level": 6,
+      "lane": 14,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        27,
+        27,
+        23
+      ]
+    },
+    {
+      "id": 34,
+      "type": "D1",
+      "level": 6,
+      "lane": 17,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        23,
+        23,
+        23,
+        24
+      ]
+    },
+    {
+      "id": 35,
+      "type": "B1",
+      "level": 6,
+      "lane": 21,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        24,
+        25,
+        25
+      ]
+    },
+    {
+      "id": 36,
+      "type": "A0",
+      "level": 8,
+      "lane": 0,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        28,
+        28
+      ]
+    },
+    {
+      "id": 37,
+      "type": "A1",
+      "level": 8,
+      "lane": 2,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        29,
+        29
+      ]
+    },
+    {
+      "id": 38,
+      "type": "D0",
+      "level": 8,
+      "lane": 4,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        29,
+        30,
+        30,
+        30
+      ]
+    },
+    {
+      "id": 39,
+      "type": "C0",
+      "level": 8,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        30,
+        31,
+        31,
+        32
+      ]
+    },
+    {
+      "id": 40,
+      "type": "A0",
+      "level": 8,
+      "lane": 12,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": 41,
+      "type": "A1",
+      "level": 8,
+      "lane": 14,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        33,
+        33
+      ]
+    },
+    {
+      "id": 42,
+      "type": "D1",
+      "level": 8,
+      "lane": 16,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        33,
+        34,
+        34,
+        34
+      ]
+    },
+    {
+      "id": 43,
+      "type": "C0",
+      "level": 8,
+      "lane": 20,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        34,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "id": 44,
+      "type": "C1",
+      "level": 9,
+      "lane": 8,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        39,
+        39,
+        39,
+        39
+      ]
+    },
+    {
+      "id": 45,
+      "type": "C1",
+      "level": 9,
+      "lane": 20,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "id": 46,
+      "type": "B0",
+      "level": 10,
+      "lane": 0,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        36,
+        36,
+        37
+      ]
+    },
+    {
+      "id": 47,
+      "type": "D0",
+      "level": 10,
+      "lane": 3,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        37,
+        38,
+        38,
+        38
+      ]
+    },
+    {
+      "id": 48,
+      "type": "B1",
+      "level": 10,
+      "lane": 7,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        38,
+        44,
+        44
+      ]
+    },
+    {
+      "id": 49,
+      "type": "B0",
+      "level": 10,
+      "lane": 10,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        44,
+        44,
+        40
+      ]
+    },
+    {
+      "id": 50,
+      "type": "A0",
+      "level": 10,
+      "lane": 13,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        40,
+        41
+      ]
+    },
+    {
+      "id": 51,
+      "type": "D1",
+      "level": 10,
+      "lane": 15,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        41,
+        42,
+        42,
+        42
+      ]
+    },
+    {
+      "id": 52,
+      "type": "B1",
+      "level": 10,
+      "lane": 19,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        42,
+        45,
+        45
+      ]
+    },
+    {
+      "id": 53,
+      "type": "A1",
+      "level": 10,
+      "lane": 22,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        45,
+        45
+      ]
+    },
+    {
+      "id": 54,
+      "type": "C0",
+      "level": 12,
+      "lane": 0,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        46,
+        46,
+        46,
+        47
+      ]
+    },
+    {
+      "id": 55,
+      "type": "D0",
+      "level": 12,
+      "lane": 4,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        47,
+        47,
+        47,
+        48
+      ]
+    },
+    {
+      "id": 56,
+      "type": "A0",
+      "level": 12,
+      "lane": 8,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": 57,
+      "type": "A1",
+      "level": 12,
+      "lane": 10,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        49,
+        49
+      ]
+    },
+    {
+      "id": 58,
+      "type": "C0",
+      "level": 12,
+      "lane": 12,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        49,
+        50,
+        50,
+        51
+      ]
+    },
+    {
+      "id": 59,
+      "type": "D1",
+      "level": 12,
+      "lane": 16,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        51,
+        51,
+        51,
+        52
+      ]
+    },
+    {
+      "id": 60,
+      "type": "A0",
+      "level": 12,
+      "lane": 20,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        52,
+        52
+      ]
+    },
+    {
+      "id": 61,
+      "type": "A1",
+      "level": 12,
+      "lane": 22,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        53,
+        53
+      ]
+    },
+    {
+      "id": 62,
+      "type": "C1",
+      "level": 13,
+      "lane": 0,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        54,
+        54,
+        54,
+        54
+      ]
+    },
+    {
+      "id": 63,
+      "type": "C1",
+      "level": 13,
+      "lane": 12,
+      "d": 1,
+      "w": 4,
+      "inputs": [
+        58,
+        58,
+        58,
+        58
+      ]
+    },
+    {
+      "id": 64,
+      "type": "A0",
+      "level": 14,
+      "lane": 0,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        62,
+        62
+      ]
+    },
+    {
+      "id": 65,
+      "type": "B0",
+      "level": 14,
+      "lane": 2,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        62,
+        62,
+        55
+      ]
+    },
+    {
+      "id": 66,
+      "type": "D0",
+      "level": 14,
+      "lane": 5,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        55,
+        55,
+        55,
+        56
+      ]
+    },
+    {
+      "id": 67,
+      "type": "A1",
+      "level": 14,
+      "lane": 9,
+      "d": 2,
+      "w": 2,
+      "inputs": [
+        56,
+        57
+      ]
+    },
+    {
+      "id": 68,
+      "type": "B1",
+      "level": 14,
+      "lane": 11,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        57,
+        63,
+        63
+      ]
+    },
+    {
+      "id": 69,
+      "type": "B0",
+      "level": 14,
+      "lane": 14,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        63,
+        63,
+        59
+      ]
+    },
+    {
+      "id": 70,
+      "type": "D1",
+      "level": 14,
+      "lane": 17,
+      "d": 2,
+      "w": 4,
+      "inputs": [
+        59,
+        59,
+        59,
+        60
+      ]
+    },
+    {
+      "id": 71,
+      "type": "B1",
+      "level": 14,
+      "lane": 21,
+      "d": 2,
+      "w": 3,
+      "inputs": [
+        60,
+        61,
+        61
+      ]
+    }
+  ]
+}

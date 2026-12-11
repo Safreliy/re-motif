@@ -1,0 +1,81 @@
+[
+  {
+    "stage": "pilot",
+    "seed": 700,
+    "checked": 1,
+    "split_sha256": {
+      "train": "db5a5832c6dd1ac886f9419ee7bc83dd5c5216ea63ecd7d78cd3f8de9e111427",
+      "val": "8bb6f5d28cb5640ddb07ba256ac5bc377f8d0536dea4a381fef1e0c7012a298f",
+      "test": "a8a1fa137cbfe1dbe6a6395a4d39ef88118e658d9e2c5107ff999f45aa375346",
+      "ood": "bdec13f7b202089034dd1603a77f9ba4a0522d06251cabc7c598f56912911b54"
+    },
+    "data_sha256": "d47595339c4bc6871236f9fd262f1ef9e7e39753e611259443dadf04ed0c629e",
+    "batch_sha256": "d0d499e171f64f13f47a0af754fcd36395dfafcc2ef6692250a7bc7acad02aac",
+    "expanded_init_sha256": {
+      "4x12-c1": "34fc032bb1c860f3a6cbdaa45454fe0a6c09891be098fcc371407bb431271c10"
+    }
+  },
+  {
+    "stage": "main",
+    "seed": 701,
+    "checked": 24,
+    "split_sha256": {
+      "train": "57b4ad19ae39217258466c4197bc399c05a6f891a0ee13a605e8a87e72819ee5",
+      "val": "2870a610aa76fcf0c61144c50ae2bdb19b06dd07d8632eb18d53fc5fca0eda30",
+      "test": "fb8ed4427fefc20878e17478234bc6fdbb4463f0b53178bf819bc225eccc7ab8",
+      "ood": "b7a943022bad98353d03e09e744139ebe956f230f730394d33f14da3e77a1dd3"
+    },
+    "data_sha256": "0734995e8ffc58cf816b61cfda65e9b07dac61483de8010108b12e09bb0bdf74",
+    "batch_sha256": "cfd1dd695e2403e6a94cf7f22ef28fd05df5398bc6d0638989526f97e6c55edd",
+    "expanded_init_sha256": {
+      "8x12-c2": "076fc1315a9c67ea4034049595031ceaf6be03353af694b2ac30f2cba9be9a6a",
+      "8x12-c1": "afef73ae56f0d9d7a12af1ec54ee404538fe1cf0846431dcec9e9d629570f17d",
+      "8x12-c4": "b3a1ce2f7540f65a53de7e437076bdaab77a9300941c223cd2341e0b7e27d54a",
+      "16x12-c2": "3a944ea31315a96fdee23d4ff870b258c6b692d5ec65e9d55a8b71a2d22836d6",
+      "8x24-c2": "4e30eff7d7c6350b58bae4bdc2935bcb3d60935b50dcacd58f3b80127eecc3cf",
+      "16x24-c2": "f89d554fc3ca4dbb224ff13e8447f52fb0a4f0d15f09dfa64130027ec6238d00"
+    }
+  },
+  {
+    "stage": "main",
+    "seed": 702,
+    "checked": 24,
+    "split_sha256": {
+      "train": "411b026a1dc5bea8b14ef51ebeb469ab6c832955a79fdbf1c805005c0c4e7365",
+      "val": "04bafa45c5928c1202d5e150e0db67440641732cd6dc6852241fb7a75bdd74b1",
+      "test": "959db5bfee493a191dbb5cc2e728f23d20233a0da1a0051ecf200e3f6de8e96b",
+      "ood": "149bbeb936fbb145f0647a1b6f6d019caaa6cd83076dc58751cce0544f6ac5cd"
+    },
+    "data_sha256": "4df95dc425bc383974962b1b21683f395e657216a625c0b4d889098d9cdcb030",
+    "batch_sha256": "531bb03746b19b9ac22265156d4a6bdee6c0b1fba1e31f340f8b77518a241289",
+    "expanded_init_sha256": {
+      "8x12-c2": "9565e37d7b24341193004e4ec169723ec5cdbfcbfb2ff0bd8b8919d17cd41312",
+      "8x12-c1": "6fd76b9ff9107f418fe093c337c6e00b8f84f9b101d15f2ca5ebd26c762570bb",
+      "8x12-c4": "50073202cec678c92df0c7318036bfa5a50a97b45841254f8b4b14642000f4a3",
+      "16x12-c2": "8043c385f42ddaec997ed9d363cbdc3889309264dee9e8a4d1fb8e491c4a32d1",
+      "8x24-c2": "33bc66590ff0c61d4c9d06151c83fe87e36c4b81e5a333083c1902d8cf771d06",
+      "16x24-c2": "cf6a072599848fb9bfc61a594d8ccded4fd826c555b729ac75ed796c5edf0273"
+    }
+  },
+  {
+    "stage": "main",
+    "seed": 703,
+    "checked": 24,
+    "split_sha256": {
+      "train": "cb28df45d8c8b60a1a880b776b513eef5d2021ed1e4a205c3000b7bde28b330c",
+      "val": "733f97c9b93b162c1ebef47b23ed5d8bef6bad9edb9a577823fe4b6d0ab91db0",
+      "test": "0865a4181ebb641995810d6d2c2f755851c7c78afc92e5494955229f5774cd7b",
+      "ood": "41d40defcf240c3ffb8aae948ff88d30407715e0164b813a796f1b5f95cb74dc"
+    },
+    "data_sha256": "973d0ea00fddd59cd2a64f83077c079dadf9d2303647da378d1ca71cbc705bc0",
+    "batch_sha256": "92ce2330ddc99adfaae4896d4e96e17ecb70adcf3233326f73e51a88cee4c642",
+    "expanded_init_sha256": {
+      "8x12-c2": "4ccf76d16fc57211caefc8051b982b679fd03a89fb43412e6e47649f6c421120",
+      "8x12-c1": "5716958daebcd534e8eff3480c278e7bc1755a0b0c0d840a254b3a8391903d52",
+      "8x12-c4": "daadd20b7c3cd2e9d541561fa1f5c7f45fee492eb20bb6343c6bf3bcf5fbe6ee",
+      "16x12-c2": "27249ad2769770f8133f6b72896fdcc2846fff63f5149bc0fb34475b47e2e184",
+      "8x24-c2": "fb0852650ca9211a0b95597bc379af597eba7e25c3a9a4bde75ce567544c4c93",
+      "16x24-c2": "baf7036971c2cfcbb07c1d8b44ca8927ac8eb044f0b5223c2a79feeea922980b"
+    }
+  }
+]
