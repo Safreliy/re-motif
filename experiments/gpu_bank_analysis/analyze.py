@@ -25,8 +25,38 @@ def read_run(path):
         raise ValueError(f"{path}: expected CUDA run")
     if [row["epoch"] for row in evaluations] != list(range(epochs + 1)):
         raise ValueError(f"{path}: missing or unordered evaluation checkpoints")
-    if not train:
-        raise ValueError(f"{path}: missing training history")
+    if [row["epoch"] for row in train] != list(range(1, epochs + 1)):
+        raise ValueError(f"{path}: missing or unordered training checkpoints")
+    train_rows = splits["sft"]["examples"]
+    tasks = metadata["dataset"]["teacher_tasks"]
+    batch_size = args["batch_size"]
+    batches_per_epoch = tasks * math.ceil((train_rows // tasks) / batch_size)
+    for row, checkpoint in zip(train, evaluations[1:]):
+        expected_updates = row["epoch"] * batches_per_epoch
+        if args["max_updates"]:
+            expected_updates = min(expected_updates, args["max_updates"])
+        if row["updates"] != expected_updates or checkpoint["updates"] != expected_updates:
+            raise ValueError(f"{path}: incomplete or inconsistent optimization budget")
+        if not args["max_updates"] and row["rows"] != train_rows:
+            raise ValueError(f"{path}: incomplete training epoch")
+
+    bank_entries = metadata["bank_entries"]
+    if bank_entries:
+        placements = records["placement"]
+        if sorted(row["task"] for row in placements) != list(range(tasks)):
+            raise ValueError(f"{path}: missing or repeated task placements")
+        expected_reuse = args["occurrences"] // bank_entries
+        expected_counts = {str(bank): expected_reuse for bank in range(bank_entries)}
+        for row in placements:
+            if row["bank_occurrences"] != expected_counts or any(
+                row["type_ids"].count(bank) != expected_reuse for bank in range(bank_entries)
+            ):
+                raise ValueError(f"{path}: inconsistent motif reuse")
+        gradients, = records["first_update"]
+        if len(gradients["bank_gradient_norms"]) != bank_entries or not all(
+            norm > 0 and math.isfinite(norm) for norm in gradients["bank_gradient_norms"]
+        ):
+            raise ValueError(f"{path}: missing finite, nonzero gradients for a motif bank")
 
     curve = []
     for checkpoint in evaluations:
@@ -67,7 +97,7 @@ def verify_pairs(runs):
     for seed, group in groups.items():
         first = group[0]
         for run in group[1:]:
-            for key in ("splits", "cuda_name", "gpu_memory_bytes", "task_rows"):
+            for key in ("splits", "cuda_name", "gpu_memory_bytes", "task_rows", "topology_sha256"):
                 if run[key] != first[key]:
                     raise ValueError(f"seed {seed}: {key} mismatch in {run['log']}")
             for key in ("epochs", "batch_size", "learning_rate", "max_updates"):
