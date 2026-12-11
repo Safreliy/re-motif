@@ -35,3 +35,16 @@ For both final training streams I found zero shared article titles with either h
 | WikiText-103 cleaned prefix | Test | 125 | 502 | 7,496 / 1,287,656 (0.582%) | 3,105 / 1,287,656 (0.241%) |
 
 To reproduce the substring audit, partition the held-out stream into aligned 64-byte blocks. Scan every training offset with a rolling hash, verify candidate matches byte for byte, then extend in both directions to the first mismatch or stream boundary. Every span of 128 bytes contains a full aligned block. Count the union of held-out intervals separately for each minimum match length (128 and 256 bytes), including matches that cross rows. Coverage measures repeated text only. The effect on BPB is unknown because the evaluation includes those positions for all models.
+
+Reproduce the table's byte counts from the prepared streams with a C++17 compiler. Set the directory names to the two data directories used for training.
+
+```sh
+g++ -std=c++17 -O3 overlap.cpp -o /tmp/lm-overlap
+for root in data data_large_clean; do
+  for split in val test; do
+    /tmp/lm-overlap "$root/train.bin" "$root/$split.bin" "$root/$split.mask128"
+  done
+done
+```
+
+The optional third path receives one binary byte per held-out byte (1 for covered, 0 otherwise). For a sensitivity analysis, omit covered target positions using the same one-byte shift as the labels while preserving the input context. The saved aggregate losses cannot recover this metric and the trainer did not retain model weights.
