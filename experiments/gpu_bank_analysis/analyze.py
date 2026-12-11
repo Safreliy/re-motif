@@ -130,7 +130,7 @@ def write_outputs(runs, output):
     fields = ["seed", "log", "bank_entries", "parameters", "train_seconds",
               "peak_allocated_bytes", "peak_reserved_bytes", "initial_mse", "final_mse"]
     with (output / "summary.csv").open("w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         for run in runs:
             row = {key: run[key] for key in fields[:-2]}
