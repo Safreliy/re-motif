@@ -1,3 +1,5 @@
 # re-motif
 
-Documentation will be added as the project develops.
+[Сравнение языковых моделей на WikiText-2](docs/lm.md) — обучение с общим базисом из 8 и 32 типов нейронных сборок и сравнение с обычным Transformer при близком числе параметров.
+
+Предыдущие эксперименты описаны в [research_report.md](research_report.md).
