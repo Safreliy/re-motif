@@ -1,0 +1,109 @@
+{
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "total_memory_bytes": 17094475776,
+  "parameters": {
+    "core": 4288,
+    "prior": 768,
+    "encoder": 788,
+    "head": 25,
+    "boundary": 2560,
+    "routing": 0,
+    "adaptation": 2560,
+    "prior_total": 5869,
+    "adapted_total": 7661,
+    "serialized_with_prior": 8429,
+    "expanded_core": 8576,
+    "occurrences": 4,
+    "core_matrix_calls": 8,
+    "import_calls": 12,
+    "export_calls": 8,
+    "affine_macs_per_example": 11556,
+    "routing_edges": 12
+  },
+  "seed": 601,
+  "inner_steps": 5,
+  "inner_lr": 0.1,
+  "outer_lr": 0.001,
+  "median_seconds_after_warmup": 0.06420366150000056,
+  "updates": [
+    {
+      "update": 0,
+      "seconds": 0.5703317299999995,
+      "query_mse": 0.19272468984127045,
+      "peak_allocated_bytes": 21099520,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 1,
+      "seconds": 0.15165051500000004,
+      "query_mse": 0.19156163930892944,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 2,
+      "seconds": 0.04838686900000155,
+      "query_mse": 0.18994933366775513,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 3,
+      "seconds": 0.14741489300000055,
+      "query_mse": 0.18830592930316925,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 4,
+      "seconds": 0.06608323200000044,
+      "query_mse": 0.18670654296875,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 5,
+      "seconds": 0.06816316199999761,
+      "query_mse": 0.18465286493301392,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 6,
+      "seconds": 0.062264104000000486,
+      "query_mse": 0.1824343204498291,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 7,
+      "seconds": 0.037086756000000776,
+      "query_mse": 0.18056359887123108,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 8,
+      "seconds": 0.06605671600000207,
+      "query_mse": 0.17865636944770813,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 9,
+      "seconds": 0.06235060699999906,
+      "query_mse": 0.17637744545936584,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    },
+    {
+      "update": 10,
+      "seconds": 0.060640755000001434,
+      "query_mse": 0.17434464395046234,
+      "peak_allocated_bytes": 21154816,
+      "peak_reserved_bytes": 25165824
+    }
+  ]
+}
