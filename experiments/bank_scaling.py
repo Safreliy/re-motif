@@ -58,6 +58,35 @@ def evaluate(model, routes, indicators, dataset, batch_size, device):
             "rows": rows, "by_task_sse_and_rows": errors}
 
 
+def bank_gradient_norms(core):
+    norms = []
+    for bank_id, bank in enumerate(core):
+        squared = []
+        for name, parameter in bank.named_parameters():
+            if parameter.grad is None:
+                raise RuntimeError(f"missing gradient for bank {bank_id} parameter {name}")
+            squared.append(parameter.grad.detach().double().square().sum())
+        norms.append(torch.stack(squared).sum().sqrt())
+    norms = torch.stack(norms)
+    if not torch.isfinite(norms).all().item():
+        raise RuntimeError("nonfinite motif bank gradient")
+    return norms.tolist()
+
+
+def bank_weight_changes(core, initial):
+    norms = []
+    for bank, original in zip(core, initial, strict=True):
+        squared = [
+            (parameter.detach().double() - before.to(device=parameter.device, dtype=torch.float64)).square().sum()
+            for parameter, before in zip(bank.parameters(), original, strict=True)
+        ]
+        norms.append(torch.stack(squared).sum().sqrt())
+    norms = torch.stack(norms)
+    if not torch.isfinite(norms).all().item():
+        raise RuntimeError("nonfinite motif bank weight change")
+    return norms.tolist()
+
+
 def emit(kind, **record):
     print(json.dumps({"kind": kind, **record}, allow_nan=False, sort_keys=True), flush=True)
 
@@ -145,6 +174,11 @@ def main():
          dataset=dataset.summary(), task_conditioning="one_hot", trainable_parameters=parameter_count(model),
          reference_motif_parameters=motif_budget, accounting=accounting,
          torch=torch.__version__, parameter_device=str(next(model.parameters()).device))
+    core = model.core if isinstance(model, SubgraphLibrary) else None
+    initial_core = (
+        tuple(tuple(parameter.detach().cpu().clone() for parameter in bank.parameters()) for bank in core)
+        if core is not None else ()
+    )
     emit("eval", epoch=0, updates=0, **evaluate(model, routes, indicators, dataset, args.batch_size, device))
     optimizer = torch.optim.Adam(model.parameters(), lr=args.learning_rate)
     updates = 0
@@ -159,14 +193,10 @@ def main():
             task = batch.task_id
             loss = F.mse_loss(model(task_input(x, task, indicators), routes[task]), y)
             loss.backward()
-            if updates == 0 and isinstance(model, SubgraphLibrary):
-                grad_norms = [torch.stack([p.grad.detach().square().sum() for p in bank.parameters()
-                                          if p.grad is not None]).sum().sqrt()
-                              for bank in model.core]
-                norms = torch.stack(grad_norms).tolist()
-                if not all(0 < norm < float("inf") for norm in norms):
-                    raise RuntimeError("first training update must reach each motif bank")
-                emit("first_update", bank_gradient_norms=norms, task=batch.task_id)
+            if updates == 0 and core is not None:
+                norms = bank_gradient_norms(core)
+                emit("first_update", bank_gradient_norms=norms, task=batch.task_id, update=1,
+                     zero_gradient_bank_ids=[i for i, norm in enumerate(norms) if norm == 0])
             optimizer.step()
             error_sum += loss.detach() * len(x)
             rows += len(x)
@@ -184,6 +214,11 @@ def main():
     if cuda:
         resources.update(peak_allocated_bytes=torch.cuda.max_memory_allocated(device),
                          peak_reserved_bytes=torch.cuda.max_memory_reserved(device))
+    if core is not None:
+        changes = bank_weight_changes(core, initial_core)
+        emit("bank_updates", updates=updates, bank_weight_delta_norms=changes,
+             changed_bank_ids=[i for i, delta in enumerate(changes) if delta > 0],
+             unchanged_bank_ids=[i for i, delta in enumerate(changes) if delta == 0])
     emit("resources", **resources)
 
 
