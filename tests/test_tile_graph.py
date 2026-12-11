@@ -103,3 +103,36 @@ class TestTiles(unittest.TestCase):
         grad, = torch.autograd.grad(trace[i][:,0].square().sum(), x)
         self.assertTrue((grad[:,2:8].square().sum((0,2)) > 0).all())
         self.assertEqual(grad[:,:2].abs().sum()+grad[:,8:].abs().sum(), 0)
+
+    def test_learn_junction(self):
+        # No projections: lane 3 must recover signals crossing the A/D junction.
+        torch.manual_seed(298)
+        model = TileGraph(4, 12, 4)
+        opt = torch.optim.Adam(model.parameters(), lr=0.01)
+
+        def sample(n):
+            x = torch.randn(n, 12, 4)
+            return x, (x[:, 2] + x[:, 6]) / 2**0.5
+
+        def loss(x, target):
+            return (model(x)[:, 3] - target).square().mean()
+
+        held, target = sample(512)
+        curve = {}
+        for step in range(201):
+            if step % 50 == 0:
+                with torch.no_grad():
+                    curve[step] = loss(held, target).item()
+            if step < 200:
+                opt.zero_grad()
+                loss(*sample(128)).backward()
+                opt.step()
+        self.assertLess(curve[200], 0.25 * curve[0])
+        ablations = {}
+        with torch.no_grad():
+            for j in (2, 6):
+                changed = held.clone()
+                changed[:, j] = held[:, j].roll(1, dims=0)
+                ablations[j] = loss(changed, target).item()
+                self.assertGreater(ablations[j], 3 * curve[200])
+        print(json.dumps(dict(held_mse=curve, permuted_lane_mse=ablations)))
