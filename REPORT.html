@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Эксперимент re-motif на RTX 5070 Ti с контролем времени обучения и разделения весов.">
+<title>re-motif · Сравнение при равном времени GPU</title>
+<style>
+:root{--paper:#f3f6fa;--white:#fff;--ink:#172638;--muted:#4b5d70;--line:#d7e1ea;--blue:#173e6f;--teal:#006a62;--soft:#e7f4f0;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:#154875;text-underline-offset:.2em}
+a:focus-visible,[tabindex]:focus-visible{outline:3px solid #215b9a;outline-offset:3px}
+.site{max-width:1152px;padding:0 28px;margin:auto}
+header{background:#102741;color:#fff;border-bottom:4px solid #6fd3bd}
+header .site{padding-top:34px;padding-bottom:38px}
+header p{max-width:54rem;color:#e0eaf5;margin:12px 0 0}
+header a{color:#ade4d9}
+.research{font-size:.84rem;font-weight:700;letter-spacing:.09em;color:#a9ebdd;margin:0}
+h1,h2,h3{line-height:1.13;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6vw,4rem);letter-spacing:-.055em;margin:.28em 0 .2em;max-width:18ch}
+h2{font-size:clamp(1.65rem,4vw,2.35rem);letter-spacing:-.035em;margin:.1em 0 .65em}
+h3{font-size:1.19rem;margin:1.4em 0 .55em}
+nav{background:#fff;border-bottom:1px solid var(--line)}
+nav .site{display:flex;flex-wrap:wrap;gap:0 22px;padding-top:7px;padding-bottom:7px}
+nav a{padding:7px 0;font-size:.87rem;font-weight:650}
+main{padding-top:26px!important;padding-bottom:26px!important}
+section{padding:25px 30px;margin-bottom:20px;background:var(--white);border:1px solid var(--line);border-radius:15px;scroll-margin-top:12px}
+section:last-child{margin-bottom:0}
+p{margin:.65em 0}
+.lead{font-size:1.07rem;max-width:74ch}
+.muted,figcaption,caption{color:var(--muted)}
+.small,figcaption,caption{font-size:.9rem}
+.results,.archive{border-top:4px solid var(--teal)}
+.archive{background:#f8fafc;border-top-color:#657690}
+.archive .eyebrow{color:#425673}
+.eyebrow{margin:0 0 5px;color:var(--teal);font-size:.78rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+.callout{padding:11px 14px;border-radius:8px;background:#eef4fa;color:#283e56}
+.cards,.figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.card{min-width:0;padding:15px;border:1px solid var(--line);border-radius:10px;background:#f9fbfd}
+.card h3{margin:0 0 9px}
+.card p{margin:.35em 0}
+.figure{min-width:0;margin:0;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.figure h3{margin:0 0 10px}
+.figure svg{display:block;width:100%;height:auto;margin:auto}
+figure.wide{max-width:760px;margin:16px 0}
+figcaption{padding-top:7px}
+.legend{display:flex;gap:4px 16px;flex-wrap:wrap;padding:0;margin:8px 0;list-style:none;font-size:.87rem}
+.legend li{display:flex;align-items:center;gap:6px}
+.swatch{display:inline-block;width:20px;height:0;border-top:3px solid var(--model)}
+.swatch.dashed{border-top-style:dashed}
+.swatch.dotted{border-top-style:dotted}
+.scroll{overflow:auto;margin:10px 0 15px}
+table{width:100%;border-collapse:collapse;font-size:.89rem;font-variant-numeric:tabular-nums}
+caption{text-align:left;padding:0 0 8px}
+th,td{padding:.55em .7em;border-bottom:1px solid var(--line);white-space:nowrap;text-align:right}
+th{background:#eef4f9;color:#283f56}
+thead th{vertical-align:bottom}
+th:first-child,td:first-child{text-align:left}
+tbody tr:hover>*{box-shadow:inset 0 -1px #a0b3c5}
+.best{background:var(--soft);color:#064f43;font-weight:750}
+sub{line-height:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0;padding:12px 15px;background:#edf3f9;border-radius:8px}
+code{font-family:var(--mono);font-size:.86em;overflow-wrap:anywhere}
+.files{padding-left:20px}
+.hash td:last-child{white-space:normal;word-break:break-all}
+footer{font-size:.86rem;color:var(--muted);padding-bottom:26px!important}
+@media(max-width:720px){.site{padding-left:14px;padding-right:14px}section{padding:19px 15px}.cards,.figures{grid-template-columns:1fr}nav .site{gap:0 15px}header .site{padding-top:24px;padding-bottom:27px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body,header,section{color:#000;background:#fff}header p,header a{color:#000}.site{max-width:none;padding:0}.archive,section,.figure{break-inside:avoid}nav{display:none}.scroll{overflow:visible}th,td{white-space:normal}}
+</style>
+</head>
+<body>
+<header>
+<div class="site">
+<p class="research">RE-MOTIF · БАЙТОВЫЕ ЯЗЫКОВЫЕ МОДЕЛИ</p>
+<h1>Восемь типов при равном времени GPU</h1>
+<p>WikiText-103 · GeForce RTX 5070 Ti · конечные оценки с завершённым расписанием обучения</p>
+</div>
+</header>
+<nav aria-label="Навигация по отчёту"><div class="site">
+<a href="#answer">Ответы</a><a href="#protocol">Протокол</a><a href="#architecture">Архитектуры</a><a href="#endpoints">Результаты</a><a href="#curves">Графики</a><a href="#inference">Инференс</a><a href="#limits">Ограничения</a><a href="#reproduce">Воспроизведение</a><a href="#archive">Архив</a>
+</div></nav>
+<main class="site">
+<section class="results" id="answer">
+<p class="eyebrow">Основное сравнение</p>
+<h2>Что показал эксперимент</h2>
+<div class="cards"><div class="card"><h3>Превзошёл ли Shared-8 Dense?</h3><p>Нет завершённых и сопоставимых пар с test BPB. Ответ по новому эксперименту пока не измерен.</p></div><div class="card"><h3>Что дало разделение весов?</h3><p>Нет завершённых и сопоставимых пар с test BPB. Ответ по новому эксперименту пока не измерен.</p></div></div>
+</section>
+<section id="protocol">
+<h2>Протокол</h2>
+<ol>
+<li>Проверить, достигает ли исходный shared-8 меньшего test BPB, чем dense, при одинаковом времени обучения и полном расписании каждой модели.</li>
+<li>Измерить эффект общего базиса по сравнению с FFN с теми же слотами и фазами, где каждое размещение имеет собственные параметры.</li>
+</ol>
+<p>BPB (бит на байт) равен средней отрицательной логарифмической вероятности правильного следующего байта, делённой на ln&nbsp;2 при логарифме потерь по основанию <i>e</i>. Меньше &mdash; лучше.</p>
+<p>Запланированы парные seed 42–46 с чередованием порядка Dense, Shared-8 и раздельных весов. Общий бюджет выбирают по калибровке Dense без test, ориентир — время обучения на 100&nbsp;663&nbsp;296 целевых байтах. Расписание warmup и decay рассчитано на бюджет каждого запуска и должно завершиться к его концу. Критерии подбора используют только validation. CUDA синхронизируется для замера обучения, а компиляцию, начальный прогрев GPU и оценку фиксируют отдельно.</p>
+<h3>Корпус и пересечения</h3>
+<p>Исходный корпус &mdash; WikiText-103 raw, ревизия <code>b08601e04326c79dfdd32d625aee71d232d685c3</code>. Очищенный префикс содержит 100&nbsp;663&nbsp;297 байтов UTF‑8. Обучающие окна дают 100&nbsp;663&nbsp;296 потенциальных целей. Валидируются 1&nbsp;144&nbsp;247 и тестируются 1&nbsp;287&nbsp;655 целевых позиций. Контекст составляет 256 байтов. Один байт кодируется одним токеном словаря из 256 значений.</p>
+<div class="scroll hash" role="region" tabindex="0" aria-label="Ожидаемые SHA-256 очищенных двоичных потоков из архивного манифеста"><table><caption>Ожидаемые SHA-256 очищенных двоичных потоков из архивного манифеста</caption><thead><tr><th scope="col">Поток</th><th scope="col">Байты</th><th scope="col">SHA-256</th></tr></thead><tbody><tr><th scope="row">train</th><td>100 663 297</td><td><code>15d17cf86059f28c31d6fcd044a68450be642a24c0d82f2839c3ede93e8c2e45</code></td></tr><tr><th scope="row">val</th><td>1 144 248</td><td><code>8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f</code></td></tr><tr><th scope="row">test</th><td>1 287 656</td><td><code>bbf94c53a05abe9ee670d3b6343608095822c85e26de37c70b24fc571964574a</code></td></tr></tbody></table></div>
+<p>В предыдущей серии удалили из train статью <i>The Hustler (film)</i>, присутствовавшую в test. Архивный аудит очищенных потоков нашёл 0 общих заголовков и 0 полных общих строк длиной от 128 символов. Точные общие фрагменты длиной от 128 байтов всё ещё покрывали 11&nbsp;893 байта validation (1,039%) и 7&nbsp;496 байтов test (0,582%). Это свойство потоков с указанными SHA‑256. Результаты архивной оценки с маской приведены в отдельном разделе. <a href="LM_REVIEW.md">Аудит корпуса</a></p>
+</section>
+<section id="architecture">
+<h2>Архитектуры</h2>
+<p>Основа общая: 8 блоков, ширина 256, 4 головы причинного внимания, LayerNorm и связанные входные и выходные эмбеддинги. В вариантах со слотами одна позиция токена проходит через все 128 размещений за 8 блоков.</p>
+<div class="cards">
+<div class="card"><h3>Dense</h3><p>Проекция 256 → 1&nbsp;088 → SiLU → проекция 1&nbsp;088 → 256.</p></div>
+<div class="card"><h3>Слоты с общими или отдельными весами</h3><p>Проекция 256 → 1&nbsp;024 → 16 слотов по 64 канала → проекция 1&nbsp;024 → 256.</p><p>В слоте первая фаза вычисляет SiLU от входа со смещением. Две следующие фазы прибавляют к состоянию SiLU от преобразования 64 × 64 со смещением.</p></div>
+</div>
+<div class="scroll " role="region" tabindex="0" aria-label="Аналитические характеристики FFN при контексте 256"><table><caption>Аналитические характеристики FFN при контексте 256</caption><thead><tr><th scope="col">Модель</th><th scope="col">Параметры</th><th scope="col">Банки весов</th><th scope="col">Размещений на банк</th><th scope="col">FFN MAC/байт</th><th scope="col">SiLU/байт</th></tr></thead><tbody><tr><th scope="row">Dense</th><td>6 693 376</td><td>0</td><td>0</td><td>4 456 448</td><td>8 704</td></tr><tr><th scope="row">Shared-8</th><td>6 498 304</td><td>8</td><td>16</td><td>5 242 880</td><td>24 576</td></tr><tr><th scope="row">Раздельные веса</th><td>7 504 384</td><td>128</td><td>1</td><td>5 242 880</td><td>24 576</td></tr></tbody></table></div>
+<p>Оценка вычислений в таблице учитывает умножения с накоплением (MAC) в FFN на один токен во всех 8 блоках. Из неё исключены внимание, нелинейности, операции со смещениями и нормализации, логиты, обратный проход и обновление оптимизатора. Фактическая скорость зависит от размещения тензоров, размера батча и используемых CUDA-операций.</p>
+<p>Shared выполняет на 17,65% больше FFN MAC на байт, чем Dense. При сравнении моделей меняются ширина FFN, число нелинейных операций и матричных умножений. Сравнение двух слотовых моделей сохраняет эти операции, но меняет число уникальных параметров, объём состояния AdamW и то, как градиенты от размещений суммируются перед clipping и обновлением. В контроле собственные веса слотов инициализируются копиями соответствующих типов Shared-8. При одинаковом seed функции совпадают в начальной точке, после чего независимые копии обновляются своими градиентами. При равном времени различия в пропускной способности также меняют число обучающих целей.</p>
+</section>
+<section id="endpoints">
+<h2>Конечные точки</h2>
+<h3>Равное время</h3><p class="muted">Журналы этой серии пока отсутствуют.</p><h3>Равные байты</h3><p class="muted">Журналы этой серии пока отсутствуют.</p>
+</section>
+<section id="curves">
+<h2>Динамика и компромисс скорость–качество</h2>
+<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>
+</section>
+<section id="inference">
+<h2>Инференс Shared-8</h2>
+<p>При одинаковых фазах число FFN MAC на предсказание у Shared-8 и варианта с раздельными весами совпадает. Это оценка объёма матричных операций в прямом проходе. Проверка численной эквивалентности и измерение скорости отвечают на разные вопросы.</p><p class="muted">Артефакты отдельного измерения инференса пока отсутствуют.</p>
+</section>
+<section id="limits">
+<h2>Что проверили и где проходит граница выводов</h2>
+<p>Интервалы рассчитаны по парным разностям test BPB, средняя ± t<sub>0,975</sub> × SD/√n. Это описательные интервалы без поправки на несколько контрастов. При n = 1 дисперсия по seed не оценивается. Показанные цифры округлены после вычислений.</p><p>Сопоставимых пар Shared-8 и Dense с завершённым расписанием меньше трёх. Доступный результат не позволяет оценить устойчивость преимущества при равном времени.</p>
+<p>Парные seed контролируют перестановку примеров там, где совпадает диапазон пройденных шагов. Число параметров и порядок инициализации могут менять стартовые значения общих частей моделей. Повторы используют один и тот же корпус и одно разбиение, поэтому разброс между seed не описывает перенос на другие тексты, реализации или GPU.</p>
+</section>
+<section id="reproduce">
+<h2>Воспроизведение и исходные данные</h2>
+<p>Из корня рабочего дерева выполните команду генерации. Для сборки из сохранённых файлов достаточна стандартная библиотека Python. Графики и стили встроены в документ.</p>
+<pre><code>python scripts/generate_lm_gpu_report.py</code></pre>
+<p>Для подготовки очищенных потоков с зафиксированными SHA‑256 используйте <code>python lm_large_data.py --out data_large_clean</code>. Команда загружает исходные данные WikiText-103. Для построения этого HTML корпус и веса не нужны.</p>
+</section>
+<section class="archive" id="archive">
+<p class="eyebrow">Архив · отдельная серия</p>
+<h2>Результаты до адаптации расписания</h2>
+<p>Три seed (42–44), по 100&nbsp;663&nbsp;296 обучающих целей на модель. 8 типов достигли 1,60118 против 1,60535 у Dense. Среднее время 218,30 против 130,73 с (в 1,67 раза дольше).</p><div class="scroll " role="region" tabindex="0" aria-label="WikiText-103. Равные байты, прежняя серия"><table id="archive-endpoints"><caption>WikiText-103. Равные байты, прежняя серия</caption><thead><tr><th scope="col">Архивная модель</th><th scope="col">Test BPB ± SD</th><th scope="col">Обучение, с</th></tr></thead><tbody><tr><th scope="row">Dense</th><td>1,60535 ± 0,00293</td><td>130,73</td></tr><tr><th scope="row">32 типа</th><td>1,60306 ± 0,00427</td><td>218,57</td></tr><tr><th scope="row">8 типов</th><td class="best">1,60118 ± 0,00059</td><td>218,30</td></tr></tbody></table></div><p>Архивная интерполяция validation к времени Dense дала 1,68445 у 8 типов против 1,58937 у Dense. У слотовой модели к этой точке ещё шло снижение learning rate. Test в этой точке не измерялся. При архивной повторной оценке с маской на seed 43 и 44 после исключения 7&nbsp;496 тестовых целей BPB вырос максимум на 0,00036 и порядок моделей в каждом seed сохранился. <a href="SWARM-REPORT.md">Архивный отчёт</a> · <a href="docs/lm_large.md">Методика</a> · <a href="LM_REVIEW.md">Независимый пересчёт</a> · <a href="results/lm_large/">Сырые журналы</a></p>
+</section>
+</main>
+<footer class="site">re-motif · WikiText-103 · отчёт о воспроизводимом эксперименте</footer>
+</body>
+</html>

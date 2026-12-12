@@ -1,0 +1,549 @@
+"""Render the RTX 5070 Ti report from GPU JSONL artifacts (stdlib only)."""
+
+import argparse
+from dataclasses import dataclass
+from html import escape
+import json
+import math
+from pathlib import Path
+from statistics import mean, stdev
+from string import Template
+
+
+ROOT = Path(__file__).resolve().parents[1]
+EXPERIMENT = ROOT / "experiments/gpu_5070ti"
+ARCHIVE = ROOT / "results/lm_large"
+TEMPLATE = Path(__file__).with_name("lm_gpu_report.html")
+MODELS = {
+    "dense": ("Dense", "#19558d", "", (6_693_376, 0, 0, 4_456_448, 8_704)),
+    "motif_small": ("Shared-8", "#006f63", "7 4", (6_498_304, 8, 16, 5_242_880, 24_576)),
+    "motif_untied": ("Раздельные веса", "#a44220", "2 4", (7_504_384, 128, 1, 5_242_880, 24_576)),
+    "motif_small_fast": ("Shared-8 (ускоренный)", "#6b428e", "9 3 2 3", None),
+}
+COMPARISONS = (
+    ("motif_small", "dense"), ("motif_small", "motif_untied"), ("motif_untied", "dense")
+)
+PRIMARY_MODELS = {model for pair in COMPARISONS for model in pair}
+EXPECTED_SEEDS = range(42, 47)
+T_CRITICAL_95 = {2: 12.706205, 3: 4.302653, 4: 3.182446, 5: 2.776445}
+REGIMES = {"time": "Равное время", "bytes": "Равные байты"}
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def number(value, places=0, signed=False):
+    if value is None:
+        return "—"
+    if value == 0:
+        value = abs(value)
+    sign = "+" if signed else ""
+    return f"{value:{sign},.{places}f}".replace(",", "\u202f").replace(".", ",").replace("-", "−")
+
+
+def display_model(model):
+    return MODELS.get(model, (model,))[0]
+
+
+def link(path, name=None):
+    relative = Path(path).resolve().relative_to(ROOT).as_posix()
+    return f'<a href="{escape(relative)}">{escape(name or relative)}</a>'
+
+
+def table(headers, rows, caption, extra_class="", table_id=None):
+    head = "".join(f'<th scope="col">{item}</th>' for item in headers)
+    body = []
+    for row in rows:
+        cells = []
+        for column, value in enumerate(row):
+            tag = "th" if column == 0 else "td"
+            scope = ' scope="row"' if column == 0 else ""
+            css = ' class="best"' if isinstance(value, Best) else ""
+            cells.append(f"<{tag}{scope}{css}>{value}</{tag}>")
+        body.append("<tr>" + "".join(cells) + "</tr>")
+    tag = f' id="{table_id}"' if table_id else ""
+    return (
+        f'<div class="scroll {extra_class}" role="region" tabindex="0" aria-label="{escape(caption)}">'
+        f'<table{tag}><caption>{escape(caption)}</caption><thead><tr>{head}</tr></thead>'
+        f'<tbody>{"".join(body)}</tbody></table></div>'
+    )
+
+
+class Best(str):
+    """A formatted table cell containing the best comparable value."""
+
+
+@dataclass
+class Run:
+    path: Path
+    config: dict
+    history: list
+    final: dict
+    test: dict
+
+    @property
+    def model(self):
+        return self.config["model"]
+
+    @property
+    def seed(self):
+        return self.config["seed"]
+
+    @property
+    def regime(self):
+        return self.config["regime"]
+
+    @property
+    def bpb(self):
+        reported = self.test.get("test_bpb", self.test.get("bpb", self.final.get("test_bpb")))
+        nats = self.test.get("test_nats", self.test.get("nats", self.final.get("test_nats")))
+        if nats is None:
+            return reported
+        result = nats / math.log(2)
+        if reported is not None and not math.isclose(result, reported, abs_tol=1e-7, rel_tol=0):
+            raise ValueError(f"{self.path}: test nats and BPB disagree")
+        return result
+
+    @property
+    def seconds(self):
+        return self.final.get("train_seconds")
+
+    @property
+    def targets(self):
+        return self.final.get("targets")
+
+    @property
+    def speed(self):
+        if self.seconds and self.targets is not None:
+            return self.targets / self.seconds
+        return None
+
+    @property
+    def parameters(self):
+        return self.final.get("parameters", self.config.get("parameters"))
+
+    @property
+    def deviation(self):
+        budget = self.config.get("budget_seconds")
+        if self.seconds is not None and budget is not None:
+            return self.seconds - budget
+        return None
+
+    @property
+    def eligible(self):
+        if not self.final.get("schedule_complete") or self.bpb is None:
+            return False
+        if self.regime == "bytes":
+            budget = self.config.get("budget_targets")
+            return budget is not None and self.targets == budget
+        tolerance = self.config.get("tolerance_seconds")
+        return tolerance is not None and self.deviation is not None and abs(self.deviation) <= tolerance
+
+
+def read_run(path, regime):
+    rows = [
+        json.loads(line) for line in path.read_text(encoding="utf-8-sig").splitlines()
+        if line.strip()
+    ]
+    configs = [row for row in rows if row.get("event") == "config"]
+    if len(configs) != 1:
+        raise ValueError(f"{path}: expected one config, found {len(configs)}")
+    config = configs[0]
+    if config["regime"] != regime:
+        raise ValueError(f"{path}: regime mismatch")
+    final = {}
+    test = {}
+    history = []
+    for row in rows:
+        if row.get("run_id", config.get("run_id")) != config.get("run_id"):
+            raise ValueError(f"{path}: run_id mismatch")
+        if row.get("event") == "final":
+            if final:
+                raise ValueError(f"{path}: more than one final")
+            final = row
+        if row.get("event") == "val":
+            history.append(row)
+        if row.get("event") == "test":
+            if test:
+                raise ValueError(f"{path}: more than one test")
+            test = row
+    for field in ("step", "train_seconds", "targets"):
+        values = [point[field] for point in history]
+        if any(right <= left for left, right in zip(values, values[1:])):
+            raise ValueError(f"{path}: non-monotonic validation {field}")
+        if values and field in final and values[-1] > final[field]:
+            raise ValueError(f"{path}: validation beyond final {field}")
+    return Run(path, config, history, final, test)
+
+
+def read_series(root):
+    return {
+        regime: [read_run(path, regime) for path in sorted((root / regime).glob("*.jsonl"))]
+        for regime in REGIMES
+    }
+
+
+def pair_deltas(runs, left, right):
+    indexed = {}
+    for run in runs:
+        if run.eligible:
+            key = run.seed, run.model
+            if key in indexed:
+                raise ValueError(f"Duplicate eligible runs: {indexed[key].path}, {run.path}")
+            indexed[key] = run
+    pairs = {}
+    for seed in EXPECTED_SEEDS:
+        trio = [indexed.get((seed, model)) for model in PRIMARY_MODELS]
+        if all(trio) and trio[0].regime == "time":
+            tolerance = min(run.config["tolerance_seconds"] for run in trio)
+            times = [run.seconds for run in trio]
+            if max(times) - min(times) > tolerance:
+                continue
+        a, b = indexed.get((seed, left)), indexed.get((seed, right))
+        if not a or not b:
+            continue
+        if a.regime == "time":
+            tolerance = min(a.config["tolerance_seconds"], b.config["tolerance_seconds"])
+            same_budget = a.config["budget_seconds"] == b.config["budget_seconds"]
+            if not same_budget or abs(a.seconds - b.seconds) > tolerance:
+                continue
+        elif a.targets != b.targets:
+            continue
+        pairs[seed] = a, b
+    return pairs
+
+
+def describe_delta(pairs):
+    values = [a.bpb - b.bpb for a, b in pairs.values()]
+    if not values:
+        return "—", "—", "—"
+    center = mean(values)
+    if len(values) == 1:
+        return number(center, 5, True), "—", "—"
+    deviation = stdev(values)
+    width = T_CRITICAL_95[len(values)] * deviation / math.sqrt(len(values))
+    interval = f"[{number(center - width, 5, True)}; {number(center + width, 5, True)}]"
+    return number(center, 5, True), number(deviation, 5), interval
+
+
+def answer(runs):
+    chunks = []
+    for (left, right), heading in zip(COMPARISONS, ("Превзошёл ли Shared-8 Dense?", "Что дало разделение весов?")):
+        pairs = pair_deltas(runs, left, right)
+        if pairs:
+            average, scatter, interval = describe_delta(pairs)
+            a_mean = mean(a.bpb for a, _ in pairs.values())
+            b_mean = mean(b.bpb for _, b in pairs.values())
+            direction = "ниже" if a_mean < b_mean else "выше" if a_mean > b_mean else "равен"
+            statement = (
+                f"Средний test BPB Shared-8 {direction}: <b>{number(a_mean, 5)}</b> против "
+                f"<b>{number(b_mean, 5)}</b> у {escape(display_model(right))}. "
+                f"Парная разность <b>{average}</b> BPB, n = {len(pairs)}. "
+            )
+            if len(pairs) > 1:
+                statement += f"SD {scatter}, 95% t-интервал {interval}."
+            if len(pairs) < 3:
+                statement += " Доступно меньше трёх полных пар."
+        else:
+            statement = "Нет завершённых и сопоставимых пар с test BPB. Ответ по новому эксперименту пока не измерен."
+        chunks.append(f'<div class="card"><h3>{heading}</h3><p>{statement}</p></div>')
+    return '<div class="cards">' + "".join(chunks) + "</div>"
+
+
+def architectures(runs):
+    rows = []
+    for model, (name, _, _, expected) in MODELS.items():
+        measured = {r.parameters for r in runs if r.model == model and r.parameters is not None}
+        if expected is None and not measured:
+            continue
+        if expected is not None:
+            parameters, banks, uses, macs, silu = expected
+            if measured and measured != {parameters}:
+                raise ValueError(f"{model}: logged parameters {measured}, expected {parameters}")
+        else:
+            parameters, banks, uses, macs, silu = min(measured), None, None, None, None
+        rows.append([name] + [number(v) for v in (parameters, banks, uses, macs, silu)])
+    headings = ["Модель", "Параметры", "Банки весов", "Размещений на банк", "FFN MAC/байт", "SiLU/байт"]
+    return table(headings, rows, "Аналитические характеристики FFN при контексте 256")
+
+
+def endpoints(regime, runs):
+    chunks = [f"<h3>{REGIMES[regime]}</h3>"]
+    if not runs:
+        return chunks[0] + '<p class="muted">Журналы этой серии пока отсутствуют.</p>'
+    by_seed = {}
+    for run in runs:
+        if run.eligible and run.model in PRIMARY_MODELS:
+            by_seed.setdefault(run.seed, []).append(run)
+    rows = []
+    for run in sorted(runs, key=lambda r: (r.seed, list(MODELS).index(r.model) if r.model in MODELS else len(MODELS))):
+        final = run.final
+        seed_group = by_seed.get(run.seed, [])
+        comparables = [
+            item for item in seed_group if item is not run
+            and run.seed in pair_deltas(runs, run.model, item.model)
+        ]
+        values = [item.bpb for item in comparables] + [run.bpb]
+        bpb = number(run.bpb, 5)
+        if run.eligible and len(comparables) >= 1 and run.bpb == min(values):
+            bpb = Best(bpb)
+        status = "В допуске" if run.eligible else ("Вне допуска" if run.bpb is not None else "Test отсутствует")
+        if final and not final.get("schedule_complete"):
+            status = "Расписание не завершено"
+        vram = final.get("peak_vram_bytes")
+        rows.append([
+            f"{link(run.path, display_model(run.model))} · {run.seed}", bpb,
+            number(final.get("val_bpb"), 5), number(run.seconds, 2), number(run.deviation, 2, True),
+            number(run.targets), number(run.speed), number(vram / 2**30 if vram else None, 3),
+            number(final.get("step")), number(run.parameters), status,
+        ])
+    headings = ["Модель · seed", "Test BPB", "Val BPB", "Обучение, с", "Δ бюджета, с",
+                "Цели, байт", "Байт/с", "Пик, ГиБ", "Шаги", "Параметры", "Статус"]
+    chunks.append(table(headings, rows, f"{REGIMES[regime]}. Конечные метрики, все доступные seed", table_id=f"{regime}-endpoints"))
+    timing = [[f"{display_model(r.model)} · {r.seed}"] + [number(r.final.get(key), 3) for key in
+              ("compile_seconds", "warmup_seconds", "eval_seconds", "test_seconds")]
+              for r in sorted(runs, key=lambda r: (r.seed, r.model))]
+    chunks.append(table(["Модель · seed", "Компиляция, с", "Прогрев GPU, с", "Оценка в журнале, с", "Отдельный test, с"],
+                        timing, f"{REGIMES[regime]}. Время этапов по журналам", table_id=f"{regime}-timing"))
+    paired = []
+    for left, right in COMPARISONS:
+        pairs = pair_deltas(runs, left, right)
+        average, scatter, interval = describe_delta(pairs)
+        values = [number(pairs[s][0].bpb - pairs[s][1].bpb, 5, True) if s in pairs else "—" for s in EXPECTED_SEEDS]
+        paired.append([f"{display_model(left)} − {display_model(right)}", *values, str(len(pairs)), average, scatter, interval])
+    chunks.append(table(["Разность test BPB", *map(str, EXPECTED_SEEDS), "Пар", "Средняя", "Выборочное SD",
+                         "95% t-интервал"], paired, f"{REGIMES[regime]}. Парные разности по seed", table_id=f"{regime}-pairs"))
+    return "".join(chunks)
+
+
+def legend(models):
+    items = []
+    for model in [*MODELS, *sorted(models - MODELS.keys())]:
+        if model not in models:
+            continue
+        label, color, dash, _ = MODELS.get(model, (model, "#435264", "", None))
+        style = "dashed" if dash.startswith(("7", "9")) else "dotted" if dash else ""
+        items.append(f'<li><span class="swatch {style}" style="--model:{color}"></span>{escape(label)}</li>')
+    return '<ul class="legend">' + "".join(items) + "</ul>"
+
+
+def ticks(low, high):
+    raw_step = (high - low) / 4
+    scale = 10 ** math.floor(math.log10(raw_step))
+    step = next(unit * scale for unit in (1, 2, 2.5, 5, 10) if unit * scale >= raw_step)
+    return [j * step for j in range(math.ceil(low / step), math.floor(high / step) + 1)]
+
+
+def chart(series, x_label, y_label, heading, caption, scatter=False):
+    points = [xy for _, _, values in series for xy in values]
+    if not points:
+        return ""
+    x_values, y_values = zip(*points)
+    x_padding = (max(x_values) - min(x_values) or max(x_values, default=1) or 1) * .09
+    y_padding = (max(y_values) - min(y_values) or .01) * .13
+    x_low = max(0, min(x_values) - x_padding) if scatter else 0
+    x_high = max(x_values) + x_padding
+    y_low = max(0, min(y_values) - y_padding)
+    y_high = max(y_values) + y_padding
+    x0, y0, width, height = 77, 14, 381, 230
+    x_bottom = x0 + width
+    y_bottom = y0 + height
+
+    def x(value):
+        return x0 + width * (value - x_low) / (x_high - x_low)
+
+    def y(value):
+        return y0 + height * (y_high - value) / (y_high - y_low)
+
+    svg = [
+        f'<svg viewBox="0 0 475 296" role="img" aria-label="{escape(heading)}. '
+        f'{escape(x_label)}. {escape(y_label)}." xmlns="http://www.w3.org/2000/svg">',
+        '<g font-family="system-ui, sans-serif" font-size="13" fill="#33475b">',
+    ]
+    for value in ticks(y_low, y_high):
+        yp = y(value)
+        svg.append(f'<path d="M{x0} {yp:.2f}h{width}" fill="none" stroke="#dce5ed"/>')
+        places = 4 if y_high - y_low < .025 else 3 if y_high - y_low < .1 else 2
+        svg.append(f'<text x="{x0 - 7}" y="{yp + 4:.2f}" text-anchor="end">{number(value, places)}</text>')
+    for value in ticks(x_low, x_high):
+        xp = x(value)
+        svg.append(f'<path d="M{xp:.2f} {y0}v{height}" fill="none" stroke="#e5edf4"/>')
+        places = 1 if x_high - x_low < 100 else 0
+        svg.append(f'<text x="{xp:.2f}" y="{y_bottom + 19}" text-anchor="middle">{number(value, places)}</text>')
+    svg.append(f'<path d="M{x0} {y0}V{y_bottom}H{x_bottom}" fill="none" stroke="#778ba1"/>')
+    svg.append(f'<text x="{x0 + width / 2}" y="286" text-anchor="middle">{escape(x_label)}</text>')
+    svg.append(f'<text transform="translate(15 {y0 + height / 2}) rotate(-90)" text-anchor="middle">{escape(y_label)}</text>')
+    for model, seed, values in series:
+        label, color, dash, _ = MODELS.get(model, (model, "#435264", "", None))
+        if len(values) > 1:
+            coordinates = " ".join(f"{x(xv):.2f},{y(yv):.2f}" for xv, yv in values)
+            svg.append(f'<polyline points="{coordinates}" fill="none" stroke="{color}" stroke-width="1.35" '
+                       f'stroke-opacity=".63" stroke-dasharray="{dash}"/>')
+        for index, (xv, yv) in enumerate(values):
+            title = f"{label}, seed {seed} · {number(xv, 3)} · {number(yv, 6)} BPB"
+            xp, yp = x(xv), y(yv)
+            radius = 5 if scatter else 2.5 if index == len(values) - 1 else 1.35
+            if scatter and model == "motif_small":
+                mark = (f'<path d="M{xp:.2f} {yp - radius:.2f}l{radius} {radius}l-{radius} {radius}'
+                        f'l-{radius} -{radius}Z" fill="{color}" stroke="white">')
+                close = "</path>"
+            elif scatter and model == "motif_untied":
+                mark = (f'<rect x="{xp - radius:.2f}" y="{yp - radius:.2f}" '
+                        f'width="{radius * 2}" height="{radius * 2}" fill="{color}" stroke="white">')
+                close = "</rect>"
+            else:
+                mark = f'<circle cx="{xp:.2f}" cy="{yp:.2f}" r="{radius}" fill="{color}">'
+                close = "</circle>"
+            svg.append(f'{mark}<title>{escape(title)}</title>{close}')
+    svg.append("</g></svg>")
+    css = "figure wide" if scatter else "figure"
+    return (f'<figure class="{css}"><h3>{escape(heading)}</h3>{"".join(svg)}'
+            f'{legend({model for model, _, _ in series})}<figcaption>{escape(caption)}</figcaption></figure>')
+
+
+def figures(regime, runs):
+    history = [run for run in runs if run.history]
+    if not history and not any(run.eligible for run in runs):
+        return ""
+    title = f"<h3>{REGIMES[regime]}</h3>"
+    result = [title, '<div class="figures">']
+    for field, scale, axis, heading in (
+        ("train_seconds", 1, "Время обучения, с", "Валидация по времени"),
+        ("targets", 1_000_000, "Целевые байты, млн", "Валидация по объёму"),
+    ):
+        series = [(r.model, r.seed, [(p[field] / scale, p["bpb"]) for p in r.history]) for r in history]
+        result.append(chart(
+            series, axis, "Validation BPB", heading,
+            "Линия соединяет измеренные точки одного seed. Конечные оценки сравниваются по таблицам.",
+        ))
+    result.append("</div>")
+    series = [(r.model, r.seed, [(r.speed / 1_000, r.bpb)]) for r in runs if r.eligible and r.speed]
+    result.append(chart(
+        series, "Скорость обучения, тыс. байт/с", "Test BPB", "Скорость и итоговый Test BPB",
+        "Один маркер на завершённый запуск в допуске. Для диаграммы предпочтительна область ниже и правее.",
+        scatter=True,
+    ))
+    return "".join(result)
+
+
+def archive():
+    models = {"dense": "Dense", "motif": "32 типа", "motif_small": "8 типов"}
+    summaries = []
+    for variant, name in models.items():
+        finals = [read_json(ARCHIVE / f"seed{seed}/{variant}.json") for seed in range(42, 45)]
+        test = [item["test"]["nats"] / math.log(2) for item in finals]
+        seconds = mean(item["final"]["seconds"] for item in finals)
+        summaries.append((name, mean(test), stdev(test), seconds))
+    rows = []
+    for name, bpb, sd, seconds in summaries:
+        score = f"{number(bpb, 5)} ± {number(sd, 5)}"
+        rows.append([name, Best(score) if bpb == min(item[1] for item in summaries) else score, number(seconds, 2)])
+    return (
+        "<p>Три seed (42–44), по 100&nbsp;663&nbsp;296 обучающих целей на модель. "
+        "8 типов достигли 1,60118 против 1,60535 у Dense. "
+        "Среднее время 218,30 против 130,73 с (в 1,67 раза дольше).</p>"
+        + table(["Архивная модель", "Test BPB ± SD", "Обучение, с"], rows, "WikiText-103. Равные байты, прежняя серия", table_id="archive-endpoints")
+        + "<p>Архивная интерполяция validation к времени Dense дала 1,68445 у 8 типов против 1,58937 у Dense. "
+          "У слотовой модели к этой точке ещё шло снижение learning rate. Test в этой точке не измерялся. "
+          "При архивной повторной оценке с маской на seed 43 и 44 после исключения 7&nbsp;496 тестовых целей "
+          "BPB вырос максимум на 0,00036 и порядок моделей в каждом seed сохранился. "
+          '<a href="SWARM-REPORT.md">Архивный отчёт</a> · <a href="docs/lm_large.md">Методика</a> · '
+          '<a href="LM_REVIEW.md">Независимый пересчёт</a> · <a href="results/lm_large/">Сырые журналы</a></p>'
+    )
+
+
+def protocol(root, time_runs):
+    paths = [p for p in (ROOT / "docs").glob("lm_rtx5070ti*.md")]
+    paths.extend(p for p in (root / "README.md",) if p.is_file())
+    links = " · ".join(link(p) for p in sorted(paths))
+    detail = (
+        "<p>Запланированы парные seed 42–46 с чередованием порядка Dense, Shared-8 и раздельных весов. "
+        "Общий бюджет выбирают по калибровке Dense без test, ориентир — время обучения на 100&nbsp;663&nbsp;296 "
+        "целевых байтах. Расписание warmup и decay рассчитано на бюджет каждого запуска и должно завершиться к его концу. "
+        "Критерии подбора используют только validation. CUDA синхронизируется для замера обучения, "
+        "а компиляцию, начальный прогрев GPU и оценку фиксируют отдельно.</p>"
+    )
+    budgets = {(r.config.get("budget_seconds"), r.config.get("tolerance_seconds")) for r in time_runs}
+    for budget, tolerance in sorted(budgets, key=str):
+        if budget is not None:
+            detail += (
+                f"<p>Журналы основной серии задают бюджет <b>{number(budget, 3)} с</b> "
+                f"и допуск <b>{number(tolerance, 3)} с</b>.</p>"
+            )
+    if links:
+        detail += f"<p>Зафиксированные инструкции и журнал методики. {links}</p>"
+    return detail
+
+
+def reproduce(root):
+    files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".txt", ".log"})
+    entries = [link(path) for path in files]
+    entries += [link(root / part) for part in ("calibration", "time", "bytes") if (root / part).is_dir()]
+    steps = (
+        '<p>Для подготовки очищенных потоков с зафиксированными SHA‑256 используйте '
+        '<code>python lm_large_data.py --out data_large_clean</code>. Команда загружает исходные данные '
+        'WikiText-103. Для построения этого HTML корпус и веса не нужны.</p>'
+    )
+    return steps + ("<ul class=\"files\">" + "".join(f"<li>{entry}</li>" for entry in entries) + "</ul>" if entries else "")
+
+
+def inference():
+    path = ROOT / "docs/lm_inference.md"
+    description = (
+        "<p>При одинаковых фазах число FFN MAC на предсказание у Shared-8 и варианта "
+        "с раздельными весами совпадает. Это оценка объёма матричных операций в прямом проходе. "
+        "Проверка численной эквивалентности и измерение скорости отвечают на разные вопросы.</p>"
+    )
+    if path.is_file():
+        description += f"<p>Реализация и методика ускорения. {link(path, 'Отчёт об инференсе')}</p>"
+    else:
+        description += '<p class="muted">Артефакты отдельного измерения инференса пока отсутствуют.</p>'
+    return description
+
+
+def generate(root):
+    series = read_series(root)
+    train_runs = series["time"]
+    all_runs = [run for values in series.values() for run in values]
+    corpus = read_json(ARCHIVE / "seed42/manifest.json")["corpus"]
+    hashes = table(
+        ["Поток", "Байты", "SHA-256"],
+        [[split, number(item["tokens"]), f'<code>{escape(item["sha256"])}</code>']
+         for split, item in corpus["splits"].items()],
+        "Ожидаемые SHA-256 очищенных двоичных потоков из архивного манифеста",
+        "hash",
+    )
+    graphics = "".join(figures(regime, runs) for regime, runs in series.items())
+    sample = len(pair_deltas(train_runs, *COMPARISONS[0]))
+    limits = (
+        "<p>Интервалы рассчитаны по парным разностям test BPB, средняя ± t<sub>0,975</sub> × SD/√n. "
+        "Это описательные интервалы без поправки на несколько контрастов. При n = 1 дисперсия по seed "
+        "не оценивается. Показанные цифры округлены после вычислений.</p>"
+    )
+    if sample < 3:
+        limits += ("<p>Сопоставимых пар Shared-8 и Dense с завершённым расписанием меньше трёх. "
+                   "Доступный результат не позволяет оценить устойчивость преимущества при равном времени.</p>")
+    else:
+        limits += ("<p>Результат относится к одному профилю обучения на RTX 5070 Ti. "
+                   "Для проверки малых эффектов нужны новые повторы и другие разбиения.</p>")
+    return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
+        answer=answer(train_runs), protocol=protocol(root, train_runs),
+        dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
+        endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()),
+        curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
+        limits=limits, reproduce=reproduce(root), archive=archive(), inference=inference(),
+    )
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", type=Path, default=EXPERIMENT)
+    parser.add_argument("--output", type=Path, default=ROOT / "REPORT.html")
+    args = parser.parse_args()
+    html = generate(args.input)
+    args.output.write_text(html, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
