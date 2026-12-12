@@ -481,9 +481,9 @@ class ReportTables(HTMLParser):
         if tag == "a" and attrs.get("href", "").startswith("#"):
             self.fragments.add(attrs["href"][1:])
         if tag == "svg" and attrs.get("role") == "img":
-            self.chart = attrs["aria-label"]
-            self.charts[self.chart] = []
-        if tag == "title" and self.chart:
+            self.chart = []
+            self.charts.setdefault(attrs["aria-label"], []).append(self.chart)
+        if tag == "title" and self.chart is not None:
             self.chart_title = []
         for attr in ("src", "srcset", "poster", "data", "href" if tag == "link" else None):
             if attr in attrs and attrs[attr]:
@@ -505,7 +505,7 @@ class ReportTables(HTMLParser):
 
     def handle_endtag(self, tag):
         if tag == "title" and self.chart_title is not None:
-            self.charts[self.chart].append("".join(self.chart_title).strip())
+            self.chart.append("".join(self.chart_title).strip())
             self.chart_title = None
         if tag == "svg":
             self.chart = None
@@ -635,7 +635,7 @@ def check_attempts_report(tables, result):
     return [key]
 
 
-def check_main_plots(charts, result):
+def check_plots(charts, result, group=0):
     if not result["seeds"]:
         return {}
     axes = {
@@ -646,7 +646,7 @@ def check_main_plots(charts, result):
     counts = {}
     for label, (x_field, divisor) in axes.items():
         points = {}
-        for tooltip in charts[label]:
+        for tooltip in charts[label][group]:
             run, x, y = tooltip.split(" · ")
             points.setdefault(run, []).append([x, y.removesuffix(" BPB")])
         expected = {}
@@ -750,8 +750,11 @@ def check_report(path, audit, inference=ROOT / "experiments/inference/results"):
         checked.extend(check_regime_report(tables, regime, audit))
     checked.extend(check_attempts_report(tables, audit["time"]))
     checked.extend(check_cpu_inference(tables, inference))
+    plots = {"time": check_plots(parser.charts, audit["time"])}
+    if audit["bytes"]["seeds"] and plots["time"] and all(len(parser.charts[label]) > 1 for label in plots["time"]):
+        plots["bytes"] = check_plots(parser.charts, audit["bytes"], group=1)
     return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked)),
-            "checked_plot_points": check_main_plots(parser.charts, audit["time"])}
+            "checked_plot_points": plots}
 
 
 def main():
