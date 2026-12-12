@@ -1,0 +1,23 @@
+{
+  "seed": 46,
+  "regime": "time",
+  "budget_seconds": 130.0,
+  "tolerance_seconds": 2.6,
+  "accepted": false,
+  "training_order": [
+    "motif_small",
+    "dense",
+    "motif_untied"
+  ],
+  "run_paths": {
+    "motif_small": "attempts/time/s46/a00/motif_small-s46.jsonl",
+    "dense": "attempts/time/s46/a00/dense-s46.jsonl",
+    "motif_untied": "attempts/time/s46/a00/motif_untied-s46.jsonl"
+  },
+  "train_seconds": {
+    "motif_small": 138.4539611999935,
+    "dense": 138.06664230005117,
+    "motif_untied": 138.77646830004232
+  },
+  "spread_seconds": 0.7098259999911534
+}

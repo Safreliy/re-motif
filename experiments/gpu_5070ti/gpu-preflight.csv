@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 5070 Ti, 610.62, 16303 MiB, 1929 MiB, 0 %, 41
