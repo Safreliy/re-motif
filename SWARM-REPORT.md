@@ -38,4 +38,4 @@ python audit_lm_5070ti.py --report REPORT.html --sources . --link-root .
 - codex-2: 10 commit(s) from swarm/codex-2 merged
 - codex-3: 34 commit(s) from swarm/codex-3 merged
 - codex-4: 39 commit(s) from swarm/codex-4 merged
-- inference: not merged, it conflicts with the work merged before it; it stays on branch swarm/inference
+- inference: интегрирована в ветку `codex/re-motif-equal-budget` после прогона. В двух копиях журнала shared-8 на seed 46 сохранена полная версия с конечной записью test. Тренировочные строки совпадали побайтно.
