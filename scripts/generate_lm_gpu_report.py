@@ -942,12 +942,15 @@ def interpretation(series):
                      for seed, (shared, separate) in time_pairs.items() if shared.final["step"] != separate.final["step"]]
     if unequal_steps:
         seed, n_shared, n_separate = unequal_steps[0]
+        shared_targets = mean(shared.targets for shared, _ in time_pairs.values())
+        separate_targets = mean(separate.targets for _, separate in time_pairs.values())
         bits.append(
             f"<p>В режиме одинакового времени число шагов двух слотовых моделей различалось "
-            f"в {len(unequal_steps)} из {len(time_pairs)} пар. На seed {seed} Shared-8 прошёл "
-            f"{number(n_shared)} шагов, а контроль — {number(n_separate)}. "
-            f"При 8&nbsp;192 целях на шаг разница составила {number(abs(n_shared - n_separate) * 8192)} байтов "
-            f"({number((n_shared / n_separate - 1) * 100, 1, True)}% относительно контроля). "
+            f"в {len(unequal_steps)} из {len(time_pairs)} пар. Средний объём Shared-8 составил "
+            f"{number(shared_targets / 1e6, 2)} млн целей против {number(separate_targets / 1e6, 2)} млн "
+            f"у контроля ({number((shared_targets / separate_targets - 1) * 100, 2, True)}%). "
+            f"На seed {seed} Shared-8 прошёл {number(n_shared)} шагов, а контроль — {number(n_separate)}. "
+            f"При 8&nbsp;192 целях на шаг разница составила {number(abs(n_shared - n_separate) * 8192)} байтов. "
             "Контраст в этой серии объединяет эффект общих весов и разницу в числе обновлений и увиденных целей.</p>"
         )
     if byte_pairs:
