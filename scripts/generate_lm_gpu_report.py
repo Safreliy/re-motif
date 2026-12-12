@@ -314,6 +314,33 @@ def answer(runs):
     return '<div class="cards">' + "".join(chunks) + "</div>"
 
 
+def equal_bytes_answer(runs):
+    parts = []
+    for left, right in COMPARISONS[:2]:
+        pairs = pair_deltas(runs, left, right)
+        if not pairs:
+            continue
+        delta, _, interval = describe_delta(pairs)
+        a = mean(shared.bpb for shared, _ in pairs.values())
+        b = mean(reference.bpb for _, reference in pairs.values())
+        contrast = f"{display_model(left)} − {display_model(right)}"
+        text = (
+            f"{escape(contrast)} — <b>{delta}</b> BPB "
+            f"({number(a, 5)} против {number(b, 5)}, n = {len(pairs)}"
+        )
+        if len(pairs) > 1:
+            text += f", 95% t-интервал {interval}"
+        parts.append(text + ").")
+    if not parts:
+        return ""
+    budgets = {run.targets for run in runs if run.eligible}
+    equal_size = f" На модель пришлось {number(budgets.pop())} целевых байтов." if len(budgets) == 1 else ""
+    return (
+        '<aside class="callout"><p><b>Новые запуски при равных байтах.</b>'
+        f'{equal_size} {" ".join(parts)} <a href="#bytes-pairs">Парные разности по seed</a></p></aside>'
+    )
+
+
 def architectures(runs):
     rows = []
     for model, (name, _, _, expected) in MODELS.items():
@@ -978,15 +1005,10 @@ def interpretation(series):
             "Контраст в этой серии объединяет эффект общих весов и разницу в числе обновлений и увиденных целей.</p>"
         )
     if byte_pairs:
-        sd, ud = mean(r.bpb for r, _ in byte_pairs.values()), mean(r.bpb for _, r in byte_pairs.values())
-        delta, spread, interval = describe_delta(byte_pairs)
-        uncertainty = f" SD {spread}, 95% t-интервал {interval}." if len(byte_pairs) > 1 else ""
         bits.append(
-            f"<p>В новых запусках при равных байтах Shared-8 получил <b>{number(sd, 5)}</b> test BPB, "
-            f"контроль — <b>{number(ud, 5)}</b>. Парная разность <b>{delta}</b> BPB, "
-            f"n = {len(byte_pairs)}.{uncertainty} Здесь сравниваются одинаковые объёмы данных "
-            "и одинаковое число обновлений при сохранённых фазах. Общие веса меняют число уникальных "
-            "параметров и способ накопления градиентов.</p>"
+            "<p>Равнобайтовая серия сохраняет одинаковое число обновлений, объём данных "
+            "и трёхфазную схему. Остаются различия в числе уникальных параметров, способе суммирования "
+            "градиентов, объёме состояния AdamW и фактическом времени выполнения.</p>"
         )
     return "".join(bits)
 
@@ -1159,7 +1181,7 @@ def generate(root):
         limits += ("<p>Результат относится к одному профилю обучения на RTX 5070 Ti. "
                    "Для проверки малых эффектов нужны новые повторы и другие разбиения.</p>")
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
-        answer=answer(train_runs), protocol=protocol(root, train_runs),
+        answer=answer(train_runs) + equal_bytes_answer(series["bytes"]), protocol=protocol(root, train_runs),
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
         endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()) + attempt_summary(root),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
