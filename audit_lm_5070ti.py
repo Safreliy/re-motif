@@ -12,6 +12,7 @@ from datetime import datetime
 from decimal import Decimal
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parent
@@ -523,6 +524,7 @@ class ReportTables(HTMLParser):
         self.table_id = None
         self.ids = set()
         self.fragments = set()
+        self.local_links = set()
         self.charts = {}
         self.chart = None
         self.chart_title = None
@@ -534,8 +536,13 @@ class ReportTables(HTMLParser):
             self.ids.add(identifier)
         if tag == "html":
             require(attrs.get("lang") == "ru", "report must declare Russian language")
-        if tag == "a" and attrs.get("href", "").startswith("#"):
-            self.fragments.add(attrs["href"][1:])
+        if tag == "a" and (href := attrs.get("href")):
+            if href.startswith("#"):
+                self.fragments.add(href[1:])
+            else:
+                target = urlsplit(href)
+                if not target.scheme and not target.netloc and target.path:
+                    self.local_links.add(unquote(target.path))
         if tag == "svg" and attrs.get("role") == "img":
             self.chart = []
             self.charts.setdefault(attrs["aria-label"], []).append(self.chart)
@@ -899,13 +906,16 @@ def check_quality_highlights(parser, audit):
     return checked
 
 
-def check_report(path, audit, inference=ROOT / "experiments/inference/results", hoisted=None):
+def check_report(path, audit, inference=ROOT / "experiments/inference/results", hoisted=None, link_root=None):
     html = path.read_text(encoding="utf-8")
     require("@import" not in html, "report references a CSS import")
     parser = ReportTables()
     parser.feed(html)
     parser.close()
     require(not parser.fragments - parser.ids, f"report broken anchors: {parser.fragments - parser.ids}")
+    if link_root:
+        missing = sorted(link for link in parser.local_links if not (link_root / link).exists())
+        require(not missing, f"report broken local file links: {missing}")
     tables = parser.tables
     checked = []
     if audit["calibration"]["budget"] is not None:
@@ -949,7 +959,8 @@ def check_report(path, audit, inference=ROOT / "experiments/inference/results", 
     if audit["bytes"]["seeds"] and plots["time"] and all(len(parser.charts[label]) > 1 for label in plots["time"]):
         plots["bytes"] = check_plots(parser.charts, audit["bytes"], group=1)
     return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked)),
-            "checked_plot_points": plots, "checked_quality_highlights": check_quality_highlights(parser, audit)}
+            "checked_plot_points": plots, "checked_quality_highlights": check_quality_highlights(parser, audit),
+            "checked_local_file_links": len(parser.local_links) if link_root else None}
 
 
 def main():
@@ -957,6 +968,7 @@ def main():
     parser.add_argument("--archive", type=Path, default=ROOT / "results/lm_large")
     parser.add_argument("--runs", type=Path, default=ROOT / "experiments/gpu_5070ti")
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--link-root", type=Path, help="verify report file links under the assembled repository")
     parser.add_argument("--inference", type=Path, default=ROOT / "experiments/inference/results")
     parser.add_argument("--hoisted", type=Path)
     parser.add_argument("--sources", type=Path, help="verify logged source digests against these files")
@@ -978,7 +990,7 @@ def main():
         result["source_hashes"] = digests
     if args.report:
         hoisted = args.hoisted or args.runs / "hoisted_shared8_cuda.jsonl"
-        result["report"] = check_report(args.report, result, args.inference, hoisted)
+        result["report"] = check_report(args.report, result, args.inference, hoisted, args.link_root)
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
 
 
