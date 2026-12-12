@@ -703,6 +703,13 @@ def protocol(root, time_runs):
                    f"PyTorch {escape(torch)}, Python {escape(python)}.</p>")
     if links:
         detail += f"<p>Зафиксированные инструкции и журнал методики. {links}</p>"
+    readme = root / "README.md"
+    if readme.is_file() and "--resume-first-attempt" in readme.read_text(encoding="utf-8"):
+        detail += (
+            "<p>На seed 44 SSH-сессия прервалась между моделями первого раунда. "
+            "Оператор сверил уже завершённые точки Dense и контроля и продолжил запуск с Shared-8. "
+            f"Допуск по времени применили к полной тройке. {link(readme, 'Журнал процедуры')}</p>"
+        )
     return detail + calibration_table
 
 
@@ -710,7 +717,7 @@ def reproduce(root, runs):
     candidates = [*selected_runs("time", runs), *runs]
     example = next((run for run in candidates if run.final and "steps_planned" in run.config
                     and run.config.get("budget_seconds") is not None), None)
-    files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".txt", ".log", ".csv"})
+    files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".jsonl", ".txt", ".log", ".csv"})
     entries = [link(path) for path in files]
     entries += [link(root / part) for part in ("calibration", "time", "bytes", "attempts") if (root / part).is_dir()]
     steps = (
