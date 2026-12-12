@@ -792,6 +792,57 @@ def check_inference_report(tables, root):
     return checked
 
 
+def audit_inference_validation(root):
+    result = {}
+    for precision in ("bf16", "bf16-autocast"):
+        name = f"validation_cuda_{precision}.json"
+        path = root / name
+        if not path.is_file():
+            continue
+        current = read_json(path)
+        data = current["data"]
+        require(current["device"] == "cuda" and current["precision"] == precision
+                and data["split"] == "validation" and data["stream_sha256"] == DATA["val"][1]
+                and data["targets"] == 32_768 and data["start_byte_offset"] == 0
+                and data["context"] == 256, f"{path}: mismatched validation input")
+        metrics = current["models"]
+        baseline = metrics["shared8"]["bpb"]
+        for model, row in metrics.items():
+            check_close(row["delta_bpb_vs_shared8"], row["bpb"] - baseline, f"{path}: {model} BPB delta")
+            matches = row["argmax_agreement"] * data["targets"]
+            require(0 <= matches <= data["targets"] and matches == round(matches), f"{path}: argmax count")
+        before_path = root / "initial_int8" / name
+        if before_path.is_file():
+            before = read_json(before_path)
+            require(before["data"] == data and before["checkpoint_sha256"] == current["checkpoint_sha256"],
+                    f"{path}: correction changed validation input or checkpoint")
+            require({key: row for key, row in metrics.items() if key != "int8_weight"}
+                    == {key: row for key, row in before["models"].items() if key != "int8_weight"},
+                    f"{path}: correction changed another inference variant")
+        result[precision] = {"data": data, "checkpoint_sha256": current["checkpoint_sha256"], "models": metrics}
+    if len(result) == 2:
+        a, b = result.values()
+        require(a["data"] == b["data"] and a["checkpoint_sha256"] == b["checkpoint_sha256"],
+                "CUDA validation variants used different inputs or checkpoints")
+    return result
+
+
+def check_inference_validation_tables(tables, results):
+    labels = {
+        "shared8": "Shared-8", "packed_slots": "Упаковка слотов", "packed_grouped": "Группировка по типу",
+        "int8_weight": "Имитация INT8", "drop_last": "Удаление фазы", "linear_last": "Линеаризация фазы",
+    }
+    checked = []
+    for precision, validation in results.items():
+        key = f"inference-validation_cuda_{precision}"
+        if key in tables:
+            expected = [[labels[model], row["bpb"], row["delta_bpb_vs_shared8"], row["relative_l2_logit_delta"],
+                         row["argmax_agreement"] * 100] for model, row in validation["models"].items()]
+            check_table(tables[key][1:], expected)
+            checked.append(key)
+    return checked
+
+
 def check_training_microbench(tables, path):
     if path is None or not path.is_file():
         return []
@@ -893,6 +944,7 @@ def check_report(path, audit, inference=ROOT / "experiments/inference/results", 
     checked.extend(check_attempts_report(tables, audit["time"]))
     checked.extend(check_inference_report(tables, inference))
     checked.extend(check_training_microbench(tables, hoisted))
+    checked.extend(check_inference_validation_tables(tables, audit.get("inference_validation", {})))
     plots = {"time": check_plots(parser.charts, audit["time"])}
     if audit["bytes"]["seeds"] and plots["time"] and all(len(parser.charts[label]) > 1 for label in plots["time"]):
         plots["bytes"] = check_plots(parser.charts, audit["bytes"], group=1)
@@ -913,7 +965,8 @@ def main():
     result = {"archive": audit_archive(args.archive), "calibration": calibration,
               "corpus_preflight": audit_corpus_preflight(args.runs / "corpus-preflight.json"),
               "seed44_before_recovery": audit_seed44_recovery(args.runs),
-              "seed46_before_recovery": audit_seed46_recovery(args.runs)}
+              "seed46_before_recovery": audit_seed46_recovery(args.runs),
+              "inference_validation": audit_inference_validation(args.inference)}
     for regime in ("time", "bytes"):
         result[regime] = audit_regime(args.runs, regime, calibration)
     if args.sources:
