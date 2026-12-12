@@ -15,13 +15,14 @@ from torch.nn import functional as F
 
 WIDTH, HEADS, DEPTH = 256, 4, 8
 SLOTS, HIDDEN = 16, 64
-TYPES = {"dense": 0, "motif": 32, "motif_small": 8}
+UNTIED = "motif_untied"
+TYPES = {"dense": 0, "motif": 32, "motif_small": 8, UNTIED: DEPTH * SLOTS}
 # Match the two extra H x H weights per type by widening both dense projections.
 DENSE_HIDDEN = SLOTS * HIDDEN + TYPES["motif"] * HIDDEN**2 // (DEPTH * WIDTH)
 
 
 class Basis(nn.Module):
-    def __init__(self, size):
+    def __init__(self, size, *, untie=False):
         super().__init__()
         self.weight = nn.Parameter(torch.empty(size, 2, HIDDEN, HIDDEN))
         nn.init.normal_(self.weight, std=HIDDEN**-0.5)
@@ -31,7 +32,16 @@ class Basis(nn.Module):
         order = []
         for _ in range(DEPTH * SLOTS // size):
             order.extend(rng.sample(range(size), size))
-        self.register_buffer("layout", torch.tensor(order).view(DEPTH, SLOTS))
+        layout = torch.tensor(order).view(DEPTH, SLOTS)
+        if untie:
+            # Start from the same slot function as the shared model at this seed.
+            # Each copy receives independent gradients and optimizer state.
+            ids = layout.flatten()
+            self.weight = nn.Parameter(self.weight.detach().index_select(0, ids))
+            self.bias = nn.Parameter(self.bias.detach().index_select(0, ids))
+            self.register_buffer("initial_type_layout", layout)
+            layout = torch.arange(DEPTH * SLOTS).view(DEPTH, SLOTS)
+        self.register_buffer("layout", layout)
 
     def forward(self, x, layer):
         ids = self.layout[layer]
@@ -81,7 +91,10 @@ class LanguageModel(nn.Module):
         hidden = DENSE_HIDDEN if variant == "dense" else SLOTS * HIDDEN
         self.blocks = nn.ModuleList(Block(hidden) for _ in range(DEPTH))
         self.norm = nn.LayerNorm(WIDTH)
-        self.basis = Basis(TYPES[variant]) if TYPES[variant] else None
+        if variant == UNTIED:
+            self.basis = Basis(TYPES["motif_small"], untie=True)
+        else:
+            self.basis = Basis(TYPES[variant]) if TYPES[variant] else None
 
     def forward(self, tokens):
         t = tokens.size(1)
@@ -95,7 +108,7 @@ class LanguageModel(nn.Module):
     def stats(self):
         layout = [] if self.basis is None else self.basis.layout.tolist()
         uses = Counter(idx for row in layout for idx in row)
-        return dict(
+        stats = dict(
             variant=self.variant, vocab_size=self.tokens.num_embeddings,
             context_length=self.positions.num_embeddings, width=WIDTH,
             heads=HEADS, depth=DEPTH, ffn_width=self.blocks[0].up.out_features,
@@ -108,6 +121,9 @@ class LanguageModel(nn.Module):
             phases=3 if layout else 0, slot_width=HIDDEN if layout else 0,
             layout=layout, uses_per_type=[uses[i] for i in range(TYPES[self.variant])],
         )
+        if self.variant == UNTIED:
+            stats["initial_type_layout"] = self.basis.initial_type_layout.tolist()
+        return stats
 
 
 def build_model(variant, vocab_size, context_length):
