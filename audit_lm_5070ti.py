@@ -285,6 +285,25 @@ def audit_corpus_preflight(path):
     return observed
 
 
+def audit_diagnostics(path):
+    if not path.is_file():
+        return None
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    require(digest == "a1a1ea3d44912782ae126582c9af79f1430afb98860b3258c7f7e987ebe1f22c",
+            f"{path}: recovered diagnostics digest changed")
+    rows = read_jsonl(path)
+    require(len(rows) == 22, "recovered diagnostics row count")
+    clocks = [datetime.fromisoformat(row["sample_utc"]) for row in rows]
+    require(clocks == sorted(clocks), "recovered diagnostics UTC timestamps")
+    fields = ("temperature.gpu", "utilization.gpu", "clocks.current.sm", "power.draw")
+    ranges = {}
+    for field in fields:
+        values = [float(row["gpu"][field].split()[0]) for row in rows]
+        ranges[field] = [min(values), max(values)]
+    flagged = sum(row["gpu"]["clocks_event_reasons.active"] != "0x0000000000000000" for row in rows)
+    return {"sha256": digest, "samples": len(rows), "ranges": ranges, "samples_with_clock_flags": flagged}
+
+
 def audit_seed44_recovery(root):
     round_dir = root / "attempts/time/s44/a00"
     files = {model: round_dir / f"{model}-s44.jsonl" for model in VARIANTS}
@@ -976,6 +995,7 @@ def main():
     calibration = audit_calibration(args.runs / "calibration")
     result = {"archive": audit_archive(args.archive), "calibration": calibration,
               "corpus_preflight": audit_corpus_preflight(args.runs / "corpus-preflight.json"),
+              "diagnostics": audit_diagnostics(args.runs / "diagnostics-time.jsonl"),
               "seed44_before_recovery": audit_seed44_recovery(args.runs),
               "seed46_before_recovery": audit_seed46_recovery(args.runs),
               "inference_validation": audit_inference_validation(args.inference)}
