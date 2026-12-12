@@ -518,11 +518,7 @@ def endpoints(regime, runs):
     chunks.append(table(["Разность test BPB", *map(str, EXPECTED_SEEDS), "Пар", "Средняя", "Выборочное SD",
                          "95% t-интервал"], paired, f"{REGIMES[regime]}. Парные разности по seed", table_id=f"{regime}-pairs"))
     if regime == "time":
-        chunks.append(
-            '<p class="muted small">В парные разности входят полные тройки с test. '
-            'Время каждого запуска должно попадать в допуск к бюджету, а размах времени по моделям '
-            'для данного seed должен укладываться в тот же допуск.</p>'
-        )
+        chunks.append('<p class="muted small">В парные разности входят принятые тройки с test.</p>')
     return "".join(chunks)
 
 
