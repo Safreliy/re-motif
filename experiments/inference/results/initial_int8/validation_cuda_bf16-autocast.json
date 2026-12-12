@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "precision": "bf16-autocast",
+  "data": {
+    "split": "validation",
+    "stream_sha256": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f",
+    "prefix_sha256": "f796d060c8ce0e13e5d09a47cc107f476f98f0e043e9757bc645e441b221e8c7",
+    "start_byte_offset": 0,
+    "targets": 32768,
+    "context": 256,
+    "batch": 8
+  },
+  "checkpoint_sha256": "4b9cf17fc2425eff712ba8382c190541055efe8f904aca4fb9d313a49f8971f9",
+  "models": {
+    "shared8": {
+      "bpb": 1.6744084806880128,
+      "delta_bpb_vs_shared8": 0.0,
+      "max_abs_logit_delta": 0.0,
+      "rms_logit_delta": 0.0,
+      "relative_l2_logit_delta": 0.0,
+      "argmax_agreement": 1.0
+    },
+    "packed_slots": {
+      "bpb": 1.6744084806880128,
+      "delta_bpb_vs_shared8": 0.0,
+      "max_abs_logit_delta": 0.0,
+      "rms_logit_delta": 0.0,
+      "relative_l2_logit_delta": 0.0,
+      "argmax_agreement": 1.0
+    },
+    "packed_grouped": {
+      "bpb": 1.6746310731686205,
+      "delta_bpb_vs_shared8": 0.00022259248060760154,
+      "max_abs_logit_delta": 0.125,
+      "rms_logit_delta": 0.020684232510242033,
+      "relative_l2_logit_delta": 0.0025308836140826873,
+      "argmax_agreement": 0.997833251953125
+    },
+    "int8_weight": {
+      "bpb": 1.674434791816285,
+      "delta_bpb_vs_shared8": 2.6311128272052745e-05,
+      "max_abs_logit_delta": 0.3125,
+      "rms_logit_delta": 0.028422038535900966,
+      "relative_l2_logit_delta": 0.0034776669414115354,
+      "argmax_agreement": 0.995361328125
+    },
+    "drop_last": {
+      "bpb": 3.338280992069701,
+      "delta_bpb_vs_shared8": 1.6638725113816886,
+      "max_abs_logit_delta": 14.69921875,
+      "rms_logit_delta": 2.3614244156503963,
+      "relative_l2_logit_delta": 0.28893943038520026,
+      "argmax_agreement": 0.4212646484375
+    },
+    "linear_last": {
+      "bpb": 1.7172479033835697,
+      "delta_bpb_vs_shared8": 0.042839422695556795,
+      "max_abs_logit_delta": 7.34375,
+      "rms_logit_delta": 1.2321574480332786,
+      "relative_l2_logit_delta": 0.15076445759605686,
+      "argmax_agreement": 0.909332275390625
+    }
+  }
+}

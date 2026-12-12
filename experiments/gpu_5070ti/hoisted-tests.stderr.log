@@ -1,0 +1,6 @@
+test_logits_and_gradients (test_hoisted_shared8.HoistedShared8Tests.test_logits_and_gradients) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.594s
+
+OK
