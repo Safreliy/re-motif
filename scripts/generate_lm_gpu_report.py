@@ -292,30 +292,34 @@ def answer(runs, has_byte_pairs):
                     f"При сохранённых фазах и равном времени средний test BPB у Shared-8 был {direction}. "
                     f"<b>{number(a_mean, 5)}</b> у Shared-8, <b>{number(b_mean, 5)}</b> у контроля. "
                 )
-            a_seconds = mean(a.seconds for a, _ in pairs.values())
-            b_seconds = mean(b.seconds for _, b in pairs.values())
             statement += f"Парная разность <b>{average}</b> BPB. "
-            if len(pairs) == 1:
-                statement += (f"Seed {next(iter(pairs))}, время {number(a_seconds, 2)} "
-                              f"и {number(b_seconds, 2)} с соответственно. ")
-            else:
-                statement += (f"Shared-8 лучше в {wins} из {len(pairs)} пар. "
-                              f"Среднее время {number(a_seconds, 2)} и {number(b_seconds, 2)} с соответственно. ")
-            if len(pairs) > 1:
-                statement += f"SD {scatter}, 95% t-интервал {interval}."
-                _, _, bounds = paired_statistics(pairs)
-                if bounds[0] <= 0 <= bounds[1]:
-                    statement += " Интервал включает ноль."
             if right == "motif_untied":
                 shared_targets = mean(shared.targets for shared, _ in pairs.values())
                 separate_targets = mean(separate.targets for _, separate in pairs.values())
                 relative_difference = (shared_targets / separate_targets - 1) * 100
                 if relative_difference > 0:
-                    statement += f" Shared-8 обработал в среднем на {number(relative_difference, 2)}% больше целей."
+                    statement += f"К этому моменту Shared-8 обработал в среднем на {number(relative_difference, 2)}% больше целей. "
                 elif relative_difference < 0:
-                    statement += f" Shared-8 обработал в среднем на {number(abs(relative_difference), 2)}% меньше целей."
+                    statement += f"К этому моменту Shared-8 обработал в среднем на {number(abs(relative_difference), 2)}% меньше целей. "
                 if has_byte_pairs:
-                    statement += ' См. <a href="#bytes-pairs">сравнение при равных байтах</a>.'
+                    statement += 'См. <a href="#bytes-pairs">сравнение при равных байтах</a>. '
+            a_seconds = mean(a.seconds for a, _ in pairs.values())
+            b_seconds = mean(b.seconds for _, b in pairs.values())
+            if len(pairs) == 1:
+                statement += (f"Seed {next(iter(pairs))}, время {number(a_seconds, 2)} "
+                              f"и {number(b_seconds, 2)} с соответственно. ")
+            else:
+                if wins == len(pairs):
+                    statement += f"Shared-8 лучше во всех {len(pairs)} парах. "
+                elif all(a.bpb > b.bpb for a, b in pairs.values()):
+                    statement += f"{escape(display_model(right))} лучше во всех {len(pairs)} парах. "
+                else:
+                    statement += f"Shared-8 лучше в {wins} из {len(pairs)} пар. "
+                statement += f"Среднее время {number(a_seconds, 2)} и {number(b_seconds, 2)} с соответственно. "
+                statement += f"SD {scatter}, 95% t-интервал {interval}."
+                _, _, bounds = paired_statistics(pairs)
+                if bounds[0] <= 0 <= bounds[1]:
+                    statement += " Интервал включает ноль."
             if len(pairs) < 3:
                 statement += " Доступно меньше трёх полных пар."
         else:
