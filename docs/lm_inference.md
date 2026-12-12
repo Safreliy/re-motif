@@ -130,6 +130,13 @@ OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m experiments.inference.bench --proc
 python -m experiments.inference.validation --device cuda --precision bf16-autocast --data data_large_clean --checkpoint scratch/motif_small.pt --out scratch/inference_validation.json
 ```
 
+Для нативной BF16 проверки замените точность на `--precision bf16` и имя выходного JSON. Тест градиентов hoisted запускается из PowerShell c тестом `tests/test_hoisted_shared8.py` из `c3b7265`:
+
+```powershell
+$env:REMOTIF_EQ_DEVICE = 'cuda'
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_hoisted_shared8.py -v
+```
+
 ### Необязательное сравнение с CUDA Graphs
 
 Флаг `--cuda-graphs` добавляет к eager-строкам графы тех же четырёх моделей. Для каждой формы, модели и сценария создаётся отдельный граф. Весы, тензор токенов и буферы кэша остаются на тех же адресах. Прогрев до захвата идёт в отдельном CUDA-потоке. После захвата логиты replay сверяются с eager на исходных токенах и после изменения последнего токена при том же адресе входа. В decode префикс остаётся фиксированным. Замена токена и сравнение выходов происходят вне временного интервала. Проверка применяется к каждому варианту относительно его собственного eager.
