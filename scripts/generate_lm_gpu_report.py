@@ -934,6 +934,38 @@ def interpretation(series):
     return "".join(bits)
 
 
+def timing_variation(root):
+    seed_dir = root / "attempts/time/s44"
+    files = [
+        [seed_dir / attempt / f"{model}-s44.jsonl" for attempt in ("a00", "a01")]
+        for model in MODELS if model in PRIMARY_MODELS
+    ]
+    if not all(file.is_file() for pair in files for file in pair):
+        return ""
+    movements = []
+    for model, pair in zip((model for model in MODELS if model in PRIMARY_MODELS), files):
+        speeds = []
+        for path in pair:
+            blocks = read_run(path, "time").blocks
+            median_ms = median(block["block_seconds"] / block["block_steps"] * 1_000 for block in blocks)
+            speeds.append(number(median_ms, 3))
+        movements.append(f"{display_model(model)} {speeds[0]} → {speeds[1]}")
+    guides = " · ".join(link(seed_dir / attempt / "gate.json", f"Измерения {attempt}") for attempt in ("a00", "a01"))
+    result = (
+        "<p>На seed 44 медиана длительности шага по блокам обучения изменилась между a00 и a01. "
+        f"{', '.join(movements)} мс/шаг. Пауза восстановления SSH была между измеряемыми интервалами. "
+        f"{guides}</p>"
+    )
+    diagnostics = root / "diagnostics-time.jsonl"
+    if diagnostics.is_file():
+        result += (
+            "<p>Дискретные снимки nvidia-smi дают температуру, нагрузку, частоты и флаги ограничений "
+            "только в моменты наблюдения. Они не позволяют установить причину изменений времени блока. "
+            f"{link(diagnostics, 'Диагностика GPU')}</p>"
+        )
+    return result
+
+
 def training_microbenchmark(root):
     files = sorted(root.rglob("hoisted_shared8_cuda.jsonl"))
     if not files:
@@ -1011,6 +1043,7 @@ def generate(root):
     if any(not read_json(gate)["accepted"] for gate in (root / "attempts/time").glob("s*/a*/gate.json")):
         limits += ("<p>Часть раундов не уложилась в допуск по времени. Журналы фиксируют величину "
                    "отклонений. Причина изменения скорости между попытками осталась открытой.</p>")
+    limits += timing_variation(root)
     limits += training_microbenchmark(root)
     if not series["bytes"] and sample:
         limits += (
