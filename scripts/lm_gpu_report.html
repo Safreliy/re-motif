@@ -67,6 +67,8 @@ code{font-family:var(--mono);font-size:.86em;overflow-wrap:anywhere}
 .files{padding-left:20px}
 .hash td:last-child{white-space:normal;word-break:break-all}
 footer{font-size:.86rem;color:var(--muted);padding-bottom:26px!important}
+@media(max-width:900px){.figures{grid-template-columns:1fr}}
+@media(max-width:480px){.figure{padding:9px}.figure svg text{font-size:16px}}
 @media(max-width:720px){.site{padding-left:14px;padding-right:14px}section{padding:19px 15px}.cards,.figures{grid-template-columns:1fr}nav .site{gap:0 15px}header .site{padding-top:24px;padding-bottom:27px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body,header,section{color:#000;background:#fff}header p,header a{color:#000}.site{max-width:none;padding:0}.archive,section,.figure{break-inside:avoid}nav{display:none}.scroll{overflow:visible}th,td{white-space:normal}}
