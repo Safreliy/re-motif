@@ -533,22 +533,44 @@ def figures(regime, runs):
 
 def archive():
     models = {"dense": "Dense", "motif": "32 типа", "motif_small": "8 типов"}
-    summaries = []
-    for variant, name in models.items():
-        finals = [read_json(ARCHIVE / f"seed{seed}/{variant}.json") for seed in range(42, 45)]
-        test = [item["test"]["nats"] / math.log(2) for item in finals]
-        seconds = mean(item["final"]["seconds"] for item in finals)
-        summaries.append((name, mean(test), stdev(test), seconds))
+    scores = {}
+    times = {}
+    archive_seeds = range(42, 45)
+    for variant in models:
+        finals = [read_json(ARCHIVE / f"seed{seed}/{variant}.json") for seed in archive_seeds]
+        scores[variant] = [item["test"]["nats"] / math.log(2) for item in finals]
+        times[variant] = [item["final"]["seconds"] for item in finals]
     rows = []
-    for name, bpb, sd, seconds in summaries:
+    best = min(map(mean, scores.values()))
+    for model, name in models.items():
+        bpb, sd = mean(scores[model]), stdev(scores[model])
         score = f"{number(bpb, 5)} ± {number(sd, 5)}"
-        rows.append([name, Best(score) if bpb == min(item[1] for item in summaries) else score, number(seconds, 2)])
+        rows.append([name, Best(score) if bpb == best else score, number(mean(times[model]), 2)])
+    dense_time = mean(times["dense"])
+    shared_time = mean(times["motif_small"])
+    deltas = [s - d for s, d in zip(scores["motif_small"], scores["dense"])]
+    shared_val = []
+    dense_val = []
+    for seed, cutoff in zip(archive_seeds, times["dense"]):
+        base = ARCHIVE / f"seed{seed}"
+        dense_val.append(read_json(base / "dense.json")["final"]["val"]["nats"] / math.log(2))
+        raw = (base / "motif_small.jsonl").read_text().splitlines()
+        intervals = [row for row in map(json.loads, raw) if "val" in row]
+        lower, upper = next((a, b) for a, b in zip(intervals, intervals[1:]) if a["seconds"] <= cutoff <= b["seconds"])
+        weight = (cutoff - lower["seconds"]) / (upper["seconds"] - lower["seconds"])
+        nats = (1 - weight) * lower["val"]["nats"] + weight * upper["val"]["nats"]
+        shared_val.append(nats / math.log(2))
     return (
-        "<p>Три seed (42–44), по 100&nbsp;663&nbsp;296 обучающих целей на модель. "
-        "8 типов достигли 1,60118 против 1,60535 у Dense. "
-        "Среднее время 218,30 против 130,73 с (в 1,67 раза дольше).</p>"
-        + table(["Архивная модель", "Test BPB ± SD", "Обучение, с"], rows, "WikiText-103. Равные байты, прежняя серия", table_id="archive-endpoints")
-        + "<p>Архивная интерполяция validation к времени Dense дала 1,68445 у 8 типов против 1,58937 у Dense. "
+        f"<p>Три seed (42–44), по 100&nbsp;663&nbsp;296 обучающих целей на модель. "
+        f"8 типов достигли {number(mean(scores['motif_small']), 5)} test BPB "
+        f"против {number(mean(scores['dense']), 5)} у Dense. "
+        f"Средняя парная разность {number(mean(deltas), 5, True)} BPB, SD {number(stdev(deltas), 5)}. "
+        f"Среднее время {number(shared_time, 2)} против {number(dense_time, 2)} с "
+        f"(в {number(shared_time / dense_time, 2)} раза дольше).</p>"
+        + table(["Архивная модель", "Test BPB ± SD", "Обучение, с"], rows,
+                "WikiText-103. Равные байты, прежняя серия", table_id="archive-endpoints")
+        + f"<p>Архивная интерполяция validation к времени Dense дала {number(mean(shared_val), 5)} "
+          f"у 8 типов против {number(mean(dense_val), 5)} у Dense. "
           "У слотовой модели к этой точке ещё шло снижение learning rate. Test в этой точке не измерялся. "
           "При архивной повторной оценке с маской на seed 43 и 44 после исключения 7&nbsp;496 тестовых целей "
           "BPB вырос максимум на 0,00036 и порядок моделей в каждом seed сохранился. "
@@ -595,6 +617,11 @@ def protocol(root, time_runs):
         "целевых байтах. Расписание warmup и decay рассчитано на бюджет каждого запуска и должно завершиться к его концу. "
         "Критерии подбора используют только validation. CUDA синхронизируется для замера обучения, "
         "а компиляцию, начальный прогрев GPU и оценку фиксируют отдельно.</p>"
+        "<p>В одном обновлении 32 окна по 256 целей. Разогрев learning rate занимает 7,5% шагов "
+        "с округлением, затем косинусное снижение идёт от 0,001 до 0,0001. "
+        "Измеряется настенное время синхронизированных интервалов с формированием батча на GPU, "
+        "прямым и обратным проходом, ограничением нормы градиента и fused AdamW. "
+        "После технического прогрева модель и оптимизатор инициализируются заново.</p>"
     )
     budgets = {(r.config.get("budget_seconds"), r.config.get("tolerance_seconds")) for r in time_runs}
     for budget, tolerance in sorted(budgets, key=str):
@@ -614,7 +641,9 @@ def protocol(root, time_runs):
 
 
 def reproduce(root, runs):
-    example = next((run for run in runs if run.final and "steps_planned" in run.config and run.config.get("budget_seconds") is not None), None)
+    candidates = [*selected_runs("time", runs), *runs]
+    example = next((run for run in candidates if run.final and "steps_planned" in run.config
+                    and run.config.get("budget_seconds") is not None), None)
     files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".txt", ".log"})
     entries = [link(path) for path in files]
     entries += [link(root / part) for part in ("calibration", "time", "bytes") if (root / part).is_dir()]
@@ -786,6 +815,11 @@ def generate(root):
             "и сохраняет размеры bmm и три фазы. Логиты и небанковые градиенты совпали в синтетической "
             "проверке CPU FP64 и BF16, градиенты банка уложились в численный допуск. "
             f"{link(hoisted, 'Ускорение обучения и проверка градиентов')}</p>"
+        )
+    if not series["bytes"] and sample:
+        limits += (
+            "<p>Для разделения эффекта пропускной способности и эффекта числа обучающих целей "
+            "нужны новые прогоны Shared-8 и контроля с полным расписанием на одном объёме данных.</p>"
         )
     if sample < 3:
         limits += ("<p>Сопоставимых пар Shared-8 и Dense с завершённым расписанием меньше трёх. "
