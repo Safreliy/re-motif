@@ -1088,10 +1088,11 @@ def timing_variation(root):
     )
     diagnostics = root / "diagnostics-time.jsonl"
     if diagnostics.is_file():
+        count = sum(bool(line.strip()) for line in diagnostics.read_text(encoding="utf-8-sig").splitlines())
         result += (
-            "<p>Дискретные снимки nvidia-smi дают температуру, нагрузку, частоты и флаги ограничений "
-            "только в моменты наблюдения. Они не позволяют установить причину изменений времени блока. "
-            f"{link(diagnostics, 'Диагностика GPU')}</p>"
+            f"<p>Число дискретных снимков nvidia-smi — {count}. "
+            "Температура, нагрузка, частоты и флаги ограничений известны только в моменты наблюдения. "
+            f"Причина изменений времени блока осталась открытой. {link(diagnostics, 'Диагностика GPU')}</p>"
         )
     return result
 
