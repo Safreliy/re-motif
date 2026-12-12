@@ -934,6 +934,34 @@ def interpretation(series):
     return "".join(bits)
 
 
+def recommendations(series):
+    pairs = pair_deltas(series["time"], *COMPARISONS[0])
+    if len(pairs) < 3:
+        return ""
+    delta, _, _ = paired_statistics(pairs)
+    lead = "Dense" if delta > 0 else "Shared-8" if delta < 0 else None
+    entries = []
+    if lead:
+        entries.append(
+            f"<li>Для минимизации test BPB в измеренном бюджете RTX 5070 Ti ориентиром служит {lead}. "
+            "Сравнение относится к реализованным моделям и расписаниям.</li>"
+        )
+    budgets = {shared.config["budget_seconds"] for shared, _ in pairs.values()}
+    if len(budgets) == 1:
+        budget = budgets.pop()
+        required_speed = 100_663_296 / budget
+        actual_speed = mean(shared.speed for shared, _ in pairs.values())
+        if actual_speed < required_speed:
+            entries.append(
+                f"<li>Если цель — обработать 100&nbsp;663&nbsp;296 байтов за {number(budget, 0)} с, "
+                f"целевая скорость Shared-8 составляет {number(required_speed)} байт/с. "
+                f"Наблюдавшаяся средняя скорость — {number(actual_speed)} байт/с, "
+                f"требуется примерно {number(required_speed / actual_speed, 2)}× по пропускной способности. "
+                "Качество нового ускоренного варианта проверяется отдельным прогоном с полным расписанием.</li>"
+            )
+    return "<h3>Практические рекомендации</h3><ul>" + "".join(entries) + "</ul>" if entries else ""
+
+
 def timing_variation(root):
     seed_dir = root / "attempts/time/s44"
     files = [
@@ -1061,7 +1089,7 @@ def generate(root):
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
         endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()) + attempt_summary(root),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
-        limits=interpretation(series) + limits, reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(root),
+        limits=interpretation(series) + limits + recommendations(series), reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(root),
     )
 
 
