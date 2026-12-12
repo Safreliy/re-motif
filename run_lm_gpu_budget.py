@@ -69,6 +69,8 @@ def main():
     parser.add_argument("--steps-motif-small", type=int)
     parser.add_argument("--steps-motif-untied", type=int)
     parser.add_argument("--attempts", type=int, default=3)
+    parser.add_argument("--resume-first-attempt", action="store_true",
+                        help="Reuse a completed prefix of the first training round before its gate")
     flags = parser.parse_args()
     if flags.attempts < 1:
         parser.error("--attempts must be positive")
@@ -83,18 +85,44 @@ def main():
             parser.error(f"time steps must be in [2, {FULL_STEPS}] for all variants")
 
     attempts = flags.root / "attempts" / flags.regime / f"s{flags.seed}"
-    attempts.mkdir(parents=True, exist_ok=False)
+    recovered = {}
+    if flags.resume_first_attempt:
+        first = attempts / "a00"
+        if not attempts.is_dir() or list(attempts.iterdir()) != [first] or not first.is_dir():
+            parser.error("resume requires exactly one existing attempt directory a00")
+        prefix = []
+        for model in order:
+            path = first / f"{model}-s{flags.seed}.jsonl"
+            if not path.is_file():
+                break
+            rows = path.read_text(encoding="utf-8").splitlines()
+            row = json.loads(rows[-1])
+            if (row["event"] != "final" or row["seed"] != flags.seed or row["model"] != model
+                    or row["regime"] != flags.regime or row["step"] != steps[model]
+                    or not row["schedule_complete"] or not path.with_suffix(".pt").is_file()):
+                parser.error(f"cannot resume from {path}: missing a matching completed endpoint")
+            prefix.extend(path.with_suffix(suffix) for suffix in (".jsonl", ".log", ".pt"))
+            recovered[model] = row
+        if not recovered or set(first.iterdir()) != set(prefix):
+            parser.error("resume requires only the journal, console and checkpoint of each completed run")
+    else:
+        attempts.mkdir(parents=True, exist_ok=False)
     accepted = flags.root / flags.regime
     accepted.mkdir(parents=True, exist_ok=True)
     records = {}
     for attempt in range(flags.attempts):
         current = attempts / f"a{attempt:02}"
-        current.mkdir()
+        current.mkdir(exist_ok=attempt == 0 and flags.resume_first_attempt)
         executed = []
         for model in order:
             if attempt and model not in redo:
                 continue
             path = current / f"{model}-s{flags.seed}.jsonl"
+            if attempt == 0 and model in recovered:
+                records[model] = (path, recovered[model])
+                executed.append(model)
+                print(f"RECOVERED {path} without repeating training", flush=True)
+                continue
             print(f"RUN {flags.regime} seed={flags.seed} model={model} steps={steps[model]}", flush=True)
             records[model] = (path, invoke(flags, model, path, "run", steps=steps[model]))
             executed.append(model)
