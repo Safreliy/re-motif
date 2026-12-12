@@ -90,3 +90,13 @@ OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m experiments.inference.bench --proc
 ```sh
 python -m experiments.inference.validation --device cuda --precision bf16-autocast --data data_large_clean --checkpoint scratch/motif_small.pt --out scratch/inference_validation.json
 ```
+
+### Необязательное сравнение с CUDA Graphs
+
+Флаг `--cuda-graphs` добавляет к eager-строкам графы тех же четырёх моделей. Для каждой формы, модели и сценария создаётся отдельный граф. Весы, тензор токенов и буферы кэша остаются на тех же адресах. Прогрев до захвата идёт в отдельном CUDA-потоке. После захвата логиты replay сверяются с eager на исходных токенах и после изменения последнего токена при том же адресе входа. В decode префикс остаётся фиксированным. Замена токена и сравнение выходов происходят вне временного интервала. Проверка применяется к каждому варианту относительно его собственного eager.
+
+```sh
+python -m experiments.inference.bench --device cuda --precision bf16 --cuda-graphs --checkpoint scratch/motif_small.pt --batch 1 2 --context 256 --warmup 12 --samples 9 --inner 16 --out scratch/inference_cuda_graph.json
+```
+
+В JSON поле `execution` выбирает `eager` или `cuda_graph`. `cuda_graph_setup` содержит время прогрева перед захватом, время захвата с синхронизацией, прирост аллоцированной памяти и ошибки replay. Строки одной формы чередуются в раундах. Измерение replay отражает стационарное выполнение при фиксированных адресах и исключает копирование токенов извне, работу с динамическими формами, подготовку KV-кэша и захват. Разница с eager показывает совместный эффект графа на подачу операций и исполнение, без разложения на накладные расходы конкретных ядер. Если среда отклоняет захват, отдельный запуск без `--cuda-graphs` сохраняет исходное сравнение.
