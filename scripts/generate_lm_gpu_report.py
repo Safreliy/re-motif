@@ -293,10 +293,13 @@ def answer(runs):
                 )
             a_seconds = mean(a.seconds for a, _ in pairs.values())
             b_seconds = mean(b.seconds for _, b in pairs.values())
-            statement += (
-                f"Парная разность <b>{average}</b> BPB, Shared-8 лучше в {wins} из {len(pairs)} пар. "
-                f"Среднее время {number(a_seconds, 2)} и {number(b_seconds, 2)} с соответственно. "
-            )
+            statement += f"Парная разность <b>{average}</b> BPB. "
+            if len(pairs) == 1:
+                statement += (f"Seed {next(iter(pairs))}, время {number(a_seconds, 2)} "
+                              f"и {number(b_seconds, 2)} с соответственно. ")
+            else:
+                statement += (f"Shared-8 лучше в {wins} из {len(pairs)} пар. "
+                              f"Среднее время {number(a_seconds, 2)} и {number(b_seconds, 2)} с соответственно. ")
             if len(pairs) > 1:
                 statement += f"SD {scatter}, 95% t-интервал {interval}."
                 _, _, bounds = paired_statistics(pairs)
@@ -888,7 +891,8 @@ def interpretation(series):
             f"<p>В режиме одинакового времени число шагов двух слотовых моделей различалось "
             f"в {len(unequal_steps)} из {len(time_pairs)} пар. На seed {seed} Shared-8 прошёл "
             f"{number(n_shared)} шагов, а контроль — {number(n_separate)}. "
-            f"При 8&nbsp;192 целях на шаг разница составила {number(abs(n_shared - n_separate) * 8192)} байтов. "
+            f"При 8&nbsp;192 целях на шаг разница составила {number(abs(n_shared - n_separate) * 8192)} байтов "
+            f"({number((n_shared / n_separate - 1) * 100, 1, True)}% относительно контроля). "
             "Контраст в этой серии объединяет эффект общих весов и разницу в числе обновлений и увиденных целей.</p>"
         )
     if byte_pairs:
