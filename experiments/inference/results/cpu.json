@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "torch": "2.11.0+cpu",
+  "python": "3.12.16",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "device": "cpu",
+  "processor": "Intel Core Ultra 7 155H",
+  "torch_cuda": null,
+  "precision": "fp32",
+  "threads": 1,
+  "seed": 42,
+  "weights": "synthetic_nonzero_bias",
+  "inner": 12,
+  "warmup_calls": 5,
+  "samples": 7,
+  "model_metadata": {
+    "shared8": {
+      "parameters_in_source_model": 6498304,
+      "basis_values_resident": 67072,
+      "static_pack_ms": null
+    },
+    "packed_slots": {
+      "parameters_in_source_model": 6498304,
+      "basis_values_resident": 1073152,
+      "static_pack_ms": 22.166473005199805
+    },
+    "packed_grouped": {
+      "parameters_in_source_model": 6498304,
+      "basis_values_resident": 67072,
+      "static_pack_ms": 23.583103000419214
+    },
+    "dense": {
+      "parameters_in_source_model": 6693376,
+      "basis_values_resident": 0,
+      "static_pack_ms": null
+    }
+  },
+  "rows": [
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "shared8",
+      "ms_per_call_samples": [
+        119.13890199987993,
+        114.68333575006302,
+        104.59020633303832,
+        94.02809958313203,
+        99.27037399999487,
+        134.1561475007135,
+        115.37336516630603
+      ],
+      "ms_per_call_median": 114.68333575006302,
+      "model_input_tokens_per_second": 2232.2336399240926,
+      "warmup_ms_total": 444.9204669945175,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_slots",
+      "ms_per_call_samples": [
+        137.5199230836491,
+        100.69942533300491,
+        101.52526141609997,
+        104.04674775054445,
+        88.52905858293525,
+        104.92907616693022,
+        131.59063958300976
+      ],
+      "ms_per_call_median": 104.04674775054445,
+      "model_input_tokens_per_second": 2460.43250302997,
+      "warmup_ms_total": 471.60252700268757,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_grouped",
+      "ms_per_call_samples": [
+        115.49793650071176,
+        126.66958608315326,
+        97.43368825002108,
+        87.36368458266952,
+        95.7313659164356,
+        112.62568899959054,
+        118.01448633317098
+      ],
+      "ms_per_call_median": 112.62568899959054,
+      "model_input_tokens_per_second": 2273.016061201905,
+      "warmup_ms_total": 474.8111459921347,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "dense",
+      "ms_per_call_samples": [
+        59.61157016645302,
+        69.37520050026554,
+        57.33884883253874,
+        67.25667650001317,
+        75.00407091598997,
+        79.89818474986048,
+        76.06764358327685
+      ],
+      "ms_per_call_median": 69.37520050026554,
+      "model_input_tokens_per_second": 3690.0794254139873,
+      "warmup_ms_total": 351.4773740025703,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "shared8",
+      "ms_per_call_samples": [
+        4.181399166554911,
+        4.2230510007357225,
+        5.412330416826687,
+        4.184467833207843,
+        5.403273250218869,
+        5.957598999278464,
+        4.573040583636612
+      ],
+      "ms_per_call_median": 4.573040583636612,
+      "model_input_tokens_per_second": 218.6728898882353,
+      "warmup_ms_total": 21.971383001073264,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_slots",
+      "ms_per_call_samples": [
+        6.206714999279939,
+        4.350532667255417,
+        4.528559583074336,
+        4.660903500431838,
+        5.382980416470673,
+        4.537805082994358,
+        4.400705332955113
+      ],
+      "ms_per_call_median": 4.537805082994358,
+      "model_input_tokens_per_second": 220.37085809338703,
+      "warmup_ms_total": 20.595941008650698,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_grouped",
+      "ms_per_call_samples": [
+        5.393723332720886,
+        4.79442883321705,
+        4.448960500061124,
+        3.7953268341273847,
+        5.327523416781332,
+        3.8315708334266674,
+        5.222805083273367
+      ],
+      "ms_per_call_median": 4.79442883321705,
+      "model_input_tokens_per_second": 208.57541842559846,
+      "warmup_ms_total": 19.433099994785152,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "dense",
+      "ms_per_call_samples": [
+        3.805397666534797,
+        3.311809166916646,
+        2.973167750800106,
+        3.5726364173266725,
+        3.154463915658804,
+        3.822677166075058,
+        3.415908083601001
+      ],
+      "ms_per_call_median": 3.415908083601001,
+      "model_input_tokens_per_second": 292.747923985652,
+      "warmup_ms_total": 18.465975997969508,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "shared8",
+      "ms_per_call_samples": [
+        248.68111699955384,
+        244.22810800024308,
+        240.90205225002137,
+        197.17965991609768,
+        225.36798933288082,
+        262.41596375014825,
+        277.83670083348017
+      ],
+      "ms_per_call_median": 244.22810800024308,
+      "model_input_tokens_per_second": 2096.4007959292317,
+      "warmup_ms_total": 1235.8584929897916,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_slots",
+      "ms_per_call_samples": [
+        255.39438925018962,
+        219.4640181660361,
+        187.70649324991004,
+        183.85709516708934,
+        198.1997440828612,
+        196.00793583352547,
+        278.93918991685496
+      ],
+      "ms_per_call_median": 198.1997440828612,
+      "model_input_tokens_per_second": 2583.252578701356,
+      "warmup_ms_total": 1241.8244339933153,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_grouped",
+      "ms_per_call_samples": [
+        232.87023133404242,
+        215.17277916670233,
+        235.10497149982257,
+        213.7920302496544,
+        196.40165791618833,
+        189.19265758328643,
+        287.55066975039273
+      ],
+      "ms_per_call_median": 215.17277916670233,
+      "model_input_tokens_per_second": 2379.4831390049326,
+      "warmup_ms_total": 1022.6400660030777,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "dense",
+      "ms_per_call_samples": [
+        161.002864583376,
+        162.80576733333874,
+        154.05120074986675,
+        117.70782650031227,
+        127.24323758326743,
+        149.73658524953257,
+        174.5368650833067
+      ],
+      "ms_per_call_median": 154.05120074986675,
+      "model_input_tokens_per_second": 3323.570329265628,
+      "warmup_ms_total": 812.8921369934687,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "shared8",
+      "ms_per_call_samples": [
+        8.730614667001646,
+        10.829575832758565,
+        7.782811416594389,
+        8.09740675079714,
+        8.115867916785646,
+        8.01813174985,
+        7.695884499601864
+      ],
+      "ms_per_call_median": 8.09740675079714,
+      "model_input_tokens_per_second": 246.99265598867345,
+      "warmup_ms_total": 54.26958099997137,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_slots",
+      "ms_per_call_samples": [
+        9.56141708350818,
+        8.166554584022379,
+        7.7610514175224425,
+        8.108430249800827,
+        8.635948832913224,
+        8.50616249954328,
+        7.103795000148239
+      ],
+      "ms_per_call_median": 8.166554584022379,
+      "model_input_tokens_per_second": 244.90132030868202,
+      "warmup_ms_total": 48.7770550098503,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_grouped",
+      "ms_per_call_samples": [
+        8.500675000201833,
+        8.717045916758556,
+        7.387717832898488,
+        11.893172000175886,
+        7.983370417302164,
+        7.293344415908602,
+        6.441347499882492
+      ],
+      "ms_per_call_median": 7.983370417302164,
+      "model_input_tokens_per_second": 250.52075695566484,
+      "warmup_ms_total": 41.8639279960189,
+      "peak_cuda_allocated_delta_bytes": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "dense",
+      "ms_per_call_samples": [
+        6.518656583163344,
+        7.573229583310119,
+        6.9712785007141065,
+        6.5798190007626545,
+        7.153087750339182,
+        6.10838866729561,
+        6.145070583443157
+      ],
+      "ms_per_call_median": 6.5798190007626545,
+      "model_input_tokens_per_second": 303.95972894819505,
+      "warmup_ms_total": 36.750580999068916,
+      "peak_cuda_allocated_delta_bytes": null
+    }
+  ]
+}
