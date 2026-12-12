@@ -1037,14 +1037,17 @@ def training_microbenchmark(root):
         groups = {}
         for row in records:
             groups.setdefault(row["variant"], []).append(row)
+        rates = {variant: median(row["bytes_per_second"] for row in group) for variant, group in groups.items()}
         cells = []
         for variant, group in groups.items():
             durations = [row["seconds"] / row["steps"] * 1000 for row in group]
             peaks = [row["peak_allocated_bytes"] for row in group if row["peak_allocated_bytes"] is not None]
             label = "Shared-8 с выборкой в начале" if variant == "hoisted_shared8" else display_model(variant)
+            speed = number(rates[variant])
+            if rates[variant] == max(rates.values()):
+                speed = Best(speed)
             cells.append([escape(label), str(len(group)), number(median(durations), 3),
-                          number(median(row["bytes_per_second"] for row in group)),
-                          number(max(peaks) / 2**30 if peaks else None, 3)])
+                          speed, number(max(peaks) / 2**30 if peaks else None, 3)])
         device = escape(header["device"])
         parts.append(
             f"<p>{device}, {escape(header['precision'])}. Синтетические шаги с одинаковой "
@@ -1052,6 +1055,13 @@ def training_microbenchmark(root):
         )
         parts.append(table(["Модель", "Раундов", "Медиана, мс/шаг", "Медиана, байт/с", "Макс. пик, ГиБ"],
                            cells, "Обучающий шаг. Измерения на синтетических входах"))
+        if "hoisted_shared8" in rates and "motif_small" in rates:
+            change = (rates["hoisted_shared8"] / rates["motif_small"] - 1) * 100
+            parts.append(
+                f"<p>Медианная скорость прототипа изменилась на {number(change, 2, True)}% "
+                "относительно исходного Shared-8 в микробенчмарке. "
+                "Влияние на test BPB за 130 с требует обучающих запусков с полным расписанием.</p>"
+            )
     return "".join(parts)
 
 
