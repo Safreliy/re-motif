@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import json
 import math
+import re
 import statistics
 from datetime import datetime
 from decimal import Decimal
@@ -82,6 +83,7 @@ def model_means(rows):
     for metric in ("test_bpb", "val_bpb", "seconds", "targets", "bytes_per_second", "peak_vram"):
         result[metric] = statistics.fmean(row[metric] for row in rows)
     result["test_sd"] = statistics.stdev(row["test_bpb"] for row in rows) if len(rows) > 1 else None
+    result["peak_vram_max"] = max(row["peak_vram"] for row in rows)
     return result
 
 
@@ -300,7 +302,7 @@ def replay_seed(root, regime, seed, calibration):
                 f"{gate_path}: different decision from independent calculation")
         check_close(gate["spread_seconds"], spread, f"{gate_path}: timing spread")
         decisions.append({"round": path.name, "accepted": not violations, "spread": spread,
-                          "violations": violations})
+                          "violations": violations, "training_order": redo, "seconds": seconds})
         if not violations:
             selected = latest.copy()
             continue
@@ -479,6 +481,9 @@ class ReportTables(HTMLParser):
 
 
 def check_display(text, expected):
+    if expected is None:
+        require(text in ("", "—", "–", "-"), f"report cell {text!r} should be empty")
+        return
     if isinstance(expected, str):
         require(text == expected, f"report cell {text!r} != {expected!r}")
         return
@@ -493,6 +498,86 @@ def check_table(actual, expected):
         require(len(cells) == len(row), f"report column count: {cells}")
         for text, value in zip(cells, row, strict=True):
             check_display(text, value)
+
+
+def check_regime_report(tables, regime, audit):
+    result = audit[regime]
+    all_tested = {f"{MODEL_LABELS[model]} · {seed}": row
+                  for seed, rows in result["seeds"].items() for model, row in rows.items()}
+    if not all_tested:
+        return []
+    completed = {f"{MODEL_LABELS[row['model']]} · {row['seed']}": row
+                 for row in result["attempts"] if row["finished"]}
+    completed.update(all_tested)
+    checked = []
+    key = f"{regime}-endpoints"
+    displayed = set()
+    for cells in tables[key][1:]:
+        label = cells[0]
+        require(label not in displayed, f"{key}: duplicated run {label}")
+        row = completed[label]
+        delta = row["seconds"] - row["budget"] if row["budget"] is not None else None
+        check_table([cells[:-1]], [[label, row.get("test_bpb"), row["val_bpb"], row["seconds"],
+                                    delta, row["targets"], row["bytes_per_second"], row["peak_vram"] / 2**30,
+                                    row["steps"], row["parameters"]]])
+        displayed.add(label)
+    require(set(all_tested) <= displayed, f"{key}: accepted runs omitted")
+    checked.append(key)
+
+    key = f"{regime}-timing"
+    displayed = set()
+    for cells in tables[key][1:]:
+        label = cells[0]
+        row = completed[label]
+        check_table([cells], [[label, row["compile_seconds"], row["startup_seconds"],
+                               row["eval_seconds"], row.get("test_eval_seconds")]])
+        displayed.add(label)
+    require(set(all_tested) <= displayed, f"{key}: accepted runs omitted")
+    checked.append(key)
+
+    key = f"{regime}-summary"
+    summary = {MODEL_LABELS[model]: row for model, row in result["means"].items()}
+    require({cells[0] for cells in tables[key][1:]} == set(summary), f"{key}: report models")
+    for cells in tables[key][1:]:
+        row = summary[cells[0]]
+        check_table([cells], [[cells[0], row["n"], row["test_bpb"], row["seconds"],
+                               row["bytes_per_second"], row["peak_vram_max"] / 2**30]])
+    checked.append(key)
+
+    key = f"{regime}-pairs"
+    contrasts = {f"{MODEL_LABELS[a]} − {MODEL_LABELS[b]}": result["contrasts"][f"{a}-{b}"]
+                 for a, b in CONTRASTS}
+    require({cells[0] for cells in tables[key][1:]} == set(contrasts), f"{key}: report contrasts")
+    for cells in tables[key][1:]:
+        row = contrasts[cells[0]]
+        check_table([cells[:-1]], [[cells[0], *(row["deltas"].get(seed) for seed in SEEDS),
+                                    row["n"], row["mean"], row["sd"]]])
+        if row["ci95"] is None:
+            check_display(cells[-1], None)
+        else:
+            limits = re.findall(r"[+−-]?\d+[,.]\d+", cells[-1])
+            check_table([limits], [row["ci95"]])
+    checked.append(key)
+    return checked
+
+
+def check_attempts_report(tables, result):
+    rounds = {(seed, int(row["round"][1:])): row
+              for seed, seed_state in result["decision"].items() for row in seed_state["rounds"]}
+    if not rounds:
+        return []
+    key = "time-attempts"
+    require(len(tables[key][1:]) == len(rounds), f"{key}: missing timing decisions")
+    seen = set()
+    for cells in tables[key][1:]:
+        seed_text, round_text = (part.strip() for part in cells[0].split("·"))
+        round_no = int(round_text[1:]) if round_text.startswith("a") else int(round_text) - 1
+        token = int(seed_text), round_no
+        require(token not in seen, f"{key}: duplicated timing decision {token}")
+        seen.add(token)
+        row = rounds[token]
+        check_table([cells[2:-1]], [[*(row["seconds"][model] for model in VARIANTS), row["spread"]]])
+    return [key]
 
 
 def check_report(path, audit):
@@ -535,6 +620,9 @@ def check_report(path, audit):
         check_table([[cells[0], score, sd, cells[2]]],
                     [[label, archive[model]["test_bpb"], archive[model]["test_sd"], archive[model]["seconds"]]])
     checked.append(key)
+    for regime in ("time", "bytes"):
+        checked.extend(check_regime_report(tables, regime, audit))
+    checked.extend(check_attempts_report(tables, audit["time"]))
     return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked))}
 
 
