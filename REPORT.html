@@ -42,6 +42,8 @@ p{margin:.65em 0}
 .card{min-width:0;padding:15px;border:1px solid var(--line);border-radius:10px;background:#f9fbfd}
 .card h3{margin:0 0 9px}
 .card p{margin:.35em 0}
+.phases{display:grid;gap:4px;list-style:none;padding:8px 0;margin:4px 0;font:clamp(.8rem,2.6vw,.94rem)/1.6 var(--mono)}
+.phases li{padding:4px 8px;border-left:2px solid #5eaa9a;background:#edf6f4}
 .figure{min-width:0;margin:0;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fff}
 .figure h3{margin:0 0 10px}
 .figure svg{display:block;width:100%;height:auto;margin:auto}
@@ -109,7 +111,16 @@ footer{font-size:.86rem;color:var(--muted);padding-bottom:26px!important}
 <p>Общая основа содержит 8 блоков, ширина 256, 4 головы причинного внимания, LayerNorm и связанные входные и выходные эмбеддинги. В вариантах со слотами одна позиция токена проходит через все 128 размещений за 8 блоков.</p>
 <div class="cards">
 <div class="card"><h3>Dense</h3><p>Проекция 256 → 1&nbsp;088 → SiLU → проекция 1&nbsp;088 → 256.</p></div>
-<div class="card"><h3>Слоты с общими или отдельными весами</h3><p>Проекция 256 → 1&nbsp;024 → 16 слотов по 64 канала → проекция 1&nbsp;024 → 256.</p><p>В слоте первая фаза вычисляет SiLU от входа со смещением. Две следующие фазы прибавляют к состоянию SiLU от преобразования 64 × 64 со смещением.</p></div>
+<div class="card">
+<h3>Слоты с общими или отдельными весами</h3>
+<p>Проекция 256 → 1&nbsp;024 → 16 слотов по 64 канала → проекция 1&nbsp;024 → 256.</p>
+<ul class="phases" aria-label="Три нелинейные фазы одного слота">
+<li><var>h</var><sub>1</sub> = SiLU(<var>x</var> + <var>b</var><sub>0</sub>)</li>
+<li><var>h</var><sub>2</sub> = <var>h</var><sub>1</sub> + SiLU(<var>h</var><sub>1</sub><var>W</var><sub>1</sub> + <var>b</var><sub>1</sub>)</li>
+<li><var>h</var><sub>3</sub> = <var>h</var><sub>2</sub> + SiLU(<var>h</var><sub>2</sub><var>W</var><sub>2</sub> + <var>b</var><sub>2</sub>)</li>
+</ul>
+<p>Матрицы <var>W</var> имеют размер 64 × 64. Shared-8 переиспользует одни <var>W</var> и <var>b</var> внутри каждого типа. В контроле у каждого слота свой комплект.</p>
+</div>
 </div>
 <div class="scroll " role="region" tabindex="0" aria-label="Аналитические характеристики FFN при контексте 256"><table><caption>Аналитические характеристики FFN при контексте 256</caption><thead><tr><th scope="col">Модель</th><th scope="col">Параметры</th><th scope="col">Банки весов</th><th scope="col">Размещений на банк</th><th scope="col">FFN MAC/байт</th><th scope="col">SiLU/байт</th></tr></thead><tbody><tr><th scope="row">Dense</th><td>6 693 376</td><td>0</td><td>0</td><td>4 456 448</td><td>8 704</td></tr><tr><th scope="row">Shared-8</th><td>6 498 304</td><td>8</td><td>16</td><td>5 242 880</td><td>24 576</td></tr><tr><th scope="row">Раздельные веса</th><td>7 504 384</td><td>128</td><td>1</td><td>5 242 880</td><td>24 576</td></tr></tbody></table></div>
 <p>Оценка вычислений в таблице учитывает умножения с накоплением (MAC) в FFN на один токен во всех 8 блоках. Из неё исключены внимание, нелинейности, операции со смещениями и нормализации, логиты, обратный проход и обновление оптимизатора. Фактическая скорость зависит от размещения тензоров, размера батча и используемых CUDA-операций.</p>
