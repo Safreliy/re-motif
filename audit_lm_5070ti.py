@@ -7,6 +7,7 @@ import json
 import math
 import re
 import statistics
+from collections import Counter
 from datetime import datetime
 from decimal import Decimal
 from html.parser import HTMLParser
@@ -125,6 +126,29 @@ def timing_violations(rows, budget):
     return violations
 
 
+def shared_layout(config):
+    stats = config["architecture"]
+    model = config["model"]
+    slots = model != "dense"
+    banks = {"dense": 0, "motif_small": 8, "motif_untied": 128}[model]
+    expected = dict(variant=model, vocab_size=256, context_length=256, heads=4, depth=8,
+                    width=256, tied_embeddings=True, ffn_width=1024 if slots else 1088,
+                    phases=3 if slots else 0, slots_per_layer=16 if slots else 0,
+                    slot_width=64 if slots else 0, occurrences=128 if slots else 0,
+                    basis_types=banks, basis_parameters=banks * (2 * 64**2 + 3 * 64),
+                    parameters=PARAMETERS[model])
+    for key, value in expected.items():
+        require(stats[key] == value, f"{model}: incorrect architecture field {key}")
+    if not slots:
+        require(not stats["layout"], "dense unexpectedly has slot layout")
+        return None
+    layout = stats["layout"]
+    counts = Counter(bank for layer in layout for bank in layer)
+    require(len(layout) == 8 and all(len(layer) == 16 for layer in layout)
+            and counts == dict.fromkeys(range(banks), 128 // banks), f"{model}: incorrect bank use")
+    return stats["initial_type_layout"] if model == "motif_untied" else layout
+
+
 def audit_run(path, regime):
     events = read_jsonl(path)
     config = events[0]
@@ -142,6 +166,7 @@ def audit_run(path, regime):
                     grad_clip=1.0, peak_lr=0.001, terminal_lr=0.0001)
     for key, value in settings.items():
         require(config[key] == value, f"{path}: unexpected {key}: {config[key]}")
+    layout = shared_layout(config)
     require("RTX 5070 Ti" in config["device"], f"{path}: unexpected GPU")
     splits = ("train",) if regime == "calibration" else ("train", "val")
     for split in splits:
@@ -213,6 +238,7 @@ def audit_run(path, regime):
             test = row
     result = {"path": str(path), "model": model, "seed": seed, "started": config["utc"],
               "order_sha256": config["order_sha256"], "source_hashes": config["sources"],
+              "initial_type_layout": layout,
               "budget": config["budget_seconds"], "tolerance": config["tolerance_seconds"],
               "steps_planned": steps, "finished": final["utc"] if final else None,
               "validation_history": trajectory, "test_at": test["utc"] if test else None}
@@ -343,6 +369,9 @@ def audit_regime(root, regime, calibration):
         attempts.extend(history)
         if selected:
             seeds[seed] = selected
+    layouts = [row["initial_type_layout"] for row in attempts if row["initial_type_layout"] is not None]
+    require(not layouts or all(layout == layouts[0] for layout in layouts),
+            f"{regime}: shared-8 and untied use different starting type layouts")
     means = {}
     for model in VARIANTS:
         rows = [group[model] for group in seeds.values() if model in group]
@@ -631,12 +660,20 @@ def main():
     parser.add_argument("--archive", type=Path, default=ROOT / "results/lm_large")
     parser.add_argument("--runs", type=Path, default=ROOT / "experiments/gpu_5070ti")
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--sources", type=Path, help="verify logged source digests against these files")
     args = parser.parse_args()
     calibration = audit_calibration(args.runs / "calibration")
     result = {"archive": audit_archive(args.archive), "calibration": calibration,
               "corpus_preflight": audit_corpus_preflight(args.runs / "corpus-preflight.json")}
     for regime in ("time", "bytes"):
         result[regime] = audit_regime(args.runs, regime, calibration)
+    if args.sources:
+        runs = list(calibration["runs"].values()) + result["time"]["attempts"] + result["bytes"]["attempts"]
+        digests = {name: hashlib.sha256((args.sources / name).read_bytes()).hexdigest()
+                   for name in sorted({name for row in runs for name in row["source_hashes"]})}
+        for row in runs:
+            require(row["source_hashes"] == digests, f"{row['path']}: logged source digest mismatch")
+        result["source_hashes"] = digests
     if args.report:
         result["report"] = check_report(args.report, result)
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
