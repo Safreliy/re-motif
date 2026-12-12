@@ -666,8 +666,7 @@ def calibrations(root):
 
 def protocol(root, time_runs):
     calibration_table, calibrated_budget = calibrations(root)
-    paths = [p for p in (ROOT / "docs").glob("lm_rtx5070ti*.md")]
-    paths.extend(p for p in (root / "README.md",) if p.is_file())
+    paths = [p for p in (ROOT / "docs/lm_rtx5070ti_protocol.md", root / "README.md") if p.is_file()]
     links = " · ".join(link(p) for p in sorted(paths))
     detail = (
         "<p>Запланированы парные seed 42–46 с чередованием порядка Dense, Shared-8 и раздельных весов. "
@@ -719,6 +718,13 @@ def reproduce(root, runs):
         '<code>python lm_large_data.py --out data_large_clean</code>. Команда загружает исходные данные '
         'WikiText-103. Для построения этого HTML корпус и веса не нужны.</p>'
     )
+    auditor = ROOT / "audit_lm_5070ti.py"
+    if auditor.is_file():
+        steps += (
+            f"<p>Независимый пересчёт использует сырые журналы и проверяет числа "
+            f"в итоговых таблицах. {link(auditor, 'Скрипт аудита')}</p>"
+            "<pre><code>python audit_lm_5070ti.py --report REPORT.html</code></pre>"
+        )
     if example:
         config = example.config
         log = f"runs/reproduce/{example.model}-s{example.seed}.jsonl"
@@ -983,6 +989,9 @@ def generate(root):
             "проверке CPU FP64 и BF16, градиенты банка уложились в численный допуск. "
             f"{link(hoisted, 'Ускорение обучения и проверка градиентов')}</p>"
         )
+    if any(not read_json(gate)["accepted"] for gate in (root / "attempts/time").glob("s*/a*/gate.json")):
+        limits += ("<p>Часть раундов не уложилась в допуск по времени. Журналы фиксируют величину "
+                   "отклонений. Причина изменения скорости между попытками осталась открытой.</p>")
     limits += training_microbenchmark(root)
     if not series["bytes"] and sample:
         limits += (
