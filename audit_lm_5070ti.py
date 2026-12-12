@@ -7,7 +7,8 @@ import json
 import math
 import statistics
 from datetime import datetime
-from itertools import product
+from decimal import Decimal
+from html.parser import HTMLParser
 from pathlib import Path
 
 
@@ -39,6 +40,12 @@ DATA = {
     "val": (1_144_248, "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f"),
     "test": (1_287_656, "bbf94c53a05abe9ee670d3b6343608095822c85e26de37c70b24fc571964574a"),
 }
+CALIBRATION_SHA256 = {
+    "dense": "3de2c13d9b887da7c62b7444d126a69ff3a349321bb9aa7834b87da28bb722fc",
+    "motif_small": "f4af9f7c561f853150bb490c933cc7e8df227482912c223f9e28775fff096ea1",
+    "motif_untied": "6f89e48c937908ad97bb3a23325c407922c153b67ee2e53b5657e6d0f7f0dab8",
+}
+MODEL_LABELS = {"dense": "Dense", "motif_small": "Shared-8", "motif_untied": "Раздельные веса"}
 
 
 def require(condition, message):
@@ -227,58 +234,113 @@ def audit_calibration(root):
             if (row := audit_run(path, "calibration"))["finished"]}
     if set(rows) != set(VARIANTS):
         return {"runs": rows, "budget": None}
+    for model, row in rows.items():
+        actual = hashlib.sha256(Path(row["path"]).read_bytes()).hexdigest()
+        require(actual == CALIBRATION_SHA256[model], f"{row['path']}: calibration log digest changed")
     budget = round(STEPS_PER_PASS * rows["dense"]["seconds_per_step"])
     planned = {variant: min(STEPS_PER_PASS, round(budget / row["seconds_per_step"]))
                for variant, row in rows.items()}
     return {"runs": rows, "budget": budget, "tolerance": 0.02 * budget, "planned_steps": planned}
 
 
-def audit_regime(root, regime, calibration):
-    attempts = sorted((audit_run(path, regime) for path in root.rglob("*.jsonl")),
-                      key=lambda row: row["started"])
-    seeds, decision = {}, {}
-    for seed in SEEDS:
-        group = [row for row in attempts if row["seed"] == seed]
-        first_models = tuple(dict.fromkeys(row["model"] for row in group))
-        require(len({row["order_sha256"] for row in group}) <= 1, f"seed {seed}: different data order")
-        tested = [row for row in group if row["test_at"]]
-        if regime == "bytes":
-            require(len({row["model"] for row in tested}) == len(tested), f"seed {seed}: duplicate test")
-            seeds[seed] = {row["model"]: row for row in tested}
-            continue
-        if not group:
-            decision[seed] = {"state": "unstarted"}
-            continue
-        require(first_models == RUN_ORDER[seed][:len(first_models)], f"seed {seed}: order {first_models}")
-        budget = calibration["budget"]
-        require(budget is not None, f"seed {seed}: time run without calibration")
-        variants = {name: [row for row in group if row["model"] == name] for name in VARIANTS}
-        for model, runs in variants.items():
-            expected = calibration["planned_steps"][model]
-            for row in runs:
-                require(row["budget"] == budget, f"{row['path']}: deviating time budget")
-                check_close(row["tolerance"], calibration["tolerance"], f"{row['path']}: tolerance")
-                require(row["steps_planned"] == expected, f"{row['path']}: expected {expected} steps")
-                if row["finished"]:
-                    expected = min(STEPS_PER_PASS, round(row["steps"] * budget / row["seconds"]))
+def audit_corpus_preflight(path):
+    if not path.is_file():
+        return None
+    observed = {row["Name"]: (row["Bytes"], row["SHA256"].lower()) for row in read_json(path)}
+    require(observed == {f"{split}.bin": data for split, data in DATA.items()},
+            f"{path}: effective corpus differs from the preregistered corpus")
+    return observed
 
-        completed = [[row for row in variants[model] if row["finished"]] for model in VARIANTS]
-        combinations = [dict(zip(VARIANTS, rows, strict=True)) for rows in product(*completed)]
-        choices = [rows for rows in combinations if not timing_violations(rows, budget)]
-        selected = min(choices, key=lambda rows: max(row["finished"] for row in rows.values())) if choices else {}
-        require(all(row is selected.get(row["model"]) for row in tested),
-                f"seed {seed}: test outside the first time-matched triple")
-        if tested:
-            require(min(row["test_at"] for row in tested) >= max(row["finished"] for row in selected.values()),
-                    f"seed {seed}: test before the timing gate")
-        if len(tested) == len(VARIANTS):
+
+def replay_seed(root, regime, seed, calibration):
+    order = RUN_ORDER[seed]
+    attempts_path = root / "attempts" / regime / f"s{seed}"
+    rounds = sorted(path for path in attempts_path.glob("a*") if path.is_dir())
+    copies = sorted((root / regime).glob(f"*-s{seed}.jsonl"))
+    require(len(rounds) <= (3 if regime == "time" else 1), f"{regime}/{seed}: too many rounds")
+    if not rounds:
+        require(not copies, f"{regime}/{seed}: accepted logs lack attempts")
+        return {}, [], {"state": "unstarted", "rounds": []}
+    budget = calibration["budget"] if regime == "time" else None
+    require(regime != "time" or budget is not None, f"{regime}/{seed}: no calibration")
+    planned = calibration["planned_steps"].copy() if budget else dict.fromkeys(order, STEPS_PER_PASS)
+    tolerance = 0.02 * budget if budget else None
+    latest, selected, attempts, decisions = {}, {}, [], []
+    redo = order
+    for index, path in enumerate(rounds):
+        require(not selected and path.name == f"a{index:02}", f"{path}: unexpected round")
+        rows = sorted((audit_run(file, regime) for file in path.glob("*.jsonl")),
+                      key=lambda row: row["started"])
+        require(tuple(row["model"] for row in rows) == redo[:len(rows)], f"{path}: run order")
+        for row in rows:
+            model = row["model"]
+            require(row["seed"] == seed and row["steps_planned"] == planned[model],
+                    f"{row['path']}: expected seed {seed} and {planned[model]} steps")
+            require(row["budget"] == budget and row["tolerance"] == tolerance,
+                    f"{row['path']}: deviating budget or tolerance")
+            if attempts and attempts[-1]["finished"]:
+                require(row["started"] >= attempts[-1]["finished"], f"{path}: overlapping train logs")
+            attempts.append(row)
+            latest[model] = row
+        gate_path = path / "gate.json"
+        if not gate_path.is_file():
+            require(index == len(rounds) - 1, f"{path}: missing decision for closed round")
+            break
+        require(tuple(row["model"] for row in rows) == redo and all(row["finished"] for row in latest.values()),
+                f"{path}: gate before training finished")
+        violations = timing_violations(latest, budget) if budget else []
+        seconds = {model: row["seconds"] for model, row in latest.items()}
+        spread = max(seconds.values()) - min(seconds.values())
+        gate = read_json(gate_path)
+        paths = {model: Path(row["path"]).relative_to(root).as_posix() for model, row in latest.items()}
+        require(gate["seed"] == seed and gate["regime"] == regime
+                and gate["training_order"] == list(redo) and gate["run_paths"] == paths
+                and gate["accepted"] == (not violations) and gate["budget_seconds"] == budget
+                and gate["tolerance_seconds"] == tolerance and gate["train_seconds"] == seconds,
+                f"{gate_path}: different decision from independent calculation")
+        check_close(gate["spread_seconds"], spread, f"{gate_path}: timing spread")
+        decisions.append({"round": path.name, "accepted": not violations, "spread": spread,
+                          "violations": violations})
+        if not violations:
+            selected = latest.copy()
+            continue
+        distance = {model: abs(seconds[model] - budget) for model in order}
+        redo = tuple(model for model in order if distance[model] > tolerance)
+        if not redo:
+            redo = (max(order, key=distance.__getitem__),)
+        for model in redo:
+            planned[model] = min(STEPS_PER_PASS, max(2, round(latest[model]["steps"] * budget / seconds[model])))
+
+    require(len({row["order_sha256"] for row in attempts}) <= 1, f"{regime}/{seed}: different data order")
+    tested = [row for row in attempts if row["test_at"]]
+    require(all(row is selected.get(row["model"]) for row in tested), f"{regime}/{seed}: test outside gate")
+    if tested:
+        require(min(row["test_at"] for row in tested) >= max(row["finished"] for row in selected.values()),
+                f"{regime}/{seed}: test before final training")
+    for file in copies:
+        matches = [Path(row["path"]) for row in tested if Path(row["path"]).name == file.name]
+        require(len(matches) == 1 and matches[0].read_bytes() == file.read_bytes(),
+                f"{file}: accepted copy differs from attempt")
+    if len(copies) == len(VARIANTS):
+        require(len(tested) == len(VARIANTS), f"{regime}/{seed}: incomplete accepted result")
+        filename = f"gate-s{seed}.json"
+        require((root / regime / filename).read_bytes() == (rounds[-1] / "gate.json").read_bytes(),
+                f"{regime}/{seed}: accepted gate copy differs from attempt")
+        state = "accepted"
+    else:
+        state = "incomplete"
+    return selected if state == "accepted" else {}, attempts, {
+        "state": state, "tests": len(tested), "rounds": decisions,
+    }
+
+
+def audit_regime(root, regime, calibration):
+    seeds, attempts, decision = {}, [], {}
+    for seed in SEEDS:
+        selected, history, decision[seed] = replay_seed(root, regime, seed, calibration)
+        attempts.extend(history)
+        if selected:
             seeds[seed] = selected
-            decision[seed] = {"state": "accepted", "spread": max(row["seconds"] for row in tested)
-                              - min(row["seconds"] for row in tested)}
-        else:
-            last = combinations[-1] if combinations else {}
-            decision[seed] = {"state": "incomplete", "tests": len(tested),
-                              "last_timing_violations": timing_violations(last, budget) if last else []}
     means = {}
     for model in VARIANTS:
         rows = [group[model] for group in seeds.values() if model in group]
@@ -363,15 +425,132 @@ def audit_archive(root):
             "contrasts": paired_deltas(seeds, (("motif_small", "dense"), ("motif", "dense")))}
 
 
+class ReportTables(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.tables = {}
+        self.table = None
+        self.row = None
+        self.cell = None
+        self.caption = ""
+        self.table_id = None
+        self.ids = set()
+        self.fragments = set()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if identifier := attrs.get("id"):
+            require(identifier not in self.ids, f"report duplicate id {identifier}")
+            self.ids.add(identifier)
+        if tag == "html":
+            require(attrs.get("lang") == "ru", "report must declare Russian language")
+        if tag == "a" and attrs.get("href", "").startswith("#"):
+            self.fragments.add(attrs["href"][1:])
+        for attr in ("src", "srcset", "poster", "data", "href" if tag == "link" else None):
+            if attr in attrs and attrs[attr]:
+                require(attrs[attr].startswith("data:"), f"report resource needs an external file: {tag}/{attr}")
+        if tag == "table":
+            require(self.table is None, "unexpected nested report table")
+            self.table, self.table_id, self.caption = [], attrs.get("id"), ""
+        if self.table is not None:
+            if tag == "tr":
+                self.row = []
+            if tag in {"caption", "td", "th"}:
+                self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag in {"caption", "td", "th"} and self.cell is not None:
+            content = "".join(self.cell).strip()
+            if tag == "caption":
+                self.caption = content
+            else:
+                self.row.append(content)
+            self.cell = None
+        if tag == "tr" and self.row is not None:
+            self.table.append(self.row)
+            self.row = None
+        if tag == "table":
+            self.tables[self.table_id or self.caption] = self.table
+            self.table = None
+
+
+def check_display(text, expected):
+    if isinstance(expected, str):
+        require(text == expected, f"report cell {text!r} != {expected!r}")
+        return
+    displayed = Decimal("".join(text.split()).replace(",", ".").replace("−", "-"))
+    tolerance = 0.50000001 * 10.0 ** displayed.as_tuple().exponent
+    check_close(float(displayed), expected, f"report cell {text!r}", absolute=tolerance, relative=0)
+
+
+def check_table(actual, expected):
+    require(len(actual) == len(expected), "report table row count")
+    for cells, row in zip(actual, expected, strict=True):
+        require(len(cells) == len(row), f"report column count: {cells}")
+        for text, value in zip(cells, row, strict=True):
+            check_display(text, value)
+
+
+def check_report(path, audit):
+    html = path.read_text(encoding="utf-8")
+    require("@import" not in html, "report references a CSS import")
+    parser = ReportTables()
+    parser.feed(html)
+    parser.close()
+    require(not parser.fragments - parser.ids, f"report broken anchors: {parser.fragments - parser.ids}")
+    tables = parser.tables
+    checked = []
+    if audit["calibration"]["budget"] is not None:
+        rows = [audit["calibration"]["runs"][model] for model in VARIANTS]
+        key = "calibration-endpoints"
+        check_table(tables[key][1:], [
+            [f"{MODEL_LABELS[row['model']]} · {row['seed']}", len(row["calibrated_blocks"]),
+             row["steps"], row["targets"], row["seconds"], row["seconds_per_step"] * 1000,
+             row["bytes_per_second"]] for row in rows
+        ])
+        checked.append(key)
+    key = "Ожидаемые SHA-256 очищенных двоичных потоков из архивного манифеста"
+    check_table(tables[key][1:], [[split, *data] for split, data in DATA.items()])
+    checked.append(key)
+    key = "Аналитические характеристики FFN при контексте 256"
+    factor = 8 * 2 * 256
+    phase_mac = 8 * 16 * 2 * 64 ** 2
+    check_table(tables[key][1:], [
+        [MODEL_LABELS["dense"], PARAMETERS["dense"], 0, 0, factor * 1088, 8 * 1088],
+        [MODEL_LABELS["motif_small"], PARAMETERS["motif_small"], 8, 16,
+         factor * 1024 + phase_mac, 8 * 16 * 64 * 3],
+        [MODEL_LABELS["motif_untied"], PARAMETERS["motif_untied"], 128, 1,
+         factor * 1024 + phase_mac, 8 * 16 * 64 * 3],
+    ])
+    checked.append(key)
+    key = "archive-endpoints"
+    archive = audit["archive"]["means"]
+    for cells, (model, label) in zip(tables[key][1:], zip(ARCHIVE_VARIANTS, ("Dense", "32 типа", "8 типов")),
+                                     strict=True):
+        score, sd = cells[1].split(" ± ")
+        check_table([[cells[0], score, sd, cells[2]]],
+                    [[label, archive[model]["test_bpb"], archive[model]["test_sd"], archive[model]["seconds"]]])
+    checked.append(key)
+    return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked))}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", type=Path, default=ROOT / "results/lm_large")
     parser.add_argument("--runs", type=Path, default=ROOT / "experiments/gpu_5070ti")
+    parser.add_argument("--report", type=Path)
     args = parser.parse_args()
     calibration = audit_calibration(args.runs / "calibration")
-    result = {"archive": audit_archive(args.archive), "calibration": calibration}
+    result = {"archive": audit_archive(args.archive), "calibration": calibration,
+              "corpus_preflight": audit_corpus_preflight(args.runs / "corpus-preflight.json")}
     for regime in ("time", "bytes"):
-        result[regime] = audit_regime(args.runs / regime, regime, calibration)
+        result[regime] = audit_regime(args.runs, regime, calibration)
+    if args.report:
+        result["report"] = check_report(args.report, result)
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
 
 
