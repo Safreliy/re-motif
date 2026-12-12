@@ -54,9 +54,11 @@ class PackedLayer(nn.Module):
             if key not in packed_groups:
                 weight = basis.weight[types]
                 if quantize:
-                    scale = weight.abs().amax(dim=-2, keepdim=True).clamp_min(1e-12) / 127
-                    codes = (weight / scale).round().to(torch.int8)
-                    weight = codes.to(weight.dtype) * scale
+                    quantization_dtype = torch.float64 if weight.dtype == torch.float64 else torch.float32
+                    dequantized = weight.to(quantization_dtype)
+                    scale = dequantized.abs().amax(dim=-2, keepdim=True).clamp_min(1e-12) / 127
+                    codes = (dequantized / scale).round().clamp(-127, 127).to(torch.int8)
+                    weight = codes.to(quantization_dtype) * scale
                 packed_groups[key] = PackedGroup(weight.to(dtype), basis.bias[types].to(dtype), repeat)
             self.groups.append(packed_groups[key])
         self.order = order
