@@ -314,6 +314,36 @@ def selected_runs(regime, runs):
     return [run for run in runs if run.eligible]
 
 
+def attempt_summary(root):
+    gates = sorted((root / "attempts/time").glob("s*/a*/gate.json"))
+    if not gates:
+        return ""
+    rows = []
+    for path in gates:
+        gate = read_json(path)
+        measurements = gate["train_seconds"]
+        times = list(measurements.values())
+        spread = max(times) - min(times)
+        tolerance = gate["tolerance_seconds"]
+        allowed = spread <= tolerance and all(abs(value - gate["budget_seconds"]) <= tolerance for value in times)
+        if gate["accepted"] != allowed or not math.isclose(spread, gate["spread_seconds"], abs_tol=1e-7):
+            raise ValueError(f"{path}: inconsistent time gate")
+        order = " → ".join(display_model(model) for model in gate["training_order"])
+        label = f"{gate['seed']} · {path.parent.name}"
+        rows.append([
+            link(path, label), escape(order), *[number(measurements[model], 2) for model in MODELS if model in PRIMARY_MODELS],
+            number(spread, 2), Best("Принята") if allowed else "Повтор",
+        ])
+    return (
+        "<h3>Проверка допуска и повторы</h3>"
+        "<p>В строке указаны последние доступные конечные точки трёх моделей. "
+        "В столбце порядка перечислены только запуски, выполненные в этом раунде. "
+        "Число шагов для повторов корректируется по измеренному времени.</p>"
+        + table(["Seed · раунд", "Порядок в раунде", "Dense, с", "Shared-8, с", "Раздельные веса, с", "Размах, с", "Допуск"],
+                rows, "Проверки времени до оценки test", table_id="time-attempts")
+    )
+
+
 def endpoint_summary(regime, chosen):
     rows = []
     if not chosen:
@@ -371,7 +401,7 @@ def endpoints(regime, runs):
         elif run in chosen:
             status = "Принят"
         else:
-            status = "Тройка вне допуска"
+            status = "Тройка не включена"
         vram = final.get("peak_vram_bytes")
         run_label = f"{link(run.path, display_model(run.model))} · {run.seed}"
         if sum(other.model == run.model and other.seed == run.seed for other in runs) > 1:
@@ -646,7 +676,7 @@ def reproduce(root, runs):
                     and run.config.get("budget_seconds") is not None), None)
     files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".txt", ".log"})
     entries = [link(path) for path in files]
-    entries += [link(root / part) for part in ("calibration", "time", "bytes") if (root / part).is_dir()]
+    entries += [link(root / part) for part in ("calibration", "time", "bytes", "attempts") if (root / part).is_dir()]
     steps = (
         '<p>Для подготовки очищенных потоков с зафиксированными SHA‑256 используйте '
         '<code>python lm_large_data.py --out data_large_clean</code>. Команда загружает исходные данные '
@@ -770,6 +800,34 @@ def inference():
     return "".join(sections)
 
 
+def training_microbenchmark(root):
+    files = sorted(root.rglob("hoisted_shared8_cuda.jsonl"))
+    if not files:
+        return ""
+    parts = ["<h3>Микробенчмарк ускорения обучения</h3>"]
+    for path in files:
+        header, *records = [json.loads(line) for line in path.read_text(encoding="utf-8-sig").splitlines() if line.strip()]
+        groups = {}
+        for row in records:
+            groups.setdefault(row["variant"], []).append(row)
+        cells = []
+        for variant, group in groups.items():
+            durations = [row["seconds"] / row["steps"] * 1000 for row in group]
+            peaks = [row["peak_allocated_bytes"] for row in group if row["peak_allocated_bytes"] is not None]
+            label = "Shared-8 с выборкой в начале" if variant == "hoisted_shared8" else display_model(variant)
+            cells.append([escape(label), str(len(group)), number(median(durations), 3),
+                          number(median(row["bytes_per_second"] for row in group)),
+                          number(max(peaks) / 2**30 if peaks else None, 3)])
+        device = escape(header["device"])
+        parts.append(
+            f"<p>{device}, {escape(header['precision'])}. Синтетические шаги с одинаковой "
+            f"конфигурацией батча для Dense и двух Shared-8. {link(path, 'Сырые замеры')}</p>"
+        )
+        parts.append(table(["Модель", "Раундов", "Медиана, мс/шаг", "Медиана, байт/с", "Макс. пик, ГиБ"],
+                           cells, "Обучающий шаг. Измерения на синтетических входах"))
+    return "".join(parts)
+
+
 def generate(root):
     series = read_series(root)
     train_runs = series["time"]
@@ -816,6 +874,7 @@ def generate(root):
             "проверке CPU FP64 и BF16, градиенты банка уложились в численный допуск. "
             f"{link(hoisted, 'Ускорение обучения и проверка градиентов')}</p>"
         )
+    limits += training_microbenchmark(root)
     if not series["bytes"] and sample:
         limits += (
             "<p>Для разделения эффекта пропускной способности и эффекта числа обучающих целей "
@@ -830,7 +889,7 @@ def generate(root):
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
         answer=answer(train_runs), protocol=protocol(root, train_runs),
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
-        endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()),
+        endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()) + attempt_summary(root),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
         limits=limits, reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(),
     )
