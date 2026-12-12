@@ -532,6 +532,8 @@ def check_display(text, expected):
         require(text == expected, f"report cell {text!r} != {expected!r}")
         return
     displayed = Decimal("".join(text.split()).replace(",", ".").replace("−", "-"))
+    if displayed == 0 and displayed.as_tuple().exponent == 0:
+        require(expected == 0, f"report cell {text!r} is not the true zero {expected!r}")
     tolerance = 0.50000001 * 10.0 ** displayed.as_tuple().exponent
     check_close(float(displayed), expected, f"report cell {text!r}", absolute=tolerance, relative=0)
 
@@ -665,7 +667,46 @@ def check_main_plots(charts, result):
     return counts
 
 
-def check_report(path, audit):
+def check_cpu_inference(tables, root):
+    cpu_path = root / "cpu.json"
+    equivalence_path = root / "equivalence_cpu.json"
+    if not cpu_path.is_file() or not equivalence_path.is_file():
+        return []
+    cpu, equivalence = read_json(cpu_path), read_json(equivalence_path)
+    require(cpu["device"] == equivalence["device"] == "cpu", "CPU inference device")
+    timings = {}
+    for row in cpu["rows"]:
+        samples = row["ms_per_call_samples"]
+        require(len(samples) == cpu["samples"] and min(samples) > 0, "invalid CPU timing samples")
+        median = statistics.median(samples)
+        check_close(row["ms_per_call_median"], median, "CPU inference timing median")
+        timings[row["case"], row["batch"], row["context"], row["model"]] = median
+    models = ("shared8", "packed_slots", "packed_grouped", "dense")
+    cpu_rows = []
+    for index in (("prefill", 1, 256), ("prefill", 2, 256), ("decode", 1, 256), ("decode", 2, 256)):
+        cpu_rows.append([*index, *(timings[(*index, model)] for model in models)])
+    check_table(tables["inference-cpu"][1:], cpu_rows)
+
+    maximums = []
+    metrics = ("logits", "cached_logits", "hidden_input_gradient")
+    for dtype in ("fp64", "fp32", "bf16"):
+        rows = [row for row in equivalence["exact"] if row["precision"] == dtype]
+        errors = [max(row[key]["max_abs"] for row in rows if key in row) for key in metrics]
+        maximums.append([dtype.upper(), *errors])
+    check_table(tables["inference-equivalence"][1:], maximums)
+
+    approximations = {row["strategy"]: row for row in equivalence["approximations"]}
+    approximation_rows = []
+    for name, label in (("drop_last", "Удаление последней фазы"),
+                        ("linear_last", "Линеаризация последней фазы"),
+                        ("int8_weight", "Квантование фазовых весов в int8")):
+        row = approximations[name]
+        approximation_rows.append([label, row["logits"]["relative_l2"], 100 * row["argmax_agreement"]])
+    check_table(tables["inference-approximations"][1:], approximation_rows)
+    return ["inference-cpu", "inference-equivalence", "inference-approximations"]
+
+
+def check_report(path, audit, inference=ROOT / "experiments/inference/results"):
     html = path.read_text(encoding="utf-8")
     require("@import" not in html, "report references a CSS import")
     parser = ReportTables()
@@ -708,6 +749,7 @@ def check_report(path, audit):
     for regime in ("time", "bytes"):
         checked.extend(check_regime_report(tables, regime, audit))
     checked.extend(check_attempts_report(tables, audit["time"]))
+    checked.extend(check_cpu_inference(tables, inference))
     return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked)),
             "checked_plot_points": check_main_plots(parser.charts, audit["time"])}
 
@@ -717,6 +759,7 @@ def main():
     parser.add_argument("--archive", type=Path, default=ROOT / "results/lm_large")
     parser.add_argument("--runs", type=Path, default=ROOT / "experiments/gpu_5070ti")
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--inference", type=Path, default=ROOT / "experiments/inference/results")
     parser.add_argument("--sources", type=Path, help="verify logged source digests against these files")
     args = parser.parse_args()
     calibration = audit_calibration(args.runs / "calibration")
@@ -732,7 +775,7 @@ def main():
             require(row["source_hashes"] == digests, f"{row['path']}: logged source digest mismatch")
         result["source_hashes"] = digests
     if args.report:
-        result["report"] = check_report(args.report, result)
+        result["report"] = check_report(args.report, result, args.inference)
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
 
 
