@@ -335,9 +335,18 @@ def equal_bytes_answer(runs):
         return ""
     budgets = {run.targets for run in runs if run.eligible}
     equal_size = f" На модель пришлось {number(budgets.pop())} целевых байтов." if len(budgets) == 1 else ""
+    dense_pairs = pair_deltas(runs, *COMPARISONS[0])
+    penalty = ""
+    if dense_pairs:
+        s_time = mean(shared.seconds for shared, _ in dense_pairs.values())
+        d_time = mean(dense.seconds for _, dense in dense_pairs.values())
+        penalty = (
+            f" Среднее время Shared-8 — {number(s_time, 2)} с против {number(d_time, 2)} с у Dense "
+            f"({number(s_time / d_time, 2)}×)."
+        )
     return (
         '<aside class="callout"><p><b>Новые запуски при равных байтах.</b>'
-        f'{equal_size} {" ".join(parts)} <a href="#bytes-pairs">Парные разности по seed</a></p></aside>'
+        f'{equal_size} {" ".join(parts)}{penalty} <a href="#bytes-pairs">Парные разности по seed</a></p></aside>'
     )
 
 
