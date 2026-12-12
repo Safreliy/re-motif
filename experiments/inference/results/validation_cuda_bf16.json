@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "precision": "bf16",
+  "data": {
+    "split": "validation",
+    "stream_sha256": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f",
+    "prefix_sha256": "f796d060c8ce0e13e5d09a47cc107f476f98f0e043e9757bc645e441b221e8c7",
+    "start_byte_offset": 0,
+    "targets": 32768,
+    "context": 256,
+    "batch": 8
+  },
+  "checkpoint_sha256": "4b9cf17fc2425eff712ba8382c190541055efe8f904aca4fb9d313a49f8971f9",
+  "models": {
+    "shared8": {
+      "bpb": 1.674660422572392,
+      "delta_bpb_vs_shared8": 0.0,
+      "max_abs_logit_delta": 0.0,
+      "rms_logit_delta": 0.0,
+      "relative_l2_logit_delta": 0.0,
+      "argmax_agreement": 1.0
+    },
+    "packed_slots": {
+      "bpb": 1.674660422572392,
+      "delta_bpb_vs_shared8": 0.0,
+      "max_abs_logit_delta": 0.0,
+      "rms_logit_delta": 0.0,
+      "relative_l2_logit_delta": 0.0,
+      "argmax_agreement": 1.0
+    },
+    "packed_grouped": {
+      "bpb": 1.6747032055230173,
+      "delta_bpb_vs_shared8": 4.2782950625199914e-05,
+      "max_abs_logit_delta": 0.1875,
+      "rms_logit_delta": 0.02370734325184244,
+      "relative_l2_logit_delta": 0.0029003383898907327,
+      "argmax_agreement": 0.996734619140625
+    },
+    "int8_weight": {
+      "bpb": 1.6745521997715163,
+      "delta_bpb_vs_shared8": -0.0001082228008757838,
+      "max_abs_logit_delta": 0.46875,
+      "rms_logit_delta": 0.03409333062753265,
+      "relative_l2_logit_delta": 0.004170952206995431,
+      "argmax_agreement": 0.994354248046875
+    },
+    "drop_last": {
+      "bpb": 3.3392970184191517,
+      "delta_bpb_vs_shared8": 1.6646365958467595,
+      "max_abs_logit_delta": 14.734375,
+      "rms_logit_delta": 2.363456801823507,
+      "relative_l2_logit_delta": 0.28914351230158875,
+      "argmax_agreement": 0.421783447265625
+    },
+    "linear_last": {
+      "bpb": 1.7175582739874298,
+      "delta_bpb_vs_shared8": 0.04289785141503768,
+      "max_abs_logit_delta": 7.4375,
+      "rms_logit_delta": 1.231883173484956,
+      "relative_l2_logit_delta": 0.15070765298178967,
+      "argmax_agreement": 0.909210205078125
+    }
+  }
+}
