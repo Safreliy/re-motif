@@ -804,12 +804,16 @@ def inference_timings(path):
         rows = []
         for (case, batch, context), timings in sorted(medians.items(), key=lambda pair: (pair[0][0] != "prefill", pair[0])):
             best = min(timings.values())
+            places = 2 if device == "cpu" else 3
             timings_cells = [
-                Best(number(timings[variant], 2)) if timings.get(variant) == best else number(timings.get(variant), 2)
+                Best(number(timings[variant], places))
+                if timings.get(variant) == best else number(timings.get(variant), places)
                 for variant in strategies
             ]
             rows.append([escape(case), str(batch), str(context), *timings_cells])
         label = "Eager" if mode == "eager" else "CUDA Graph replay"
+        if mode == "eager" and "cuda_graph" in groups:
+            label += " в сессии захвата графов"
         table_suffix = "" if mode == "eager" else "-graph"
         sections.append(table(
             ["Режим", "Батч", "Контекст, байт", *strategies.values()], rows,
@@ -824,6 +828,18 @@ def inference_timings(path):
             f"до {number(max(capture), 2)} мс. "
             "Replay проверен относительно eager для каждого варианта на исходном входе и после замены последнего токена.</p>"
         )
+        same_session = groups["eager"]
+        replay = groups["cuda_graph"]
+        decode = next((shape for shape in replay if shape[0] == "decode" and shape[1] == 1), None)
+        if decode in same_session:
+            before = same_session[decode]["shared8"]
+            after = replay[decode]["shared8"]
+            sections.append(
+                f"<p>При decode с батчем 1 исходный Shared-8 в одной сессии занял "
+                f"{number(before, 3)} мс в eager и {number(after, 3)} мс при replay. "
+                f"Упаковка слотов дала {number(replay[decode]['packed_slots'], 3)} мс, "
+                f"Dense — {number(replay[decode]['dense'], 3)} мс в том же replay.</p>"
+            )
     return "".join(sections)
 
 
@@ -860,7 +876,7 @@ def inference_equivalence(path):
                 for case in approximations]
         result += table(
             ["Приближение", "Отн. ошибка logits, L2", "Совпадение argmax, %"], rows,
-            "Приближения. Сравнение с исходным Shared-8 на синтетическом входе",
+            f"Приближения FP32. Сравнение с исходным Shared-8 на синтетическом входе, {device}",
             table_id=f"inference-approximations{suffix}",
         )
         result += "<p>Удаление и линеаризация последней фазы меняют выходы на синтетических входах.</p>"
