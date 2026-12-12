@@ -612,7 +612,7 @@ def archive():
 def calibrations(root):
     runs = [read_run(path, "calibration") for path in sorted((root / "calibration").glob("*.jsonl"))]
     if not runs:
-        return ""
+        return "", None
     rows = []
     budgets = []
     for run in runs:
@@ -627,17 +627,15 @@ def calibrations(root):
         ])
     headers = ["Модель · seed", "Блоков", "Шаги", "Цели, байт", "Σ обучения, с", "Медиана, мс/шаг", "Байт/с"]
     intro = "<h3>Калибровка CUDA</h3><p>Скорость коротких прогонов измерялась без validation и test.</p>"
-    if len(budgets) == 1:
-        budget = budgets[0]
-        intro += (
-            f"<p>Медиана времени шага Dense за три блока × 12&nbsp;288 шагов даёт "
-            f"<b>{budget} с</b> после округления. Допуск 2% составляет <b>{number(budget * .02, 1)} с</b>.</p>"
-        )
-    return intro + table(headers, rows, "Калибровка. Медиана длительности шага по синхронизированным блокам",
-                         table_id="calibration-endpoints")
-
+    calibrated_budget = budgets[0] if len(budgets) == 1 else None
+    return (
+        intro + table(headers, rows, "Калибровка. Медиана длительности шага по синхронизированным блокам",
+                      table_id="calibration-endpoints"),
+        calibrated_budget,
+    )
 
 def protocol(root, time_runs):
+    calibration_table, calibrated_budget = calibrations(root)
     paths = [p for p in (ROOT / "docs").glob("lm_rtx5070ti*.md")]
     paths.extend(p for p in (root / "README.md",) if p.is_file())
     links = " · ".join(link(p) for p in sorted(paths))
@@ -654,12 +652,21 @@ def protocol(root, time_runs):
         "После технического прогрева модель и оптимизатор инициализируются заново.</p>"
     )
     budgets = {(r.config.get("budget_seconds"), r.config.get("tolerance_seconds")) for r in time_runs}
-    for budget, tolerance in sorted(budgets, key=str):
-        if budget is not None:
-            detail += (
-                f"<p>Журналы основной серии задают бюджет <b>{number(budget, 3)} с</b> "
-                f"и допуск <b>{number(tolerance, 3)} с</b>.</p>"
-            )
+    if calibrated_budget is not None:
+        detail += (
+            f"<p>Медиана времени шага Dense за три калибровочных блока × 12&nbsp;288 шагов даёт "
+            f"<b>{calibrated_budget} с</b> после округления. Допуск 2% составляет "
+            f"<b>{number(calibrated_budget * .02, 1)} с</b>. Бюджет и допуск зафиксированы до основной серии.</p>"
+        )
+        if budgets and budgets != {(calibrated_budget, calibrated_budget * .02)}:
+            raise ValueError(f"Time logs disagree with calibration: {budgets}")
+    else:
+        for budget, tolerance in sorted(budgets, key=str):
+            if budget is not None:
+                detail += (
+                    f"<p>Журналы основной серии задают бюджет <b>{number(budget, 3)} с</b> "
+                    f"и допуск <b>{number(tolerance, 3)} с</b>.</p>"
+                )
     hardware = sorted({(r.config.get("device", ""), r.config.get("torch", ""), r.config.get("python", ""))
                        for r in time_runs if r.config.get("device")})
     for device, torch, python in hardware:
@@ -667,7 +674,7 @@ def protocol(root, time_runs):
                    f"PyTorch {escape(torch)}, Python {escape(python)}.</p>")
     if links:
         detail += f"<p>Зафиксированные инструкции и журнал методики. {links}</p>"
-    return detail + calibrations(root)
+    return detail + calibration_table
 
 
 def reproduce(root, runs):
@@ -721,10 +728,12 @@ def inference_timings(path):
     device = escape(data["device"])
     processor = escape(data.get("processor", ""))
     precision = escape(data["precision"])
+    threads = f"{number(data['threads'])} поток CPU, " if device == "cpu" else ""
+    weight_kind = "синтетические веса" if "synthetic" in data["weights"] else "веса обученной модели"
     description = (
         f"<p><b>{device.upper()} {processor}</b>. {precision.upper()}, "
-        f"{number(data['threads'])} поток CPU, {number(data['samples'])} замеров на конфигурацию. "
-        f"Измерения используют синтетические веса и входы. {link(path, 'Сырые времена')}</p>"
+        f"{threads}{number(data['samples'])} замеров на конфигурацию. "
+        f"Входы синтетические, использованы {weight_kind}. {link(path, 'Сырые времена')}</p>"
     )
     return description + table(
         ["Режим", "Батч", "Контекст, байт", *strategies.values()], rows,
@@ -735,9 +744,13 @@ def inference_timings(path):
 
 def inference_equivalence(path):
     data = read_json(path)
+    device = data["device"].upper()
+    suffix = "" if device == "CPU" else "-cuda"
     errors = []
     for precision in ("fp64", "fp32", "bf16"):
         cases = [case for case in data["exact"] if case["precision"] == precision]
+        if not cases:
+            continue
         maxima = []
         for metric in ("logits", "cached_logits", "hidden_input_gradient"):
             values = [case[metric]["max_abs"] for case in cases if metric in case]
@@ -746,11 +759,11 @@ def inference_equivalence(path):
         errors.append([precision.upper(), *maxima])
     result = table(
         ["Точность", "Logits", "Logits с KV-кэшем", "Градиент по скрытому входу"], errors,
-        "Максимальное абсолютное отклонение от исходного Shared-8 по всем синтетическим случаям CPU",
-        table_id="inference-equivalence",
+        f"Максимальное абсолютное отклонение от исходного Shared-8, синтетические входы, {device}",
+        table_id=f"inference-equivalence{suffix}",
     )
     result += (
-        f"<p>Эквивалентные в вещественной арифметике преобразования проверены на CPU с разной "
+        f"<p>Эквивалентные в вещественной арифметике преобразования проверены на {escape(device)} с разной "
         f"точностью вычислений. {link(path, 'Выходы и градиенты')}</p>"
     )
     approximations = data.get("approximations", [])
@@ -763,14 +776,37 @@ def inference_equivalence(path):
         result += table(
             ["Приближение", "Отн. ошибка logits, L2", "Совпадение argmax, %"], rows,
             "Приближения. Сравнение с исходным Shared-8 на синтетическом входе",
-            table_id="inference-approximations",
+            table_id=f"inference-approximations{suffix}",
         )
-        result += ("<p>Удаление и линеаризация последней фазы меняют выходы заметно даже в CPU-проверке. "
-                   "Приближения требуют отдельного сравнения качества на текстовом корпусе.</p>")
+        result += "<p>Удаление и линеаризация последней фазы меняют выходы на синтетических входах.</p>"
     return result
 
 
-def inference():
+def inference_validation(path):
+    data = read_json(path)
+    labels = {
+        "shared8": "Shared-8", "packed_slots": "Упаковка слотов", "packed_grouped": "Группировка по типу",
+        "int8_weight": "Имитация INT8", "drop_last": "Удаление фазы", "linear_last": "Линеаризация фазы",
+    }
+    base = data["models"]["shared8"]["bpb"]
+    rows = []
+    for name, model in data["models"].items():
+        delta = model["bpb"] - base
+        if not math.isclose(delta, model["delta_bpb_vs_shared8"], abs_tol=1e-9, rel_tol=0):
+            raise ValueError(f"{path}: measured BPB delta does not match baseline")
+        rows.append([
+            labels.get(name, escape(name)), number(model["bpb"], 6), number(delta, 6, True),
+            number(model["relative_l2_logit_delta"], 5), number(100 * model["argmax_agreement"], 2),
+        ])
+    return (
+        f"<p>Один обученный чекпоинт Shared-8, {number(data['data']['targets'])} целей из начала validation, "
+        f"точность {escape(data['precision'])}. {link(path, 'Сырые метрики подвыборки')}</p>"
+        + table(["Вариант", "Val BPB", "Δ BPB", "Отн. ошибка logits, L2", "Совпадение argmax, %"], rows,
+                "Проверка инференса на подвыборке validation", table_id="inference-validation")
+    )
+
+
+def inference(gpu_root):
     root = ROOT / "experiments/inference/results"
     path = ROOT / "docs/lm_inference.md"
     sections = [
@@ -782,20 +818,30 @@ def inference():
     ]
     if path.is_file():
         sections.append(f"<p>Реализация, методика и команды. {link(path, 'Отчёт об инференсе')}</p>")
-    eq = root / "equivalence_cpu.json"
-    if eq.is_file():
+    artifacts = sorted({*root.glob("*.json"), *(gpu_root / "inference").glob("*.json")})
+    groups = {"equivalence": [], "timing": [], "validation": []}
+    for file in artifacts:
+        data = read_json(file)
+        if "exact" in data:
+            groups["equivalence"].append(file)
+        elif "rows" in data:
+            groups["timing"].append(file)
+        elif "models" in data and "checkpoint_sha256" in data:
+            groups["validation"].append(file)
+    if groups["equivalence"]:
         sections.append("<h3>Проверка эквивалентности</h3>")
-        sections.append(inference_equivalence(eq))
-    timed = [p for p in (root / "cpu.json", root / "cuda.json") if p.is_file()]
-    if timed:
+        sections.extend(inference_equivalence(file) for file in groups["equivalence"])
+    if groups["validation"]:
+        sections.append("<h3>Качество на обученных весах</h3>")
+        sections.extend(inference_validation(file) for file in groups["validation"])
+    if groups["timing"]:
         sections.append("<h3>Измеренная скорость</h3>")
-        for benchmark in timed:
-            sections.append(inference_timings(benchmark))
-        if (root / "cpu.json") in timed:
+        sections.extend(inference_timings(file) for file in groups["timing"])
+        if (root / "cpu.json") in groups["timing"]:
             sections.append("<p>На CPU упаковка слотов уменьшила измеренную медиану prefill. "
                             "В cached decode ускорение Shared-8 относительно исходной упаковки "
                             "меняло знак в зависимости от батча и способа упаковки.</p>")
-    if (root / "cuda.json") not in timed:
+    if not any(read_json(file)["device"].startswith("cuda") for file in groups["timing"]):
         sections.append('<p class="muted">Замера скорости инференса на RTX 5070 Ti здесь нет.</p>')
     return "".join(sections)
 
@@ -891,7 +937,7 @@ def generate(root):
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
         endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()) + attempt_summary(root),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
-        limits=limits, reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(),
+        limits=limits, reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(root),
     )
 
 
