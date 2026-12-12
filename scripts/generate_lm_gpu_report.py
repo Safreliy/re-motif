@@ -278,7 +278,7 @@ def answer(runs):
             average, scatter, interval = describe_delta(pairs)
             a_mean = mean(a.bpb for a, _ in pairs.values())
             b_mean = mean(b.bpb for _, b in pairs.values())
-            direction = "снизило" if a_mean < b_mean else "повысило" if a_mean > b_mean else "сохранило"
+            direction = "ниже" if a_mean < b_mean else "выше" if a_mean > b_mean else "тем же"
             wins = sum(a.bpb < b.bpb for a, b in pairs.values())
             if right == "dense":
                 conclusion = "Shared-8 выиграл" if a_mean < b_mean else "Dense выиграл" if a_mean > b_mean else "Средние совпали"
@@ -288,7 +288,7 @@ def answer(runs):
                 )
             else:
                 statement = (
-                    f"Переиспользование {direction} средний test BPB при сохранённых фазах. "
+                    f"При сохранённых фазах и равном времени средний test BPB у Shared-8 был {direction}. "
                     f"<b>{number(a_mean, 5)}</b> у Shared-8, <b>{number(b_mean, 5)}</b> у контроля. "
                 )
             a_seconds = mean(a.seconds for a, _ in pairs.values())
@@ -345,21 +345,28 @@ def attempt_summary(root):
         times = list(measurements.values())
         spread = max(times) - min(times)
         tolerance = gate["tolerance_seconds"]
-        allowed = spread <= tolerance and all(abs(value - gate["budget_seconds"]) <= tolerance for value in times)
+        outside = [model for model, seconds in measurements.items() if abs(seconds - gate["budget_seconds"]) > tolerance]
+        allowed = spread <= tolerance and not outside
+        reasons = []
+        if outside:
+            reasons.append(f"Вне индивидуального допуска — {', '.join(display_model(model) for model in outside)}")
+        if spread > tolerance:
+            reasons.append(f"Размах больше {number(tolerance, 2)} с")
         if gate["accepted"] != allowed or not math.isclose(spread, gate["spread_seconds"], abs_tol=1e-7):
             raise ValueError(f"{path}: inconsistent time gate")
         order = " → ".join(display_model(model) for model in gate["training_order"])
         label = f"{gate['seed']} · {path.parent.name}"
         rows.append([
             link(path, label), escape(order), *[number(measurements[model], 2) for model in MODELS if model in PRIMARY_MODELS],
-            number(spread, 2), Best("Принята") if allowed else "Повтор",
+            number(spread, 2), Best("Принята") if allowed else "Отказ",
+            escape(". ".join(reasons)) if reasons else "В допуске",
         ])
     return (
         "<h3>Проверка допуска и повторы</h3>"
         "<p>В строке указаны последние доступные конечные точки трёх моделей. "
         "В столбце порядка перечислены только запуски, выполненные в этом раунде. "
         "Число шагов для повторов корректируется по измеренному времени.</p>"
-        + table(["Seed · раунд", "Порядок в раунде", "Dense, с", "Shared-8, с", "Раздельные веса, с", "Размах, с", "Допуск"],
+        + table(["Seed · раунд", "Порядок в раунде", "Dense, с", "Shared-8, с", "Раздельные веса, с", "Размах, с", "Допуск", "Причина"],
                 rows, "Проверки времени до оценки test", table_id="time-attempts")
     )
 
@@ -866,6 +873,38 @@ def inference(gpu_root):
     return "".join(sections)
 
 
+def interpretation(series):
+    shared_versus_untied = COMPARISONS[1]
+    time_pairs = pair_deltas(series["time"], *shared_versus_untied)
+    byte_pairs = pair_deltas(series["bytes"], *shared_versus_untied)
+    if not time_pairs and not byte_pairs:
+        return ""
+    bits = ["<h3>Что меняет разделение весов</h3>"]
+    unequal_steps = [(seed, shared.final["step"], separate.final["step"])
+                     for seed, (shared, separate) in time_pairs.items() if shared.final["step"] != separate.final["step"]]
+    if unequal_steps:
+        seed, n_shared, n_separate = unequal_steps[0]
+        bits.append(
+            f"<p>В режиме одинакового времени число шагов двух слотовых моделей различалось "
+            f"в {len(unequal_steps)} из {len(time_pairs)} пар. На seed {seed} Shared-8 прошёл "
+            f"{number(n_shared)} шагов, а контроль — {number(n_separate)}. "
+            f"При 8&nbsp;192 целях на шаг разница составила {number(abs(n_shared - n_separate) * 8192)} байтов. "
+            "Контраст в этой серии объединяет эффект общих весов и разницу в числе обновлений и увиденных целей.</p>"
+        )
+    if byte_pairs:
+        sd, ud = mean(r.bpb for r, _ in byte_pairs.values()), mean(r.bpb for _, r in byte_pairs.values())
+        delta, spread, interval = describe_delta(byte_pairs)
+        uncertainty = f" SD {spread}, 95% t-интервал {interval}." if len(byte_pairs) > 1 else ""
+        bits.append(
+            f"<p>В новых запусках при равных байтах Shared-8 получил <b>{number(sd, 5)}</b> test BPB, "
+            f"контроль — <b>{number(ud, 5)}</b>. Парная разность <b>{delta}</b> BPB, "
+            f"n = {len(byte_pairs)}.{uncertainty} Здесь сравниваются одинаковые объёмы данных "
+            "и одинаковое число обновлений при сохранённых фазах. Общие веса меняют число уникальных "
+            "параметров и способ накопления градиентов.</p>"
+        )
+    return "".join(bits)
+
+
 def training_microbenchmark(root):
     files = sorted(root.rglob("hoisted_shared8_cuda.jsonl"))
     if not files:
@@ -957,7 +996,7 @@ def generate(root):
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
         endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()) + attempt_summary(root),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
-        limits=limits, reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(root),
+        limits=interpretation(series) + limits, reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(root),
     )
 
 
