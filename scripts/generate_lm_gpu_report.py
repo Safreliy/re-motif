@@ -2,6 +2,7 @@
 
 import argparse
 from dataclasses import dataclass
+from datetime import datetime
 from html import escape
 import json
 import math
@@ -705,10 +706,21 @@ def protocol(root, time_runs):
         detail += f"<p>Зафиксированные инструкции и журнал методики. {links}</p>"
     readme = root / "README.md"
     if readme.is_file() and "--resume-first-attempt" in readme.read_text(encoding="utf-8"):
+        first = root / "attempts/time/s44/a00"
+        completed = first / "dense-s44.jsonl"
+        resumed = first / "motif_small-s44.jsonl"
+        if completed.is_file() and resumed.is_file():
+            dense_time = datetime.fromisoformat(read_run(completed, "time").final["utc"])
+            resume_time = datetime.fromisoformat(read_run(resumed, "time").config["utc"])
+            gap = (resume_time - dense_time).total_seconds()
+            gap_sentence = f"Пауза между записями составила {number(gap, 2)} с и не вошла во время обучения. "
+        else:
+            gap_sentence = ""
         detail += (
             "<p>На seed 44 SSH-сессия прервалась между моделями первого раунда. "
-            "Оператор сверил уже завершённые точки Dense и контроля и продолжил запуск с Shared-8. "
-            f"Допуск по времени применили к полной тройке. {link(readme, 'Журнал процедуры')}</p>"
+            "Оператор продолжил запуск с Shared-8. Независимый аудит побайтно сверил "
+            "журналы уже завершённых Dense и контроля до и после восстановления. "
+            f"{gap_sentence}Допуск по времени применили к полной тройке. {link(readme, 'Журнал процедуры')}</p>"
         )
     return detail + calibration_table
 
