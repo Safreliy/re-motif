@@ -307,12 +307,45 @@ def architectures(runs):
     return table(headings, rows, "Аналитические характеристики FFN при контексте 256")
 
 
+def selected_runs(regime, runs):
+    if regime == "time":
+        seeds = pair_deltas(runs, *COMPARISONS[0])
+        return [run for run in runs if run.eligible and run.seed in seeds and run.model in PRIMARY_MODELS]
+    return [run for run in runs if run.eligible]
+
+
+def endpoint_summary(regime, chosen):
+    rows = []
+    if not chosen:
+        return ""
+    for model in MODELS:
+        group = [run for run in chosen if run.model == model]
+        if not group:
+            continue
+        rows.append((
+            display_model(model), len(group), mean(run.bpb for run in group),
+            mean(run.seconds for run in group), mean(run.speed for run in group),
+            max((run.final.get("peak_vram_bytes") or 0) / 2**30 for run in group),
+        ))
+    best_bpb = min(row[2] for row in rows)
+    fastest = max(row[4] for row in rows)
+    cells = [[name, str(n), Best(number(score, 5)) if score == best_bpb else number(score, 5),
+              number(seconds, 2), Best(number(speed)) if speed == fastest else number(speed),
+              number(peak or None, 3)] for name, n, score, seconds, speed, peak in rows]
+    caption = f"{REGIMES[regime]}. Сводка по принятым запускам"
+    return table(["Модель", "Запусков", "Средний Test BPB", "Среднее время, с",
+                  "Средняя скорость, байт/с", "Макс. пик, ГиБ"], cells, caption,
+                 table_id=f"{regime}-summary")
+
+
 def endpoints(regime, runs):
     chunks = [f"<h3>{REGIMES[regime]}</h3>"]
     if not runs:
         return chunks[0] + '<p class="muted">Журналы этой серии пока отсутствуют.</p>'
+    chosen = selected_runs(regime, runs)
+    chunks.append(endpoint_summary(regime, chosen))
     by_seed = {}
-    for run in runs:
+    for run in chosen:
         if run.eligible and run.model in PRIMARY_MODELS:
             by_seed.setdefault(run.seed, []).append(run)
     rows = []
@@ -327,12 +360,24 @@ def endpoints(regime, runs):
         bpb = number(run.bpb, 5)
         if run.eligible and len(comparables) >= 1 and run.bpb == min(values):
             bpb = Best(bpb)
-        status = "В допуске" if run.eligible else ("Вне допуска" if run.bpb is not None else "Test отсутствует")
-        if final and not final.get("schedule_complete"):
+        if not final or not final.get("schedule_complete"):
             status = "Расписание не завершено"
+        elif regime == "time" and abs(run.deviation) > run.config["tolerance_seconds"]:
+            status = "Вне допуска"
+        elif regime == "bytes" and run.targets != run.config.get("budget_targets"):
+            status = "Вне бюджета байтов"
+        elif run.bpb is None:
+            status = "Test отсутствует"
+        elif run in chosen:
+            status = "Принят"
+        else:
+            status = "Тройка вне допуска"
         vram = final.get("peak_vram_bytes")
+        run_label = f"{link(run.path, display_model(run.model))} · {run.seed}"
+        if sum(other.model == run.model and other.seed == run.seed for other in runs) > 1:
+            run_label += f'<br><code>{escape(run.path.stem)}</code>'
         rows.append([
-            f"{link(run.path, display_model(run.model))} · {run.seed}", bpb,
+            run_label, bpb,
             number(final.get("val_bpb"), 5), number(run.seconds, 2), number(run.deviation, 2, True),
             number(run.targets), number(run.speed), number(vram / 2**30 if vram else None, 3),
             number(final.get("step")), number(run.parameters), status,
@@ -460,10 +505,12 @@ def chart(series, x_label, y_label, heading, caption, scatter=False):
 
 
 def figures(regime, runs):
-    history = [run for run in runs if run.history]
-    if not history and not any(run.eligible for run in runs):
+    chosen = selected_runs(regime, runs)
+    history = [run for run in (chosen or runs) if run.history]
+    if not history and not chosen:
         return ""
     title = f"<h3>{REGIMES[regime]}</h3>"
+    scope = ("Траектории принятых запусков. " if chosen else "Доступные траектории незавершённой серии. ")
     result = [title, '<div class="figures">']
     for field, scale, axis, heading in (
         ("train_seconds", 1, "Время обучения, с", "Валидация по времени"),
@@ -472,10 +519,10 @@ def figures(regime, runs):
         series = [(r.model, r.seed, [(p[field] / scale, p["bpb"]) for p in r.history]) for r in history]
         result.append(chart(
             series, axis, "Validation BPB", heading,
-            "Линия соединяет измеренные точки одного seed. Конечные оценки сравниваются по таблицам.",
+            scope + "Линия соединяет измеренные точки одного seed.",
         ))
     result.append("</div>")
-    series = [(r.model, r.seed, [(r.speed / 1_000, r.bpb)]) for r in runs if r.eligible and r.speed]
+    series = [(r.model, r.seed, [(r.speed / 1_000, r.bpb)]) for r in chosen if r.speed]
     result.append(chart(
         series, "Скорость обучения, тыс. байт/с", "Test BPB", "Скорость и итоговый Test BPB",
         "Один маркер на завершённый запуск в допуске. Для диаграммы предпочтительна область ниже и правее.",
@@ -594,18 +641,104 @@ def reproduce(root, runs):
     return steps + ('<ul class="files">' + "".join(f"<li>{entry}</li>" for entry in entries) + "</ul>" if entries else "")
 
 
-def inference():
-    path = ROOT / "docs/lm_inference.md"
+def inference_timings(path):
+    data = read_json(path)
+    strategies = {"shared8": "Shared-8", "packed_slots": "Упаковка слотов", "packed_grouped": "Группировка по типу", "dense": "Dense"}
+    medians = {}
+    for row in data["rows"]:
+        values = row["ms_per_call_samples"]
+        med = median(values)
+        if not math.isclose(med, row["ms_per_call_median"], abs_tol=1e-9, rel_tol=0):
+            raise ValueError(f"{path}: inference median differs from raw samples")
+        medians.setdefault((row["case"], row["batch"], row["context"]), {})[row["model"]] = med
+    rows = []
+    for (case, batch, context), timings in sorted(medians.items(), key=lambda pair: (pair[0][0] != "prefill", pair[0])):
+        best = min(timings.values())
+        timings_cells = [
+            Best(number(timings[variant], 2)) if timings.get(variant) == best else number(timings.get(variant), 2)
+            for variant in strategies
+        ]
+        rows.append([escape(case), str(batch), str(context), *timings_cells])
+    device = escape(data["device"])
+    processor = escape(data.get("processor", ""))
+    precision = escape(data["precision"])
     description = (
-        "<p>При одинаковых фазах число FFN MAC на предсказание у Shared-8 и варианта "
-        "с раздельными весами совпадает. Это оценка объёма матричных операций в прямом проходе. "
-        "Проверка численной эквивалентности и измерение скорости отвечают на разные вопросы.</p>"
+        f"<p><b>{device.upper()} {processor}</b>. {precision.upper()}, "
+        f"{number(data['threads'])} поток CPU, {number(data['samples'])} замеров на конфигурацию. "
+        f"Измерения используют синтетические веса и входы. {link(path, 'Сырые времена')}</p>"
     )
+    return description + table(
+        ["Режим", "Батч", "Контекст, байт", *strategies.values()], rows,
+        f"{device.upper()}. Медиана задержки, мс/вызов, меньше лучше",
+        table_id=f"inference-{path.stem}",
+    )
+
+
+def inference_equivalence(path):
+    data = read_json(path)
+    errors = []
+    for precision in ("fp64", "fp32", "bf16"):
+        cases = [case for case in data["exact"] if case["precision"] == precision]
+        maxima = []
+        for metric in ("logits", "cached_logits", "hidden_input_gradient"):
+            values = [case[metric]["max_abs"] for case in cases if metric in case]
+            maxima.append(("0" if max(values) == 0 else format(max(values), ".3g").replace(".", ","))
+                          if values else "—")
+        errors.append([precision.upper(), *maxima])
+    result = table(
+        ["Точность", "Logits", "Logits с KV-кэшем", "Градиент по скрытому входу"], errors,
+        "Максимальное абсолютное отклонение от исходного Shared-8 по всем синтетическим случаям CPU",
+        table_id="inference-equivalence",
+    )
+    result += (
+        f"<p>Эквивалентные в вещественной арифметике преобразования проверены на CPU с разной "
+        f"точностью вычислений. {link(path, 'Выходы и градиенты')}</p>"
+    )
+    approximations = data.get("approximations", [])
+    if approximations:
+        names = {"drop_last": "Удаление последней фазы", "linear_last": "Линеаризация последней фазы",
+                 "int8_weight": "Квантование фазовых весов в int8"}
+        rows = [[names.get(case["strategy"], escape(case["strategy"])),
+                 number(case["logits"]["relative_l2"], 5), number(100 * case["argmax_agreement"], 2)]
+                for case in approximations]
+        result += table(
+            ["Приближение", "Отн. ошибка logits, L2", "Совпадение argmax, %"], rows,
+            "Приближения. Сравнение с исходным Shared-8 на синтетическом входе",
+            table_id="inference-approximations",
+        )
+        result += ("<p>Удаление и линеаризация последней фазы меняют выходы заметно даже в CPU-проверке. "
+                   "Приближения требуют отдельного сравнения качества на текстовом корпусе.</p>")
+    return result
+
+
+def inference():
+    root = ROOT / "experiments/inference/results"
+    path = ROOT / "docs/lm_inference.md"
+    sections = [
+        "<h3>Расчёт вычислений</h3>",
+        "<p>Группировка слотов по типу сохраняет все три SiLU и число матричных MAC, "
+        "но переупорядочивает FFN-проекции и снимает сборку матриц по индексам при каждом вызове. "
+        "Она хранит 67&nbsp;072 фазовых значений. Упаковка по слотам материализует "
+        "1&nbsp;073&nbsp;152 значения и тоже сохраняет функцию в вещественной арифметике.</p>",
+    ]
     if path.is_file():
-        description += f"<p>Реализация и методика ускорения. {link(path, 'Отчёт об инференсе')}</p>"
-    else:
-        description += '<p class="muted">Артефакты отдельного измерения инференса пока отсутствуют.</p>'
-    return description
+        sections.append(f"<p>Реализация, методика и команды. {link(path, 'Отчёт об инференсе')}</p>")
+    eq = root / "equivalence_cpu.json"
+    if eq.is_file():
+        sections.append("<h3>Проверка эквивалентности</h3>")
+        sections.append(inference_equivalence(eq))
+    timed = [p for p in (root / "cpu.json", root / "cuda.json") if p.is_file()]
+    if timed:
+        sections.append("<h3>Измеренная скорость</h3>")
+        for benchmark in timed:
+            sections.append(inference_timings(benchmark))
+        if (root / "cpu.json") in timed:
+            sections.append("<p>На CPU упаковка слотов уменьшила измеренную медиану prefill. "
+                            "В cached decode ускорение Shared-8 относительно исходной упаковки "
+                            "меняло знак в зависимости от батча и способа упаковки.</p>")
+    if (root / "cuda.json") not in timed:
+        sections.append('<p class="muted">Замера скорости инференса на RTX 5070 Ti здесь нет.</p>')
+    return "".join(sections)
 
 
 def generate(root):
@@ -640,6 +773,20 @@ def generate(root):
         "Это описательные интервалы без поправки на несколько контрастов. При n = 1 дисперсия по seed "
         "не оценивается. Показанные цифры округлены после вычислений.</p>"
     )
+    rejected = [run for run in train_runs if run.deviation is not None
+                and abs(run.deviation) > run.config["tolerance_seconds"]]
+    if rejected:
+        limits += (f"<p>Попыток за пределами индивидуального допуска — {len(rejected)}. "
+                   "Они присутствуют среди сырых конечных точек. Для повторов число шагов рассчитывали "
+                   "по фактической скорости попытки.</p>")
+    hoisted = ROOT / "docs/lm_hoisted_shared8.md"
+    if hoisted.is_file():
+        limits += (
+            "<p>Отдельный кандидат ускорения обучения выносит выбор весов и смещений из каждого блока "
+            "и сохраняет размеры bmm и три фазы. Логиты и небанковые градиенты совпали в синтетической "
+            "проверке CPU FP64 и BF16, градиенты банка уложились в численный допуск. "
+            f"{link(hoisted, 'Ускорение обучения и проверка градиентов')}</p>"
+        )
     if sample < 3:
         limits += ("<p>Сопоставимых пар Shared-8 и Dense с завершённым расписанием меньше трёх. "
                    "Доступный результат не позволяет оценить устойчивость преимущества при равном времени.</p>")
