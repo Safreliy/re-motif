@@ -47,6 +47,10 @@ CALIBRATION_SHA256 = {
     "motif_small": "f4af9f7c561f853150bb490c933cc7e8df227482912c223f9e28775fff096ea1",
     "motif_untied": "6f89e48c937908ad97bb3a23325c407922c153b67ee2e53b5657e6d0f7f0dab8",
 }
+SEED44_BEFORE_RESUME_SHA256 = {
+    "dense": "d6eb14bba9c4a31929fed38d0ad58b27bb1d440b6abd2e92555ca53a84065c68",
+    "motif_untied": "776f881a961eb0d91eae6619fdc8391e759681f91d5d217b55657fbea4456871",
+}
 MODEL_LABELS = {"dense": "Dense", "motif_small": "Shared-8", "motif_untied": "Раздельные веса"}
 
 
@@ -280,6 +284,28 @@ def audit_corpus_preflight(path):
     return observed
 
 
+def audit_seed44_recovery(root):
+    round_dir = root / "attempts/time/s44/a00"
+    files = {model: round_dir / f"{model}-s44.jsonl" for model in VARIANTS}
+    if not all(path.is_file() for path in files.values()):
+        return None
+    verified = {}
+    for model, expected in SEED44_BEFORE_RESUME_SHA256.items():
+        lines = files[model].read_bytes().splitlines(keepends=True)
+        if json.loads(lines[-1])["event"] == "test":
+            lines.pop()
+        require(json.loads(lines[-1])["event"] == "final", f"{model}: pre-recovery log not final")
+        digest = hashlib.sha256(b"".join(lines)).hexdigest()
+        require(digest == expected, f"{model}: changed seed 44 bytes before test")
+        verified[model] = digest
+    configs = [read_jsonl(files[model])[0] for model in RUN_ORDER[44]]
+    keys = ("device", "torch", "cuda", "python", "framework", "precision", "optimizer", "sources",
+            "budget_seconds", "tolerance_seconds")
+    for key in keys:
+        require(all(row[key] == configs[0][key] for row in configs), f"seed 44 recovery changed {key}")
+    return verified
+
+
 def replay_seed(root, regime, seed, calibration):
     order = RUN_ORDER[seed]
     attempts_path = root / "attempts" / regime / f"s{seed}"
@@ -460,6 +486,7 @@ class ReportTables(HTMLParser):
     def __init__(self):
         super().__init__()
         self.tables = {}
+        self.highlights = {}
         self.table = None
         self.row = None
         self.cell = None
@@ -491,11 +518,14 @@ class ReportTables(HTMLParser):
         if tag == "table":
             require(self.table is None, "unexpected nested report table")
             self.table, self.table_id, self.caption = [], attrs.get("id"), ""
+            self.marked = set()
         if self.table is not None:
             if tag == "tr":
                 self.row = []
             if tag in {"caption", "td", "th"}:
                 self.cell = []
+            if tag == "td" and "best" in attrs.get("class", "").split():
+                self.marked.add((len(self.table), len(self.row)))
 
     def handle_data(self, data):
         if self.cell is not None:
@@ -520,7 +550,9 @@ class ReportTables(HTMLParser):
             self.table.append(self.row)
             self.row = None
         if tag == "table":
-            self.tables[self.table_id or self.caption] = self.table
+            key = self.table_id or self.caption
+            self.tables[key] = self.table
+            self.highlights[key] = self.marked
             self.table = None
 
 
@@ -706,6 +738,34 @@ def check_cpu_inference(tables, root):
     return ["inference-cpu", "inference-equivalence", "inference-approximations"]
 
 
+def check_quality_highlights(parser, audit):
+    checked = {}
+    for regime in ("time", "bytes"):
+        result = audit[regime]
+        if not result["seeds"]:
+            continue
+        key = f"{regime}-endpoints"
+        labels = {row[0]: index for index, row in enumerate(parser.tables[key][1:], 1)}
+        for seed, rows in result["seeds"].items():
+            best = min(row["test_bpb"] for row in rows.values())
+            winner_cells = {(labels[f"{MODEL_LABELS[model]} · {seed}"], 1)
+                            for model, row in rows.items() if row["test_bpb"] == best}
+            tested_cells = {(labels[f"{MODEL_LABELS[model]} · {seed}"], 1) for model in rows}
+            selected = parser.highlights[key] & tested_cells
+            require(selected and selected <= winner_cells, f"{key}: wrong Test BPB highlight for seed {seed}")
+        checked[key] = len(result["seeds"])
+        key = f"{regime}-summary"
+        values = {MODEL_LABELS[model]: row for model, row in result["means"].items()}
+        for column, metric, extremum in ((2, "test_bpb", min), (4, "bytes_per_second", max)):
+            best = extremum(row[metric] for row in values.values())
+            winner_cells = {(index, column) for index, cells in enumerate(parser.tables[key][1:], 1)
+                            if values[cells[0]][metric] == best}
+            selected = {(row, col) for row, col in parser.highlights[key] if col == column}
+            require(selected and selected <= winner_cells, f"{key}: wrong highlight for {metric}")
+        checked[key] = 2
+    return checked
+
+
 def check_report(path, audit, inference=ROOT / "experiments/inference/results"):
     html = path.read_text(encoding="utf-8")
     require("@import" not in html, "report references a CSS import")
@@ -754,7 +814,7 @@ def check_report(path, audit, inference=ROOT / "experiments/inference/results"):
     if audit["bytes"]["seeds"] and plots["time"] and all(len(parser.charts[label]) > 1 for label in plots["time"]):
         plots["bytes"] = check_plots(parser.charts, audit["bytes"], group=1)
     return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked)),
-            "checked_plot_points": plots}
+            "checked_plot_points": plots, "checked_quality_highlights": check_quality_highlights(parser, audit)}
 
 
 def main():
@@ -767,7 +827,8 @@ def main():
     args = parser.parse_args()
     calibration = audit_calibration(args.runs / "calibration")
     result = {"archive": audit_archive(args.archive), "calibration": calibration,
-              "corpus_preflight": audit_corpus_preflight(args.runs / "corpus-preflight.json")}
+              "corpus_preflight": audit_corpus_preflight(args.runs / "corpus-preflight.json"),
+              "seed44_before_recovery": audit_seed44_recovery(args.runs)}
     for regime in ("time", "bytes"):
         result[regime] = audit_regime(args.runs, regime, calibration)
     if args.sources:
