@@ -298,11 +298,40 @@ def audit_seed44_recovery(root):
         digest = hashlib.sha256(b"".join(lines)).hexdigest()
         require(digest == expected, f"{model}: changed seed 44 bytes before test")
         verified[model] = digest
-    configs = [read_jsonl(files[model])[0] for model in RUN_ORDER[44]]
+    check_recovery_settings([files[model] for model in RUN_ORDER[44]], 44)
+    return verified
+
+
+def check_recovery_settings(files, seed):
+    configs = [read_jsonl(file)[0] for file in files]
     keys = ("device", "torch", "cuda", "python", "framework", "precision", "optimizer", "sources",
             "budget_seconds", "tolerance_seconds")
     for key in keys:
-        require(all(row[key] == configs[0][key] for row in configs), f"seed 44 recovery changed {key}")
+        require(all(row[key] == configs[0][key] for row in configs), f"seed {seed} recovery changed {key}")
+
+
+def audit_seed46_recovery(root):
+    manifest = root / "s46-before-resume.sha256"
+    if not manifest.is_file():
+        return None
+    verified = {}
+    for line in manifest.read_text(encoding="utf-8").splitlines():
+        expected, filename = line.split(maxsplit=1)
+        relative = Path(filename).relative_to("experiments/gpu_5070ti")
+        path = root / relative
+        original = path.read_bytes()
+        if path.suffix in {".jsonl", ".log"}:
+            lines = original.splitlines(keepends=True)
+            if json.loads(lines[-1])["event"] == "test":
+                lines.pop()
+            require(json.loads(lines[-1])["event"] == "final", f"{path}: before-resume log not final")
+            original = b"".join(lines)
+        digest = hashlib.sha256(original).hexdigest()
+        require(digest == expected, f"{path}: modified pre-recovery prefix")
+        verified[relative.as_posix()] = digest
+    require(len(verified) == 11, "seed 46 recovery manifest incomplete")
+    attempt = root / "attempts/time/s46/a01"
+    check_recovery_settings([attempt / f"{model}-s46.jsonl" for model in RUN_ORDER[46]], 46)
     return verified
 
 
@@ -828,7 +857,8 @@ def main():
     calibration = audit_calibration(args.runs / "calibration")
     result = {"archive": audit_archive(args.archive), "calibration": calibration,
               "corpus_preflight": audit_corpus_preflight(args.runs / "corpus-preflight.json"),
-              "seed44_before_recovery": audit_seed44_recovery(args.runs)}
+              "seed44_before_recovery": audit_seed44_recovery(args.runs),
+              "seed46_before_recovery": audit_seed46_recovery(args.runs)}
     for regime in ("time", "bytes"):
         result[regime] = audit_regime(args.runs, regime, calibration)
     if args.sources:
