@@ -1,0 +1,7 @@
+{"name":"inference-eager","utc":"2026-12-12T09:05:05.2872198+00:00","wall_seconds":10.0862711,"exit_code":0}
+{"name":"validation-bf16","utc":"2026-12-12T09:05:15.4035733+00:00","wall_seconds":2.042071,"exit_code":0}
+{"name":"validation-bf16-autocast","utc":"2026-12-12T09:05:17.4466444+00:00","wall_seconds":3.0356259,"exit_code":0}
+{"name":"inference-graphs","utc":"2026-12-12T09:05:20.4830347+00:00","wall_seconds":9.0327022,"exit_code":0}
+{"name":"inference-equivalence","utc":"2026-12-12T09:05:29.5167381+00:00","wall_seconds":4.0427214,"exit_code":0}
+{"name":"hoisted-tests","utc":"2026-12-12T09:05:33.5615147+00:00","wall_seconds":3.0279887999999997,"exit_code":0}
+{"name":"hoisted-bench","utc":"2026-12-12T09:05:36.5900073+00:00","wall_seconds":20.1670879,"exit_code":0}

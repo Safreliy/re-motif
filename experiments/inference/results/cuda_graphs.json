@@ -1,0 +1,1256 @@
+{
+  "schema": 1,
+  "torch": "2.11.0+cu128",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "device": "cuda",
+  "processor": "NVIDIA GeForce RTX 5070 Ti",
+  "torch_cuda": "12.8",
+  "precision": "bf16",
+  "threads": 1,
+  "seed": 42,
+  "weights": "shared_checkpoint_dense_synthetic",
+  "inner": 16,
+  "warmup_calls": 12,
+  "samples": 9,
+  "model_metadata": {
+    "shared8": {
+      "parameters_in_source_model": 6498304,
+      "basis_values_resident": 67072,
+      "static_pack_ms": null
+    },
+    "packed_slots": {
+      "parameters_in_source_model": 6498304,
+      "basis_values_resident": 1073152,
+      "static_pack_ms": 5.53300000319723
+    },
+    "packed_grouped": {
+      "parameters_in_source_model": 6498304,
+      "basis_values_resident": 67072,
+      "static_pack_ms": 24.164899994502775
+    },
+    "dense": {
+      "parameters_in_source_model": 6693376,
+      "basis_values_resident": 0,
+      "static_pack_ms": null
+    }
+  },
+  "rows": [
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "shared8",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.7603000005692593,
+        1.776506250280363,
+        1.7447999998694286,
+        1.7723500004649395,
+        1.7571187499925145,
+        3.929312500076776,
+        3.8695875000485103,
+        3.9145812497736188,
+        3.900281250025728
+      ],
+      "ms_per_call_median": 1.776506250280363,
+      "model_input_tokens_per_second": 144103.0674446537,
+      "warmup_ms_total": 21.20640000794083,
+      "peak_cuda_allocated_delta_bytes": [
+        3676160,
+        3676160,
+        3676160,
+        3676160,
+        3676160,
+        3676160,
+        3676160,
+        3676160,
+        3676160
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.7129062507592607,
+        1.7147187500086147,
+        1.6369875002055778,
+        1.664974999584956,
+        1.6721687497920357,
+        3.5704250003618654,
+        3.593093749259424,
+        3.5577312501118286,
+        2.4165750000975095
+      ],
+      "ms_per_call_median": 1.7147187500086147,
+      "model_input_tokens_per_second": 149295.62063674515,
+      "warmup_ms_total": 20.141200002399273,
+      "peak_cuda_allocated_delta_bytes": [
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.811749999433232,
+        2.060981249996985,
+        1.7874499999379623,
+        1.8219812500319676,
+        2.834312499544467,
+        3.9679874998910236,
+        3.9471062500524567,
+        3.941068750464183,
+        1.8301250001968583
+      ],
+      "ms_per_call_median": 2.060981249996985,
+      "model_input_tokens_per_second": 124212.67782051608,
+      "warmup_ms_total": 21.373900002799928,
+      "peak_cuda_allocated_delta_bytes": [
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872,
+        3407872
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "dense",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        0.913212499654037,
+        0.9905125007207971,
+        0.8959124998000334,
+        0.886843749867694,
+        1.955137499862758,
+        1.9117187493975507,
+        1.8990999997186009,
+        1.9184437496733153,
+        0.8910312499210704
+      ],
+      "ms_per_call_median": 0.9905125007207971,
+      "model_input_tokens_per_second": 258452.06376871417,
+      "warmup_ms_total": 10.341700006392784,
+      "peak_cuda_allocated_delta_bytes": [
+        1900544,
+        1900544,
+        1900544,
+        1900544,
+        1900544,
+        1900544,
+        1900544,
+        1900544,
+        1900544
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "shared8",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.5536062508326722,
+        0.5743812498621992,
+        0.5768312494183192,
+        0.5730937500629807,
+        0.5512124998858781,
+        0.5634437502521905,
+        0.5468874996950035,
+        0.5493375001606182,
+        0.5638249995172373
+      ],
+      "ms_per_call_median": 0.5634437502521905,
+      "model_input_tokens_per_second": 454348.81456297555,
+      "warmup_ms_total": 7.085299992468208,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 120.37079999572597,
+        "capture_and_sync_ms": 8.389099995838478,
+        "capture_allocated_delta_bytes": 132096,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.46357500013982644,
+        0.48697500005800975,
+        0.4633250000551925,
+        0.48808124938659603,
+        0.5095562501082895,
+        0.4574687500280561,
+        0.4630562498277868,
+        0.47061250006663613,
+        0.46485624989145435
+      ],
+      "ms_per_call_median": 0.46485624989145435,
+      "model_input_tokens_per_second": 550707.8802528243,
+      "warmup_ms_total": 5.664900003466755,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 21.062900006654672,
+        "capture_and_sync_ms": 3.1882999901426956,
+        "capture_allocated_delta_bytes": 131072,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.5162062498129671,
+        0.5029562507843366,
+        0.4713500002253568,
+        0.49817499984783353,
+        0.48323749979317654,
+        0.49406874950364,
+        0.5041375006840099,
+        0.5005812508898089,
+        0.5001375002393615
+      ],
+      "ms_per_call_median": 0.5001375002393615,
+      "model_input_tokens_per_second": 511859.23846438347,
+      "warmup_ms_total": 6.022999994456768,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 48.1082000042079,
+        "capture_and_sync_ms": 2.5031999975908548,
+        "capture_allocated_delta_bytes": 131072,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "prefill",
+      "batch": 1,
+      "context": 256,
+      "model": "dense",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.32466250013385434,
+        0.34851874988817144,
+        0.35861875039699953,
+        0.3415062501517241,
+        0.3400250006961869,
+        0.3307249999124906,
+        0.33751249975466635,
+        0.3677812492242083,
+        0.32321250000677537
+      ],
+      "ms_per_call_median": 0.3400250006961869,
+      "model_input_tokens_per_second": 752885.81567782,
+      "warmup_ms_total": 4.100199992535636,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 11.674499997752719,
+        "capture_and_sync_ms": 1.6498000040883198,
+        "capture_allocated_delta_bytes": 131072,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "shared8",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.8896125002356712,
+        1.8864562498492887,
+        1.8576749998828745,
+        1.854375000220898,
+        1.8808125005307375,
+        1.9109812501483248,
+        1.9861375003529247,
+        2.0192749998386716,
+        1.8550562499513035
+      ],
+      "ms_per_call_median": 1.8864562498492887,
+      "model_input_tokens_per_second": 530.094456248265,
+      "warmup_ms_total": 22.295199989457615,
+      "peak_cuda_allocated_delta_bytes": [
+        281600,
+        281600,
+        281600,
+        281600,
+        281600,
+        281600,
+        281600,
+        281600,
+        281600
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.76499999997759,
+        1.752156249494874,
+        1.7639999996390543,
+        1.7449375000069267,
+        1.755112500177347,
+        1.76108750019921,
+        1.9068499996137689,
+        1.8362000000706757,
+        1.863924999270239
+      ],
+      "ms_per_call_median": 1.7639999996390543,
+      "model_input_tokens_per_second": 566.8934241522776,
+      "warmup_ms_total": 21.208200007095,
+      "peak_cuda_allocated_delta_bytes": [
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.796468749489577,
+        1.7995937496380066,
+        1.7808062493713805,
+        1.8025250001301174,
+        1.8044312500933302,
+        1.8039562501144246,
+        1.9680750001498382,
+        1.8025874996965285,
+        1.8041875000562868
+      ],
+      "ms_per_call_median": 1.8025874996965285,
+      "model_input_tokens_per_second": 554.7580908934258,
+      "warmup_ms_total": 21.907400005147792,
+      "peak_cuda_allocated_delta_bytes": [
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312,
+        13312
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "dense",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.0392124995632912,
+        0.9945437504939036,
+        1.009350000458653,
+        1.0448187504152884,
+        1.0252812498947605,
+        1.0110124994753278,
+        1.0865437498068786,
+        1.0605812503854395,
+        1.029731250127952
+      ],
+      "ms_per_call_median": 1.029731250127952,
+      "model_input_tokens_per_second": 971.1271750524637,
+      "warmup_ms_total": 11.798899999121204,
+      "peak_cuda_allocated_delta_bytes": [
+        8192,
+        8192,
+        8192,
+        8192,
+        8192,
+        8192,
+        8192,
+        8192,
+        8192
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "shared8",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.45547500030806987,
+        0.45461875015462283,
+        0.46517499959009,
+        0.46025000028748764,
+        0.443049999375944,
+        0.44436875032261014,
+        0.45294375013327226,
+        0.4613687506207498,
+        0.4460499994820566
+      ],
+      "ms_per_call_median": 0.45461875015462283,
+      "model_input_tokens_per_second": 2199.6453064460816,
+      "warmup_ms_total": 5.759399995440617,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 38.72440000122879,
+        "capture_and_sync_ms": 3.278200005297549,
+        "capture_allocated_delta_bytes": 1536,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.35494999974616803,
+        0.3758374996323255,
+        0.34980000054929405,
+        0.33112499932030914,
+        0.3450562498983345,
+        0.34802499976649415,
+        0.36159375031274976,
+        0.3499375006867922,
+        0.3660125003079884
+      ],
+      "ms_per_call_median": 0.3499375006867922,
+      "model_input_tokens_per_second": 2857.653146740164,
+      "warmup_ms_total": 4.18780000472907,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 21.723600002587773,
+        "capture_and_sync_ms": 2.448500003083609,
+        "capture_allocated_delta_bytes": 512,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.36700624968943885,
+        0.3611187503338442,
+        0.3771625006265822,
+        0.37797499953740044,
+        0.37197500023467,
+        0.36867500057269353,
+        0.38841249988763593,
+        0.3698624996104627,
+        0.3700812503666384
+      ],
+      "ms_per_call_median": 0.3700812503666384,
+      "model_input_tokens_per_second": 2702.1093314219593,
+      "warmup_ms_total": 4.168799991020933,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 22.379100002581254,
+        "capture_and_sync_ms": 2.1579000022029504,
+        "capture_allocated_delta_bytes": 512,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 1,
+      "context": 256,
+      "model": "dense",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.27644374949886696,
+        0.27516249974723905,
+        0.2824374996635015,
+        0.2955187501356704,
+        0.27773124929808546,
+        0.27516250065673376,
+        0.27753749964176677,
+        0.2728437502810266,
+        0.2853187506843824
+      ],
+      "ms_per_call_median": 0.27753749964176677,
+      "model_input_tokens_per_second": 3603.1167005927346,
+      "warmup_ms_total": 3.1155999895418063,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 12.58780001080595,
+        "capture_and_sync_ms": 1.5324999985750765,
+        "capture_allocated_delta_bytes": 512,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "shared8",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        2.4752500003160094,
+        2.4612999995952123,
+        2.4494250001225737,
+        2.4479749999954947,
+        2.3825187499824096,
+        2.3603187501066714,
+        2.352156249799009,
+        2.390949999607983,
+        2.3987375006981893
+      ],
+      "ms_per_call_median": 2.3987375006981893,
+      "model_input_tokens_per_second": 213445.6145580642,
+      "warmup_ms_total": 29.291099999682046,
+      "peak_cuda_allocated_delta_bytes": [
+        7084032,
+        7084032,
+        7084032,
+        7084032,
+        7084032,
+        7084032,
+        7084032,
+        7084032,
+        7084032
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        2.354350000132399,
+        2.349593750295753,
+        2.333537499907834,
+        2.3971437503860216,
+        2.279468749293301,
+        2.2957500004849862,
+        2.27367499974207,
+        2.3161562503446476,
+        2.3094250000212924
+      ],
+      "ms_per_call_median": 2.3161562503446476,
+      "model_input_tokens_per_second": 221055.89807415352,
+      "warmup_ms_total": 29.020100002526306,
+      "peak_cuda_allocated_delta_bytes": [
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        2.538531250138476,
+        2.5380062506883405,
+        2.5136687499980326,
+        2.501606250007171,
+        2.455862500028161,
+        2.4525124999854597,
+        2.482381250047183,
+        2.4752562503636,
+        2.4353187500310014
+      ],
+      "ms_per_call_median": 2.482381250047183,
+      "model_input_tokens_per_second": 206253.57204509512,
+      "warmup_ms_total": 31.300799993914552,
+      "peak_cuda_allocated_delta_bytes": [
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744,
+        6815744
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "dense",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.291187500100932,
+        1.2557875006677932,
+        1.2568125002871966,
+        1.2398187500366475,
+        1.235100000485545,
+        1.2234312498549116,
+        1.212243750160269,
+        1.2522499991973746,
+        1.2388625000312459
+      ],
+      "ms_per_call_median": 1.2398187500366475,
+      "model_input_tokens_per_second": 412963.58841553726,
+      "warmup_ms_total": 15.200400011963211,
+      "peak_cuda_allocated_delta_bytes": [
+        3801088,
+        3801088,
+        3801088,
+        3801088,
+        3801088,
+        3801088,
+        3801088,
+        3801088,
+        3801088
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "shared8",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.7395937500405125,
+        0.732518750737654,
+        0.6978187493587029,
+        0.7299749995581806,
+        0.67958749968966,
+        0.6424062494261307,
+        0.6680124997728853,
+        0.761093749133579,
+        0.6557312499353429
+      ],
+      "ms_per_call_median": 0.6978187493587029,
+      "model_input_tokens_per_second": 733714.8800752762,
+      "warmup_ms_total": 8.583300004829653,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 22.774900004151277,
+        "capture_and_sync_ms": 3.466400012257509,
+        "capture_allocated_delta_bytes": 263168,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.6030562499290681,
+        0.6185749998621759,
+        0.6155875007607392,
+        0.6143624996184371,
+        0.6530125001518172,
+        0.5893124998692656,
+        0.5754124995291932,
+        0.5807812494822429,
+        0.567037500331935
+      ],
+      "ms_per_call_median": 0.6030562499290681,
+      "model_input_tokens_per_second": 849008.6953915522,
+      "warmup_ms_total": 7.429799996316433,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 29.233599998406135,
+        "capture_and_sync_ms": 2.93210000381805,
+        "capture_allocated_delta_bytes": 262144,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.657787500131235,
+        0.6482625003627618,
+        0.6740812505086069,
+        0.6564437499037012,
+        0.6474187503044959,
+        0.581993749619869,
+        0.6040375001248321,
+        0.6075374994907179,
+        0.6082874997446197
+      ],
+      "ms_per_call_median": 0.6474187503044959,
+      "model_input_tokens_per_second": 790832.8261410326,
+      "warmup_ms_total": 7.578300006571226,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 22.91210000112187,
+        "capture_and_sync_ms": 2.7575999993132427,
+        "capture_allocated_delta_bytes": 262144,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "prefill",
+      "batch": 2,
+      "context": 256,
+      "model": "dense",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.42096875040442683,
+        0.4296062497815001,
+        0.42670000038924627,
+        0.4161750002822373,
+        0.4383000004963833,
+        0.3925812497982406,
+        0.39290625045396155,
+        0.3976812495238846,
+        0.3921312500096974
+      ],
+      "ms_per_call_median": 0.4161750002822373,
+      "model_input_tokens_per_second": 1230251.6961681433,
+      "warmup_ms_total": 5.377499997848645,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 11.203799993381836,
+        "capture_and_sync_ms": 1.8229999986942858,
+        "capture_allocated_delta_bytes": 262144,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "shared8",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        2.667718749762571,
+        2.6810249992195168,
+        2.6030937497125706,
+        2.5955187493309495,
+        2.600993750093039,
+        2.6311250003345776,
+        2.61951875017985,
+        1.8252250001751236,
+        1.7997999993895064
+      ],
+      "ms_per_call_median": 2.6030937497125706,
+      "model_input_tokens_per_second": 768.3165465019601,
+      "warmup_ms_total": 31.354200007626787,
+      "peak_cuda_allocated_delta_bytes": [
+        294912,
+        294912,
+        294912,
+        294912,
+        294912,
+        294912,
+        294912,
+        294912,
+        294912
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        2.69102499987639,
+        2.5944562494260026,
+        2.515862499421928,
+        2.532975000576698,
+        2.524512499803677,
+        2.5239750002583605,
+        2.5439812498007086,
+        1.761475000421342,
+        1.7668312493697158
+      ],
+      "ms_per_call_median": 2.524512499803677,
+      "model_input_tokens_per_second": 792.2321636971626,
+      "warmup_ms_total": 30.899299992597662,
+      "peak_cuda_allocated_delta_bytes": [
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        2.75408125071408,
+        2.768506250504288,
+        2.7671249999912106,
+        2.6906000002782093,
+        2.6862812501349254,
+        2.6870874999076477,
+        2.694662500289269,
+        1.8980062504851958,
+        1.875550000477233
+      ],
+      "ms_per_call_median": 2.6906000002782093,
+      "model_input_tokens_per_second": 743.3286255085108,
+      "warmup_ms_total": 32.982799995807,
+      "peak_cuda_allocated_delta_bytes": [
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624,
+        26624
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "dense",
+      "execution": "eager",
+      "ms_per_call_samples": [
+        1.4407124999706866,
+        1.4469687503151363,
+        1.3827375005348586,
+        1.4036125003258348,
+        1.3832562499374035,
+        1.4110874999460066,
+        1.3073499994789017,
+        0.9773062502063112,
+        0.9870000003502355
+      ],
+      "ms_per_call_median": 1.3832562499374035,
+      "model_input_tokens_per_second": 1445.863700301738,
+      "warmup_ms_total": 17.144099998404272,
+      "peak_cuda_allocated_delta_bytes": [
+        15360,
+        15360,
+        15360,
+        15360,
+        15360,
+        15360,
+        15360,
+        15360,
+        15360
+      ],
+      "cuda_graph_setup": null
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "shared8",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.5071124996902654,
+        0.49880625010700896,
+        0.49427500016463455,
+        0.4922937496303348,
+        0.4837062497244915,
+        0.4721687500932603,
+        0.47132500003499445,
+        0.4718312502518529,
+        0.4935000006298651
+      ],
+      "ms_per_call_median": 0.4922937496303348,
+      "model_input_tokens_per_second": 4062.615057578544,
+      "warmup_ms_total": 6.291300000157207,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 31.692199991084635,
+        "capture_and_sync_ms": 3.630799998063594,
+        "capture_allocated_delta_bytes": 2048,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_slots",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.40996250027092174,
+        0.4301625003790832,
+        0.3899000003002584,
+        0.3892499998983112,
+        0.39597500017407583,
+        0.39539999943372095,
+        0.4025312500743894,
+        0.4024500003652065,
+        0.38913124990358483
+      ],
+      "ms_per_call_median": 0.39597500017407583,
+      "model_input_tokens_per_second": 5050.823913430831,
+      "warmup_ms_total": 5.167700001038611,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 29.443300009006634,
+        "capture_and_sync_ms": 1.937799999723211,
+        "capture_allocated_delta_bytes": 1024,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "packed_grouped",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.43110000024171313,
+        0.4337500004112371,
+        0.4274812499716063,
+        0.4057125006511342,
+        0.4163999992670142,
+        0.40542500028095674,
+        0.41676874934637453,
+        0.40448125037073623,
+        0.4271062498446554
+      ],
+      "ms_per_call_median": 0.41676874934637453,
+      "model_input_tokens_per_second": 4798.824295575505,
+      "warmup_ms_total": 5.113299994263798,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 32.447900011902675,
+        "capture_and_sync_ms": 2.1498999994946644,
+        "capture_allocated_delta_bytes": 1024,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    },
+    {
+      "case": "decode",
+      "batch": 2,
+      "context": 256,
+      "model": "dense",
+      "execution": "cuda_graph",
+      "ms_per_call_samples": [
+        0.29232500037323916,
+        0.32514375016035046,
+        0.2864812495317892,
+        0.28578124965861207,
+        0.2928499998233747,
+        0.30775624964007875,
+        0.2920187507697847,
+        0.29251249998196727,
+        0.28627499978028936
+      ],
+      "ms_per_call_median": 0.29232500037323916,
+      "model_input_tokens_per_second": 6841.700153754929,
+      "warmup_ms_total": 3.5754999989876524,
+      "peak_cuda_allocated_delta_bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cuda_graph_setup": {
+        "capture_warmup_ms": 17.220100009581074,
+        "capture_and_sync_ms": 1.5024000022094697,
+        "capture_allocated_delta_bytes": 1024,
+        "replay_check": {
+          "atol": 0.015625,
+          "rtol": 0.01,
+          "max_abs_initial": 0.0,
+          "max_abs_last_token_changed": 0.0
+        }
+      }
+    }
+  ]
+}
