@@ -722,6 +722,14 @@ def protocol(root, time_runs):
             "журналы уже завершённых Dense и контроля до и после восстановления. "
             f"{gap_sentence}Допуск по времени применили к полной тройке. {link(readme, 'Журнал процедуры')}</p>"
         )
+    recovery = root / "s46-recovery.md"
+    if recovery.is_file():
+        detail += (
+            "<p>На seed 46 во втором раунде сохранились полные точки Shared-8 и Dense. "
+            "После передачи работы новому GPU-оператору выполнили ещё не начатый прогон с раздельными "
+            "весами на 6&nbsp;888 шагах. Test оценили после допуска всей тройки. "
+            f"{link(recovery, 'Протокол восстановления и хеши журналов')}</p>"
+        )
     return detail + calibration_table
 
 
@@ -729,7 +737,7 @@ def reproduce(root, runs):
     candidates = [*selected_runs("time", runs), *runs]
     example = next((run for run in candidates if run.final and "steps_planned" in run.config
                     and run.config.get("budget_seconds") is not None), None)
-    files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".jsonl", ".txt", ".log", ".csv"})
+    files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".jsonl", ".txt", ".log", ".csv", ".ps1", ".sha256"})
     entries = [link(path) for path in files]
     entries += [link(root / part) for part in ("calibration", "time", "bytes", "attempts") if (root / part).is_dir()]
     steps = (
