@@ -975,7 +975,9 @@ def check_report(path, audit, inference=ROOT / "experiments/inference/results", 
     checked.extend(check_training_microbench(tables, hoisted))
     checked.extend(check_inference_validation_tables(tables, audit.get("inference_validation", {})))
     plots = {"time": check_plots(parser.charts, audit["time"])}
-    if audit["bytes"]["seeds"] and plots["time"] and all(len(parser.charts[label]) > 1 for label in plots["time"]):
+    if audit["bytes"]["seeds"]:
+        require(plots["time"] and all(len(parser.charts[label]) > 1 for label in plots["time"]),
+                "report missing separate equal-byte chart panels")
         plots["bytes"] = check_plots(parser.charts, audit["bytes"], group=1)
     return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked)),
             "checked_plot_points": plots, "checked_quality_highlights": check_quality_highlights(parser, audit),
