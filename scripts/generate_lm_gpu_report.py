@@ -6,7 +6,7 @@ from html import escape
 import json
 import math
 from pathlib import Path
-from statistics import mean, stdev
+from statistics import mean, median, stdev
 from string import Template
 
 
@@ -81,6 +81,7 @@ class Run:
     history: list
     final: dict
     test: dict
+    blocks: list
 
     @property
     def model(self):
@@ -155,15 +156,21 @@ def read_run(path, regime):
     final = {}
     test = {}
     history = []
+    blocks = []
     for row in rows:
-        if row.get("run_id", config.get("run_id")) != config.get("run_id"):
-            raise ValueError(f"{path}: run_id mismatch")
+        for field in ("run_id", "regime", "model", "seed"):
+            if row.get(field, config.get(field)) != config.get(field):
+                raise ValueError(f"{path}: {field} mismatch")
         if row.get("event") == "final":
             if final:
                 raise ValueError(f"{path}: more than one final")
             final = row
         if row.get("event") == "val":
+            if "nats" in row and not math.isclose(row["nats"] / math.log(2), row["bpb"], abs_tol=1e-7, rel_tol=0):
+                raise ValueError(f"{path}: validation nats and BPB disagree")
             history.append(row)
+        if row.get("event") == "train":
+            blocks.append(row)
         if row.get("event") == "test":
             if test:
                 raise ValueError(f"{path}: more than one test")
@@ -174,7 +181,22 @@ def read_run(path, regime):
             raise ValueError(f"{path}: non-monotonic validation {field}")
         if values and field in final and values[-1] > final[field]:
             raise ValueError(f"{path}: validation beyond final {field}")
-    return Run(path, config, history, final, test)
+    if test and (not final or any(test.get(key, final.get(key)) != final.get(key)
+                                   for key in ("step", "targets", "train_seconds"))):
+        raise ValueError(f"{path}: test does not belong to the final model")
+    run = Run(path, config, history, final, test, blocks)
+    if final.get("schedule_complete"):
+        for key, expected in (
+            ("step", config.get("steps_planned")),
+            ("targets", config.get("budget_targets")),
+            ("lr", config.get("terminal_lr")),
+        ):
+            if expected is not None and final.get(key) != expected:
+                raise ValueError(f"{path}: final {key} does not match schedule")
+    if run.speed is not None and "bytes_per_second" in final:
+        if not math.isclose(run.speed, final["bytes_per_second"], rel_tol=1e-7, abs_tol=0):
+            raise ValueError(f"{path}: throughput differs from targets / training time")
+    return run
 
 
 def read_series(root):
@@ -194,19 +216,17 @@ def pair_deltas(runs, left, right):
             indexed[key] = run
     pairs = {}
     for seed in EXPECTED_SEEDS:
-        trio = [indexed.get((seed, model)) for model in PRIMARY_MODELS]
-        if all(trio) and trio[0].regime == "time":
-            tolerance = min(run.config["tolerance_seconds"] for run in trio)
-            times = [run.seconds for run in trio]
-            if max(times) - min(times) > tolerance:
-                continue
         a, b = indexed.get((seed, left)), indexed.get((seed, right))
         if not a or not b:
             continue
         if a.regime == "time":
-            tolerance = min(a.config["tolerance_seconds"], b.config["tolerance_seconds"])
-            same_budget = a.config["budget_seconds"] == b.config["budget_seconds"]
-            if not same_budget or abs(a.seconds - b.seconds) > tolerance:
+            trio = [indexed.get((seed, model)) for model in PRIMARY_MODELS]
+            if not all(trio):
+                continue
+            tolerance = min(run.config["tolerance_seconds"] for run in trio)
+            times = [run.seconds for run in trio]
+            budgets = {run.config["budget_seconds"] for run in trio}
+            if len(budgets) != 1 or max(times) - min(times) > tolerance:
                 continue
         elif a.targets != b.targets:
             continue
@@ -214,35 +234,54 @@ def pair_deltas(runs, left, right):
     return pairs
 
 
-def describe_delta(pairs):
+def paired_statistics(pairs):
     values = [a.bpb - b.bpb for a, b in pairs.values()]
-    if not values:
-        return "—", "—", "—"
-    center = mean(values)
-    if len(values) == 1:
-        return number(center, 5, True), "—", "—"
-    deviation = stdev(values)
+    if len(values) < 2:
+        return mean(values) if values else None, None, None
+    center, deviation = mean(values), stdev(values)
     width = T_CRITICAL_95[len(values)] * deviation / math.sqrt(len(values))
-    interval = f"[{number(center - width, 5, True)}; {number(center + width, 5, True)}]"
+    return center, deviation, (center - width, center + width)
+
+
+def describe_delta(pairs):
+    center, deviation, bounds = paired_statistics(pairs)
+    interval = f"[{number(bounds[0], 5, True)}; {number(bounds[1], 5, True)}]" if bounds else "—"
     return number(center, 5, True), number(deviation, 5), interval
 
 
 def answer(runs):
     chunks = []
-    for (left, right), heading in zip(COMPARISONS, ("Превзошёл ли Shared-8 Dense?", "Что дало разделение весов?")):
+    headings = ("Превзошёл ли Shared-8 Dense?", "Что дало разделение весов?")
+    for (left, right), heading in zip(COMPARISONS, headings):
         pairs = pair_deltas(runs, left, right)
         if pairs:
             average, scatter, interval = describe_delta(pairs)
             a_mean = mean(a.bpb for a, _ in pairs.values())
             b_mean = mean(b.bpb for _, b in pairs.values())
-            direction = "ниже" if a_mean < b_mean else "выше" if a_mean > b_mean else "равен"
-            statement = (
-                f"Средний test BPB Shared-8 {direction}: <b>{number(a_mean, 5)}</b> против "
-                f"<b>{number(b_mean, 5)}</b> у {escape(display_model(right))}. "
-                f"Парная разность <b>{average}</b> BPB, n = {len(pairs)}. "
+            direction = "снизило" if a_mean < b_mean else "повысило" if a_mean > b_mean else "сохранило"
+            wins = sum(a.bpb < b.bpb for a, b in pairs.values())
+            if right == "dense":
+                conclusion = "Shared-8 выиграл" if a_mean < b_mean else "Dense выиграл" if a_mean > b_mean else "Средние совпали"
+                statement = (
+                    f"{conclusion} в среднем по завершённым запускам. Shared-8 получил "
+                    f"<b>{number(a_mean, 5)}</b> test BPB, Dense — <b>{number(b_mean, 5)}</b>. "
+                )
+            else:
+                statement = (
+                    f"Переиспользование {direction} средний test BPB при сохранённых фазах. "
+                    f"<b>{number(a_mean, 5)}</b> у Shared-8, <b>{number(b_mean, 5)}</b> у контроля. "
+                )
+            a_seconds = mean(a.seconds for a, _ in pairs.values())
+            b_seconds = mean(b.seconds for _, b in pairs.values())
+            statement += (
+                f"Парная разность <b>{average}</b> BPB, Shared-8 лучше в {wins} из {len(pairs)} пар. "
+                f"Среднее время {number(a_seconds, 2)} и {number(b_seconds, 2)} с соответственно. "
             )
             if len(pairs) > 1:
                 statement += f"SD {scatter}, 95% t-интервал {interval}."
+                _, _, bounds = paired_statistics(pairs)
+                if bounds[0] <= 0 <= bounds[1]:
+                    statement += " Интервал включает ноль."
             if len(pairs) < 3:
                 statement += " Доступно меньше трёх полных пар."
         else:
@@ -300,10 +339,22 @@ def endpoints(regime, runs):
         ])
     headings = ["Модель · seed", "Test BPB", "Val BPB", "Обучение, с", "Δ бюджета, с",
                 "Цели, байт", "Байт/с", "Пик, ГиБ", "Шаги", "Параметры", "Статус"]
-    chunks.append(table(headings, rows, f"{REGIMES[regime]}. Конечные метрики, все доступные seed", table_id=f"{regime}-endpoints"))
-    timing = [[f"{display_model(r.model)} · {r.seed}"] + [number(r.final.get(key), 3) for key in
-              ("compile_seconds", "warmup_seconds", "eval_seconds", "test_seconds")]
-              for r in sorted(runs, key=lambda r: (r.seed, r.model))]
+    chunks.append(table(headings, rows, f"{REGIMES[regime]}. Конечные метрики, все доступные seed",
+                        table_id=f"{regime}-endpoints"))
+    chunks.append(
+        '<p class="muted small">Пик VRAM — максимум памяти, выделенной аллокатором PyTorch во время '
+        'измеряемых обновлений. Байт/с — число целей, делённое на время обучения.</p>'
+    )
+    available = {run.seed for run in runs}
+    missing = [seed for seed in EXPECTED_SEEDS if seed not in available]
+    if missing:
+        chunks.append(f'<p class="muted small">Без журналов для seed {", ".join(map(str, missing))}.</p>')
+    timing = [
+        [f"{escape(display_model(r.model))} · {r.seed}"]
+        + [number(r.final.get(key), 3) for key in ("compile_seconds", "warmup_seconds", "eval_seconds")]
+        + [number(r.test.get("test_seconds", r.test.get("eval_seconds", r.final.get("test_seconds"))), 3)]
+        for r in sorted(runs, key=lambda r: (r.seed, r.model))
+    ]
     chunks.append(table(["Модель · seed", "Компиляция, с", "Прогрев GPU, с", "Оценка в журнале, с", "Отдельный test, с"],
                         timing, f"{REGIMES[regime]}. Время этапов по журналам", table_id=f"{regime}-timing"))
     paired = []
@@ -314,6 +365,12 @@ def endpoints(regime, runs):
         paired.append([f"{display_model(left)} − {display_model(right)}", *values, str(len(pairs)), average, scatter, interval])
     chunks.append(table(["Разность test BPB", *map(str, EXPECTED_SEEDS), "Пар", "Средняя", "Выборочное SD",
                          "95% t-интервал"], paired, f"{REGIMES[regime]}. Парные разности по seed", table_id=f"{regime}-pairs"))
+    if regime == "time":
+        chunks.append(
+            '<p class="muted small">В парные разности входят полные тройки с test. '
+            'Время каждого запуска должно попадать в допуск к бюджету, а размах времени по моделям '
+            'для данного seed должен укладываться в тот же допуск.</p>'
+        )
     return "".join(chunks)
 
 
@@ -453,6 +510,34 @@ def archive():
     )
 
 
+def calibrations(root):
+    runs = [read_run(path, "calibration") for path in sorted((root / "calibration").glob("*.jsonl"))]
+    if not runs:
+        return ""
+    rows = []
+    budgets = []
+    for run in runs:
+        blocks = run.blocks
+        med = median(point["block_seconds"] / point["block_steps"] for point in blocks) if blocks else None
+        if run.model == "dense" and len(blocks) == 3:
+            budgets.append(round(12_288 * med))
+        rows.append([
+            f"{link(run.path, display_model(run.model))} · {run.seed}",
+            str(len(blocks)), number(run.final.get("step")), number(run.targets), number(run.seconds, 3),
+            number(med * 1000 if med else None, 3), number(run.speed),
+        ])
+    headers = ["Модель · seed", "Блоков", "Шаги", "Цели, байт", "Σ обучения, с", "Медиана, мс/шаг", "Байт/с"]
+    intro = "<h3>Калибровка CUDA</h3><p>Скорость коротких прогонов измерялась без validation и test.</p>"
+    if len(budgets) == 1:
+        budget = budgets[0]
+        intro += (
+            f"<p>Медиана времени шага Dense за три блока × 12&nbsp;288 шагов даёт "
+            f"<b>{budget} с</b> после округления. Допуск 2% составляет <b>{number(budget * .02, 1)} с</b>.</p>"
+        )
+    return intro + table(headers, rows, "Калибровка. Медиана длительности шага по синхронизированным блокам",
+                         table_id="calibration-endpoints")
+
+
 def protocol(root, time_runs):
     paths = [p for p in (ROOT / "docs").glob("lm_rtx5070ti*.md")]
     paths.extend(p for p in (root / "README.md",) if p.is_file())
@@ -471,12 +556,18 @@ def protocol(root, time_runs):
                 f"<p>Журналы основной серии задают бюджет <b>{number(budget, 3)} с</b> "
                 f"и допуск <b>{number(tolerance, 3)} с</b>.</p>"
             )
+    hardware = sorted({(r.config.get("device", ""), r.config.get("torch", ""), r.config.get("python", ""))
+                       for r in time_runs if r.config.get("device")})
+    for device, torch, python in hardware:
+        detail += (f"<p>Окружение основной серии по журналам. {escape(device)}, "
+                   f"PyTorch {escape(torch)}, Python {escape(python)}.</p>")
     if links:
         detail += f"<p>Зафиксированные инструкции и журнал методики. {links}</p>"
-    return detail
+    return detail + calibrations(root)
 
 
-def reproduce(root):
+def reproduce(root, runs):
+    example = next((run for run in runs if run.final and "steps_planned" in run.config and run.config.get("budget_seconds") is not None), None)
     files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".txt", ".log"})
     entries = [link(path) for path in files]
     entries += [link(root / part) for part in ("calibration", "time", "bytes") if (root / part).is_dir()]
@@ -485,7 +576,22 @@ def reproduce(root):
         '<code>python lm_large_data.py --out data_large_clean</code>. Команда загружает исходные данные '
         'WikiText-103. Для построения этого HTML корпус и веса не нужны.</p>'
     )
-    return steps + ("<ul class=\"files\">" + "".join(f"<li>{entry}</li>" for entry in entries) + "</ul>" if entries else "")
+    if example:
+        config = example.config
+        log = f"runs/reproduce/{example.model}-s{example.seed}.jsonl"
+        flags = (f"--data data_large_clean --log {log} --regime time "
+                 f"--model {example.model} --seed {example.seed}")
+        command = (f"python train_lm_gpu_budget.py run {flags} --steps {config['steps_planned']} "
+                   f"--budget-seconds {config['budget_seconds']} --tolerance-seconds {config['tolerance_seconds']}")
+        steps += (
+            "<p>Пример повторения измеренного запуска в окружении CUDA. "
+            "Полный порядок моделей, шаги для остальных seed и допуски изложены в протоколе. "
+            "Сначала сверяются времена всех моделей внутри seed, затем оцениваются финальные веса.</p>"
+            f"<pre><code>{escape(command)}</code></pre>"
+        )
+        if example.bpb is not None:
+            steps += f"<pre><code>python train_lm_gpu_budget.py test {escape(flags)}</code></pre>"
+    return steps + ('<ul class="files">' + "".join(f"<li>{entry}</li>" for entry in entries) + "</ul>" if entries else "")
 
 
 def inference():
@@ -516,6 +622,19 @@ def generate(root):
     )
     graphics = "".join(figures(regime, runs) for regime, runs in series.items())
     sample = len(pair_deltas(train_runs, *COMPARISONS[0]))
+    expected_hashes = {name: item["sha256"] for name, item in corpus["splits"].items()}
+    verified = set()
+    for run in all_runs:
+        hashes_in_config = {name: value["sha256"] for name, value in run.config.get("corpus", {}).items()}
+        if "verified_test_sha256" in run.test:
+            hashes_in_config["test"] = run.test["verified_test_sha256"]
+        for name, digest in hashes_in_config.items():
+            if digest != expected_hashes[name]:
+                raise ValueError(f"{run.path}: unexpected {name} SHA-256")
+        verified.update(hashes_in_config)
+    if verified:
+        splits = ", ".join(sorted(verified))
+        hashes += f"<p>Записанные в новых журналах хеши {splits} совпали с архивным манифестом.</p>"
     limits = (
         "<p>Интервалы рассчитаны по парным разностям test BPB, средняя ± t<sub>0,975</sub> × SD/√n. "
         "Это описательные интервалы без поправки на несколько контрастов. При n = 1 дисперсия по seed "
@@ -532,7 +651,7 @@ def generate(root):
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
         endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
-        limits=limits, reproduce=reproduce(root), archive=archive(), inference=inference(),
+        limits=limits, reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(),
     )
 
 
