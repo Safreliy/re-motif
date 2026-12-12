@@ -270,7 +270,7 @@ def describe_delta(pairs):
     return number(center, 5, True), number(deviation, 5), interval
 
 
-def answer(runs):
+def answer(runs, has_byte_pairs):
     chunks = []
     headings = ("Превзошёл ли Shared-8 Dense?", "Что дало разделение весов?")
     for (left, right), heading in zip(COMPARISONS, headings):
@@ -306,6 +306,16 @@ def answer(runs):
                 _, _, bounds = paired_statistics(pairs)
                 if bounds[0] <= 0 <= bounds[1]:
                     statement += " Интервал включает ноль."
+            if right == "motif_untied":
+                shared_targets = mean(shared.targets for shared, _ in pairs.values())
+                separate_targets = mean(separate.targets for _, separate in pairs.values())
+                relative_difference = (shared_targets / separate_targets - 1) * 100
+                if relative_difference > 0:
+                    statement += f" Shared-8 обработал в среднем на {number(relative_difference, 2)}% больше целей."
+                elif relative_difference < 0:
+                    statement += f" Shared-8 обработал в среднем на {number(abs(relative_difference), 2)}% меньше целей."
+                if has_byte_pairs:
+                    statement += ' См. <a href="#bytes-pairs">сравнение при равных байтах</a>.'
             if len(pairs) < 3:
                 statement += " Доступно меньше трёх полных пар."
         else:
@@ -709,8 +719,9 @@ def protocol(root, time_runs):
         "<p>Запланированы парные seed 42–46 с чередованием порядка Dense, Shared-8 и раздельных весов. "
         "Общий бюджет выбирают по калибровке Dense без test, ориентир — время обучения на 100&nbsp;663&nbsp;296 "
         "целевых байтах. Расписание warmup и decay рассчитано на бюджет каждого запуска и должно завершиться к его концу. "
-        "Критерии подбора используют только validation. CUDA синхронизируется для замера обучения, "
-        "а компиляцию, начальный прогрев GPU и оценку фиксируют отдельно.</p>"
+        "Параметры оптимизатора и форма расписания заданы протоколом. Validation служила для отслеживания качества, "
+        "подбора по ней не проводили. Число шагов определяли по измеренному времени. "
+        "CUDA синхронизируется для замера обучения, а компиляцию, начальный прогрев GPU и оценку фиксируют отдельно.</p>"
         "<p>В одном обновлении 32 окна по 256 целей. Разогрев learning rate занимает 7,5% шагов "
         "с округлением, затем косинусное снижение идёт от 0,001 до 0,0001. "
         "Измеряется настенное время синхронизированных интервалов с формированием батча на GPU, "
@@ -721,8 +732,10 @@ def protocol(root, time_runs):
     if calibrated_budget is not None:
         detail += (
             f"<p>Медиана времени шага Dense за три калибровочных блока × 12&nbsp;288 шагов даёт "
-            f"<b>{calibrated_budget} с</b> после округления. Допуск 2% составляет "
-            f"<b>{number(calibrated_budget * .02, 1)} с</b>. Бюджет и допуск зафиксированы до основной серии.</p>"
+            f"<b>{calibrated_budget} с</b> после округления. Бюджет и допуск зафиксированы до основной серии. "
+            f"Для допуска каждого запуска требовалось <b>{number(calibrated_budget, 0)} ± "
+            f"{number(calibrated_budget * .02, 1)} с</b> обучения. Внутри seed дополнительно требовался "
+            f"размах не более <b>{number(calibrated_budget * .02, 1)} с</b>. Test оценивали после допуска тройки.</p>"
         )
         if budgets and budgets != {(calibrated_budget, calibrated_budget * .02)}:
             raise ValueError(f"Time logs disagree with calibration: {budgets}")
@@ -1007,13 +1020,9 @@ def interpretation(series):
                      for seed, (shared, separate) in time_pairs.items() if shared.final["step"] != separate.final["step"]]
     if unequal_steps:
         seed, n_shared, n_separate = unequal_steps[0]
-        shared_targets = mean(shared.targets for shared, _ in time_pairs.values())
-        separate_targets = mean(separate.targets for _, separate in time_pairs.values())
         bits.append(
             f"<p>В режиме одинакового времени число шагов двух слотовых моделей различалось "
-            f"в {len(unequal_steps)} из {len(time_pairs)} пар. Средний объём Shared-8 составил "
-            f"{number(shared_targets / 1e6, 2)} млн целей против {number(separate_targets / 1e6, 2)} млн "
-            f"у контроля ({number((shared_targets / separate_targets - 1) * 100, 2, True)}%). "
+            f"в {len(unequal_steps)} из {len(time_pairs)} пар. "
             f"На seed {seed} Shared-8 прошёл {number(n_shared)} шагов, а контроль — {number(n_separate)}. "
             f"При 8&nbsp;192 целях на шаг разница составила {number(abs(n_shared - n_separate) * 8192)} байтов. "
             "Контраст в этой серии объединяет эффект общих весов и разницу в числе обновлений и увиденных целей.</p>"
@@ -1202,8 +1211,9 @@ def generate(root):
     else:
         limits += ("<p>Результат относится к одному профилю обучения на RTX 5070 Ti. "
                    "Для проверки малых эффектов нужны новые повторы и другие разбиения.</p>")
+    fresh_bytes = equal_bytes_answer(series["bytes"])
     return Template(TEMPLATE.read_text(encoding="utf-8")).substitute(
-        answer=answer(train_runs) + equal_bytes_answer(series["bytes"]), protocol=protocol(root, train_runs),
+        answer=answer(train_runs, bool(fresh_bytes)) + fresh_bytes, protocol=protocol(root, train_runs),
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
         endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()) + attempt_summary(root),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
