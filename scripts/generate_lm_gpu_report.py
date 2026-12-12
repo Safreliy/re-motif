@@ -962,6 +962,11 @@ def inference(gpu_root):
     if groups["validation"]:
         sections.append("<h3>Качество на обученных весах</h3>")
         sections.extend(inference_validation(file) for file in groups["validation"])
+        sections.append(
+            "<p>Изменения в таблицах относятся к одному чекпоинту и подвыборке validation. "
+            "Веса имитации INT8 деквантуются перед умножениями, поэтому эти измерения описывают "
+            "численную ошибку и BPB, а латентность вычислений INT8 требует отдельного ядра и замера.</p>"
+        )
     initial_int8 = root / "initial_int8"
     if initial_int8.is_dir():
         sections.append(
@@ -1167,6 +1172,14 @@ def generate(root):
     if any(not read_json(gate)["accepted"] for gate in (root / "attempts/time").glob("s*/a*/gate.json")):
         limits += ("<p>Часть раундов не уложилась в допуск по времени. Журналы фиксируют величину "
                    "отклонений. Причина изменения скорости между попытками осталась открытой.</p>")
+    hoisted_status = root / "hoisted-test-cuda-status.json"
+    if hoisted_status.is_file():
+        status = read_json(hoisted_status)
+        if status["device"] == "cuda" and status["exit_code"] == 0:
+            limits += (
+                "<p>Отдельный тест логитов и градиентов прототипа HoistedShared8 прошёл на CUDA. "
+                f"Проверка CPU приведена выше. {link(hoisted_status, 'Статус проверки CUDA')}</p>"
+            )
     limits += timing_variation(root)
     limits += training_microbenchmark(root)
     if not series["bytes"] and sample:
