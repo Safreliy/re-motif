@@ -107,6 +107,17 @@ class Run:
         return result
 
     @property
+    def val_bpb(self):
+        reported = self.final.get("val_bpb")
+        if not self.history or self.final.get("step") != self.history[-1]["step"]:
+            return reported
+        point = self.history[-1]
+        score = point["nats"] / math.log(2) if "nats" in point else point["bpb"]
+        if reported is not None and not math.isclose(score, reported, abs_tol=1e-7, rel_tol=0):
+            raise ValueError(f"{self.path}: final validation differs from history")
+        return score
+
+    @property
     def seconds(self):
         return self.final.get("train_seconds")
 
@@ -193,6 +204,10 @@ def read_run(path, regime):
         ):
             if expected is not None and final.get(key) != expected:
                 raise ValueError(f"{path}: final {key} does not match schedule")
+    if final and blocks:
+        for key in ("step", "targets", "train_seconds"):
+            if final.get(key) != blocks[-1].get(key):
+                raise ValueError(f"{path}: final {key} differs from the last training record")
     if run.speed is not None and "bytes_per_second" in final:
         if not math.isclose(run.speed, final["bytes_per_second"], rel_tol=1e-7, abs_tol=0):
             raise ValueError(f"{path}: throughput differs from targets / training time")
@@ -226,10 +241,15 @@ def pair_deltas(runs, left, right):
             tolerance = min(run.config["tolerance_seconds"] for run in trio)
             times = [run.seconds for run in trio]
             budgets = {run.config["budget_seconds"] for run in trio}
+            orders = {run.config.get("order_sha256") for run in trio}
+            if len(orders) > 1:
+                raise ValueError(f"Mismatched training order for seed {seed}")
             if len(budgets) != 1 or max(times) - min(times) > tolerance:
                 continue
         elif a.targets != b.targets:
             continue
+        elif a.config.get("order_sha256") != b.config.get("order_sha256"):
+            raise ValueError(f"Mismatched training order for seed {seed}")
         pairs[seed] = a, b
     return pairs
 
@@ -408,7 +428,7 @@ def endpoints(regime, runs):
             run_label += f'<br><code>{escape(run.path.stem)}</code>'
         rows.append([
             run_label, bpb,
-            number(final.get("val_bpb"), 5), number(run.seconds, 2), number(run.deviation, 2, True),
+            number(run.val_bpb, 5), number(run.seconds, 2), number(run.deviation, 2, True),
             number(run.targets), number(run.speed), number(vram / 2**30 if vram else None, 3),
             number(final.get("step")), number(run.parameters), status,
         ])
@@ -681,7 +701,7 @@ def reproduce(root, runs):
     candidates = [*selected_runs("time", runs), *runs]
     example = next((run for run in candidates if run.final and "steps_planned" in run.config
                     and run.config.get("budget_seconds") is not None), None)
-    files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".txt", ".log"})
+    files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".txt", ".log", ".csv"})
     entries = [link(path) for path in files]
     entries += [link(root / part) for part in ("calibration", "time", "bytes", "attempts") if (root / part).is_dir()]
     steps = (
