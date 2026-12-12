@@ -782,10 +782,7 @@ def protocol(root, time_runs):
     return detail + calibration_table
 
 
-def reproduce(root, runs):
-    candidates = [*selected_runs("time", runs), *runs]
-    example = next((run for run in candidates if run.final and "steps_planned" in run.config
-                    and run.config.get("budget_seconds") is not None), None)
+def reproduce(root):
     files = sorted(p for p in root.glob("*") if p.is_file() and p.suffix in {".md", ".json", ".jsonl", ".txt", ".log", ".csv", ".ps1", ".sha256"})
     entries = [link(path) for path in files]
     entries += [link(root / part) for part in ("calibration", "time", "bytes", "attempts") if (root / part).is_dir()]
@@ -794,28 +791,32 @@ def reproduce(root, runs):
         '<code>python lm_large_data.py --out data_large_clean</code>. Команда загружает исходные данные '
         'WikiText-103. Для построения этого HTML корпус и веса не нужны.</p>'
     )
+    readme = root / "README.md"
+    if readme.is_file():
+        command_lines = readme.read_text(encoding="utf-8").splitlines()
+        examples = []
+        for regime in REGIMES:
+            prefix = f"python run_lm_gpu_budget.py --regime {regime} "
+            command = next((line for line in command_lines if line.startswith(prefix)), None)
+            if command:
+                example = command.replace("--root new_gpu_results", f"--root runs/reproduce/{regime}")
+                examples.append(f"<pre><code>{escape(example)}</code></pre>")
+        if examples:
+            steps += (
+                "<p>Из корня репозитория запустите полную тройку на RTX 5070 Ti. "
+                "Следующие команды используют отдельные каталоги для двух режимов. "
+                "Для повторного запуска выберите ещё не использованный каталог. "
+                "Скрипт проверяет критерии режима для всей тройки перед test. "
+                f"Поменяйте seed для остальных повторов. {link(readme, 'Описание CUDA-окружения и журналов')}</p>"
+                + "".join(examples)
+            )
     auditor = ROOT / "audit_lm_5070ti.py"
     if auditor.is_file():
         steps += (
             f"<p>Независимый пересчёт использует сырые журналы и проверяет числа "
-            f"в итоговых таблицах. {link(auditor, 'Скрипт аудита')}</p>"
-            "<pre><code>python audit_lm_5070ti.py --report REPORT.html</code></pre>"
+            f"в итоговых таблицах и хеши исходников. {link(auditor, 'Скрипт аудита')}</p>"
+            "<pre><code>python audit_lm_5070ti.py --report REPORT.html --sources .</code></pre>"
         )
-    if example:
-        config = example.config
-        log = f"runs/reproduce/{example.model}-s{example.seed}.jsonl"
-        flags = (f"--data data_large_clean --log {log} --regime time "
-                 f"--model {example.model} --seed {example.seed}")
-        command = (f"python train_lm_gpu_budget.py run {flags} --steps {config['steps_planned']} "
-                   f"--budget-seconds {config['budget_seconds']} --tolerance-seconds {config['tolerance_seconds']}")
-        steps += (
-            "<p>Пример повторения измеренного запуска в окружении CUDA. "
-            "Полный порядок моделей, шаги для остальных seed и допуски изложены в протоколе. "
-            "Сначала сверяются времена всех моделей внутри seed, затем оцениваются финальные веса.</p>"
-            f"<pre><code>{escape(command)}</code></pre>"
-        )
-        if example.bpb is not None:
-            steps += f"<pre><code>python train_lm_gpu_budget.py test {escape(flags)}</code></pre>"
     return steps + ('<ul class="files">' + "".join(f"<li>{entry}</li>" for entry in entries) + "</ul>" if entries else "")
 
 
@@ -1218,7 +1219,7 @@ def generate(root):
         dataset_revision=escape(corpus["revision"]), hashes=hashes, architectures=architectures(all_runs),
         endpoints="".join(endpoints(regime, runs) for regime, runs in series.items()) + attempt_summary(root),
         curves=graphics or '<p class="muted">Новые серии пока не содержат измеренных траекторий.</p>',
-        limits=interpretation(series) + limits + recommendations(series), reproduce=reproduce(root, train_runs), archive=archive(), inference=inference(root),
+        limits=interpretation(series) + limits + recommendations(series), reproduce=reproduce(root), archive=archive(), inference=inference(root),
     )
 
 
