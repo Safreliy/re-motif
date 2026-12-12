@@ -765,36 +765,58 @@ def reproduce(root, runs):
 def inference_timings(path):
     data = read_json(path)
     strategies = {"shared8": "Shared-8", "packed_slots": "Упаковка слотов", "packed_grouped": "Группировка по типу", "dense": "Dense"}
-    medians = {}
+    groups = {}
+    graph_setups = []
     for row in data["rows"]:
-        values = row["ms_per_call_samples"]
-        med = median(values)
+        med = median(row["ms_per_call_samples"])
         if not math.isclose(med, row["ms_per_call_median"], abs_tol=1e-9, rel_tol=0):
             raise ValueError(f"{path}: inference median differs from raw samples")
-        medians.setdefault((row["case"], row["batch"], row["context"]), {})[row["model"]] = med
-    rows = []
-    for (case, batch, context), timings in sorted(medians.items(), key=lambda pair: (pair[0][0] != "prefill", pair[0])):
-        best = min(timings.values())
-        timings_cells = [
-            Best(number(timings[variant], 2)) if timings.get(variant) == best else number(timings.get(variant), 2)
-            for variant in strategies
-        ]
-        rows.append([escape(case), str(batch), str(context), *timings_cells])
+        mode = row.get("execution", "eager")
+        shape = row["case"], row["batch"], row["context"]
+        medians = groups.setdefault(mode, {}).setdefault(shape, {})
+        if row["model"] in medians:
+            raise ValueError(f"{path}: repeated inference measurement for {mode}, {shape}, {row['model']}")
+        medians[row["model"]] = med
+        if row.get("cuda_graph_setup"):
+            graph_setups.append(row["cuda_graph_setup"])
     device = escape(data["device"])
     processor = escape(data.get("processor", ""))
     precision = escape(data["precision"])
     threads = f"{number(data['threads'])} поток CPU, " if device == "cpu" else ""
-    weight_kind = "синтетические веса" if "synthetic" in data["weights"] else "веса обученной модели"
-    description = (
+    if data["weights"] == "shared_checkpoint_dense_synthetic":
+        weights = "Для вариантов Shared-8 использован обученный чекпоинт, для Dense — синтетические веса."
+    else:
+        weights = "Для всех вариантов использованы синтетические веса."
+    sections = [
         f"<p><b>{device.upper()} {processor}</b>. {precision.upper()}, "
         f"{threads}{number(data['samples'])} замеров на конфигурацию. "
-        f"Входы синтетические, использованы {weight_kind}. {link(path, 'Сырые времена')}</p>"
-    )
-    return description + table(
-        ["Режим", "Батч", "Контекст, байт", *strategies.values()], rows,
-        f"{device.upper()}. Медиана задержки, мс/вызов, меньше лучше",
-        table_id=f"inference-{path.stem}",
-    )
+        f"Входы синтетические. {weights} {link(path, 'Сырые времена')}</p>"
+    ]
+    for mode, medians in groups.items():
+        rows = []
+        for (case, batch, context), timings in sorted(medians.items(), key=lambda pair: (pair[0][0] != "prefill", pair[0])):
+            best = min(timings.values())
+            timings_cells = [
+                Best(number(timings[variant], 2)) if timings.get(variant) == best else number(timings.get(variant), 2)
+                for variant in strategies
+            ]
+            rows.append([escape(case), str(batch), str(context), *timings_cells])
+        label = "Eager" if mode == "eager" else "CUDA Graph replay"
+        table_suffix = "" if mode == "eager" else "-graph"
+        sections.append(table(
+            ["Режим", "Батч", "Контекст, байт", *strategies.values()], rows,
+            f"{device.upper()}, {label}. Медиана задержки, мс/вызов, меньше лучше",
+            table_id=f"inference-{path.stem}{table_suffix}",
+        ))
+    if graph_setups:
+        capture = [row["capture_and_sync_ms"] for row in graph_setups]
+        sections.append(
+            "<p>CUDA Graph измеряет replay при фиксированных формах и адресах. "
+            f"Отдельная запись захвата с синхронизацией заняла от {number(min(capture), 2)} "
+            f"до {number(max(capture), 2)} мс. "
+            "Replay проверен относительно eager для каждого варианта на исходном входе и после замены последнего токена.</p>"
+        )
+    return "".join(sections)
 
 
 def inference_equivalence(path):
