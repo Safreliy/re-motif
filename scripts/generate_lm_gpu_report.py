@@ -903,7 +903,7 @@ def inference_validation(path):
         f"<p>Один обученный чекпоинт Shared-8, {number(data['data']['targets'])} целей из начала validation, "
         f"точность {escape(data['precision'])}. {link(path, 'Сырые метрики подвыборки')}</p>"
         + table(["Вариант", "Val BPB", "Δ BPB", "Отн. ошибка logits, L2", "Совпадение argmax, %"], rows,
-                "Проверка инференса на подвыборке validation", table_id="inference-validation")
+                f"Проверка инференса на подвыборке validation, {data['precision']}", table_id=f"inference-{path.stem}")
     )
 
 
@@ -935,6 +935,14 @@ def inference(gpu_root):
     if groups["validation"]:
         sections.append("<h3>Качество на обученных весах</h3>")
         sections.extend(inference_validation(file) for file in groups["validation"])
+    initial_int8 = root / "initial_int8"
+    if initial_int8.is_dir():
+        sections.append(
+            "<p>Исходную BF16-проверку имитации INT8 исключили из сводки. "
+            "Из-за округления крайнее значение могло выйти за диапазон кодов. "
+            "Исправленная реализация определяет масштабы в FP32 и ограничивает код диапазоном от −127 до 127. "
+            f"{link(initial_int8, 'Исходная диагностическая запись')}</p>"
+        )
     if groups["timing"]:
         sections.append("<h3>Измеренная скорость</h3>")
         sections.extend(inference_timings(file) for file in groups["timing"])
@@ -1073,9 +1081,16 @@ def training_microbenchmark(root):
                            cells, "Обучающий шаг. Измерения на синтетических входах"))
         if "hoisted_shared8" in rates and "motif_small" in rates:
             change = (rates["hoisted_shared8"] / rates["motif_small"] - 1) * 100
+            original = {row["round"]: row["bytes_per_second"] for row in groups["motif_small"]}
+            paired = [(row["bytes_per_second"] / original[row["round"]] - 1) * 100
+                      for row in groups["hoisted_shared8"] if row["round"] in original]
+            paired_text = (
+                f"Медиана парных изменений по раундам {number(median(paired), 2, True)}%, "
+                f"от {number(min(paired), 2, True)}% до {number(max(paired), 2, True)}%. " if paired else ""
+            )
             parts.append(
-                f"<p>Медианная скорость прототипа изменилась на {number(change, 2, True)}% "
-                "относительно исходного Shared-8 в микробенчмарке. "
+                f"<p>Отношение медианных скоростей прототипа и Shared-8 даёт изменение "
+                f"на {number(change, 2, True)}%. {paired_text}"
                 "Влияние на test BPB за 130 с требует обучающих запусков с полным расписанием.</p>"
             )
     return "".join(parts)
