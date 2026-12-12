@@ -8,7 +8,15 @@
 python -m unittest discover -s tests -p test_hoisted_shared8.py -v
 ```
 
-Оператор может после основной серии измерить стоимость шага в реальном окружении:
+Перед замером на RTX 5070 Ti оператор может прогнать тот же тест с CUDA. Команды для PowerShell:
+
+```powershell
+$env:REMOTIF_EQ_DEVICE = 'cuda'
+python -m unittest discover -s tests -p test_hoisted_shared8.py -v
+Remove-Item Env:REMOTIF_EQ_DEVICE
+```
+
+Команда замера стоимости шага после основной серии:
 
 ```sh
 python -m experiments.bench_hoisted_shared8 --device cuda --batch 32 --context 256 --warmup 20 --steps 100 --rounds 3 > hoisted_shared8_cuda.jsonl
