@@ -467,6 +467,9 @@ class ReportTables(HTMLParser):
         self.table_id = None
         self.ids = set()
         self.fragments = set()
+        self.charts = {}
+        self.chart = None
+        self.chart_title = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -477,6 +480,11 @@ class ReportTables(HTMLParser):
             require(attrs.get("lang") == "ru", "report must declare Russian language")
         if tag == "a" and attrs.get("href", "").startswith("#"):
             self.fragments.add(attrs["href"][1:])
+        if tag == "svg" and attrs.get("role") == "img":
+            self.chart = attrs["aria-label"]
+            self.charts[self.chart] = []
+        if tag == "title" and self.chart:
+            self.chart_title = []
         for attr in ("src", "srcset", "poster", "data", "href" if tag == "link" else None):
             if attr in attrs and attrs[attr]:
                 require(attrs[attr].startswith("data:"), f"report resource needs an external file: {tag}/{attr}")
@@ -492,8 +500,15 @@ class ReportTables(HTMLParser):
     def handle_data(self, data):
         if self.cell is not None:
             self.cell.append(data)
+        if self.chart_title is not None:
+            self.chart_title.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "title" and self.chart_title is not None:
+            self.charts[self.chart].append("".join(self.chart_title).strip())
+            self.chart_title = None
+        if tag == "svg":
+            self.chart = None
         if tag in {"caption", "td", "th"} and self.cell is not None:
             content = "".join(self.cell).strip()
             if tag == "caption":
@@ -549,6 +564,8 @@ def check_regime_report(tables, regime, audit):
         check_table([cells[:-1]], [[label, row.get("test_bpb"), row["val_bpb"], row["seconds"],
                                     delta, row["targets"], row["bytes_per_second"], row["peak_vram"] / 2**30,
                                     row["steps"], row["parameters"]]])
+        if label in all_tested:
+            check_display(cells[-1], "Принят")
         displayed.add(label)
     require(set(all_tested) <= displayed, f"{key}: accepted runs omitted")
     checked.append(key)
@@ -605,8 +622,47 @@ def check_attempts_report(tables, result):
         require(token not in seen, f"{key}: duplicated timing decision {token}")
         seen.add(token)
         row = rounds[token]
-        check_table([cells[2:-1]], [[*(row["seconds"][model] for model in VARIANTS), row["spread"]]])
+        ordering = " → ".join(MODEL_LABELS[model] for model in row["training_order"])
+        status = "Принята" if row["accepted"] else "Отказ"
+        check_table([cells[1:7]], [[ordering, *(row["seconds"][model] for model in VARIANTS),
+                                   row["spread"], status]])
+        if row["accepted"]:
+            check_display(cells[7], "В допуске")
+        else:
+            require(bool(cells[7]), f"{key}: missing reason for refusal {token}")
     return [key]
+
+
+def check_main_plots(charts, result):
+    if not result["seeds"]:
+        return {}
+    axes = {
+        "Валидация по времени. Время обучения, с. Validation BPB.": ("seconds", 1),
+        "Валидация по объёму. Целевые байты, млн. Validation BPB.": ("targets", 1_000_000),
+        "Скорость и итоговый Test BPB. Скорость обучения, тыс. байт/с. Test BPB.": ("bytes_per_second", 1_000),
+    }
+    counts = {}
+    for label, (x_field, divisor) in axes.items():
+        points = {}
+        for tooltip in charts[label]:
+            run, x, y = tooltip.split(" · ")
+            points.setdefault(run, []).append([x, y.removesuffix(" BPB")])
+        expected = {}
+        for seed, rows in result["seeds"].items():
+            for model, row in rows.items():
+                key = f"{MODEL_LABELS[model]}, seed {seed}"
+                if x_field == "bytes_per_second":
+                    expected[key] = [[row[x_field] / divisor, row["test_bpb"]]]
+                else:
+                    expected[key] = [[point[x_field] / divisor, point["bpb"]]
+                                     for point in row["validation_history"]]
+        require(points.keys() == expected.keys(), f"{label}: report chart series")
+        # Coordinates and tooltip values may round differently. Check the logged
+        # points through the tooltips at their declared display precision.
+        for key, rows in expected.items():
+            check_table(points[key], rows)
+        counts[label] = sum(map(len, points.values()))
+    return counts
 
 
 def check_report(path, audit):
@@ -652,7 +708,8 @@ def check_report(path, audit):
     for regime in ("time", "bytes"):
         checked.extend(check_regime_report(tables, regime, audit))
     checked.extend(check_attempts_report(tables, audit["time"]))
-    return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked))}
+    return {"checked_tables": checked, "other_tables": sorted(set(tables) - set(checked)),
+            "checked_plot_points": check_main_plots(parser.charts, audit["time"])}
 
 
 def main():
