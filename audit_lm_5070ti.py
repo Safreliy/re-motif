@@ -728,33 +728,34 @@ def check_plots(charts, result, group=0):
     return counts
 
 
-def check_cpu_inference(tables, root):
-    cpu_path = root / "cpu.json"
-    equivalence_path = root / "equivalence_cpu.json"
-    if not cpu_path.is_file() or not equivalence_path.is_file():
-        return []
-    cpu, equivalence = read_json(cpu_path), read_json(equivalence_path)
-    require(cpu["device"] == equivalence["device"] == "cpu", "CPU inference device")
+def check_inference_latency(tables, key, benchmark, execution):
     timings = {}
-    for row in cpu["rows"]:
+    for row in benchmark["rows"]:
+        if row.get("execution", "eager") != execution:
+            continue
         samples = row["ms_per_call_samples"]
-        require(len(samples) == cpu["samples"] and min(samples) > 0, "invalid CPU timing samples")
+        require(len(samples) == benchmark["samples"] and min(samples) > 0, f"{key}: invalid latency samples")
         median = statistics.median(samples)
-        check_close(row["ms_per_call_median"], median, "CPU inference timing median")
+        check_close(row["ms_per_call_median"], median, f"{key}: inference timing median")
+        tokens = row["batch"] * (row["context"] if row["case"] == "prefill" else 1)
+        check_close(row["model_input_tokens_per_second"], tokens * 1000 / median, f"{key}: inference throughput")
         timings[row["case"], row["batch"], row["context"], row["model"]] = median
     models = ("shared8", "packed_slots", "packed_grouped", "dense")
-    cpu_rows = []
+    expected_rows = []
     for index in (("prefill", 1, 256), ("prefill", 2, 256), ("decode", 1, 256), ("decode", 2, 256)):
-        cpu_rows.append([*index, *(timings[(*index, model)] for model in models)])
-    check_table(tables["inference-cpu"][1:], cpu_rows)
+        expected_rows.append([*index, *(timings[(*index, model)] for model in models)])
+    check_table(tables[key][1:], expected_rows)
 
+
+def check_inference_equivalence(tables, equivalence, suffix):
     maximums = []
     metrics = ("logits", "cached_logits", "hidden_input_gradient")
     for dtype in ("fp64", "fp32", "bf16"):
         rows = [row for row in equivalence["exact"] if row["precision"] == dtype]
         errors = [max(row[key]["max_abs"] for row in rows if key in row) for key in metrics]
         maximums.append([dtype.upper(), *errors])
-    check_table(tables["inference-equivalence"][1:], maximums)
+    equivalence_key = f"inference-equivalence{suffix}"
+    check_table(tables[equivalence_key][1:], maximums)
 
     approximations = {row["strategy"]: row for row in equivalence["approximations"]}
     approximation_rows = []
@@ -763,8 +764,60 @@ def check_cpu_inference(tables, root):
                         ("int8_weight", "Квантование фазовых весов в int8")):
         row = approximations[name]
         approximation_rows.append([label, row["logits"]["relative_l2"], 100 * row["argmax_agreement"]])
-    check_table(tables["inference-approximations"][1:], approximation_rows)
-    return ["inference-cpu", "inference-equivalence", "inference-approximations"]
+    approximations_key = f"inference-approximations{suffix}"
+    check_table(tables[approximations_key][1:], approximation_rows)
+    return [equivalence_key, approximations_key]
+
+
+def check_inference_report(tables, root):
+    checked = []
+    for name, device, variants in (
+            ("cpu", "cpu", (("inference-cpu", "eager"),)),
+            ("cuda", "cuda", (("inference-cuda", "eager"),)),
+            ("cuda_graphs", "cuda", (("inference-cuda_graphs", "eager"),
+                                     ("inference-cuda_graphs-graph", "cuda_graph")))):
+        path = root / f"{name}.json"
+        if path.is_file():
+            benchmark = read_json(path)
+            require(benchmark["device"] == device, f"{path}: inference device")
+            for key, execution in variants:
+                check_inference_latency(tables, key, benchmark, execution)
+                checked.append(key)
+    for device, suffix in (("cpu", ""), ("cuda", "-cuda")):
+        path = root / f"equivalence_{device}.json"
+        if path.is_file():
+            report = read_json(path)
+            require(report["device"] == device, f"{path}: inference-equivalence device")
+            checked.extend(check_inference_equivalence(tables, report, suffix))
+    return checked
+
+
+def check_training_microbench(tables, path):
+    if path is None or not path.is_file():
+        return []
+    config, *rows = read_jsonl(path)
+    options = config["parameters"]
+    require("RTX 5070 Ti" in config["device"] and options["seed"] == 42
+            and config["precision"] == "BF16 autocast", "unexpected hoisted benchmark settings")
+    expected_rows = []
+    for model, label in (("dense", "Dense"), ("motif_small", "Shared-8"),
+                         ("hoisted_shared8", "Shared-8 с выборкой в начале")):
+        runs = [row for row in rows if row["variant"] == model]
+        require([row["round"] for row in runs] == list(range(1, options["rounds"] + 1)),
+                f"{model}: missing benchmark repeats")
+        rates, times = [], []
+        for row in runs:
+            require(row["steps"] == options["steps"] and row["warmup_steps"] == options["warmup"],
+                    f"{model}: invalid benchmark step counts")
+            step_seconds = row["seconds"] / row["steps"]
+            rates.append(options["batch"] * options["context"] / step_seconds)
+            times.append(1000 * step_seconds)
+            check_close(rates[-1], row["bytes_per_second"], f"{model}: benchmark throughput")
+        memory = max(row["peak_allocated_bytes"] for row in runs) / 2**30
+        expected_rows.append([label, len(runs), statistics.median(times), statistics.median(rates), memory])
+    key = "Обучающий шаг. Измерения на синтетических входах"
+    check_table(tables[key][1:], expected_rows)
+    return [key]
 
 
 def check_quality_highlights(parser, audit):
@@ -795,7 +848,7 @@ def check_quality_highlights(parser, audit):
     return checked
 
 
-def check_report(path, audit, inference=ROOT / "experiments/inference/results"):
+def check_report(path, audit, inference=ROOT / "experiments/inference/results", hoisted=None):
     html = path.read_text(encoding="utf-8")
     require("@import" not in html, "report references a CSS import")
     parser = ReportTables()
@@ -838,7 +891,8 @@ def check_report(path, audit, inference=ROOT / "experiments/inference/results"):
     for regime in ("time", "bytes"):
         checked.extend(check_regime_report(tables, regime, audit))
     checked.extend(check_attempts_report(tables, audit["time"]))
-    checked.extend(check_cpu_inference(tables, inference))
+    checked.extend(check_inference_report(tables, inference))
+    checked.extend(check_training_microbench(tables, hoisted))
     plots = {"time": check_plots(parser.charts, audit["time"])}
     if audit["bytes"]["seeds"] and plots["time"] and all(len(parser.charts[label]) > 1 for label in plots["time"]):
         plots["bytes"] = check_plots(parser.charts, audit["bytes"], group=1)
@@ -852,6 +906,7 @@ def main():
     parser.add_argument("--runs", type=Path, default=ROOT / "experiments/gpu_5070ti")
     parser.add_argument("--report", type=Path)
     parser.add_argument("--inference", type=Path, default=ROOT / "experiments/inference/results")
+    parser.add_argument("--hoisted", type=Path)
     parser.add_argument("--sources", type=Path, help="verify logged source digests against these files")
     args = parser.parse_args()
     calibration = audit_calibration(args.runs / "calibration")
@@ -869,7 +924,8 @@ def main():
             require(row["source_hashes"] == digests, f"{row['path']}: logged source digest mismatch")
         result["source_hashes"] = digests
     if args.report:
-        result["report"] = check_report(args.report, result, args.inference)
+        hoisted = args.hoisted or args.runs / "hoisted_shared8_cuda.jsonl"
+        result["report"] = check_report(args.report, result, args.inference, hoisted)
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
 
 
