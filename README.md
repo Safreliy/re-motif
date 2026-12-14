@@ -39,6 +39,7 @@
 | IV | Как растут графы на цветных изображениях? | [HTML](REPORT-MOSAIC-4.html) · [Код](experiments/mosaic4/) |
 | V | Что дают пространственные связи и рост библиотеки по отдельности? | [HTML](REPORT-MOSAIC-5.html) · [Код](experiments/mosaic5/) · [Статистика](docs/mosaic5/stats_main.json) |
 | VI | Помогают ли нелинейные блоки и наследование между задачами? | [HTML](REPORT-MOSAIC-6.html) · [Код и данные](experiments/mosaic6/) · [Аудит](docs/mosaic6/protocol/results.md) |
+| VII · пилот | Что можно извлечь из уже обученной CNN? | [План и результаты](docs/mosaic7/README.md) · [Код](experiments/mosaic7/pilot.py) |
 
 ## Как проверить результаты
 

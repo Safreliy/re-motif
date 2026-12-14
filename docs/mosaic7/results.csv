@@ -1,0 +1,6 @@
+method,payload_bytes,ratio,accuracy_pct,agreement_pct,corrected,new_errors
+FP32,316840,1.0,58.38,100.0,0,0
+Three shared codebooks,74152,4.273,57.73,93.25,177,242
+INT8,96296,3.29,58.41,99.61,13,10
+INT6,77864,4.069,58.36,98.9,34,36
+INT4,59432,5.331,58.55,94.38,191,174
