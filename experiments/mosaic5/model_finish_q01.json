@@ -1,0 +1,67 @@
+{
+  "split": "confirm",
+  "plans": [
+    "q01"
+  ],
+  "maps": 120,
+  "paired": 30,
+  "sources": 20,
+  "methods": [
+    {
+      "method": "frequency",
+      "k": 100,
+      "finish": "modal",
+      "steps": 160,
+      "width": 64,
+      "pyramid": true,
+      "maps": 30,
+      "slots": 46080,
+      "ties": 459,
+      "last_vs_mode": 8450,
+      "changed": 19519,
+      "grown": 8069
+    },
+    {
+      "method": "local_frequency",
+      "k": 100,
+      "finish": "modal",
+      "steps": 160,
+      "width": 64,
+      "pyramid": true,
+      "maps": 30,
+      "slots": 46080,
+      "ties": 283,
+      "last_vs_mode": 5147,
+      "changed": 12491,
+      "grown": 7925
+    },
+    {
+      "method": "local_static",
+      "k": 100,
+      "finish": "modal",
+      "steps": 160,
+      "width": 64,
+      "pyramid": true,
+      "maps": 30,
+      "slots": 46080,
+      "ties": 275,
+      "last_vs_mode": 4859,
+      "changed": 11688,
+      "grown": 0
+    },
+    {
+      "method": "static",
+      "k": 100,
+      "finish": "modal",
+      "steps": 160,
+      "width": 64,
+      "pyramid": true,
+      "maps": 30,
+      "slots": 46080,
+      "ties": 456,
+      "last_vs_mode": 7987,
+      "changed": 18984,
+      "grown": 0
+    }
+  ]
+}

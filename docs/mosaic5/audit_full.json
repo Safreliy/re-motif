@@ -1,0 +1,231 @@
+{
+  "tasks": {
+    "c12": {
+      "counts": [
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "rows": 2500,
+      "exact_K500": true,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 480
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1200
+      }
+    },
+    "c13": {
+      "counts": [
+        499,
+        500,
+        500,
+        500,
+        498
+      ],
+      "rows": 2497,
+      "exact_K500": false,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 504
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1260
+      }
+    },
+    "c14": {
+      "counts": [
+        499,
+        500,
+        498,
+        500,
+        500
+      ],
+      "rows": 2497,
+      "exact_K500": false,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 504
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1260
+      }
+    },
+    "c15": {
+      "counts": [
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "rows": 2500,
+      "exact_K500": true,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 480
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1200
+      }
+    },
+    "c16": {
+      "counts": [
+        500,
+        500,
+        500,
+        499,
+        500
+      ],
+      "rows": 2499,
+      "exact_K500": false,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 488
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1220
+      }
+    },
+    "c17": {
+      "counts": [
+        500,
+        499,
+        500,
+        500,
+        500
+      ],
+      "rows": 2499,
+      "exact_K500": false,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 488
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1220
+      }
+    },
+    "c18": {
+      "counts": [
+        500,
+        500,
+        500,
+        499,
+        500
+      ],
+      "rows": 2499,
+      "exact_K500": false,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 488
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1220
+      }
+    },
+    "c19": {
+      "counts": [
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "rows": 2500,
+      "exact_K500": true,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 20480,
+        "full_epochs": 8,
+        "tail": 480
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 20,
+        "tail": 1200
+      }
+    },
+    "c10all": {
+      "counts": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        4999,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "rows": 49999,
+      "exact_K500": false,
+      "support_checks": 65,
+      "permutation_checks": 50,
+      "direct_checks": 15,
+      "V": {
+        "presentations": 65536,
+        "full_epochs": 1,
+        "tail": 15537
+      },
+      "cnn": {
+        "presentations": 51200,
+        "full_epochs": 1,
+        "tail": 1201
+      }
+    }
+  },
+  "domains": {
+    "c100": 19991,
+    "c10": 49999
+  },
+  "K500_subset_rows": 7500,
+  "controls": true
+}

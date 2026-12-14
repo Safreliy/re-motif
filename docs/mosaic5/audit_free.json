@@ -1,0 +1,129 @@
+{
+  "K100": {
+    "c10": {
+      "estimated": {
+        "negative_residuals": 0,
+        "stage1_proxy_frequency_s": 9.064579010009766,
+        "stage2_residual_s": 14.7911696434021
+      },
+      "excluded": 0,
+      "matched": 15,
+      "measured": {
+        "examples_per_stage": 20480,
+        "free_total_s": 23.855748653411865,
+        "matched_free_total_s": 23.855748653411865,
+        "steps_per_stage": 160
+      },
+      "n": 15,
+      "reasons": {}
+    },
+    "c100": {
+      "estimated": {
+        "negative_residuals": 0,
+        "stage1_proxy_frequency_s": 72.46835803985596,
+        "stage2_residual_s": 119.80102872848511
+      },
+      "excluded": 0,
+      "matched": 120,
+      "measured": {
+        "examples_per_stage": 20480,
+        "free_total_s": 192.26938676834106,
+        "matched_free_total_s": 192.26938676834106,
+        "steps_per_stage": 160
+      },
+      "n": 120,
+      "reasons": {}
+    }
+  },
+  "K20": {
+    "c10": {
+      "estimated": {
+        "negative_residuals": 0,
+        "stage1_proxy_frequency_s": 9.238054275512695,
+        "stage2_residual_s": 12.811192512512207
+      },
+      "excluded": 0,
+      "matched": 15,
+      "measured": {
+        "examples_per_stage": 20480,
+        "free_total_s": 22.049246788024902,
+        "matched_free_total_s": 22.049246788024902,
+        "steps_per_stage": 160
+      },
+      "n": 15,
+      "reasons": {}
+    },
+    "c100": {
+      "estimated": {
+        "negative_residuals": 0,
+        "stage1_proxy_frequency_s": 73.13920402526855,
+        "stage2_residual_s": 103.02256488800049
+      },
+      "excluded": 0,
+      "matched": 120,
+      "measured": {
+        "examples_per_stage": 20480,
+        "free_total_s": 176.16176891326904,
+        "matched_free_total_s": 176.16176891326904,
+        "steps_per_stage": 160
+      },
+      "n": 120,
+      "reasons": {}
+    }
+  },
+  "K500": {
+    "c10": {
+      "estimated": {
+        "negative_residuals": 0,
+        "stage1_proxy_frequency_s": 8.894982814788818,
+        "stage2_residual_s": 13.673398971557617
+      },
+      "excluded": 0,
+      "matched": 15,
+      "measured": {
+        "examples_per_stage": 20480,
+        "free_total_s": 22.568381786346436,
+        "matched_free_total_s": 22.568381786346436,
+        "steps_per_stage": 160
+      },
+      "n": 15,
+      "reasons": {}
+    }
+  },
+  "full": {
+    "c10": {
+      "estimated": {
+        "negative_residuals": 0,
+        "stage1_proxy_frequency_s": 8.448354482650757,
+        "stage2_residual_s": 13.967721462249756
+      },
+      "excluded": 0,
+      "matched": 5,
+      "measured": {
+        "examples_per_stage": 65536,
+        "free_total_s": 22.416075944900513,
+        "matched_free_total_s": 22.416075944900513,
+        "steps_per_stage": 512
+      },
+      "n": 5,
+      "reasons": {}
+    },
+    "c100": {
+      "estimated": {
+        "negative_residuals": 0,
+        "stage1_proxy_frequency_s": 22.26239252090454,
+        "stage2_residual_s": 34.74214434623718
+      },
+      "excluded": 0,
+      "matched": 40,
+      "measured": {
+        "examples_per_stage": 20480,
+        "free_total_s": 57.004536867141724,
+        "matched_free_total_s": 57.004536867141724,
+        "steps_per_stage": 160
+      },
+      "n": 40,
+      "reasons": {}
+    }
+  }
+}

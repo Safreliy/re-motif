@@ -1,0 +1,50 @@
+{
+  "c100": {
+    "maps": 480,
+    "inputs": 960,
+    "methods": {
+      "frequency": 120,
+      "local_frequency": 120,
+      "local_static": 120,
+      "static": 120
+    },
+    "unique_ids": 16,
+    "min_active_both": 16,
+    "max_error": {
+      "logits": 7.105427357601002e-15,
+      "gradients": 3.375077994860476e-14,
+      "tied": 7.105427357601002e-15,
+      "fp32_max": 1.0967254638671875e-05,
+      "cpu64_vs_rtx32": 1.0287698652078348e-05
+    },
+    "class_differences": {
+      "cpu64_vs_oracle64": [],
+      "cpu32_vs_rtx32": [],
+      "cpu64_vs_rtx32": []
+    }
+  },
+  "c10": {
+    "maps": 60,
+    "inputs": 120,
+    "methods": {
+      "frequency": 15,
+      "local_frequency": 15,
+      "local_static": 15,
+      "static": 15
+    },
+    "unique_ids": 2,
+    "min_active_both": 16,
+    "max_error": {
+      "logits": 6.217248937900877e-15,
+      "gradients": 2.4868995751603507e-14,
+      "tied": 7.993605777301127e-15,
+      "fp32_max": 1.043081283569336e-05,
+      "cpu64_vs_rtx32": 9.959574965856532e-06
+    },
+    "class_differences": {
+      "cpu64_vs_oracle64": [],
+      "cpu32_vs_rtx32": [],
+      "cpu64_vs_rtx32": []
+    }
+  }
+}

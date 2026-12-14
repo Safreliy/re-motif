@@ -1,0 +1,9 @@
+{
+  "models": 4,
+  "images": 16,
+  "n": 80,
+  "mismatch": 0,
+  "gpuMismatch": 0,
+  "logitError": 0.000001753423902961515,
+  "gradError": 2.7851613521034935e-7
+}

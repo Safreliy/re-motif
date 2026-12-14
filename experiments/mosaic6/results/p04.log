@@ -1,0 +1,46 @@
+p04\00000 [67.46666666666667, 68.66666666666667, 67.6, 67.06666666666666, 67.86666666666666] {'c10': 67.86666666666666} 7 1.8
+p04\00001 [48.8, 49.733333333333334, 49.333333333333336, 49.86666666666667, 50.0] {'c11': 50.0} 5 0.813
+p04\00002 [67.46666666666667, 68.66666666666667, 67.6, 67.06666666666666, 67.86666666666666] {'c10': 67.86666666666666} 7 0.795
+p04\00003 [48.4, 48.53333333333333, 48.666666666666664, 49.333333333333336, 48.0] {'c11': 48.0, 'c10': 69.2} 1 0.814
+p04\00004 [48.8, 49.733333333333334, 49.333333333333336, 49.86666666666667, 50.0] {'c11': 50.0} 5 0.771
+p04\00005 [67.2, 65.73333333333333, 65.73333333333333, 65.6, 67.06666666666666] {'c10': 67.06666666666666, 'c11': 49.06666666666667} 2 0.774
+%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: The AccumulateGrad node's stream does not match the stream of the node that produced the incoming gradient. This may incur unnecessary synchronization and break CUDA graph capture if the AccumulateGrad node's stream is the default stream. This mismatch is caused by an AccumulateGrad node created prior to the current iteration being kept alive. This can happen if the autograd graph is still being kept alive by tensors such as the loss, or if you are using DDP, which will stash a reference to the node. To resolve the mismatch, delete all references to the autograd graph or ensure that DDP initialization is performed under the same stream as subsequent forwards. If the mismatch is intentional, you can use torch.autograd.graph.set_warn_on_accumulate_grad_stream_mismatch(False) to suppress this warning. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\input_buffer.cpp:250.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Traceback (most recent call last):
+  File "%USERPROFILE%\mosaic6-b46d9193\trainer.py", line 157, in adapt
+    loss=train_step(xs,ys)
+         ^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\mosaic6-b46d9193\trainer.py", line 133, in train_step
+    loss.backward()
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\autograd\__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\autograd\graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: operation would make the legacy stream depend on a capturing blocking stream
+Search for `cudaErrorStreamCaptureImplicit' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\mosaic6-b46d9193\trainer.py", line 203, in <module>
+    adapt(j)
+  File "%USERPROFILE%\mosaic6-b46d9193\trainer.py", line 156, in adapt
+    with torch.cuda.graph(graph,stream=stream):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\cuda\graphs.py", line 265, in __exit__
+    self.cuda_graph.capture_end()
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\cuda\graphs.py", line 126, in capture_end
+    super().capture_end()
+torch.AcceleratorError: CUDA error: operation failed due to a previous error during capture
+Search for `cudaErrorStreamCaptureInvalidated' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

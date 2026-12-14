@@ -1,0 +1,183 @@
+{
+  "replayed": 72,
+  "vectors": 54000,
+  "deletion_trials": 96,
+  "types": [
+    {
+      "bank": 0,
+      "kind": 16,
+      "mode": "direct",
+      "calls": 585,
+      "changed": 162,
+      "gained": 55,
+      "lost": 61,
+      "n": 4500,
+      "delta_pp": -0.13333333333333333
+    },
+    {
+      "bank": 0,
+      "kind": 16,
+      "mode": "nested",
+      "calls": 544,
+      "changed": 27,
+      "gained": 9,
+      "lost": 10,
+      "n": 4500,
+      "delta_pp": -0.022222222222222223
+    },
+    {
+      "bank": 0,
+      "kind": 17,
+      "mode": "direct",
+      "calls": 553,
+      "changed": 45,
+      "gained": 17,
+      "lost": 20,
+      "n": 4500,
+      "delta_pp": -0.06666666666666667
+    },
+    {
+      "bank": 0,
+      "kind": 17,
+      "mode": "nested",
+      "calls": 427,
+      "changed": 10,
+      "gained": 6,
+      "lost": 4,
+      "n": 4500,
+      "delta_pp": 0.044444444444444446
+    },
+    {
+      "bank": 0,
+      "kind": 18,
+      "mode": "direct",
+      "calls": 544,
+      "changed": 70,
+      "gained": 31,
+      "lost": 27,
+      "n": 4500,
+      "delta_pp": 0.08888888888888889
+    },
+    {
+      "bank": 0,
+      "kind": 18,
+      "mode": "nested",
+      "calls": 0,
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "n": 4500,
+      "delta_pp": 0.0
+    },
+    {
+      "bank": 0,
+      "kind": 19,
+      "mode": "direct",
+      "calls": 427,
+      "changed": 112,
+      "gained": 36,
+      "lost": 51,
+      "n": 4500,
+      "delta_pp": -0.3333333333333333
+    },
+    {
+      "bank": 0,
+      "kind": 19,
+      "mode": "nested",
+      "calls": 0,
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "n": 4500,
+      "delta_pp": 0.0
+    },
+    {
+      "bank": 1,
+      "kind": 16,
+      "mode": "direct",
+      "calls": 598,
+      "changed": 135,
+      "gained": 66,
+      "lost": 38,
+      "n": 4500,
+      "delta_pp": 0.6222222222222222
+    },
+    {
+      "bank": 1,
+      "kind": 16,
+      "mode": "nested",
+      "calls": 0,
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "n": 4500,
+      "delta_pp": 0.0
+    },
+    {
+      "bank": 2,
+      "kind": 16,
+      "mode": "direct",
+      "calls": 534,
+      "changed": 138,
+      "gained": 49,
+      "lost": 46,
+      "n": 4500,
+      "delta_pp": 0.06666666666666667
+    },
+    {
+      "bank": 2,
+      "kind": 16,
+      "mode": "nested",
+      "calls": 401,
+      "changed": 15,
+      "gained": 6,
+      "lost": 6,
+      "n": 4500,
+      "delta_pp": 0.0
+    },
+    {
+      "bank": 2,
+      "kind": 17,
+      "mode": "direct",
+      "calls": 535,
+      "changed": 78,
+      "gained": 20,
+      "lost": 33,
+      "n": 4500,
+      "delta_pp": -0.28888888888888886
+    },
+    {
+      "bank": 2,
+      "kind": 17,
+      "mode": "nested",
+      "calls": 0,
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "n": 4500,
+      "delta_pp": 0.0
+    },
+    {
+      "bank": 2,
+      "kind": 18,
+      "mode": "direct",
+      "calls": 401,
+      "changed": 148,
+      "gained": 53,
+      "lost": 56,
+      "n": 4500,
+      "delta_pp": -0.06666666666666667
+    },
+    {
+      "bank": 2,
+      "kind": 18,
+      "mode": "nested",
+      "calls": 0,
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "n": 4500,
+      "delta_pp": 0.0
+    }
+  ]
+}

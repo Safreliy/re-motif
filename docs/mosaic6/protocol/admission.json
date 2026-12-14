@@ -1,0 +1,119 @@
+{
+  "label_hashes": {
+    "c10": "cec8a24a1e92aa2ecaa0bbd3dbfa86bf6cd8759fbd209a832824c8cf0afca9d5",
+    "c100": "4dad7d09c7c97d33f6cb928d705cf4196221316fd6e31bdd978a08ed9103ee0b"
+  },
+  "lock": "5842128e69c6e8223837f317f564c5529ea4667e5dd200a989b8dd539d1cd672",
+  "official_rows": {
+    "c10": 10000,
+    "c100": 4000
+  },
+  "plans": 193,
+  "tasks": {
+    "c10all": {
+      "classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sha256": "18e0fd33a1f02697446e7285e31515daf982dcf98c7ea4d106fcecbaba24921f",
+      "size": 10000
+    },
+    "c12": {
+      "classes": [
+        34,
+        63,
+        64,
+        66,
+        75
+      ],
+      "sha256": "b8465a20884d642127c3adbe9501838a37dddb1743f0f8f86554bcb04c72a1bd",
+      "size": 500
+    },
+    "c13": {
+      "classes": [
+        26,
+        45,
+        77,
+        79,
+        99
+      ],
+      "sha256": "dd9ea220aa7a31e6a8830f2a1831a7c72003e7fba55bfbb3787bb9d1cabb00f7",
+      "size": 500
+    },
+    "c14": {
+      "classes": [
+        2,
+        11,
+        35,
+        46,
+        98
+      ],
+      "sha256": "f9f1341cd436fd8af4f06fee0b025223ef4782c1ef99c7f0b9c47db8c7303d69",
+      "size": 500
+    },
+    "c15": {
+      "classes": [
+        27,
+        29,
+        44,
+        78,
+        93
+      ],
+      "sha256": "14fa141f2277f4c108413529bd7570cb7a4fd810abd4dfe398a5336604adf5ae",
+      "size": 500
+    },
+    "c16": {
+      "classes": [
+        36,
+        50,
+        65,
+        74,
+        80
+      ],
+      "sha256": "cdd385264edc8e51e9b64bb36ed90e6a20f1df122584e1ea3fee7179a0d564cd",
+      "size": 500
+    },
+    "c17": {
+      "classes": [
+        47,
+        52,
+        56,
+        59,
+        96
+      ],
+      "sha256": "0b38f3852b8e16c284a9500e2d0dd78947a3e944fed5487adc3b466afef690ac",
+      "size": 500
+    },
+    "c18": {
+      "classes": [
+        8,
+        13,
+        48,
+        58,
+        90
+      ],
+      "sha256": "71bcad57bca79281e417c816fc07746a5dadcb9d9f1b35240e770f387bc2564f",
+      "size": 500
+    },
+    "c19": {
+      "classes": [
+        41,
+        69,
+        81,
+        85,
+        89
+      ],
+      "sha256": "2aa8519d590a23b090af8f883ad6739a4371716bc5faf9c65d91521f7f1c662d",
+      "size": 500
+    }
+  },
+  "test_sha": "20346045392ef322f8596d20171270aa29cdd4dee1f817f7f8646c3d87bdb086"
+}

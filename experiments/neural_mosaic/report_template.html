@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Neural Mosaic · Перенос замороженного словаря 2 × 2</title>
+<style>
+:root{--ink:#162f40;--faint:#456274;--accent:#00695c;--paper:#faf9f5;--line:#cbd6d7;--hot:#ad4228}
+*{box-sizing:border-box}
+body{color:var(--ink);background:var(--paper);margin:0;font:17px/1.56 system-ui,sans-serif}
+main,header>div,nav>div,footer{max-width:1140px;margin:auto;padding:0 clamp(16px,4vw,48px)}
+header{background:var(--ink);color:white;padding:48px 0 38px;border-top:6px solid #64d7bc}
+header p{color:#d5e4eb;max-width:760px;font-size:clamp(18px,2vw,22px)}
+h1,h2{font:normal clamp(32px,5vw,54px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:16px 0 24px;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,70px);max-width:900px}
+h3{font-size:23px;margin:36px 0 8px;line-height:1.22}
+h4{margin:22px 0 8px}
+.kicker,section:before{font:700 13px/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#80e2c7}
+main{counter-reset:section}
+section{padding:46px 0;border-bottom:1px solid var(--line);scroll-margin-top:55px}
+section:before{counter-increment:section;content:counter(section,decimal-leading-zero) "  /  " attr(data-title);color:var(--accent)}
+nav{background:white;position:sticky;top:0;z-index:1;border-bottom:1px solid var(--line)}
+nav>div{display:flex;align-items:center;gap:26px;overflow:auto;min-height:52px;white-space:nowrap}
+a{color:var(--accent);text-underline-offset:4px}
+nav a{color:var(--ink);font-weight:650;text-decoration:none;font-size:14px}
+nav a:hover,summary:hover{text-decoration:underline}
+p,li{max-width:850px}
+p{margin:10px 0 18px}
+strong,.good{color:var(--accent)}
+.bad{color:var(--hot)}
+header strong{color:#80e2c7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:24px;margin:24px 0}
+.grid>div{border-top:3px solid var(--accent);padding-top:14px}
+.big{font:normal clamp(34px,4vw,48px)/1.15 Georgia,serif;display:block}
+.aside,figcaption,footer{color:var(--faint);font-size:15px}
+.scroll,pre{max-width:100%;overflow:auto;margin:12px 0 20px}
+table{font-size:15px;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:right;white-space:nowrap}
+th{color:var(--faint);font-size:14px;background:#eef2f2}
+th:first-child,td:first-child{text-align:left}
+tr.focus,tbody tr:hover{background:#dff1e9}
+figure{margin:20px 0 24px}
+svg{display:block;width:100%;font:inherit;font-variant-numeric:tabular-nums}
+.node{cursor:pointer;stroke:#8ddcc6;stroke-width:3px}
+.node:hover,.node:focus,.node[aria-pressed=true]{stroke:#ef9828;stroke-width:6px;outline:none}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0;font-size:14px}
+.legend span{white-space:nowrap}
+.legend b{color:white;border-radius:4px;padding:3px 8px;display:inline-block}
+summary{cursor:pointer;font-weight:650;color:var(--accent);padding:10px 0}
+details{border-top:1px solid var(--line);margin:12px 0}
+.trace,blockquote{padding:18px clamp(12px,2.5vw,28px);background:#ebf2f0;margin:20px 0}
+.trace svg{max-width:820px;margin:auto}
+code,pre{font:14px/1.65 ui-monospace,monospace;overflow-wrap:anywhere}
+pre{background:var(--ink);color:#e4f8f3;padding:18px}
+footer{padding-top:28px;padding-bottom:50px}
+@media print{nav{display:none}body{background:white;font-size:11pt}header{background:white;color:var(--ink);padding:12px 0}header p,header strong,.kicker{color:var(--ink)}section{padding:15px 0}.scroll,pre{overflow:visible}svg{min-width:0!important}table,figure,.trace{break-inside:avoid}pre{white-space:pre-wrap}}
+</style>
+</head>
+<body>
+<header><div><div class="kicker">Neural Mosaic &nbsp; / &nbsp; Исследовательский отчёт</div>
+<h1>Что переносится вместе со словарём 2 × 2?</h1>
+{{lead}}
+</div></header>
+<nav aria-label="Разделы"><div>{{nav}}</div></nav>
+<main>{{sections}}</main>
+<footer>Neural Mosaic · Автономный отчёт. Все графики, таблицы и разборы вершин встроены в этот файл.</footer>
+<script>
+for(const node of document.querySelectorAll('.node')){
+  function select(){
+    const key=node.dataset.level+'-'+node.dataset.col;
+    for(const panel of document.querySelectorAll('[data-detail]'))panel.hidden=panel.dataset.detail!==key;
+    for(const item of document.querySelectorAll('.node'))item.setAttribute('aria-pressed',String(item===node));
+  }
+  node.addEventListener('click',select);
+  node.addEventListener('keydown',event=>{
+    if(event.key==='Enter'||event.key===' '){event.preventDefault();select()}
+  });
+  if(node.dataset.level==='1'&&node.dataset.col==='1')select();
+}
+</script>
+</body>
+</html>

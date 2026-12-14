@@ -1,0 +1,1 @@
+{"entry": "source.py", "jobs": [{"name": "e05/untied0", "config": {"inner": "untied", "width": 64}, "seed": 0, "batch": 256, "steps": 2000}, {"name": "e05/untied1", "config": {"inner": "untied", "width": 64}, "seed": 1, "batch": 256, "steps": 2000}, {"name": "e05/untied2", "config": {"inner": "untied", "width": 64}, "seed": 2, "batch": 256, "steps": 2000}]}

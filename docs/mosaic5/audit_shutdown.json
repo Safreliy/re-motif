@@ -1,0 +1,24 @@
+{
+  "launches": 128,
+  "successful": 126,
+  "retried": [
+    "a13",
+    "p12"
+  ],
+  "official": 60,
+  "samples": 3028,
+  "final_job": "r02",
+  "end_utc": "2026-12-13T17:53:16.308882+00:00",
+  "last_sample_utc": "2026-12-13T17:53:24.312356+00:00",
+  "stopped_utc": "2026-12-13T17:53:27.338904+00:00",
+  "operator_record": {
+    "checked": "2026-12-13T17:53:52.593727+00:00",
+    "pids_checked": [
+      23044,
+      25228,
+      3028
+    ],
+    "alive": 0,
+    "local_transfers": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "preview": false,
+  "plans": {
+    "r03": {
+      "expected": 4,
+      "matched": 4,
+      "fit_s": 224.99865102767944,
+      "missing": 0,
+      "errors": []
+    },
+    "r04": {
+      "expected": 4,
+      "matched": 4,
+      "fit_s": 211.94926810264587,
+      "missing": 0,
+      "errors": []
+    },
+    "r10": {
+      "expected": 108,
+      "matched": 108,
+      "fit_s": 68.01248407363892,
+      "missing": 0,
+      "errors": []
+    },
+    "r11": {
+      "expected": 108,
+      "matched": 108,
+      "fit_s": 71.99175429344177,
+      "missing": 0,
+      "errors": []
+    },
+    "r12": {
+      "expected": 108,
+      "matched": 108,
+      "fit_s": 69.00194883346558,
+      "missing": 0,
+      "errors": []
+    },
+    "r13": {
+      "expected": 108,
+      "matched": 108,
+      "fit_s": 67.53775262832642,
+      "missing": 0,
+      "errors": []
+    },
+    "r14": {
+      "expected": 108,
+      "matched": 108,
+      "fit_s": 67.33295822143555,
+      "missing": 0,
+      "errors": []
+    },
+    "r00": {
+      "expected": 4,
+      "matched": 4,
+      "fit_s": 218.4746072292328,
+      "missing": 0,
+      "errors": []
+    },
+    "r01": {
+      "expected": 4,
+      "matched": 4,
+      "fit_s": 222.0066635608673,
+      "missing": 0,
+      "errors": []
+    },
+    "r02": {
+      "expected": 4,
+      "matched": 4,
+      "fit_s": 218.01538181304932,
+      "missing": 0,
+      "errors": []
+    }
+  },
+  "order": [
+    "r03",
+    "r04",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r00",
+    "r01",
+    "r02"
+  ],
+  "clock_differences": {
+    "history": 600,
+    "lineage": 40
+  },
+  "total_matched": 560,
+  "total_missing": 0,
+  "mismatches": 0
+}

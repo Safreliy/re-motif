@@ -1,0 +1,12 @@
+{
+  "stage": "official test release",
+  "at": "2026-12-13T16:13:47Z",
+  "authorization": 2988,
+  "freeze": "f8ab9eb6868ced44ab912c39b75be9d739873bae",
+  "sha256": "20346045392ef322f8596d20171270aa29cdd4dee1f817f7f8646c3d87bdb086",
+  "matches_iv": true,
+  "unique_row_ids": {
+    "c100": 4000,
+    "c10": 10000
+  }
+}

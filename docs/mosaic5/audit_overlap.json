@@ -1,0 +1,207 @@
+{
+  "duplicates": [
+    {
+      "sha256": "458e2dafda4e21af30313084834d6411f493cefe2b7eb08e1fd2757e9708e947",
+      "members": [
+        {
+          "domain": "c100",
+          "task": "c14",
+          "row": 6709,
+          "fine": 2,
+          "label": "baby",
+          "output": 0,
+          "coarse": "people"
+        },
+        {
+          "domain": "c100",
+          "task": "c14",
+          "row": 4654,
+          "fine": 35,
+          "label": "girl",
+          "output": 2,
+          "coarse": "people"
+        }
+      ]
+    },
+    {
+      "sha256": "097d54d9073f7f756a7b3a0cb24d234a935cfabdff4fabfffe7846cf693ea41e",
+      "members": [
+        {
+          "domain": "c100",
+          "task": "c18",
+          "row": 2203,
+          "fine": 13,
+          "label": "bus",
+          "output": 1,
+          "coarse": "vehicles_1"
+        },
+        {
+          "domain": "c10",
+          "task": "c10all",
+          "row": 9345,
+          "fine": 1,
+          "label": "automobile",
+          "output": 1,
+          "coarse": null
+        }
+      ]
+    }
+  ],
+  "intersections": {
+    "c100_source_fit": {
+      "unique_train_rgb": 22484,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_source_hold": {
+      "unique_train_rgb": 2500,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K100_r0": {
+      "unique_train_rgb": 4000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K100_r1": {
+      "unique_train_rgb": 4000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K100_r2": {
+      "unique_train_rgb": 4000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K100_union": {
+      "unique_train_rgb": 9774,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K20_r0": {
+      "unique_train_rgb": 800,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K20_r1": {
+      "unique_train_rgb": 800,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K20_r2": {
+      "unique_train_rgb": 800,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_K20_union": {
+      "unique_train_rgb": 2304,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_target_fit": {
+      "unique_train_rgb": 19991,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_validation_K100_r0": {
+      "unique_train_rgb": 1000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_validation_K100_r1": {
+      "unique_train_rgb": 1000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_validation_K100_r2": {
+      "unique_train_rgb": 1000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_validation_K100_union": {
+      "unique_train_rgb": 1963,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_validation_confirm": {
+      "unique_train_rgb": 1000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_validation_fit": {
+      "unique_train_rgb": 2500,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c100_validation_hold": {
+      "unique_train_rgb": 1500,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K100_r0": {
+      "unique_train_rgb": 1000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K100_r1": {
+      "unique_train_rgb": 1000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K100_r2": {
+      "unique_train_rgb": 1000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K100_union": {
+      "unique_train_rgb": 2939,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K20_r0": {
+      "unique_train_rgb": 200,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K20_r1": {
+      "unique_train_rgb": 200,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K20_r2": {
+      "unique_train_rgb": 200,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K20_union": {
+      "unique_train_rgb": 596,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K500_r0": {
+      "unique_train_rgb": 5000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K500_r1": {
+      "unique_train_rgb": 5000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K500_r2": {
+      "unique_train_rgb": 5000,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_K500_union": {
+      "unique_train_rgb": 13613,
+      "test_c100": 0,
+      "test_c10": 0
+    },
+    "c10_target_fit": {
+      "unique_train_rgb": 49999,
+      "test_c100": 0,
+      "test_c10": 0
+    }
+  }
+}

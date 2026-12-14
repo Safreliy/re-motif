@@ -1,0 +1,567 @@
+{
+  "cells": 1440,
+  "decision": {
+    "c10": {
+      "accuracy": false,
+      "compression": false,
+      "saving_pct": -1.0897453813689673
+    },
+    "c100": {
+      "accuracy": false,
+      "compression": false,
+      "saving_pct": -1.5290795717479266
+    }
+  },
+  "sources": {
+    "b50/s_frequency_0.pt": "f967eaab0d3a1f411129c98828926f6cefb7d40b533acccb8dcab2d7b486e0b0",
+    "b50/s_frequency_1.pt": "d2d5b199363cb54857c6263427ebd9fb92fea6bb9651b69464f01fd11655200a",
+    "b50/s_frequency_2.pt": "c8df87b4c47a714d2da811e24ae346e048c5d82e1a570b488e0eb0ad335654d1",
+    "b50/s_frequency_3.pt": "1dee5b43fc8c75e95b5a4432002614e916f407aea9a50681b56023b3e553ef26",
+    "b50/s_frequency_4.pt": "5ff0c67f4f07a6f3e0233bf0c5c1eaab55b2bf30c9a2ea6e269fe0694bc89243",
+    "b50/s_local_frequency_0.pt": "0c340907f7499563eca6619b6e8d7626e433b7609225eaa2cea8468666d6f93b",
+    "b50/s_local_frequency_1.pt": "3c71219caca587c8f5a53cbb9ea0e91fe3730a233799a1ef12642e6f52108f76",
+    "b50/s_local_frequency_2.pt": "1b750bf3db9e0f39540292046887b245b248b93dc112522d1678158196589f87",
+    "b50/s_local_frequency_3.pt": "4da99d484a8b2eb082b522182f8d76ce9650fd23ebc4603de46fec9bd0f5c839",
+    "b50/s_local_frequency_4.pt": "356b4b243542c95b3d34667d67acaa1a9ea7163e6b797d58314bb9b0df0192ab",
+    "b50/s_local_static_0.pt": "c7d3c4bb86e4b5ac30c719be35ef4147df1f2fdaeb5300381a13fb17b30fb2d5",
+    "b50/s_local_static_1.pt": "c15427488f9cb55a1249303be1461a4a95a601c056ee3b22c53c7632e9b6dd30",
+    "b50/s_local_static_2.pt": "df3388dcef430dbf5734414ec6eb2d5972353c5643ea468426c8fee4ec7b87a3",
+    "b50/s_local_static_3.pt": "6625d3ee71394d32724e2f835e5ac0e7393e45ebca1134dd4826752eeb12d048",
+    "b50/s_local_static_4.pt": "225580104d033aac689794a61426af2a2fff0f90dc38fc2236e039846e2210e0",
+    "b50/s_static_0.pt": "fed0f86b056f42f9f2f3a910720dc3f86faef80c3e9e5bfc6201766712350c26",
+    "b50/s_static_1.pt": "6f2eeac05a3766153596067eff38e8bbf6fec483b4eb778306f5d4ad0e9fa798",
+    "b50/s_static_2.pt": "d453eb09f0e74bce7f46f1ee9f00852005382b207d6a258b1f061cd9587bac68",
+    "b50/s_static_3.pt": "da623407961f0d6b783774314947748bf4e91b536bd9a5259337bf067e8a2557",
+    "b50/s_static_4.pt": "cd20237c529cbf3a73c6c7b412602798308874c0ba4536f56133a86300ea7376"
+  },
+  "summary": {
+    "confirm_c100_K100": {
+      "frequency": {
+        "mean": {
+          "1": 922369.6,
+          "100": 57702.01600000001,
+          "16": 103555.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 30
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 922352.0,
+          "100": 57701.84000000002,
+          "16": 103554.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 30
+      },
+      "local_static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 30
+      },
+      "static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 30
+      }
+    },
+    "test_c100_K0": {
+      "frequency": {
+        "mean": {
+          "1": 922369.6,
+          "100": 57702.01599999999,
+          "16": 103555.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 40
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 922352.0,
+          "100": 57701.840000000004,
+          "16": 103554.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 40
+      },
+      "local_static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.240000000005,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 40
+      },
+      "static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.240000000005,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 40
+      }
+    },
+    "test_c100_K100": {
+      "frequency": {
+        "mean": {
+          "1": 922369.6,
+          "100": 57702.01599999998,
+          "16": 103555.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 922352.0,
+          "100": 57701.84,
+          "16": 103554.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      },
+      "local_static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      },
+      "static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      }
+    },
+    "test_c100_K20": {
+      "frequency": {
+        "mean": {
+          "1": 922369.6,
+          "100": 57702.01599999998,
+          "16": 103555.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 922352.0,
+          "100": 57701.84,
+          "16": 103554.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      },
+      "local_static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      },
+      "static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 120
+      }
+    },
+    "test_c10_K0": {
+      "frequency": {
+        "mean": {
+          "1": 963489.6,
+          "100": 98822.01599999999,
+          "16": 144675.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 5
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 963472.0,
+          "100": 98821.84,
+          "16": 144674.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 5
+      },
+      "local_static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 5
+      },
+      "static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 5
+      }
+    },
+    "test_c10_K100": {
+      "frequency": {
+        "mean": {
+          "1": 963489.6,
+          "100": 98822.01600000002,
+          "16": 144675.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 963472.0,
+          "100": 98821.84000000003,
+          "16": 144674.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "local_static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      }
+    },
+    "test_c10_K20": {
+      "frequency": {
+        "mean": {
+          "1": 963489.6,
+          "100": 98822.01600000002,
+          "16": 144675.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 963472.0,
+          "100": 98821.84000000003,
+          "16": 144674.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "local_static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      }
+    },
+    "test_c10_K500": {
+      "frequency": {
+        "mean": {
+          "1": 963489.6,
+          "100": 98822.01600000002,
+          "16": 144675.6,
+          "bank": 873401.6,
+          "bank_header": 64.0,
+          "defs": 377.6,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 963472.0,
+          "100": 98821.84000000003,
+          "16": 144674.5,
+          "bank": 873384.0,
+          "bank_header": 64.0,
+          "defs": 360.0,
+          "head": 82240.0,
+          "routes": 7680.0,
+          "task": 90088.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "local_static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      },
+      "static": {
+        "mean": {
+          "1": 961576.0,
+          "100": 97282.24,
+          "16": 143116.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 82240.0,
+          "routes": 6144.0,
+          "task": 88552.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 15
+      }
+    }
+  }
+}

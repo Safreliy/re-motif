@@ -1,0 +1,2600 @@
+[
+  {
+    "id": "s_frequency_0",
+    "seed": 0,
+    "spatial": true,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          2,
+          9
+        ],
+        "decision": {
+          "beaten": 1,
+          "no_loss_gain": 9,
+          "accepted": 2
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          2,
+          9
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 2
+        },
+        "decisions": [
+          "beaten",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          230,
+          250,
+          990
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          0,
+          11
+        ],
+        "decision": {
+          "accepted": 2,
+          "no_loss_gain": 9,
+          "beaten": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          0,
+          11
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 2
+        },
+        "decisions": [
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "beaten",
+          "accepted"
+        ],
+        "deployments": [
+          230,
+          250,
+          990,
+          1170,
+          260,
+          250
+        ]
+      }
+    ],
+    "disagreement": 0.1733940972222222,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 2,
+        "after_200": {
+          "direct": 480,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 480,
+          "nested": 1170
+        },
+        "source": {
+          "direct": 698,
+          "nested": 1215,
+          "tasks": 10,
+          "grids": {
+            "16": 616,
+            "8": 1297
+          }
+        },
+        "prior": {
+          "direct": 48,
+          "nested": 117,
+          "tasks": 1,
+          "grids": {
+            "16": 54,
+            "8": 111
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 990,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 990,
+          "nested": 510
+        },
+        "source": {
+          "direct": 1067,
+          "nested": 626,
+          "tasks": 10,
+          "grids": {
+            "16": 632,
+            "8": 1061
+          }
+        },
+        "prior": {
+          "direct": 99,
+          "nested": 51,
+          "tasks": 1,
+          "grids": {
+            "16": 56,
+            "8": 94
+          }
+        }
+      },
+      {
+        "kind": 18,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 1170,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1215,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 340,
+            "8": 875
+          }
+        },
+        "prior": {
+          "direct": 117,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 32,
+            "8": 85
+          }
+        }
+      },
+      {
+        "kind": 19,
+        "generation": 2,
+        "outputs": 2,
+        "after_200": null,
+        "after_400": {
+          "direct": 510,
+          "nested": 0
+        },
+        "source": {
+          "direct": 626,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 191,
+            "8": 435
+          }
+        },
+        "prior": {
+          "direct": 51,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 15,
+            "8": 36
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_frequency_1",
+    "seed": 1,
+    "spatial": true,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          4
+        ],
+        "decision": {
+          "no_loss_gain": 11,
+          "accepted": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          4
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 1
+        },
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1100
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1100
+        ]
+      }
+    ],
+    "disagreement": 0.20810185185185184,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 1100,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 1100,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1160,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 401,
+            "8": 759
+          }
+        },
+        "prior": {
+          "direct": 110,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 37,
+            "8": 73
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_frequency_2",
+    "seed": 2,
+    "spatial": true,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          1,
+          7
+        ],
+        "decision": {
+          "no_loss_gain": 9,
+          "accepted": 2,
+          "beaten": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          1,
+          7
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 2
+        },
+        "decisions": [
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "beaten",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1180,
+          290,
+          200
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          6
+        ],
+        "decision": {
+          "no_loss_gain": 10,
+          "beaten": 1,
+          "accepted": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          6
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 1
+        },
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "beaten",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1180,
+          290,
+          200,
+          200,
+          240
+        ]
+      }
+    ],
+    "disagreement": 0.1986689814814815,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 1180,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 1180,
+          "nested": 440
+        },
+        "source": {
+          "direct": 1198,
+          "nested": 539,
+          "tasks": 10,
+          "grids": {
+            "16": 605,
+            "8": 1132
+          }
+        },
+        "prior": {
+          "direct": 118,
+          "nested": 44,
+          "tasks": 1,
+          "grids": {
+            "16": 54,
+            "8": 108
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 1,
+        "outputs": 2,
+        "after_200": {
+          "direct": 490,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 490,
+          "nested": 0
+        },
+        "source": {
+          "direct": 663,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 216,
+            "8": 447
+          }
+        },
+        "prior": {
+          "direct": 49,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 13,
+            "8": 36
+          }
+        }
+      },
+      {
+        "kind": 18,
+        "generation": 2,
+        "outputs": 2,
+        "after_200": null,
+        "after_400": {
+          "direct": 440,
+          "nested": 0
+        },
+        "source": {
+          "direct": 539,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 203,
+            "8": 336
+          }
+        },
+        "prior": {
+          "direct": 44,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 15,
+            "8": 29
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_frequency_3",
+    "seed": 3,
+    "spatial": true,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          4,
+          9
+        ],
+        "decision": {
+          "no_loss_gain": 9,
+          "accepted": 2,
+          "price": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          4,
+          9
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 2
+        },
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "price"
+        ],
+        "deployments": [
+          1070,
+          970
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          0,
+          6
+        ],
+        "decision": {
+          "accepted": 2,
+          "no_loss_gain": 10
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          0,
+          6
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 2
+        },
+        "decisions": [
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1070,
+          970,
+          1200,
+          220,
+          220
+        ]
+      }
+    ],
+    "disagreement": 0.18041087962962962,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 1070,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 1070,
+          "nested": 1200
+        },
+        "source": {
+          "direct": 1156,
+          "nested": 1284,
+          "tasks": 10,
+          "grids": {
+            "16": 837,
+            "8": 1603
+          }
+        },
+        "prior": {
+          "direct": 107,
+          "nested": 120,
+          "tasks": 1,
+          "grids": {
+            "16": 78,
+            "8": 149
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 970,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 970,
+          "nested": 440
+        },
+        "source": {
+          "direct": 1006,
+          "nested": 648,
+          "tasks": 10,
+          "grids": {
+            "16": 568,
+            "8": 1086
+          }
+        },
+        "prior": {
+          "direct": 97,
+          "nested": 44,
+          "tasks": 1,
+          "grids": {
+            "16": 45,
+            "8": 96
+          }
+        }
+      },
+      {
+        "kind": 18,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 1200,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1284,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 393,
+            "8": 891
+          }
+        },
+        "prior": {
+          "direct": 120,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 38,
+            "8": 82
+          }
+        }
+      },
+      {
+        "kind": 19,
+        "generation": 2,
+        "outputs": 2,
+        "after_200": null,
+        "after_400": {
+          "direct": 440,
+          "nested": 0
+        },
+        "source": {
+          "direct": 648,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 220,
+            "8": 428
+          }
+        },
+        "prior": {
+          "direct": 44,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 12,
+            "8": 32
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_frequency_4",
+    "seed": 4,
+    "spatial": true,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          6,
+          9
+        ],
+        "decision": {
+          "no_loss_gain": 9,
+          "accepted": 2,
+          "beaten": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          6,
+          9
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 2
+        },
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "beaten",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          250,
+          220,
+          990
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          0
+        ],
+        "decision": {
+          "accepted": 1,
+          "no_loss_gain": 11
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          0
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 1
+        },
+        "decisions": [
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          250,
+          220,
+          990,
+          1270
+        ]
+      }
+    ],
+    "disagreement": 0.209375,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 2,
+        "after_200": {
+          "direct": 470,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 470,
+          "nested": 1270
+        },
+        "source": {
+          "direct": 647,
+          "nested": 1352,
+          "tasks": 10,
+          "grids": {
+            "16": 602,
+            "8": 1397
+          }
+        },
+        "prior": {
+          "direct": 47,
+          "nested": 127,
+          "tasks": 1,
+          "grids": {
+            "16": 52,
+            "8": 122
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 990,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 990,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1046,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 297,
+            "8": 749
+          }
+        },
+        "prior": {
+          "direct": 99,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 26,
+            "8": 73
+          }
+        }
+      },
+      {
+        "kind": 18,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 1270,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1352,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 429,
+            "8": 923
+          }
+        },
+        "prior": {
+          "direct": 127,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 42,
+            "8": 85
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_local_frequency_0",
+    "seed": 0,
+    "spatial": false,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          3
+        ],
+        "decision": {
+          "beaten": 1,
+          "no_loss_gain": 10,
+          "accepted": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          3
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 1
+        },
+        "decisions": [
+          "beaten",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          230,
+          250
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          230,
+          250
+        ]
+      }
+    ],
+    "disagreement": 0.09341724537037037,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 2,
+        "after_200": {
+          "direct": 480,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 480,
+          "nested": 0
+        },
+        "source": {
+          "direct": 671,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 303,
+            "8": 368
+          }
+        },
+        "prior": {
+          "direct": 48,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 22,
+            "8": 26
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_local_frequency_1",
+    "seed": 1,
+    "spatial": false,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          0,
+          10
+        ],
+        "decision": {
+          "accepted": 2,
+          "no_loss_gain": 9,
+          "beaten": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          0,
+          10
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 2
+        },
+        "decisions": [
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "beaten"
+        ],
+        "deployments": [
+          1210,
+          200,
+          280
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          5,
+          8
+        ],
+        "decision": {
+          "no_loss_gain": 10,
+          "accepted": 2
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          5,
+          8
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 2
+        },
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1210,
+          200,
+          280,
+          1060,
+          950
+        ]
+      }
+    ],
+    "disagreement": 0.09890046296296297,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 1210,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 1210,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1250,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 452,
+            "8": 798
+          }
+        },
+        "prior": {
+          "direct": 121,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 44,
+            "8": 77
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 1,
+        "outputs": 2,
+        "after_200": {
+          "direct": 480,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 480,
+          "nested": 2010
+        },
+        "source": {
+          "direct": 616,
+          "nested": 2111,
+          "tasks": 10,
+          "grids": {
+            "16": 957,
+            "8": 1770
+          }
+        },
+        "prior": {
+          "direct": 48,
+          "nested": 201,
+          "tasks": 1,
+          "grids": {
+            "16": 87,
+            "8": 162
+          }
+        }
+      },
+      {
+        "kind": 18,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 1060,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1084,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 420,
+            "8": 664
+          }
+        },
+        "prior": {
+          "direct": 106,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 39,
+            "8": 67
+          }
+        }
+      },
+      {
+        "kind": 19,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 950,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1027,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 361,
+            "8": 666
+          }
+        },
+        "prior": {
+          "direct": 95,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 34,
+            "8": 61
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_local_frequency_2",
+    "seed": 2,
+    "spatial": false,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          11
+        ],
+        "decision": {
+          "no_loss_gain": 8,
+          "beaten": 3,
+          "accepted": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          11
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 1
+        },
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "beaten",
+          "beaten",
+          "beaten",
+          "accepted"
+        ],
+        "deployments": [
+          280,
+          270
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          4
+        ],
+        "decision": {
+          "no_loss_gain": 11,
+          "accepted": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          4
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 1
+        },
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          280,
+          270,
+          1020
+        ]
+      }
+    ],
+    "disagreement": 0.09986979166666667,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 2,
+        "after_200": {
+          "direct": 550,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 550,
+          "nested": 1020
+        },
+        "source": {
+          "direct": 653,
+          "nested": 1093,
+          "tasks": 10,
+          "grids": {
+            "16": 511,
+            "8": 1235
+          }
+        },
+        "prior": {
+          "direct": 55,
+          "nested": 102,
+          "tasks": 1,
+          "grids": {
+            "16": 45,
+            "8": 112
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 1020,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1093,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 307,
+            "8": 786
+          }
+        },
+        "prior": {
+          "direct": 102,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 29,
+            "8": 73
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_local_frequency_3",
+    "seed": 3,
+    "spatial": false,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          1,
+          8
+        ],
+        "decision": {
+          "beaten": 1,
+          "accepted": 2,
+          "no_loss_gain": 9
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          1,
+          8
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 2
+        },
+        "decisions": [
+          "beaten",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1200,
+          970
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          1,
+          5
+        ],
+        "decision": {
+          "no_loss_gain": 9,
+          "accepted": 2,
+          "beaten": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          1,
+          5
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 2
+        },
+        "decisions": [
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "beaten",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1200,
+          970,
+          1110,
+          1060
+        ]
+      }
+    ],
+    "disagreement": 0.08402777777777778,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 1200,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 1200,
+          "nested": 2170
+        },
+        "source": {
+          "direct": 1278,
+          "nested": 2274,
+          "tasks": 10,
+          "grids": {
+            "16": 1198,
+            "8": 2354
+          }
+        },
+        "prior": {
+          "direct": 120,
+          "nested": 217,
+          "tasks": 1,
+          "grids": {
+            "16": 113,
+            "8": 224
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 970,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 970,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1041,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 362,
+            "8": 679
+          }
+        },
+        "prior": {
+          "direct": 97,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 33,
+            "8": 64
+          }
+        }
+      },
+      {
+        "kind": 18,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 1110,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1171,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 382,
+            "8": 789
+          }
+        },
+        "prior": {
+          "direct": 111,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 37,
+            "8": 74
+          }
+        }
+      },
+      {
+        "kind": 19,
+        "generation": 2,
+        "outputs": 1,
+        "after_200": null,
+        "after_400": {
+          "direct": 1060,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1103,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 407,
+            "8": 696
+          }
+        },
+        "prior": {
+          "direct": 106,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 38,
+            "8": 68
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_local_frequency_4",
+    "seed": 4,
+    "spatial": false,
+    "growth": true,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          0,
+          7,
+          8
+        ],
+        "decision": {
+          "accepted": 3,
+          "no_loss_gain": 9
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          0,
+          7,
+          8
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "1": 12
+        },
+        "accepted_types": {
+          "1": 3
+        },
+        "decisions": [
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1270,
+          250,
+          220,
+          990
+        ]
+      },
+      {
+        "generation": 2,
+        "selected": [
+          3
+        ],
+        "decision": {
+          "beaten": 1,
+          "no_loss_gain": 10,
+          "accepted": 1
+        },
+        "unique_within_stages": 12,
+        "unpenalized_given_same_history": [
+          3
+        ],
+        "rewires": [],
+        "action": "grow",
+        "proposed_types": {
+          "2": 12
+        },
+        "accepted_types": {
+          "2": 1
+        },
+        "decisions": [
+          "beaten",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": [
+          1270,
+          250,
+          220,
+          990,
+          290,
+          270
+        ]
+      }
+    ],
+    "disagreement": 0.1107494212962963,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": [
+      {
+        "kind": 16,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 1270,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 1270,
+          "nested": 0
+        },
+        "source": {
+          "direct": 1371,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 441,
+            "8": 930
+          }
+        },
+        "prior": {
+          "direct": 127,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 42,
+            "8": 85
+          }
+        }
+      },
+      {
+        "kind": 17,
+        "generation": 1,
+        "outputs": 2,
+        "after_200": {
+          "direct": 470,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 470,
+          "nested": 560
+        },
+        "source": {
+          "direct": 558,
+          "nested": 696,
+          "tasks": 10,
+          "grids": {
+            "16": 447,
+            "8": 807
+          }
+        },
+        "prior": {
+          "direct": 47,
+          "nested": 56,
+          "tasks": 1,
+          "grids": {
+            "16": 31,
+            "8": 72
+          }
+        }
+      },
+      {
+        "kind": 18,
+        "generation": 1,
+        "outputs": 1,
+        "after_200": {
+          "direct": 990,
+          "nested": 0
+        },
+        "after_400": {
+          "direct": 990,
+          "nested": 0
+        },
+        "source": {
+          "direct": 983,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 291,
+            "8": 692
+          }
+        },
+        "prior": {
+          "direct": 99,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 26,
+            "8": 73
+          }
+        }
+      },
+      {
+        "kind": 19,
+        "generation": 2,
+        "outputs": 2,
+        "after_200": null,
+        "after_400": {
+          "direct": 560,
+          "nested": 0
+        },
+        "source": {
+          "direct": 696,
+          "nested": 0,
+          "tasks": 10,
+          "grids": {
+            "16": 279,
+            "8": 417
+          }
+        },
+        "prior": {
+          "direct": 56,
+          "nested": 0,
+          "tasks": 1,
+          "grids": {
+            "16": 21,
+            "8": 35
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_local_static_0",
+    "seed": 0,
+    "spatial": false,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.09681712962962963,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_local_static_1",
+    "seed": 1,
+    "spatial": false,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.1167824074074074,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_local_static_2",
+    "seed": 2,
+    "spatial": false,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.11286168981481481,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_local_static_3",
+    "seed": 3,
+    "spatial": false,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [
+          6
+        ],
+        "decision": {
+          "no_loss_gain": 10,
+          "accepted": 1,
+          "beaten": 1
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [
+          6
+        ],
+        "rewires": [
+          {
+            "index": 6,
+            "from_port": 1,
+            "start": 4,
+            "replacements": 510
+          }
+        ],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "beaten",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.09211516203703704,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_local_static_4",
+    "seed": 4,
+    "spatial": false,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.11381655092592592,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_static_0",
+    "seed": 0,
+    "spatial": true,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.19333043981481482,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_static_1",
+    "seed": 1,
+    "spatial": true,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.2148292824074074,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_static_2",
+    "seed": 2,
+    "spatial": true,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.23010706018518517,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_static_3",
+    "seed": 3,
+    "spatial": true,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.20666956018518517,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  },
+  {
+    "id": "s_static_4",
+    "seed": 4,
+    "spatial": true,
+    "growth": false,
+    "rounds": [
+      {
+        "generation": 1,
+        "selected": [
+          6
+        ],
+        "decision": {
+          "no_loss_gain": 10,
+          "accepted": 1,
+          "beaten": 1
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [
+          6
+        ],
+        "rewires": [
+          {
+            "index": 6,
+            "from_port": 15,
+            "start": 14,
+            "replacements": 470
+          }
+        ],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "accepted",
+          "beaten",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      },
+      {
+        "generation": 2,
+        "selected": [],
+        "decision": {
+          "no_loss_gain": 12
+        },
+        "unique_within_stages": 6,
+        "unpenalized_given_same_history": [],
+        "rewires": [],
+        "action": "rewire",
+        "proposed_types": {},
+        "accepted_types": {},
+        "decisions": [
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain",
+          "no_loss_gain"
+        ],
+        "deployments": []
+      }
+    ],
+    "disagreement": 0.22915219907407408,
+    "unique_maps": 10,
+    "source_slots": 15360,
+    "prior_slots": 1536,
+    "components": []
+  }
+]

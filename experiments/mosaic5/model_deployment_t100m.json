@@ -1,0 +1,184 @@
+{
+  "history": {
+    "split": "test",
+    "plans": [
+      "t100m0",
+      "t100m1",
+      "t100m2",
+      "t100m3",
+      "t100m4"
+    ],
+    "maps": 540,
+    "paired": 135,
+    "sources": 20,
+    "methods": [
+      {
+        "method": "frequency",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 271,
+        "last_vs_mode": 4814,
+        "changed": 11062,
+        "grown": 4053
+      },
+      {
+        "method": "frequency",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 2071,
+        "last_vs_mode": 36831,
+        "changed": 84638,
+        "grown": 32182
+      },
+      {
+        "method": "local_frequency",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 140,
+        "last_vs_mode": 2696,
+        "changed": 6384,
+        "grown": 4011
+      },
+      {
+        "method": "local_frequency",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 1236,
+        "last_vs_mode": 22196,
+        "changed": 51891,
+        "grown": 31716
+      },
+      {
+        "method": "local_static",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 143,
+        "last_vs_mode": 2566,
+        "changed": 6219,
+        "grown": 0
+      },
+      {
+        "method": "local_static",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 1152,
+        "last_vs_mode": 20857,
+        "changed": 49969,
+        "grown": 0
+      },
+      {
+        "method": "static",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 266,
+        "last_vs_mode": 4707,
+        "changed": 10687,
+        "grown": 0
+      },
+      {
+        "method": "static",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 1917,
+        "last_vs_mode": 35223,
+        "changed": 81529,
+        "grown": 0
+      }
+    ]
+  },
+  "deployment": {
+    "t100m0": {
+      "archive": "3f91edf0ebadc088763706dc153380beb907673385adad38cd7d063d37f32f1f",
+      "checked": {
+        "frequency": 27,
+        "local_frequency": 27,
+        "local_static": 27,
+        "static": 27
+      }
+    },
+    "t100m1": {
+      "archive": "fdbdb9b4e04702b195e73d21bcb450ab97889b79cc84b85deea8435ff3f796e6",
+      "checked": {
+        "frequency": 27,
+        "local_frequency": 27,
+        "local_static": 27,
+        "static": 27
+      }
+    },
+    "t100m2": {
+      "archive": "d04b83a9e37a7b87ee6eb5444b11873b7d0173e2ab5e63e41c52479ee7c06a8d",
+      "checked": {
+        "frequency": 27,
+        "local_frequency": 27,
+        "local_static": 27,
+        "static": 27
+      }
+    },
+    "t100m3": {
+      "archive": "2e95d90aed81bcf5afa3ec2842d8611692a50dc9733d615d31d1c3bf9262de04",
+      "checked": {
+        "frequency": 27,
+        "local_frequency": 27,
+        "local_static": 27,
+        "static": 27
+      }
+    },
+    "t100m4": {
+      "archive": "3bbd0b611a17d46469a80786a57d4367de52a06ef351294f4c025d8504fe925f",
+      "checked": {
+        "frequency": 27,
+        "local_frequency": 27,
+        "local_static": 27,
+        "static": 27
+      }
+    }
+  }
+}

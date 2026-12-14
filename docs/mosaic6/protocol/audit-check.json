@@ -1,0 +1,21 @@
+{
+  "plans": 1,
+  "scores": {
+    "models": 72,
+    "current_logits": 560000,
+    "retention_logits": 84000,
+    "candidates": 576,
+    "selected": 64,
+    "births": 64
+  },
+  "classes": {
+    "models": 72,
+    "checkpoint_predictions": 560000,
+    "correct": 235074
+  },
+  "mismatches": 0,
+  "inputs_sha256": {
+    "m20s00classes.jsonl.gz": "45dae2dc29b0d9486ef723f2d4d34f127adc3fb4baa3b3931d248173016a5bbc",
+    "m20s00scores.jsonl.gz": "04b87470e77f5d40b95b07096fbef71c59abe8db085e6bf864439a1e0bb76562"
+  }
+}

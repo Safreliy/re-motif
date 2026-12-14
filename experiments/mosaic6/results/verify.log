@@ -1,0 +1,429 @@
+{'name': 'ms11', 'zip': '12b0614c5b7cc09afb44d955e8f70ccc7acae55bcb4ff0ffa47a6ad1932e4303', 'volume': 328168, 'artifacts': 4, 'bytes': 368715, 'free': 12225949696}
+{'name': 'ms12', 'zip': '5751e1c571b19316ddca9c515d2029c9274e95548a3c5d3ef396e23f7f2d7669', 'volume': 328038, 'artifacts': 4, 'bytes': 368721, 'free': 12224737280}
+{'name': 'ms13', 'zip': '56339968739ca75cc50879c85f8b5b184ba872b54fa0cd987df69f6b1312dd66', 'volume': 328172, 'artifacts': 4, 'bytes': 368714, 'free': 12227878912}
+{'name': 'ms14', 'zip': '3e1bfcc698a83bfd935901fa574076ece412b3a2896f64181e738613c83fe832', 'volume': 328081, 'artifacts': 4, 'bytes': 368721, 'free': 12226875392}
+{'name': 'ms15', 'zip': 'd07e15294e59b138e685b0be4ebf9f99478e2664877715779d625da82cd9c405', 'volume': 328078, 'artifacts': 4, 'bytes': 368717, 'free': 12225699840}
+{'name': 'ms16', 'zip': 'c5fcf7796a6506a480ac0d0b84ff5912cb9d5de27b52f12918129bb2976f168f', 'volume': 328088, 'artifacts': 4, 'bytes': 368718, 'free': 12224757760}
+{'name': 'ms17', 'zip': '407c938f643e5b703dc01d1a30aeb4e621f4163059eb5361400696a4a479bdda', 'volume': 328085, 'artifacts': 4, 'bytes': 368719, 'free': 12223533056}
+{'name': 'ms18', 'zip': 'e2f13fdbb13637f3a71d2ad6a772ceef6f2aca8f8a2e6ef698cf1a9793c1310c', 'volume': 328086, 'artifacts': 4, 'bytes': 368715, 'free': 12222304256}
+{'name': 'ms19', 'zip': '696e036ca7061a94a96cac050cafd9fd68032f7e31ef7b5a63cb9e7efec56cbe', 'volume': 328070, 'artifacts': 4, 'bytes': 368718, 'free': 12222296064}
+{'name': 'ws00', 'zip': '75859e3576985c7ba6423a17d70f8ad35140b72268a4e8b4791a6944fa53c6a3', 'volume': 2601825, 'artifacts': 32, 'bytes': 2948916, 'free': 12215967744}
+{'name': 'ws01', 'zip': '33e9520248be35b382ce52ead1cbecdac824b1891dc22a14286603930610fb72', 'volume': 2601837, 'artifacts': 32, 'bytes': 2948920, 'free': 12209897472}
+{'name': 'ws02', 'zip': '875498badd6b95ba10098fa3423e0e2f98e3202c551cd4edd7ae2fe6262ba470', 'volume': 2601389, 'artifacts': 32, 'bytes': 2948922, 'free': 12203667456}
+72 29b73b359661eda07eb0c60fbcbf35766378b23df4ee7e5d92b53c3f45550ae8
+matched 72
+{'name': 'm20s00', 'zip': '3a4211058ebfaead23fd36f814a6ca66eb2fb9cef7830aff7c68ee3264ccb62f', 'volume': 6748404, 'artifacts': 216, 'bytes': 35079368, 'free': 12159750144}
+72 91d079546d4f9793ad02f57bc6ffc744b3517f5194ec1e9ade2afbd5b619ab7a
+matched 72
+{'name': 'm20s01', 'zip': 'ccb9337897bcc2a591a492a90e6e060474698735861d69fb8f6fc54084fa1759', 'volume': 359828, 'artifacts': 216, 'bytes': 35087734, 'free': 12125659136}
+72 65818f6cf9d4c8bed0cc8f085b604448fb5ca386e2cee6c54c8eec94d967d074
+matched 72
+{'name': 'm20s02', 'zip': '0e8e50455213cc9b20ff16e134cfeab4bc7f5d24a260ab964c968305436ec26e', 'volume': 359036, 'artifacts': 216, 'bytes': 35081314, 'free': 12084690944}
+72 7bf7dfea4466fe1e101f4e50c4778da324c308dd87153343b6489cead9029d02
+matched 72
+{'name': 'm20s03', 'zip': 'e44530270df859a695769d60c117ca4c61d108b7e811422ccb102839a5262383', 'volume': 356561, 'artifacts': 216, 'bytes': 35079589, 'free': 12048142336}
+72 8efa5eb6c8597aa286d4ff3c98542e41b49f7f51f30c1ad9409735438adb543e
+matched 72
+{'name': 'm20s04', 'zip': 'f353daa1a3082d2443d76d56c4a984a79207b9b57abf1b22b1817b832cd90acd', 'volume': 360884, 'artifacts': 216, 'bytes': 35060615, 'free': 12011266048}
+72 9a463fa9416b26c1081259f0c80758cfd201d85bda253c5843ebf4c627c74f06
+matched 72
+{'name': 'm20s05', 'zip': 'b67ee9df13f5a53a0bfc073e35b9de7c52b14893fc9f336315dc1f3ed7dfdde7', 'volume': 357963, 'artifacts': 216, 'bytes': 35057851, 'free': 11974324224}
+72 82b2a5032c689bb36790c89dba29584d9c43abf37df9f580321d88578e8a2441
+matched 72
+{'name': 'm20s06', 'zip': '0eae011f02382c54cf446ccafbd221716638e70b75bc17e0fac0ea07b1055c75', 'volume': 360914, 'artifacts': 216, 'bytes': 35090958, 'free': 11937644544}
+72 e9a01d3f30444b8c347643034c45f3b364488eb14bf9b2260b52fd5f925406c0
+matched 72
+{'name': 'm20s07', 'zip': '290bd4a1cc2a0ced58a871fb0d967e27c997de9bdde3a194678a485068ddef24', 'volume': 362775, 'artifacts': 216, 'bytes': 35068362, 'free': 11901173760}
+72 d81a6871699df23e431dc909783b2a669c2e8692a970051f1af9bc9d7cb21ebf
+matched 72
+{'name': 'm20s08', 'zip': 'd6f769853f268329d535d7137ffc94dbd95ebef1ace16e9be26dfbe829d63980', 'volume': 361592, 'artifacts': 216, 'bytes': 35066973, 'free': 11864563712}
+72 b42a7fa7d04c87d81a58fd749a6066e2d53a747679d339303178d21a6445a130
+matched 72
+{'name': 'm20s09', 'zip': 'f7bd9db9f43de5f8a890476138216c649ca000d04294f68dd0d09f90a6ac4ec6', 'volume': 359609, 'artifacts': 216, 'bytes': 35050483, 'free': 11829968896}
+72 80c2cdf6b12d5cb82fec7b40be85dc21269d94a733d8cf63a94663c4a78c93e0
+matched 72
+{'name': 'm20s10', 'zip': '91e1b00c4e71013e4410651c537cce52bc0b030fe0f27fdf651de3602e4fcb37', 'volume': 356251, 'artifacts': 216, 'bytes': 35090590, 'free': 11790503936}
+72 bf7ea443b7123aa36840c8e2492424a3b04bf86536268234a35778276d5cc2c5
+matched 72
+{'name': 'm20s11', 'zip': '6a8118f2a6259fcf7adc97a4e1103a9f7531cc9a6fa0a8620ac0c49cf864a437', 'volume': 358158, 'artifacts': 216, 'bytes': 35072473, 'free': 11753893888}
+72 f7c67f1f7003353c290c0146820e5e6f567dd691c0bf2388474d878b03c38dbe
+matched 72
+{'name': 'm20s12', 'zip': '489de7185c64bafa62b5af94e663250d73cac5f3f3cd8822fc25560a44e9cbef', 'volume': 358252, 'artifacts': 216, 'bytes': 35045816, 'free': 11716812800}
+72 c1d70cb779a421f21833185bb165642022d36e68770fb23b2a5d943bd95b8c1f
+matched 72
+{'name': 'm20s13', 'zip': '13f05bc8396ea7d2da5c85382e8251084b7be345469f96fbce3bca87b289a7fd', 'volume': 361070, 'artifacts': 216, 'bytes': 35096735, 'free': 11680325632}
+72 b60b9776e3bbd5469edded13e170ce9990be4b072c26577de9f7d8fe331af0a9
+matched 72
+{'name': 'm20s14', 'zip': '1523176f10f2a536b419da53de0f82aa4d3b0b13c158ea9561352cbcd0d4ddbe', 'volume': 356304, 'artifacts': 216, 'bytes': 35082188, 'free': 11643387904}
+72 3a75bcadecc10762d58aeeccf63ba2b7a46df26bb07f11dc92e8e6a5669c8818
+matched 72
+{'name': 'm20s15', 'zip': 'e1d910ae86360db19fc63c3624656f8a51be2f6d3276a054f9c53c9d30202bb9', 'volume': 361752, 'artifacts': 216, 'bytes': 35100938, 'free': 11606183936}
+72 1044faab4613996a67238c468ea9a5bea136e9a051824dc254f0219a78823747
+matched 72
+{'name': 'm20s16', 'zip': '3cb7d2149b71fa34711b02e7fc93a7987c560b661790737ae5fef2a6780cb708', 'volume': 360993, 'artifacts': 216, 'bytes': 35099300, 'free': 11572908032}
+72 083e96f005122658d33de5fb05d9ee2b875852c4b6310dfd68415a24c6424db3
+matched 72
+{'name': 'm20s17', 'zip': '412a001fd16851d585b927bf01e41f0e8210b750733bc5f3eaa9564aba2fa3ac', 'volume': 360183, 'artifacts': 216, 'bytes': 35068377, 'free': 11532976128}
+72 28d9b3861685cbc5ba3a7262ed38da9b9106c30b53a79710ab53313da158d3cc
+matched 72
+{'name': 'm20s18', 'zip': '223e46fd00c29964aeb2c70d165425e04236ccc4a90b17f4e112392afa51263e', 'volume': 360214, 'artifacts': 216, 'bytes': 35052524, 'free': 11496349696}
+72 dfc9f958172404170567f331d8ead2a9abd81f2c219a7ed02fc531eaff5fbf8c
+matched 72
+{'name': 'm20s19', 'zip': 'e176628a3d59f419e2dfcf412283250c8baefa2806e382136c06f67951b967e4', 'volume': 362520, 'artifacts': 216, 'bytes': 35091758, 'free': 11459063808}
+72 206d54aa3a89d35f18cb051521ce9c43ab9ecf94842fc7e013c8e6985ef3e166
+matched 72
+{'name': 'm100s00', 'zip': '310f1b58d775c2bc5114231888bff535ef3c796474f3490429c66ca833c259aa', 'volume': 341046, 'artifacts': 216, 'bytes': 35182986, 'free': 11422310400}
+72 f74b6692c5bf058dc8cefc8afbe8fc2c8248c6f204bce66dbfebbf9142004178
+matched 72
+{'name': 'm100s01', 'zip': 'cc66ba232ba2402c78163025cd94f6a568059a244d107c1567893dd1b37b2b0c', 'volume': 340101, 'artifacts': 216, 'bytes': 35176627, 'free': 13062488064}
+72 5cd6e07a7f7eb50c0d64b4f70ac7d4b1fc9fb238b638a2457650f977230ab93c
+matched 72
+{'name': 'm100s02', 'zip': '5d3489ede0c7bc077a2db7533217c34b4e7dec3da4f208c7be6750ddb8356011', 'volume': 338531, 'artifacts': 216, 'bytes': 35173783, 'free': 13025800192}
+72 d2b095afd925e1843c2342f271151b4aa18fd71209a4a929f245bcc9106129c4
+matched 72
+{'name': 'm100s03', 'zip': 'e5e70f9f6c423131bb117165621f45580000b7688bf326b3d5b87f6fb0d9dd4b', 'volume': 340285, 'artifacts': 216, 'bytes': 35184111, 'free': 12988477440}
+72 d9cd8bfdf1d0748952785fb17604fed9a39d674e208452b8bb5de594190da044
+matched 72
+{'name': 'm100s04', 'zip': '3d18bbc5e2923067317580ec40e03046fdcf4be136f71a63afcdfbdec386b0fa', 'volume': 339553, 'artifacts': 216, 'bytes': 35182358, 'free': 12952137728}
+135 937f4a39b013fa4afa89fe9d0b20210b2c89e31412306a70d836c0db469763fe
+matched 135
+{'name': 'c20s00', 'zip': 'b98ec027292b7e06f98f4d307b237e2354a52b6338a454f3261020d30be31016', 'volume': 654225, 'artifacts': 405, 'bytes': 67019796, 'free': 12889800704}
+135 e69437fa96f7591e5480179546b38fd312916d54a9184e868bde2f2b78995d30
+matched 135
+{'name': 'c100s00', 'zip': '56d1998d4005e079ef218989ae7701a2c1fd8f2672267f67311b40dbb17e2e39', 'volume': 617038, 'artifacts': 405, 'bytes': 67234625, 'free': 12818489344}
+135 fe8ef7be4a1168fbc0628efbf15be1773fe5b6f72368b3a9d9b2d96c0fe49895
+matched 135
+{'name': 'c20s01', 'zip': '35ef2c02ec309f2831a909623e8d1ed7c738e5330eb1de2d1d1772d3ba3f19fc', 'volume': 653694, 'artifacts': 405, 'bytes': 67037307, 'free': 12747825152}
+135 e9ec8dd7ebc2e6a2953bd85a93267ab3d65fcbfe037fd9c586dcc21a2fc7013b
+matched 135
+{'name': 'c100s01', 'zip': '41b77f5895e21c24750220f5c05674c618eff1979c0065d96fe2c819374fc390', 'volume': 617241, 'artifacts': 405, 'bytes': 67220599, 'free': 12677074944}
+135 a7a4f669fe749173dfcd87327ddded480858c17daab5c47dd97c79a1f52d806c
+matched 135
+{'name': 'c20s02', 'zip': '071ac4d5fc14ddb2cf131cdd9ca21ff5c6e585aa83191773e7acfa16eee73db2', 'volume': 647336, 'artifacts': 405, 'bytes': 67027557, 'free': 12606746624}
+135 e4b3304573f5b0d8661bf193b1b8addba467e919bb6a3afc87330a5a3b525857
+matched 135
+{'name': 'c100s02', 'zip': 'b22ca1a4b9267920c63798ea9901f11989a40c87f389ed768c9655d77eca72df', 'volume': 609245, 'artifacts': 405, 'bytes': 67215957, 'free': 12533604352}
+{'name': 'trace', 'zip': '9910fad152de8f53fc02793427a51686b8979e2e3dff1bd450a55c283dfb20c4', 'volume': 4039039, 'artifacts': 1, 'bytes': 1839829, 'free': 12523741184}
+{'name': 't20s00', 'zip': '7d75e4bd7b1dff8e8b0f981591f9fb29021e3eb0a676e4be3097d62e906e1e43', 'volume': 30668, 'artifacts': 1, 'bytes': 156175, 'free': 12523864064}
+{'name': 't20s01', 'zip': '21a599d12302d8dafc06ef6995e20bda769768b0188c1030e821785514fb54e3', 'volume': 31118, 'artifacts': 1, 'bytes': 158368, 'free': 12523667456}
+{'name': 't20s02', 'zip': 'b3e315fd74e869d0570abea2caf4e82e7e5ba59a371d29ab937ca441903ab65a', 'volume': 31340, 'artifacts': 1, 'bytes': 157478, 'free': 12523470848}
+{'name': 't20s03', 'zip': 'ad24e63579ea793d9458b48b8462df7ef6023360f2610f631e6f14c6c468f4eb', 'volume': 30001, 'artifacts': 1, 'bytes': 155591, 'free': 12523274240}
+{'name': 't20s04', 'zip': 'bbf6bf3ebc0d093fa19e9a8ae5edb1001a7e2d01c27ec1a8a378f9405cb7dec9', 'volume': 31506, 'artifacts': 1, 'bytes': 158643, 'free': 12523069440}
+{'name': 't20s05', 'zip': '184e6aef98d31ee8d95d6745377a0ac45974a78c8046a45abb94350caca5bf5c', 'volume': 31316, 'artifacts': 1, 'bytes': 158447, 'free': 12522340352}
+{'name': 't20s06', 'zip': '6221aefe145093775b70774bba22f3709f9c993298bb7af9b94601e10bbf02bb', 'volume': 30035, 'artifacts': 1, 'bytes': 157138, 'free': 12522143744}
+{'name': 't20s07', 'zip': '427c569bf68cfcd4bc11f4a086462fe31470436188f01b28acbb0284287ff8db', 'volume': 31713, 'artifacts': 1, 'bytes': 157385, 'free': 12522012672}
+{'name': 't20s08', 'zip': 'c5aaa56a8153bdabfe5444e1b1e1e1586c3a9d8052ce91c7c99cff792c3d7386', 'volume': 31032, 'artifacts': 1, 'bytes': 156734, 'free': 12521750528}
+{'name': 't20s09', 'zip': '5c81b110d6236ada1c2b6746279617216abf54d7df870ed00049e6ef912f0839', 'volume': 31430, 'artifacts': 1, 'bytes': 157427, 'free': 12521488384}
+{'name': 't20s10', 'zip': '540f8177ed690803134fbdfd4d8471c6f97c66b298cc658a552189d0d24365e0', 'volume': 30988, 'artifacts': 1, 'bytes': 157719, 'free': 12521287680}
+{'name': 't20s11', 'zip': '613e56f8a38bc91dd875e759f5d97c7b03904621abff19e203e92cda55158def', 'volume': 30897, 'artifacts': 1, 'bytes': 156896, 'free': 12521160704}
+{'name': 't20s12', 'zip': 'b2204f520dd7a2aa09193a41671068b69b83a04773fe3b547d4561311162efd8', 'volume': 29927, 'artifacts': 1, 'bytes': 155505, 'free': 12521025536}
+{'name': 't20s13', 'zip': 'bc445464c5a9706b3f419c63c6998a96a2f460a985f95d540ee9aa26845ea17d', 'volume': 30751, 'artifacts': 1, 'bytes': 156496, 'free': 12520828928}
+{'name': 't20s14', 'zip': '50b2cfcb3359491614985cff8a1d5a5abcb3424320e887ba5f3a354d48652c7a', 'volume': 29253, 'artifacts': 1, 'bytes': 154553, 'free': 12520636416}
+{'name': 't20s15', 'zip': 'a62dcc943fb679ef2a0404c76fad024cbfaf2cd0c5d920c76b180fefb9345fbd', 'volume': 31476, 'artifacts': 1, 'bytes': 157105, 'free': 12520439808}
+{'name': 't20s16', 'zip': '747256b2e2ac9885307f3d0965d6d2b49b52ce7463284a035fde01188df5712e', 'volume': 30953, 'artifacts': 1, 'bytes': 156084, 'free': 12520177664}
+{'name': 't20s17', 'zip': 'e275a9cd2d6593a2c43cf808236c719d2458844038b11471eeb7574218c6424f', 'volume': 30728, 'artifacts': 1, 'bytes': 156172, 'free': 12519915520}
+{'name': 't20s18', 'zip': 'e57758576aef617d79a3149b96ec3f060c57ddf5aa6e2bb2e1fd3b69fa52c6b0', 'volume': 29542, 'artifacts': 1, 'bytes': 156008, 'free': 12519452672}
+{'name': 't20s19', 'zip': '3192ddc3db4610891faaacf619032202b00a4f52a15902e2f16d89ba0f7dff30', 'volume': 30833, 'artifacts': 1, 'bytes': 156050, 'free': 12519235584}
+48 ad511ec1227cb0386671cf9073d3fd27ea8080c3db1b91f6098225ac78f2543a
+matched 48
+{'name': 'w20s00', 'zip': 'ed043a246118ced7d003413820dc3e3bb98a7784e08a42a90cdfef01d8c0b3ae', 'volume': 246020, 'artifacts': 144, 'bytes': 22492855, 'free': 12495462400}
+48 493545f95ad960a8d5f05f592c54f1673dab13771eccc5c5a1ff903186a887a3
+matched 48
+{'name': 'w20s01', 'zip': '8632f50e97a6b5898c6019e8f1f80f906f65b86b919c42c1c21f4bf257b02c06', 'volume': 242066, 'artifacts': 144, 'bytes': 22493616, 'free': 12471963648}
+48 c94b87b6a0f6d38321b5720aefd62b97574f8885e25e72e038d81579cc5b7dca
+matched 48
+{'name': 'w20s02', 'zip': '16cd9a2bd516f4aed27af8e35916742ec8c6b0cee9e11d6c7b5782b4e7045435', 'volume': 243229, 'artifacts': 144, 'bytes': 22489688, 'free': 12448055296}
+{'name': 'p07', 'zip': '084125092425253f773583813b738403af6163ead134baf59b457960f45c3ac9', 'volume': 3982, 'artifacts': 1, 'bytes': 2785, 'free': 12448038912}
+{'name': 'ms20', 'zip': '7c60414c57dba5b3d22de33fc5b7deaa5b4b150cd029ef295e22c90eaffdc6cd', 'volume': 328114, 'artifacts': 4, 'bytes': 368716, 'free': 12447055872}
+72 7ff0fcf33cd30a3450a7909e725ddf88a0591bcf432ee677b7c8b063b589d48b
+matched 72
+{'name': 'm20s20', 'zip': 'd4872ef8b7b7b493ee63cb4aafa708feac5140c062f4d8f45b3629fd88204dff', 'volume': 360008, 'artifacts': 216, 'bytes': 35067579, 'free': 12410728448}
+{'name': 'ms21', 'zip': 'fcb820545cc6573505852d80146164696009717406c8ac1096ae0ca6826b3ec5', 'volume': 328036, 'artifacts': 4, 'bytes': 368716, 'free': 12410044416}
+72 88332d1bd8884ae7335928a97f573bd70843fca3499c41c7879633535f17bfd0
+matched 72
+{'name': 'm20s21', 'zip': '86f8fd07bf07c6b4d3fb641dc8cd43798f8e68c593b8144cae077313317b5d21', 'volume': 357788, 'artifacts': 216, 'bytes': 35080994, 'free': 12376879104}
+{'name': 'ms22', 'zip': 'fd62c760d6530984ec21ec159b0c3bf69036c6b786d832e24cb45aa428fe1c10', 'volume': 328064, 'artifacts': 4, 'bytes': 368715, 'free': 12375875584}
+72 5969b63a4a5cb5be4f15580dc9079c841027bde4dbe88d69c249119483cb94f8
+matched 72
+{'name': 'm20s22', 'zip': 'a6869fc5336c1d03c960963350bd2c220733fb1385a370fa2a5c049682caad1a', 'volume': 358440, 'artifacts': 216, 'bytes': 35057114, 'free': 12335452160}
+{'name': 'ms23', 'zip': '43fd3b922de042649604bd4dfe5155c3c0be0bdcaf478bba5759375cdf689aea', 'volume': 328130, 'artifacts': 4, 'bytes': 368721, 'free': 12334608384}
+72 c307115af41f085f3e23a2bcb390703ca41f64347ca1a609b826c6f505471bf9
+matched 72
+{'name': 'm20s23', 'zip': '9017e02d759516f85c072e61f3dd817b0349868530aaabf4df30dfe64f33af1e', 'volume': 358663, 'artifacts': 216, 'bytes': 35085874, 'free': 12297785344}
+{'name': 'ms24', 'zip': '56c33f44637cf6a18043e47b7d0ad8c53b28241eebc3d80a9d8da331dca1cd53', 'volume': 328179, 'artifacts': 4, 'bytes': 368719, 'free': 12297023488}
+72 54d656b17f8126529730bd75151fd1f9621b7405273f33bab9659ba15030d15c
+matched 72
+{'name': 'm20s24', 'zip': 'ffc13b870bf3142a41eca30c915f0fb0230ca05c531ede40964deaa66d4a2a68', 'volume': 359028, 'artifacts': 216, 'bytes': 35061040, 'free': 12263706624}
+{'name': 'ms25', 'zip': '99bb60174ed6fcb8eb7cd0902d95b151eda119a79aca367a7cfb5afcc498b35f', 'volume': 328185, 'artifacts': 4, 'bytes': 368714, 'free': 12262313984}
+72 634645c670baec06b3932c969afebf3fc112df9b70437b2d5d65f162ee68a78b
+matched 72
+{'name': 'm20s25', 'zip': '31cd559b05d60b9e971dabc0dd70788b01d3e767901baa9d026c1d86ef82749c', 'volume': 361457, 'artifacts': 216, 'bytes': 35079002, 'free': 12222029824}
+{'name': 'ms26', 'zip': '7871f3fd6564324f80f5bd9b0b6fda076dceed94eec51151e7a1381810c30836', 'volume': 328116, 'artifacts': 4, 'bytes': 368719, 'free': 12220760064}
+72 169a9d9ec7933f7ddb9f19feed125dcf2f745c71d3579184bbe2837982f19bfc
+matched 72
+{'name': 'm20s26', 'zip': 'e4474458fc58cc844158d5142667130d29fe3a4ec5160ce7f0853d2991816e3c', 'volume': 360423, 'artifacts': 216, 'bytes': 35070566, 'free': 12184072192}
+{'name': 'ms27', 'zip': '9517ff27a25c31b5c6b59123d9173584ec9ee772f4e6a29f2f70c2c99c296ef6', 'volume': 328071, 'artifacts': 4, 'bytes': 368718, 'free': 12182724608}
+72 25bd1a48897fdf35f1562bf0434a61e9f6e0f6bf942502a798947ce64bd078fe
+matched 72
+{'name': 'm20s27', 'zip': 'c6443096a337057a7afd00466e6a84c9d26ed6ab0009bec9480997af8a188866', 'volume': 360534, 'artifacts': 216, 'bytes': 35084550, 'free': 12149678080}
+{'name': 'ms28', 'zip': '2a9bcc1a5b505e57f18774238cb0f5062a4ca40e21867784f4834b108d8f2378', 'volume': 328206, 'artifacts': 4, 'bytes': 368717, 'free': 12148731904}
+72 5a65af2376ef83894bc17ee903cc38ed98561ff4ec8dd3090e6df95ef51b46f0
+matched 72
+{'name': 'm20s28', 'zip': '040ab4aa6089c655c3bc2a691cdfb38a20c79cda28f471d220d879a2d6375865', 'volume': 358047, 'artifacts': 216, 'bytes': 35061727, 'free': 12108845056}
+{'name': 'ms29', 'zip': '7660e9da6c409f54ad3c1cb487298c209d249a4458fa1da66ab8b3ddda058f87', 'volume': 328157, 'artifacts': 4, 'bytes': 368719, 'free': 12107710464}
+72 09b386a36337527ac3196e50dd54fc04206c7af41cb3cfc486e254995ac58662
+matched 72
+{'name': 'm20s29', 'zip': '04a756ce9b688b993c8c91b09a6b9436d9922bf9c9061d46057f254b3df78173', 'volume': 356776, 'artifacts': 216, 'bytes': 35090556, 'free': 12069851136}
+{'name': 'ms30', 'zip': '6d6ca3101998a292b18966324bf8cdc65c2801eacf7aada0c41f83c233b83d5d', 'volume': 328005, 'artifacts': 4, 'bytes': 368719, 'free': 12069060608}
+72 df89f2335b59a13e9e9743caebf6ee725fb0fc16a21ec9950fb23d023080b442
+matched 72
+{'name': 'm20s30', 'zip': '18b04209099af50801ef8357447d5128e54a88879a5199b9f871d9f129a3abea', 'volume': 359155, 'artifacts': 216, 'bytes': 35083782, 'free': 12032335872}
+{'name': 'ms31', 'zip': 'dbeb756565f29973b64ec9815a37a15e53dfa5238d802db583fa12d0e9d7cd0f', 'volume': 327986, 'artifacts': 4, 'bytes': 368714, 'free': 12033380352}
+72 40fa7b5de901e9c558411e1d66fd2486fa34ba92ec87fb9c8d15557112746c19
+matched 72
+{'name': 'm20s31', 'zip': '4401c064eed3371c32ea3bcbb8e1893fb52cfac47557d8692947da89ff42ece8', 'volume': 363104, 'artifacts': 216, 'bytes': 35107636, 'free': 11997310976}
+18 de186310744f06aa03628e9bd0e1a4de0ef2c9fe0fd993c6e57e775ac05ab0ac
+matched 18
+{'name': 'x20s00', 'zip': '11681a56bec7ce82ec786017d83c367c7fb8c73db88b8320da673e10cf59be2f', 'volume': 97174, 'artifacts': 54, 'bytes': 9035361, 'free': 11986030592}
+18 ac7395d9113a0fc0e2173d64cf6bfe1c92fe251b60396c9402fda800301050b6
+matched 18
+{'name': 'x20s01', 'zip': '90d2df3e37b9d07a0a498043be2a67f0cd163969fa8406178d80433b5b066ed6', 'volume': 96889, 'artifacts': 54, 'bytes': 9037369, 'free': 11741450240}
+18 17bf0ff4ecd877c956df1ae33420607b80080575d654fef13d5b80c26845ddd4
+matched 18
+{'name': 'x20s02', 'zip': 'bf14f1a2708fe175aa133b1349353769ea1545cbfac5c4ff0048702990726d3c', 'volume': 97159, 'artifacts': 54, 'bytes': 9036276, 'free': 11732078592}
+18 10492346ac857a74a14a60dbfeb6d03447f419484097e8daf6ed7ee692b270aa
+matched 18
+{'name': 'x20s03', 'zip': 'bb0792203bfd8e1c6c11157ce936fbae529744245e5f0e1895daba9362b6d168', 'volume': 96388, 'artifacts': 54, 'bytes': 9035487, 'free': 11722117120}
+18 fa0ed4adbf69619d72617debde41de59a92e42567ec5c3102c990db0fdc4eee4
+matched 18
+{'name': 'x20s04', 'zip': 'b76fe4f40df8de860b7da300134da118b5b93ae088e5f8984586a117dbc85b0c', 'volume': 96993, 'artifacts': 54, 'bytes': 9031796, 'free': 11712176128}
+18 1238e6a44ccda9c074965f8595a5372bdfa1bb95b68809d78a8dcac915aca6e9
+matched 18
+{'name': 'x20s05', 'zip': 'ff2fb7ddc6cfc9fdbeb960495451f207ad2e1ce9f194c1545419c19260ba7410', 'volume': 96331, 'artifacts': 54, 'bytes': 9027835, 'free': 11702652928}
+18 5f0eb35736d217408745327f4d9edd196e4a79763fd09e9ef0b7cd58471db138
+matched 18
+{'name': 'x20s06', 'zip': 'd0cdbeab6317b4783575ae7f800a8f9daf36949bc74272d441a8496664949323', 'volume': 97005, 'artifacts': 54, 'bytes': 9034694, 'free': 11693027328}
+18 2aef867632e982d85615fca1f4b731e30dc276eda6b58864a0162a43e5f7353f
+matched 18
+{'name': 'x20s07', 'zip': '87ae0508d4aef39b80d4f15c8d3c896412decf344776e8b65173f38b0d0f2a7e', 'volume': 97334, 'artifacts': 54, 'bytes': 9039448, 'free': 11687616512}
+18 8846b5199dbe2411383a7e7d2126dfad5de9c1702e950f74d2f0de6cde67b164
+matched 18
+{'name': 'x20s08', 'zip': '38a5dc9ea901ae3167265d99d4c5ed891a32ed644e9d9e1646a91d2bfde50b06', 'volume': 97564, 'artifacts': 54, 'bytes': 9034887, 'free': 11677634560}
+18 a9c8287e883a521f136588f7c2794da7f00a0a34648225e34d01aab5c7daa114
+matched 18
+{'name': 'x20s09', 'zip': '2af289126bdd3537e13c14c4ce7a5039822d2633e0c97e89a79a4dec609e98ef', 'volume': 97162, 'artifacts': 54, 'bytes': 9024802, 'free': 11668140032}
+18 770beffef9742f2635bc5c98f377fce87bb68e08d710ea3ef82b9643e428d0f2
+matched 18
+{'name': 'x20s10', 'zip': 'dfe99dc985974feaba8daa46f931efa213c63d08faa4c73d417de76f83cfa0e2', 'volume': 96221, 'artifacts': 54, 'bytes': 9034395, 'free': 11657900032}
+18 b7c65452c01658a90b13f9faa18dadcbdf6eb2d5affe4e8a7feb0028b2547ed7
+matched 18
+{'name': 'x20s11', 'zip': '16b925845a6bfc4ed2248640b70508a9aed17489dc4c9463feff0ba582cf2afe', 'volume': 96444, 'artifacts': 54, 'bytes': 9029652, 'free': 11648274432}
+18 ef1fdc3d12308c1dc642ec612f383fba365298b3c7f2a3bd305514a75f1c1d92
+matched 18
+{'name': 'x20s12', 'zip': 'da2fc00a3a007a4d697dcf28012b4c5da10a378c979057d85ca61338d4b65b5e', 'volume': 96641, 'artifacts': 54, 'bytes': 9033754, 'free': 11638501376}
+18 0646b63d8df532e0a17e0684839541d36e7b9a41a7cbc1fda9122638ef78566a
+matched 18
+{'name': 'x20s13', 'zip': '8d5d588cec7cf305d05b01a71ab0319548df5f75161ed191f049937f6c917022', 'volume': 97285, 'artifacts': 54, 'bytes': 9042852, 'free': 11628802048}
+18 f87f8fa18383128237714f530b7cbb15c029cb75c10646b63a9fb0fa98d40fc5
+matched 18
+{'name': 'x20s14', 'zip': 'ebbe648b0d90a44238248b44db2adc63da1840467fcec081bea67d31e36daa81', 'volume': 95983, 'artifacts': 54, 'bytes': 9032896, 'free': 11619442688}
+18 0388c881b56e02b87338d6750535e66e5f4cc1590a2d63d2ed89ef30a4e80994
+matched 18
+{'name': 'x20s15', 'zip': '5e4b3aead7d9dff47024cf510f02149396dc0f07289f263595a61eaf9ab769fb', 'volume': 97629, 'artifacts': 54, 'bytes': 9041986, 'free': 11609600000}
+18 f612b0d5d92f9a560a8c74f413cf925835748c324ee40db4dbfaa5fbc5321989
+matched 18
+{'name': 'x20s16', 'zip': 'bd8f728e0c55047e17f03fa3774fb9ea10b4281c3037e0736272fc71deb4ca50', 'volume': 97731, 'artifacts': 54, 'bytes': 9035257, 'free': 11599769600}
+18 4f0a448d54b8bb56c55bef90a3db3c6e8e5afdea169e4059d03f92cf99b288dd
+matched 18
+{'name': 'x20s17', 'zip': '802aa1f737b54403acbf6212f3967102c258adf55877e4586c79f75ae4433a15', 'volume': 97188, 'artifacts': 54, 'bytes': 9029579, 'free': 11590144000}
+18 d98e71f813fcd686d720a9ad707bd6a0886e17583de0d43a9e95c05c481f7f37
+matched 18
+{'name': 'x20s18', 'zip': 'da1b9cb6ca1ef2a42041f8a5c7edbc466495d656d458a89532f77fc658fcba20', 'volume': 97415, 'artifacts': 54, 'bytes': 9027303, 'free': 11580661760}
+18 9124f3097e7324555e6b1028d9e058677e5db9df07286520ec12f15af0e3b9a7
+matched 18
+{'name': 'x20s19', 'zip': 'f8e3c8b1d768f4a2893cc4baa1310e93cbb3b263f7c73f0e1301a71f8d60a71c', 'volume': 97677, 'artifacts': 54, 'bytes': 9038103, 'free': 11570757632}
+18 fa40da6b20aaee83f40fefcc31a8342e111527adaa9185857b5ed5704d2df21b
+matched 18
+{'name': 'x20s20', 'zip': '09862db47e9fd7624a60e82844c329e0fd4cf4b4132e82e90ac0e9dee3ddf37a', 'volume': 97157, 'artifacts': 54, 'bytes': 9028478, 'free': 11562844160}
+18 18801f48abdde5933563310c5f6d8e157ff76ba89b576e379250943f573e2a96
+matched 18
+{'name': 'x20s21', 'zip': '4c7768a4dd56a87bc8495d55b0c838e46b0d80b1441979a66aa3e03316fc60ed', 'volume': 96735, 'artifacts': 54, 'bytes': 9034910, 'free': 11552370688}
+18 15fe506c296faa94ce8c6a942ce83e54ea6302ee6414e2374d5b9c2912c669f4
+matched 18
+{'name': 'x20s22', 'zip': '052f8b40ecd0aa34475bbfa2dc2b5c603f69214aa4c29bd9ef93dd5bd3b5c5db', 'volume': 97326, 'artifacts': 54, 'bytes': 9030415, 'free': 11539881984}
+18 42aeac66fb9c678432c1a637e9e16bcb5a8594a7ec5dd950a455a6e2d5883433
+matched 18
+{'name': 'x20s23', 'zip': 'ed9d286fe9e6986fffba426040fced0186b074f29cc8000f7f73d2bc7136bbdb', 'volume': 96766, 'artifacts': 54, 'bytes': 9031863, 'free': 11530117120}
+18 27cbacbc7e1b9b489318e90cf031a577df2915f216824a6a4f62a0d1ed745957
+matched 18
+{'name': 'x20s24', 'zip': '16ce6492f0b9d1e47594d577c8a9913a4155b810266c44ddaa5219dd456406bf', 'volume': 97295, 'artifacts': 54, 'bytes': 9032015, 'free': 11520692224}
+18 f2dfa744373f86693e2c392177adea077cee9cd49d662565ff4479fc9334316f
+matched 18
+{'name': 'x20s25', 'zip': '6b081b27e926e0c03970397c23c7827400b0f715903ff20c6abd1b8693e87fe3', 'volume': 97792, 'artifacts': 54, 'bytes': 9034415, 'free': 11511316480}
+18 e580aea09b98553ba1e06350318839fbe7d5fc9c5b237062105961a2b7dcfa84
+matched 18
+{'name': 'x20s26', 'zip': '0e951e7039d51b49f7411bdda776c91909a8bd0dd082efe74d1c107ad29e55e4', 'volume': 97346, 'artifacts': 54, 'bytes': 9034362, 'free': 11502022656}
+18 38672605af04e824c3e43936f4f7cfb98dcc8a45cffb6481dfd8b7e94398ae3c
+matched 18
+{'name': 'x20s27', 'zip': 'b7a18a624425f091972685e422690bc79eb928a4d8efb96c677547ea1c2e25f2', 'volume': 97567, 'artifacts': 54, 'bytes': 9040669, 'free': 11492093952}
+18 4d0ab7fe468fb0d7e32d92f6f0b2c1746f7ad61f00b2e3d17be5c4a3a7213363
+matched 18
+{'name': 'x20s28', 'zip': '5f106ced43d62199f6b6044fd6ac3f70e1c1cf2798a7161a8fca679aa31c7a28', 'volume': 96850, 'artifacts': 54, 'bytes': 9030044, 'free': 11482738688}
+18 94b3070a52639d4198df896cce943d949216eda01ba5d3c83121670244174a33
+matched 18
+{'name': 'x20s29', 'zip': 'cca499a8985d191d1b1f8292431cc3f32406858e80c23bb877af4f07c802698f', 'volume': 96683, 'artifacts': 54, 'bytes': 9034106, 'free': 11473367040}
+18 5e6f52c65d9045bbd4498118bb088ce0ad3def953c09e9651f955b12853b59ac
+matched 18
+{'name': 'x20s30', 'zip': '956c0cc07333af1db911389b6739357544b62e095c62bfa53f2d8325a6dbd25b', 'volume': 97089, 'artifacts': 54, 'bytes': 9041681, 'free': 11463806976}
+18 57a9cfb47e02ec3c2341ad5958f93b738ad93782066c6e824479e11523ab8023
+matched 18
+{'name': 'x20s31', 'zip': '9b2dcfd2cb5f6e38d0e4890517f3a29f79ed235360d57e278ee0cba7094ed99b', 'volume': 97868, 'artifacts': 54, 'bytes': 9039754, 'free': 11453865984}
+72 f09b405b8e4e0ed8c486171f1fb228ccb40181e0026a143de46e734cf58d98e4
+matched 72
+{'name': 'm100s05', 'zip': '49128ca79c8ad0db27de50cf8a8c2de21639c1f00a364336e7e62869cc77674f', 'volume': 340063, 'artifacts': 216, 'bytes': 35160583, 'free': 11416248320}
+72 485e5522b5a84db48323bd6636263a4bad35bdfa085c10c1b254c4ba6cabe6b9
+matched 72
+{'name': 'm100s06', 'zip': '90d1577d1fe81376b8aa3807ea425c56df415d3058df449522bb19b201896613', 'volume': 338875, 'artifacts': 216, 'bytes': 35181634, 'free': 11379527680}
+72 0c8d759f0bd354fb05aeca5fd673af64bddaabc0f9910a2cf73942eed7e43fa5
+matched 72
+{'name': 'm100s07', 'zip': '2e220a417ac8ddeb13db99ab11cd2ad4af4d1fc1a031cd9fbe77458bd01b7de4', 'volume': 342665, 'artifacts': 216, 'bytes': 35167166, 'free': 11342598144}
+72 479cab36b3156cef51c3bd63d1d497ce80ddafb6b849d0a56ea51ba595b2b74c
+matched 72
+{'name': 'm100s08', 'zip': '6d5de339bcc5bdfd55dea6df258267b7e758338d39920d3175966b41fc364ddc', 'volume': 339693, 'artifacts': 216, 'bytes': 35163929, 'free': 11308871680}
+72 ad7d350302b1e9ad19b18fc22de1b79427ac632f1b363f4fe065ae63816700df
+matched 72
+{'name': 'm100s09', 'zip': '5c2cc3ec01a43f669df4490ae2e95154209e7e5b28c95cfc5567f1f533e7cb6e', 'volume': 340808, 'artifacts': 216, 'bytes': 35168360, 'free': 11268399104}
+72 fd80e080b3c17f7e856fe386f371841036735870dfa3f0f95941bf1fed2b9e11
+matched 72
+{'name': 'm100s10', 'zip': 'f2873f6153b2b71c66eeb4d5cfe3d4d9cc069677765b0a0231e122038952fbbb', 'volume': 338232, 'artifacts': 216, 'bytes': 35170862, 'free': 11230740480}
+72 05b669610816a0d869213cd7a6a71235027bceefdb66a9b3293cf3a8fcf3f97a
+matched 72
+{'name': 'm100s11', 'zip': 'd086d06d6742a44d97d5f22706f42d035326adc4cd2eed778d5ed67792db1112', 'volume': 339985, 'artifacts': 216, 'bytes': 35176866, 'free': 11193090048}
+72 b288f9a3e951394441a2097e83026cb9f42f547e50598835d85f0dba45e126f1
+matched 72
+{'name': 'm100s12', 'zip': 'adc6f541c4dfd7a7fbc85ded6f684ad946ba7a19f2d648cdfb968ab862e6945b', 'volume': 335328, 'artifacts': 216, 'bytes': 35149105, 'free': 11156332544}
+72 daa6695b280740e492a7f8b18bee36a296304b213b1953251d6aab4aee9c1685
+matched 72
+{'name': 'm100s13', 'zip': 'b6786b657eff5046cdf46a80bc18e53a5719fb49d63f464cbb26496fa5130ad6', 'volume': 342745, 'artifacts': 216, 'bytes': 35184243, 'free': 11116584960}
+72 75d1c69ceeb588ceb406228b85de2342046a12055d39114df607401fa8e30a3e
+matched 72
+{'name': 'm100s14', 'zip': '9532827fa192587a7e9e12df108bc58c3855871ffb3442201c9e082329cee40f', 'volume': 340452, 'artifacts': 216, 'bytes': 35187504, 'free': 11079446528}
+72 12f5aa50a440486ed7caff09a295cd2865dfad39be60eb37f7925f4e87e071f6
+matched 72
+{'name': 'm100s15', 'zip': 'e1288b0791a2121103b11970820ba4f2a6a75ed281d947f1caa3cdc18ddb443e', 'volume': 341307, 'artifacts': 216, 'bytes': 35204991, 'free': 11042689024}
+72 00c3807aa1b805ba915ab919bfc818b20d64b11739d7006e21c38cc4c789e30c
+matched 72
+{'name': 'm100s16', 'zip': '9ab01b867d64dcb9c5cf197751e44206a7354ee1e03a0fe5446b5cf49bbdb7e8', 'volume': 341029, 'artifacts': 216, 'bytes': 35180262, 'free': 11358187520}
+72 fa7e9f5589e2c9b301eed784036cbfe7407cb3df0aabba4866815f4ed76aa3f9
+matched 72
+{'name': 'm100s17', 'zip': 'c5fe11c2779cd6e00ad931c82850cace20dd00e0ef35d1f4a78da73c67de10fc', 'volume': 339761, 'artifacts': 216, 'bytes': 35173943, 'free': 11324583936}
+72 03f1a72f57aea4c28ee2464842bba598fc69209c60c998e8dafff10d38a766bc
+matched 72
+{'name': 'm100s18', 'zip': '967a846c858a941ab2de211a93e4a6833ac5bc8adeaa4d33e15c24c365d69ae6', 'volume': 339732, 'artifacts': 216, 'bytes': 35168645, 'free': 11284205568}
+72 3ea97854f96e0a67f094bc445343dac014e434b656669c29bcd30a510dad9d59
+matched 72
+{'name': 'm100s19', 'zip': 'b27cffb5f8e1d429692c3af2c82dda5768ea47a5f32b9881751a0f63e07f0c09', 'volume': 339515, 'artifacts': 216, 'bytes': 35189920, 'free': 11245805568}
+72 0425fef0e372ceec323f17c43314afc1daa621f8e55a97fad2189a9a15ec444e
+matched 72
+{'name': 'm100s20', 'zip': '3257dc0b94960d421bf9e3f9b2366500430cf937c343ee4bb285b12e84b45a44', 'volume': 340301, 'artifacts': 216, 'bytes': 35171264, 'free': 11209371648}
+72 eff5c9bafd468f74efdc38c3581b77ca48367992c35a483e2abc0faf686af4de
+matched 72
+{'name': 'm100s21', 'zip': '39b004ec413a1fe01a8808aceaf67a38d826e66c8be3a6527592053a20b662b7', 'volume': 336443, 'artifacts': 216, 'bytes': 35175286, 'free': 11173900288}
+72 463cd83943cebbe9b9a1f26c4e8e5124bc23d302b6cb9d9c6b3a9841f9a4ae13
+matched 72
+{'name': 'm100s22', 'zip': '01d8dd17c4301c963c8a4e7ee2e2a61b9668292d6cdb36e0e083fe66077041e4', 'volume': 339639, 'artifacts': 216, 'bytes': 35167761, 'free': 11136262144}
+72 4febd84b887773d0d91c779172a917bd2ba52c41ec2466a79f0a0f508e7d0250
+matched 72
+{'name': 'm100s23', 'zip': '29741d145132f4b18c9f3ec4fc4582ce39cbbfe882a645a322db5afae50828b3', 'volume': 340118, 'artifacts': 216, 'bytes': 35190857, 'free': 11098324992}
+72 72e7ba7be6ff58492c392c252a15fb305734006d78187bcafdf904b383343b0e
+matched 72
+{'name': 'm100s24', 'zip': '79381ece06dae161ac8e627f2b5ac2bafcc9a43af1864286e78b079070ebffc5', 'volume': 340991, 'artifacts': 216, 'bytes': 35181720, 'free': 11054100480}
+72 b319a3478900ff61945cdc5cbd1d230e96258e17d94428fcf636a4ad768e9661
+matched 72
+{'name': 'm100s25', 'zip': '508789b284e86eb193c6b4465d4415866409f4371ba5b5b68ac061efabf35234', 'volume': 338338, 'artifacts': 216, 'bytes': 35180616, 'free': 11021410304}
+72 e2a9b03b90edcf45fa57efa4665c5468775d5a98e7067c29ee7bf05f4f7e0655
+matched 72
+{'name': 'm100s26', 'zip': '2ac2e527ef3962722586bff90b7c7c59afe20adb57c9eba3cca8a1e3cb964841', 'volume': 339927, 'artifacts': 216, 'bytes': 35175048, 'free': 10984198144}
+72 3902cd130ad7bdaf4e39f620f2a1f3b8cceb6ac459d24beba0a9d3be42f7a265
+matched 72
+{'name': 'm100s27', 'zip': 'e67be01e891290b07f586f667796e5ab0bb5df6fe92c8e513fb450011b459113', 'volume': 340267, 'artifacts': 216, 'bytes': 35189907, 'free': 10947424256}
+72 7f054179bffc9ba78ac472b365244787a5ceb3befc9a169ba793a7424a34f0eb
+matched 72
+{'name': 'm100s28', 'zip': 'd45252ef09a9709c198c1384c1567d3553a04fd12cb1457478a352819f0c4f3b', 'volume': 338847, 'artifacts': 216, 'bytes': 35178344, 'free': 10910732288}
+72 7ec3d0c31d03711eb6b5698a2731f0484dfa243208fe3b9a29585d88b22312ec
+matched 72
+{'name': 'm100s29', 'zip': '15a59567535bdaa244e9f21c72b2f1b970cfdc5778c9df7f269dd8a9c51309e9', 'volume': 339270, 'artifacts': 216, 'bytes': 35181490, 'free': 10873974784}
+72 5d688347838792a70e4cd30c1c1f57afcdf698febcb98d0ef52e8ab4b87dead4
+matched 72
+{'name': 'm100s30', 'zip': 'acab497d86eabfb035ee4617d528e3750bb1dd01f1b03ed8210dbf03e6f3e658', 'volume': 339665, 'artifacts': 216, 'bytes': 35180005, 'free': 10835898368}
+72 417cf5cfd35de749dda2bbff97feda5c7c3dbefcbe3b58f6d6342e0e24b0379f
+matched 72
+{'name': 'm100s31', 'zip': '0debd8bb45b462393ab995d50d4b24c45c9cba890253eb07850dc2a960eaed4b', 'volume': 340096, 'artifacts': 216, 'bytes': 35204114, 'free': 10799185920}
+{'name': 'es03', 'zip': '9f7cf19f52715334e6a29ae85d33eabd08cf4925d521d9a73e1a67f039e5eee4', 'volume': 669949, 'artifacts': 6, 'bytes': 750366, 'free': 10797268992}
+135 1a5e8ab039b29399ce5bed6cf4263937626ec2292b4735bb557ab06e503e01c7
+matched 135
+{'name': 'c20s03', 'zip': 'dba8f1d8cf4bfad48d3a3be320972efdefafd668b1029cc74608ebab72c60bef', 'volume': 644962, 'artifacts': 405, 'bytes': 66988654, 'free': 10726739968}
+135 05e1aaec56211bc0c003859e37c46569f69ac37eb5de51279db6274bcef528c4
+matched 135
+{'name': 'c100s03', 'zip': '7b06be176db7ee611910e9c81f6d29d22c4ebc120d42e8c7b3a2b601412b8351', 'volume': 612233, 'artifacts': 405, 'bytes': 67232297, 'free': 10656837632}
+{'name': 'es04', 'zip': '71d8b5d675b8c5f8b58b3ce872773d3ca622553b65e888de91662b75b28109fe', 'volume': 669700, 'artifacts': 6, 'bytes': 750376, 'free': 10654224384}
+135 7460363b2af850404ba10725f88a33faf72ac06a53f9042bd5a3ee5b189247a9
+matched 135
+{'name': 'c20s04', 'zip': '64936b86393ff0d7033f469de73a25153e7c5c1a64220ca50479dfcff2c71f44', 'volume': 650495, 'artifacts': 405, 'bytes': 66983439, 'free': 10583904256}
+135 603277eaa3cfe5b2504fdd85f40620c4e169322a2de63a40da7d2df2c970a618
+matched 135
+{'name': 'c100s04', 'zip': '51e111ac25c78f208ec2c50110083da5319546d0bd5e4de3f086a35b139ace4c', 'volume': 610637, 'artifacts': 405, 'bytes': 67208379, 'free': 10514014208}
+{'name': 'es05', 'zip': 'e866440f204a5b66783784ed44d901a1989d096e1a81d79a39eaf9e94da08ef9', 'volume': 669829, 'artifacts': 6, 'bytes': 750376, 'free': 10512261120}
+135 1d3c5a9c3114c4d71587709f7d3dff854ed41fc639f97d650c5de82addecd529
+matched 135
+{'name': 'c20s05', 'zip': 'e4060c97844c357dd9f7cff148afdc3ce36807040c863aab4bfe8d474156ce3f', 'volume': 645922, 'artifacts': 405, 'bytes': 66976301, 'free': 10442067968}
+135 c21f093a5f7cf2e76b79a23e39907dd8a4aa5e92505ab9a24b64a864c069b939
+matched 135
+{'name': 'c100s05', 'zip': '76efe3353f47e668e078989d64ba5d09dc92836f5a5478ea473ac0a2fef16679', 'volume': 612510, 'artifacts': 405, 'bytes': 67194284, 'free': 10371874816}
+{'name': 'es06', 'zip': '209408248fa30546cd336f5d702928f19d38bb2950cdd26126595892a192335e', 'volume': 669909, 'artifacts': 6, 'bytes': 750374, 'free': 10369888256}
+135 b63ebc9c55e88e080f34285e43f0e376e36adcb0e3dea7eff568f9396f5d4f6e
+matched 135
+{'name': 'c20s06', 'zip': '703082b5b1f3df707d95d274dcde476425ecea62074c53acf077dc477bd56e4c', 'volume': 649122, 'artifacts': 405, 'bytes': 67026872, 'free': 10299609088}
+135 9371233a6b3d7f4afda631f757d768ef8a98d11ee1a2d89a76143983a046e61a
+matched 135
+{'name': 'c100s06', 'zip': '5847ac6ece0fdb20e68f3052c2bcdea70715e5725706ce20af32399d8efb1e25', 'volume': 611925, 'artifacts': 405, 'bytes': 67226348, 'free': 10229592064}
+{'name': 'es07', 'zip': 'f2b77e094b614b7f97c0fd5132a60bf4761d919d3c124909218023c749c7cd97', 'volume': 669688, 'artifacts': 6, 'bytes': 750374, 'free': 10228109312}
+135 a5aa285b1dd078406e7a507da6c09dd3c45b4efdb6664ad911565b76202af93a
+matched 135
+{'name': 'c20s07', 'zip': '5095898b758059c81baa5e6c7c28a1bccf4cf45e064bffe8f495ad2a2152b000', 'volume': 654066, 'artifacts': 405, 'bytes': 67014165, 'free': 10157559808}
+135 ecc6c14b07c3f5cecce9a35f5d159bd554aaf6337b9884ccd3a6f031e7cf1d75
+matched 135
+{'name': 'c100s07', 'zip': 'bf46b151bdb3f9f3d7b30f18508b80fc033485303557c2bc21411685128a38a3', 'volume': 615607, 'artifacts': 405, 'bytes': 67201924, 'free': 10087698432}
+{'name': 'es08', 'zip': '8724109ef1958dfab631f0ba8dba810c6891384948312d3ad6d51a90de8be0ac', 'volume': 669863, 'artifacts': 6, 'bytes': 750368, 'free': 10086133760}
+135 c18cf60dbfd7060b5f56c51616edbfb22b7251521e4e4e3fe686f2cfb6a8d36f
+matched 135
+{'name': 'c20s08', 'zip': 'e829b29993134451f3625512ea08303dd24a361b10347f7bf7a25e0da0cd170f', 'volume': 653106, 'artifacts': 405, 'bytes': 67008085, 'free': 10015268864}
+135 24804b0d3b3b890270bccccdd0750197beb75a9df04fa7e6f684a543f986b551
+matched 135
+{'name': 'c100s08', 'zip': 'f0025eaeb93a4227d2e28256667558445e7bc574d24a6029f383be67df2e5696', 'volume': 611528, 'artifacts': 405, 'bytes': 67214324, 'free': 9943998464}
+{'name': 'es09', 'zip': '08a9fbe2ecabd7255bf087e467ca1b7dad3362d958026f08ac724c9f2d722a36', 'volume': 669846, 'artifacts': 6, 'bytes': 750376, 'free': 9942585344}
+135 cf00edccbfbde3d811e664e6d8c1916db66d1265eeb34864f8e450163bd4dc38
+matched 135
+{'name': 'c20s09', 'zip': '04ee4559351a69e1d7cb2ead6a469b54940ed99a651d69d52bda84c48be3c850', 'volume': 649875, 'artifacts': 405, 'bytes': 66974038, 'free': 9872363520}
+135 8c54405283abb6447a5d43026976b0b98e4602e3076039085b0cfe6b10402318
+matched 135
+{'name': 'c100s09', 'zip': '6104e70149b4c7ce631245b03a140dec4ef00490b0926065e7502e062dc5cb00', 'volume': 614392, 'artifacts': 405, 'bytes': 67211949, 'free': 9802047488}
+108 d64f358f5b6ca10cec2b294a5cc050f7acea6ba47edeaedb792bb58d3d2e1ac0
+matched 108
+{'name': 'u20s00', 'zip': '0b0b8122fde7cd0f8b1a20367c5b2f103e1d11294c29781862c901bb0b6d499d', 'volume': 493221, 'artifacts': 324, 'bytes': 59339970, 'free': 9739579392}
+108 ffd6bb73560a85a92d3b71360344adf520561878d600c5512862189d73aea012
+matched 108
+{'name': 'u100s00', 'zip': '65815e6e1d8f58821f21d773e30a19512a17fc92eef1d2acd5aafa021fc90aa4', 'volume': 459891, 'artifacts': 324, 'bytes': 59491106, 'free': 9677926400}
+108 d4fc6899b8a481331663e784c06d27eead3980219b9c9d47bd7f68310c9a5dc7
+matched 108
+{'name': 'u20s01', 'zip': 'b9a0d3d1cd39060ec8705d54c50aee6c4b8df145b9fb10e7df1be15001a29906', 'volume': 492160, 'artifacts': 324, 'bytes': 59335903, 'free': 9615781888}
+108 57c551d488f60786ed5b94804bed9c1c0921574e1f3e1e0d72c7e6ab48316072
+matched 108
+{'name': 'u100s01', 'zip': 'f42f3ba08dd88e8dee51a00d269889ffcc2363e1531f11dc2d6aaf0b3ca998e2', 'volume': 460434, 'artifacts': 324, 'bytes': 59484777, 'free': 9553965056}
+108 0b00712930aaa5d3f6d1f14a9f0cdd8896eb638171d24f5df065a297d698b38b
+matched 108
+{'name': 'u20s02', 'zip': '6e2a8dde74757d772684d5d1cf41bb2858c231ac5bc6fe3484ea0c4d28604c6c', 'volume': 488921, 'artifacts': 324, 'bytes': 59320135, 'free': 9500295168}
+108 bc86c76c6a5d7a8574de7749dcd46904b64c5ed6ce82dae371d2d385b039d949
+matched 108
+{'name': 'u100s02', 'zip': '1869ad919c0198bdebfaf2e12f2139f8f9f33422a0ae09178dcbf732336b67f7', 'volume': 460366, 'artifacts': 324, 'bytes': 59459471, 'free': 9437618176}
+{'name': 'p08', 'zip': '7af8761503fce64b97ec3ffedf42916db76a57cf53b697dcede9804ffe0b4f18', 'volume': 3768, 'artifacts': 1, 'bytes': 2076, 'free': 9437609984}

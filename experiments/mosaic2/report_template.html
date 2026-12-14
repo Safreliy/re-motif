@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Neural Mosaic II · Геометрия и дальние связи</title>
+<style>
+:root{--paper:#f6f5ef;--ink:#152f35;--quiet:#506066;--rule:#cbd3cd;--jade:#126858;--rust:#a83d16;--pale:#e3eee7;--blue:#3f4a93}
+*{box-sizing:border-box}html{scroll-padding-top:65px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+header,main,footer,.bar{width:min(1240px,92%);margin:auto}nav{position:sticky;top:0;background:#12343a;color:white;z-index:3}
+.bar{display:flex;align-items:center;gap:26px;overflow:auto;white-space:nowrap;font-size:14px;padding:13px 0}.bar strong{margin-right:auto;color:#a3e5c9;letter-spacing:.08em}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}.bar a{text-decoration:none}.bar a:hover{text-decoration:underline}
+header{padding:clamp(34px,6vw,92px) 0 40px}.cover,.split{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:4%}
+h1,h2,h3,p{margin:0 0 1em}h1,h2{font:normal clamp(36px,5.3vw,84px)/1.03 Georgia,serif;letter-spacing:-.044em;margin-bottom:.45em}
+h2{font-size:clamp(31px,4vw,58px)}h3{font-size:clamp(19px,2vw,25px);letter-spacing:-.024em;line-height:1.25;margin:1.45em 0 .65em}
+.lead{font-size:clamp(18px,1.8vw,23px);line-height:1.46;max-width:76ch}p,li{max-width:85ch}p:last-child{margin-bottom:0}
+.tag{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.105em;color:var(--jade);margin-bottom:1.2em}
+.tag.pilot{color:var(--rust)}section{border-top:1px solid var(--rule);padding:clamp(34px,5vw,74px) 0}footer{border-top:1px solid var(--rule);padding:34px 0 80px}
+figure{margin:0}figcaption,.note,small{font-size:14px;color:var(--quiet);line-height:1.52}figcaption{margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px;margin:20px 0}
+.card,details{background:#fff;border:1px solid var(--rule);padding:20px;border-radius:9px;min-width:0}
+.card h3:first-child{margin-top:0}details{padding:14px 18px;margin:18px 0}summary{cursor:pointer;font-weight:600}details[open] summary{margin-bottom:14px}
+.stat{font:normal clamp(34px,4vw,55px)/1.2 Georgia,serif;font-variant-numeric:lining-nums;margin:8px 0}
+.good{color:var(--jade)}.loss{color:var(--rust)}.inset{padding:18px 22px;border-left:4px solid var(--jade);background:var(--pale);margin:20px 0}
+.scroll{overflow:auto;max-width:100%;margin:14px 0}table{border-collapse:separate;border-spacing:0;min-width:100%;font:14px/1.35 system-ui;font-variant-numeric:tabular-nums}
+td,th{padding:10px;text-align:right;white-space:nowrap;border-bottom:1px solid #dce1db}td:first-child,th:first-child{text-align:left}
+th{background:#e6ebe6;font-size:13px}tr:hover td{background:#e9f2eb}tr.focus td{background:#d9ede3;font-weight:600}
+code,pre,.formula{font:14px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}pre{white-space:pre-wrap;padding:16px;background:#15353b;color:#d6eee4;border-radius:7px}
+svg{display:block;width:100%}button,select{font:inherit;font-size:14px;color:var(--ink);background:#fff;border-radius:5px;border:1px solid #9eaea8;padding:7px 10px;cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:var(--jade)}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ea8f3e}
+.controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:15px 0}.controls select{min-width:0}.controls label{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;font-size:13px;color:var(--quiet);max-width:100%}
+#network{background:white;border-radius:8px;border:1px solid var(--rule);font:12px ui-monospace,monospace}#network g:not([data-level="0"]){cursor:pointer}#network g:hover circle{stroke-width:3}#network path:hover{stroke-width:4;opacity:1}
+#usage{display:flex;gap:6px;flex-wrap:wrap;max-height:170px;overflow:auto}#usage button{background:linear-gradient(to right,#dcece5 var(--pct),white var(--pct));font-variant-numeric:tabular-nums}#usage [aria-pressed=true]{color:white;background:var(--jade)}
+#weights{margin:12px 0}#parts button{padding:2px 6px}#reach{display:grid;gap:1px;max-width:460px;margin:15px auto}
+#reach button{padding:0;aspect-ratio:1;border:none;color:white;border-radius:1px;font-size:clamp(8px,1vw,12px)}#reach button:hover{outline:2px solid var(--rust)}
+.split>*{min-width:0}.split.top{align-items:start}.formula{font-size:16px;color:var(--jade)}
+@media(max-width:830px){.cover,.split{grid-template-columns:100%;gap:20px}body{font-size:16px}header,main,footer,.bar{width:92%}.card,details{padding:14px}.bar{gap:18px}.bar strong{display:none}}
+@media print{nav{display:none}body{background:white;font-size:11pt}section,header{padding:16px 0}.scroll{overflow:visible}#network svg{min-width:0!important}table,th{font-size:8pt}td,th{padding:4px}tr,figure,.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav><div class="bar"><strong>NEURAL MOSAIC II</strong><a href="#test">Новый тест</a><a href="#lab">Разбор сети</a><a href="#pilot">Пилот</a><a href="#bits">Биты</a><a href="#transfer">Перенос</a><a href="#cost">Цена</a><a href="#replay">Проверка</a></div></nav>
+<header><!--COVER--></header>
+<main>
+<section id="test"><!--TEST--></section>
+<section id="lab">
+<div class="tag">02 &nbsp; / &nbsp; Интерактивный разбор</div>
+<h2>Из чего складывается сигнал</h2>
+<p>Выберите карту и нажмите на вершину ниже входного ряда. Зелёные входы могут влиять на неё по графу. Цвет линии выделяет тип, входящий вклад или длинную связь в зависимости от режима. Пунктиром показан фиксированный пропуск уровня.</p>
+<div class="controls">
+<label>Модель и программа<select id="model"></select></label><label>Пример<select id="sample"></select></label>
+<label>Подсветка<select id="mode"><option value="type">Все вхождения типа</option><option value="incoming">Входящие вклады</option><option value="long">Дальние связи</option><option value="skip">Пропуски уровня</option></select></label>
+</div>
+<div class="scroll" id="network"></div>
+<p class="note">Сигнал идёт сверху вниз. Координаты начинаются с нуля. В режиме дальних связей выделен сдвиг более чем на две колонки в масштабе входа. Уровни на схеме соответствуют фактическим нелинейным переходам.</p>
+<h3>Как часто встречается тип</h3>
+<p class="note">Число после знака × показывает частоту индекса в карте. Выберите тип, чтобы увидеть веса и все использующие их рёбра. Каждый коэффициент хранится один раз. При обучении банка градиенты всех его вхождений суммируются. В таблице номер веса отсчитывается от нуля, сначала по входам первой строки, затем второй и так далее.</p>
+<div id="usage"></div><div id="weights" class="formula"></div>
+<div class="split top">
+<div><h3>Вклады в общую вершину</h3>
+<div class="controls"><select aria-label="Уровень" id="level"></select><select aria-label="Столбец" id="column"></select></div>
+<div class="scroll"><table><thead><tr><th>Вход</th><th>Адрес</th><th>Тип / вес №</th><th>x</th><th>w</th><th>x · w</th></tr></thead><tbody id="parts"></tbody></table></div>
+<div class="formula" id="sum"></div>
+<p class="note">Даже при совпадении концов два вклада остаются отдельными слагаемыми. Сумму делим на √m, где m — число выходных портов плиток, подключённых к вершине, плюс единица при пропуске, и один раз применяем tanh. Числа округлены после расчёта.</p>
+<details><summary>Вход, цель и прогноз</summary><div class="scroll"><table><thead><tr><th>№</th><th>Вход</th><th>Цель</th><th>Прогноз</th><th>Ошибка</th></tr></thead><tbody id="signals"></tbody></table></div></details></div>
+<div><h3>Охват входов</h3><p class="note">Строка — выход, столбец — вход. В клетке длина кратчайшего пути. Пустая клетка означает отсутствие пути. Нажмите на строку для разбора выхода.</p>
+<div id="reach"></div><p id="distance" class="note"></p></div>
+</div>
+</section>
+<section id="pilot"><!--PILOT--></section>
+<section id="bits"><!--BITS--></section>
+<section id="transfer"><!--TRANSFER--></section>
+<section id="cost"><!--COST--></section>
+<section id="replay"><!--REPLAY--></section>
+</main>
+<footer>re-motif &nbsp; / &nbsp; Neural Mosaic II &nbsp; · &nbsp; Автономный отчёт &nbsp; · &nbsp; <a href="#test">К результатам ↑</a></footer>
+<script>
+/*GRAPH*/
+const models=/*MODELS*/;
+explorer(models);
+</script>
+</body>
+</html>

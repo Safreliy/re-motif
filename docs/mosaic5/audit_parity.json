@@ -1,0 +1,432 @@
+{
+  "local_growth": {
+    "even": {
+      "stages": 30,
+      "id_changes": 8,
+      "action_changes": 8,
+      "accepts": 12,
+      "accept_to_reject": 3,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.05516484031677246,
+      "reduced_gain_sum": 0.04281274964141846,
+      "mean_gain_loss": 0.0004117363558451335,
+      "changes": [
+        {
+          "bank": 0,
+          "generation": 1,
+          "stage": 0,
+          "full": 3,
+          "reduced": 0,
+          "action_changed": true,
+          "full_gain": 0.00044980244445800785,
+          "reduced_gain": 0.0003587500915527344
+        },
+        {
+          "bank": 1,
+          "generation": 2,
+          "stage": 1,
+          "full": 5,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0008843438491821289,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 2,
+          "generation": 1,
+          "stage": 2,
+          "full": 11,
+          "reduced": 10,
+          "action_changed": true,
+          "full_gain": 0.0007634420852661133,
+          "reduced_gain": 0.000363614128112793
+        },
+        {
+          "bank": 3,
+          "generation": 1,
+          "stage": 0,
+          "full": 1,
+          "reduced": 0,
+          "action_changed": true,
+          "full_gain": 0.001973082290649414,
+          "reduced_gain": 0.0016541974411010741
+        },
+        {
+          "bank": 3,
+          "generation": 2,
+          "stage": 0,
+          "full": 1,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0013798968658447265,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 3,
+          "generation": 2,
+          "stage": 1,
+          "full": 5,
+          "reduced": 6,
+          "action_changed": true,
+          "full_gain": 0.004895140396118164,
+          "reduced_gain": 0.004370715187072754
+        },
+        {
+          "bank": 4,
+          "generation": 1,
+          "stage": 1,
+          "full": 7,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.007334019706726074,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 4,
+          "generation": 2,
+          "stage": 0,
+          "full": 3,
+          "reduced": 0,
+          "action_changed": true,
+          "full_gain": 0.004457618759155273,
+          "reduced_gain": 0.003037978874206543
+        }
+      ]
+    },
+    "odd": {
+      "stages": 30,
+      "id_changes": 7,
+      "action_changes": 7,
+      "accepts": 9,
+      "accept_to_reject": 6,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.05516484031677246,
+      "reduced_gain_sum": 0.024759380516052247,
+      "mean_gain_loss": 0.0010135153266906739,
+      "changes": [
+        {
+          "bank": 1,
+          "generation": 1,
+          "stage": 0,
+          "full": 0,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 6.501840209960938e-05,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 1,
+          "generation": 1,
+          "stage": 2,
+          "full": 10,
+          "reduced": 11,
+          "action_changed": true,
+          "full_gain": 0.003269221351623535,
+          "reduced_gain": 0.0026220341186523437
+        },
+        {
+          "bank": 1,
+          "generation": 2,
+          "stage": 2,
+          "full": 8,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0033689038619995116,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 2,
+          "generation": 2,
+          "stage": 1,
+          "full": 4,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.012645055519104003,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 3,
+          "generation": 1,
+          "stage": 2,
+          "full": 8,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.00027685330963134766,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 4,
+          "generation": 1,
+          "stage": 0,
+          "full": 0,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0037128226623535155,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 4,
+          "generation": 1,
+          "stage": 2,
+          "full": 8,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.009689618812561035,
+          "reduced_gain": 0.0
+        }
+      ]
+    }
+  },
+  "local_static": {
+    "even": {
+      "stages": 30,
+      "id_changes": 0,
+      "action_changes": 0,
+      "accepts": 1,
+      "accept_to_reject": 0,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.0007251501083374023,
+      "reduced_gain_sum": 0.0007251501083374023,
+      "mean_gain_loss": 0.0,
+      "changes": []
+    },
+    "odd": {
+      "stages": 30,
+      "id_changes": 1,
+      "action_changes": 0,
+      "accepts": 1,
+      "accept_to_reject": 0,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.0007251501083374023,
+      "reduced_gain_sum": 0.0007251501083374023,
+      "mean_gain_loss": 0.0,
+      "changes": [
+        {
+          "bank": 3,
+          "generation": 2,
+          "stage": 1,
+          "full": 6,
+          "reduced": 7,
+          "action_changed": false,
+          "full_gain": 0.0007251501083374023,
+          "reduced_gain": 0.0007251501083374023
+        }
+      ]
+    }
+  },
+  "spatial_growth": {
+    "even": {
+      "stages": 30,
+      "id_changes": 6,
+      "action_changes": 6,
+      "accepts": 12,
+      "accept_to_reject": 3,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.019104602729797363,
+      "reduced_gain_sum": 0.01346686859512329,
+      "mean_gain_loss": 0.0001879244711558024,
+      "changes": [
+        {
+          "bank": 0,
+          "generation": 1,
+          "stage": 2,
+          "full": 9,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0004579322204589844,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 0,
+          "generation": 2,
+          "stage": 2,
+          "full": 11,
+          "reduced": 10,
+          "action_changed": true,
+          "full_gain": 0.0009586472969055176,
+          "reduced_gain": 0.0002134104232788086
+        },
+        {
+          "bank": 2,
+          "generation": 1,
+          "stage": 0,
+          "full": 1,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 4.886554336547852e-05,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 2,
+          "generation": 1,
+          "stage": 1,
+          "full": 7,
+          "reduced": 4,
+          "action_changed": true,
+          "full_gain": 0.001991595790863037,
+          "reduced_gain": 0.00027196572875976563
+        },
+        {
+          "bank": 3,
+          "generation": 1,
+          "stage": 2,
+          "full": 9,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0019765393600463866,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 4,
+          "generation": 1,
+          "stage": 2,
+          "full": 9,
+          "reduced": 10,
+          "action_changed": true,
+          "full_gain": 0.0020065801010131835,
+          "reduced_gain": 0.0013170500259399413
+        }
+      ]
+    },
+    "odd": {
+      "stages": 30,
+      "id_changes": 9,
+      "action_changes": 9,
+      "accepts": 7,
+      "accept_to_reject": 8,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.019104602729797363,
+      "reduced_gain_sum": 0.007725179458618164,
+      "mean_gain_loss": 0.00037931410903930667,
+      "changes": [
+        {
+          "bank": 0,
+          "generation": 1,
+          "stage": 0,
+          "full": 2,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.003210629985809326,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 0,
+          "generation": 2,
+          "stage": 0,
+          "full": 0,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0024167792663574218,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 1,
+          "generation": 1,
+          "stage": 1,
+          "full": 4,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 8.087323760986329e-05,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 2,
+          "generation": 2,
+          "stage": 1,
+          "full": 6,
+          "reduced": 5,
+          "action_changed": true,
+          "full_gain": 0.0011904497604370116,
+          "reduced_gain": 0.0002850191459655762
+        },
+        {
+          "bank": 3,
+          "generation": 1,
+          "stage": 1,
+          "full": 4,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.001046110855102539,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 3,
+          "generation": 2,
+          "stage": 0,
+          "full": 0,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0006983177528381348,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 3,
+          "generation": 2,
+          "stage": 1,
+          "full": 6,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0017505546073913573,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 4,
+          "generation": 1,
+          "stage": 1,
+          "full": 6,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0008204241256713868,
+          "reduced_gain": 0.0
+        },
+        {
+          "bank": 4,
+          "generation": 2,
+          "stage": 0,
+          "full": 0,
+          "reduced": null,
+          "action_changed": true,
+          "full_gain": 0.0004503028259277344,
+          "reduced_gain": 0.0
+        }
+      ]
+    }
+  },
+  "spatial_static": {
+    "even": {
+      "stages": 30,
+      "id_changes": 0,
+      "action_changes": 0,
+      "accepts": 1,
+      "accept_to_reject": 0,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.0012392997741699219,
+      "reduced_gain_sum": 0.0012392997741699219,
+      "mean_gain_loss": 0.0,
+      "changes": []
+    },
+    "odd": {
+      "stages": 30,
+      "id_changes": 1,
+      "action_changes": 0,
+      "accepts": 1,
+      "accept_to_reject": 0,
+      "reject_to_accept": 0,
+      "full_gain_sum": 0.0012392997741699219,
+      "reduced_gain_sum": 0.0012392997741699219,
+      "mean_gain_loss": 0.0,
+      "changes": [
+        {
+          "bank": 4,
+          "generation": 1,
+          "stage": 1,
+          "full": 6,
+          "reduced": 7,
+          "action_changed": false,
+          "full_gain": 0.0012392997741699219,
+          "reduced_gain": 0.0012392997741699219
+        }
+      ]
+    }
+  }
+}

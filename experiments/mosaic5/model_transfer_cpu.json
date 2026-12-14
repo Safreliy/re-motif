@@ -1,0 +1,259 @@
+{
+  "torch": "2.15.0+cpu",
+  "adapt_sha": "49068d53f1cc6414c53dcc59b42fd27c41dca97d20c18528ce3ade7086ad3b59",
+  "results": [
+    {
+      "method": "static",
+      "steps": 160,
+      "extra": 0,
+      "batch": 4,
+      "checked_forwards": 161,
+      "checked_after_lock": 41,
+      "changed": [
+        "head.bias",
+        "head.weight",
+        "routes"
+      ],
+      "budget": {
+        "weights": 872960,
+        "head": 41120,
+        "routes": 6144,
+        "bank": 873024,
+        "task": 47432,
+        "total": {
+          "1": 920456.0,
+          "16": 101996.0,
+          "100": 56162.24
+        },
+        "private_taps": 0,
+        "private_bank": false
+      }
+    },
+    {
+      "method": "frequency",
+      "steps": 160,
+      "extra": 0,
+      "batch": 4,
+      "checked_forwards": 161,
+      "checked_after_lock": 41,
+      "changed": [
+        "head.bias",
+        "head.weight",
+        "routes"
+      ],
+      "budget": {
+        "weights": 872960,
+        "head": 41120,
+        "routes": 7680,
+        "bank": 873208,
+        "task": 48968,
+        "total": {
+          "1": 922176.0,
+          "16": 103543.5,
+          "100": 57700.08
+        },
+        "private_taps": 0,
+        "private_bank": false
+      }
+    },
+    {
+      "method": "local_static",
+      "steps": 160,
+      "extra": 0,
+      "batch": 4,
+      "checked_forwards": 161,
+      "checked_after_lock": 41,
+      "changed": [
+        "head.bias",
+        "head.weight",
+        "routes"
+      ],
+      "budget": {
+        "weights": 872960,
+        "head": 41120,
+        "routes": 6144,
+        "bank": 873024,
+        "task": 47432,
+        "total": {
+          "1": 920456.0,
+          "16": 101996.0,
+          "100": 56162.24
+        },
+        "private_taps": 0,
+        "private_bank": false
+      }
+    },
+    {
+      "method": "local_frequency",
+      "steps": 160,
+      "extra": 0,
+      "batch": 4,
+      "checked_forwards": 161,
+      "checked_after_lock": 41,
+      "changed": [
+        "head.bias",
+        "head.weight",
+        "routes"
+      ],
+      "budget": {
+        "weights": 872960,
+        "head": 41120,
+        "routes": 7680,
+        "bank": 873208,
+        "task": 48968,
+        "total": {
+          "1": 922176.0,
+          "16": 103543.5,
+          "100": 57700.08
+        },
+        "private_taps": 0,
+        "private_bank": false
+      }
+    },
+    {
+      "method": "fixed",
+      "steps": 160,
+      "extra": 0,
+      "batch": 4,
+      "checked_forwards": 161,
+      "checked_after_lock": 0,
+      "changed": [
+        "head.bias",
+        "head.weight"
+      ],
+      "budget": {
+        "weights": 872960,
+        "head": 41120,
+        "routes": 7680,
+        "bank": 873208,
+        "task": 48968,
+        "total": {
+          "1": 922176.0,
+          "16": 103543.5,
+          "100": 57700.08
+        },
+        "private_taps": 0,
+        "private_bank": false
+      }
+    },
+    {
+      "method": "randomize",
+      "steps": 160,
+      "extra": 0,
+      "batch": 4,
+      "checked_forwards": 161,
+      "checked_after_lock": 41,
+      "changed": [
+        "bank.taps",
+        "head.bias",
+        "head.weight",
+        "routes"
+      ],
+      "budget": {
+        "weights": 868352,
+        "head": 41120,
+        "routes": 7680,
+        "bank": 868600,
+        "task": 53576,
+        "total": {
+          "1": 922176.0,
+          "16": 107863.5,
+          "100": 62262.0
+        },
+        "private_taps": 4608,
+        "private_bank": false
+      }
+    },
+    {
+      "method": "free",
+      "steps": 160,
+      "extra": 160,
+      "batch": 4,
+      "checked_forwards": 160,
+      "checked_after_lock": 201,
+      "changed": [
+        "bank.leaf",
+        "bank.mix",
+        "bank.norm.0.bias",
+        "bank.norm.0.num_batches_tracked",
+        "bank.norm.0.running_mean",
+        "bank.norm.0.running_var",
+        "bank.norm.0.weight",
+        "bank.norm.1.bias",
+        "bank.norm.1.num_batches_tracked",
+        "bank.norm.1.running_mean",
+        "bank.norm.1.running_var",
+        "bank.norm.1.weight",
+        "bank.norm.2.bias",
+        "bank.norm.2.num_batches_tracked",
+        "bank.norm.2.running_mean",
+        "bank.norm.2.running_var",
+        "bank.norm.2.weight",
+        "bank.norm.3.bias",
+        "bank.norm.3.num_batches_tracked",
+        "bank.norm.3.running_mean",
+        "bank.norm.3.running_var",
+        "bank.norm.3.weight",
+        "bank.norm.4.bias",
+        "bank.norm.4.num_batches_tracked",
+        "bank.norm.4.running_mean",
+        "bank.norm.4.running_var",
+        "bank.norm.4.weight",
+        "bank.norm.5.bias",
+        "bank.norm.5.num_batches_tracked",
+        "bank.norm.5.running_mean",
+        "bank.norm.5.running_var",
+        "bank.norm.5.weight",
+        "bank.patch.0.weight",
+        "bank.patch.1.bias",
+        "bank.patch.1.num_batches_tracked",
+        "bank.patch.1.running_mean",
+        "bank.patch.1.running_var",
+        "bank.patch.1.weight",
+        "bank.taps",
+        "head.bias",
+        "head.weight",
+        "routes"
+      ],
+      "budget": {
+        "weights": 1150816,
+        "head": 41120,
+        "routes": 7680,
+        "bank": 1151064,
+        "task": 48968,
+        "total": {
+          "1": 1200032.0,
+          "16": 1200032.0,
+          "100": 1200032.0
+        },
+        "private_taps": 0,
+        "private_bank": true
+      }
+    },
+    {
+      "method": "discrete",
+      "steps": 160,
+      "extra": 0,
+      "batch": 128,
+      "checked_forwards": 320,
+      "checked_after_lock": 0,
+      "changed": [
+        "routes"
+      ],
+      "budget": {
+        "weights": 872960,
+        "head": 41120,
+        "routes": 7680,
+        "bank": 873208,
+        "task": 48968,
+        "total": {
+          "1": 922176.0,
+          "16": 103543.5,
+          "100": 57700.08
+        },
+        "private_taps": 0,
+        "private_bank": false
+      }
+    }
+  ]
+}

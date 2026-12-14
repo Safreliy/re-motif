@@ -1,0 +1,43 @@
+{
+  "search": {
+    "a02": 1,
+    "a03": 1,
+    "a06": 1,
+    "a07": 2,
+    "a09": 1,
+    "a11": 2,
+    "a12": 2,
+    "a14": 6,
+    "a15": 1,
+    "a16": 2,
+    "a17": 2,
+    "a19": 1,
+    "a20": 2,
+    "a21": 1,
+    "a22": 1,
+    "a24": 2,
+    "a25": 1,
+    "a27": 2,
+    "a28": 1
+  },
+  "diagnostics": [
+    "a04",
+    "a05",
+    "a08",
+    "a07 damage",
+    "a11 drop",
+    "p02/p03 repeat",
+    "a15 damage",
+    "a15 storage",
+    "a16 probe",
+    "a18 placement",
+    "a23 observe",
+    "a26 observe",
+    "a27 individual removal",
+    "hard inference cache (conditional)",
+    "b50 proposal parity"
+  ],
+  "registered_through": "a28",
+  "search_limit": 32,
+  "diagnostic_limit": 16
+}

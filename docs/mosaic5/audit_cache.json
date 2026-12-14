@@ -1,0 +1,44 @@
+{
+  "static": {
+    "measurements": [
+      {
+        "batch": 1,
+        "online_us": 557.6500116148964,
+        "cached_us": 391.25001057982445,
+        "fraction_saved": 0.29839504630008856,
+        "cache_bytes": 884736,
+        "criterion": false
+      },
+      {
+        "batch": 512,
+        "online_us": 4043.4000111417845,
+        "cached_us": 3993.749982328154,
+        "fraction_saved": 0.012279277013606689,
+        "cache_bytes": 884736,
+        "criterion": true
+      }
+    ],
+    "passed": false
+  },
+  "frequency": {
+    "measurements": [
+      {
+        "batch": 1,
+        "online_us": 546.8000017572194,
+        "cached_us": 386.3000019919127,
+        "fraction_saved": 0.2935259679032867,
+        "cache_bytes": 884736,
+        "criterion": false
+      },
+      {
+        "batch": 512,
+        "online_us": 4056.3000075053424,
+        "cached_us": 3962.0000025024638,
+        "fraction_saved": 0.023247788582796143,
+        "cache_bytes": 884736,
+        "criterion": true
+      }
+    ],
+    "passed": false
+  }
+}

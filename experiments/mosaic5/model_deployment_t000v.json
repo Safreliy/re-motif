@@ -1,0 +1,124 @@
+{
+  "history": {
+    "split": "test",
+    "plans": [
+      "t000v0",
+      "t000v1",
+      "t000v2",
+      "t000v3",
+      "t000v4"
+    ],
+    "maps": 90,
+    "paired": 45,
+    "sources": 5,
+    "methods": [
+      {
+        "method": "free",
+        "k": 0,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 40,
+        "dataset": "c100",
+        "slots": 61440,
+        "ties": 647,
+        "last_vs_mode": 11599,
+        "changed": 26427,
+        "grown": 10860
+      },
+      {
+        "method": "free",
+        "k": 0,
+        "finish": "modal",
+        "steps": 512,
+        "width": 64,
+        "pyramid": true,
+        "maps": 5,
+        "dataset": "c10",
+        "slots": 7680,
+        "ties": 47,
+        "last_vs_mode": 2188,
+        "changed": 5486,
+        "grown": 1279
+      },
+      {
+        "method": "randomize",
+        "k": 0,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 40,
+        "dataset": "c100",
+        "slots": 61440,
+        "ties": 646,
+        "last_vs_mode": 11274,
+        "changed": 26119,
+        "grown": 10526
+      },
+      {
+        "method": "randomize",
+        "k": 0,
+        "finish": "modal",
+        "steps": 512,
+        "width": 64,
+        "pyramid": true,
+        "maps": 5,
+        "dataset": "c10",
+        "slots": 7680,
+        "ties": 40,
+        "last_vs_mode": 2233,
+        "changed": 5403,
+        "grown": 1364
+      }
+    ]
+  },
+  "deployment": {
+    "t000v0": {
+      "archive": "fae51a2072680ace9ace5d0c3e6b0f4282902b10b2cf47aca44de0a7579d52fc",
+      "checked": {
+        "discrete": 9,
+        "fixed": 9,
+        "free": 9,
+        "randomize": 9
+      }
+    },
+    "t000v1": {
+      "archive": "8ec48bc0eef6d5d31a61c252db61d6c8a766391eeef0d12d7f826d741e198188",
+      "checked": {
+        "discrete": 9,
+        "fixed": 9,
+        "free": 9,
+        "randomize": 9
+      }
+    },
+    "t000v2": {
+      "archive": "93233787206a3952ea29e1d0bc77f06b33c444d7626ed0e2ccb679f528c50bdc",
+      "checked": {
+        "discrete": 9,
+        "fixed": 9,
+        "free": 9,
+        "randomize": 9
+      }
+    },
+    "t000v3": {
+      "archive": "75f227fe12b592ef656a5b536c67ea5dae8a4765cee1439c86771b59f5b800d9",
+      "checked": {
+        "discrete": 9,
+        "fixed": 9,
+        "free": 9,
+        "randomize": 9
+      }
+    },
+    "t000v4": {
+      "archive": "a6b36a73e2a6d0b7b088c018e69047a2aebc5c87c61215f75c3263806e755d03",
+      "checked": {
+        "discrete": 9,
+        "fixed": 9,
+        "free": 9,
+        "randomize": 9
+      }
+    }
+  }
+}

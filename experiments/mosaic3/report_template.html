@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Neural Mosaic III · Обучаемая топология и иерархия</title>
+<style>@@STYLE@@</style>
+<nav><div class="wrap"><b>NM / III</b><button type="button" id="openIndex" aria-haspopup="dialog">Содержание</button>@@NAV@@</div></nav>
+<dialog id="indexDialog" aria-labelledby="indexTitle">
+<div class="indexHeader"><strong id="indexTitle">Содержание</strong><form method="dialog"><button aria-label="Закрыть содержание">Закрыть</button></form></div>
+<input type="search" id="indexQuery" aria-label="Поиск по заголовкам" placeholder="Найти раздел по заголовку" autofocus>
+<div id="indexRows"></div>
+</dialog>
+<header id="top"><div class="wrap hero">
+<div><div class="eyebrow">@@PHASE@@</div>
+<h1>Neural<br>Mosaic <em>III</em></h1>
+<p class="lead">Можно ли перенести библиотеку нейронных блоков на новые задачи, если заново собрать связи между ними?</p></div>
+<div class="cover">@@COVER@@</div>
+</div></header>
+<main class="wrap">
+@@BEFORE@@
+<section id="atlas">
+<div class="eyebrow">Интерактивная карта</div>
+<h2>От прогноза до скалярного ребра</h2>
+<p>У каждой позиции два входа. Первый закреплён, второй выбирает соседнюю или дальнюю вершину. Два примитива 2→2 соединены через tanh. У плоской карты четыре независимых адреса строк, у L2 один адрес общего определения.</p>
+<div class="filters">
+<label>Задача<select id="task"></select></label>
+<label>Вариант<select id="method"></select></label>
+<label>Пример<select id="sample"></select></label>
+</div>
+<div class="sample">
+<figure><img id="original" alt=""><figcaption>Оригинал</figcaption></figure>
+<figure><canvas id="pooled"></canvas><figcaption>Вход</figcaption></figure>
+<figure><canvas id="sensitivityImage" aria-label="Чувствительность по входам"></canvas><figcaption>Влияние</figcaption></figure>
+<div><small>Прогноз модели</small><div id="prediction"></div>
+<small>Для каждого класса взяты первые по ID верный ответ и ошибка, если они есть. При смене модели пример может меняться. Для задач «Источник» показаны примеры из отложенной части train.</small></div>
+</div>
+<p class="caption"><b id="sensitivityCount"></b> Чем светлее квадрат на карте влияния, тем выше локальная чувствительность логитов к изменению этого входа. Это производная в одной точке. При полном отключении вклад может быть другим.</p>
+<div id="sameImage" class="scroll"></div>
+<div id="readout" class="caption"></div>
+<details id="linearPanel" hidden><summary>Как отвечает прямая голова на том же изображении?</summary>
+<div id="linearBody"></div>
+<p class="caption">Прямая голова читает те же 8×8 усреднённых входов. Каждая ячейка показывает произведение входа и разности двух весов. Бирюзовый цвет увеличивает отрыв, красный уменьшает. Обе карты используют одну шкалу. Наведите указатель для точного значения. В Q4 квантуются веса и смещения того же повторного запуска. Величины логитов разных сетей могут различаться по масштабу.</p></details>
+<p id="origin" class="mono"></p>
+<details><summary>Сохранить компактную модель</summary>
+<p>В этом файле находятся форма, банк, определения, карта, порядок классов и голова для выбранной задачи. Изображения и обучающие логиты в файл не входят. Сохраняется исходная карта без вмешательств.</p>
+<button id="saveNetwork" type="button">Скачать NM3</button>
+<p id="modelDigest" class="mono"></p>
+<p class="caption">Сверка выбранного примера из корня проекта. DATA — каталог с архивами изображений. Перед запуском положите скачанный файл в текущий каталог. Ответ выводится в исходных номерах классов.</p>
+<pre id="infer"></pre></details>
+<div class="paper">
+<div class="filters">
+<label>Слой<select id="layer"></select></label><label>Место<select id="site"></select></label>
+<label>Подсветка<select id="highlight"><option value="repeat">Повторы конструкции</option><option value="bridge">Дальние связи</option><option value="change">Изменения от старта</option><option value="path">Пути через место</option></select></label>
+</div>
+<h3 id="type"></h3>
+<p class="caption">Строка — слой. Места идут слева направо с нуля и переносятся на следующую строку. Нажмите на квадрат для разбора.</p>
+<div id="pathBox" hidden></div>
+<div id="tiles"></div>
+<details open><summary>Та же конструкция в других местах и задачах</summary>
+<p class="caption">Числа показывают размещения в каждом слое с тем же банком. Нажмите на число, чтобы перейти к первому совпадению. Плоские карты сравниваются по четвёрке адресов, L2 по ID определения.</p>
+<div id="repeats"></div></details>
+<div class="dark"><h3 id="wiringLabel"></h3><div id="wiring"></div>
+<small>В центре показаны двухстадийные блоки. <b style="color:#ffdb66">Жёлтым</b> выделены порты выбранного блока, <b style="color:#ffab99">коралловым</b> — блоки с дальним входом. Кольцевые смещения мостов равны W/4 + 1 и W/2 + 1.</small></div>
+</div>
+<div class="duo">
+<div class="paper"><h3>Два примитива</h3><p id="primitive" class="mono"></p>
+<div id="expanded"></div><p class="caption">Толщина ребра передаёт модуль веса. <b class="positive">Зелёный</b> означает положительный знак, <b class="negative">красный</b> — отрицательный. Веса подписаны до нормировки.</p>
+<h4>Общая активация</h4><div id="merge"></div>
+<p class="caption">Каждый выход B делится на √2. Два вклада в узел складываются перед общей tanh. Показаны значения исходной модели с округлением.</p></div>
+<div class="paper"><h3>Сколько даёт одно ребро?</h3>
+<p class="caption">Вклад равен произведению веса и его входа до нормировки. «Убрать» обнуляет одно ребро в этом месте при повторном расчёте.</p>
+<div class="scroll"><table><thead><tr><th>Порт</th><th>Адрес</th><th>Вес</th><th>Вклад</th><th></th></tr></thead><tbody id="weights"></tbody></table></div></div>
+</div>
+<div class="paper duo"><div>
+<h3>Вмешательство в один прогноз</h3>
+<label>Отключить или заменить<select id="drop"><option value="site">Выбранное место</option><option value="type">Все повторы конструкции</option><option value="fixed">Все маршруты на фиксированные</option></select></label>
+<p id="effect"></p><p class="caption">Пересчёт идёт прямо в браузере без дообучения. Это локальная проверка одного изображения. Средние потери на выборке приведены отдельно.</p></div>
+<div class="scroll"><table><thead><tr><th>✓ Метка</th><th>Логит</th><th>После</th></tr></thead><tbody id="logits"></tbody></table></div>
+</div>
+<details class="paper" id="marginPanel" hidden><summary>За счёт каких типов L2 сложился ответ?</summary>
+<p id="marginText"></p><div id="marginGrid" class="scroll"></div>
+<p class="caption">Вклад Шепли усредняет изменение отрыва при добавлении типа во всех порядках. Для каждого из 256 наборов включённых типов браузер пересчитывает сеть с теми же адресами, маршрутами и головой. Выключенные типы передают нули на обоих выходах во всех местах. Последняя колонка показывает разность при удалении только этого типа из полной сети. Такие разности могут не складываться из-за нелинейностей. Нажмите номер типа, чтобы найти его первое размещение.</p>
+</details>
+<details class="paper" id="impactPanel"><summary>Что сильнее всего влияет на ответ в выбранном слое?</summary>
+<p class="caption">Поочерёдно удаляем один блок и считаем исходный логит истинного класса минус новый. Зелёное место помогало этому классу, красное снижало логит. Насыщенность отражает модуль эффекта внутри слоя. В таблице пять самых сильных изменений. Нажмите на место, чтобы разобрать его выше.</p>
+<div id="sensitivity"></div></details>
+</section>
+@@AFTER@@
+</main>
+<footer><div class="wrap">Neural Mosaic III · re-motif · Автономный отчёт <a href="#top">Наверх ↑</a></div></footer>
+<script type="application/json" id="atlasData">@@DATA@@</script>
+<script>
+@@ATLAS@@
+const maps=JSON.parse(document.getElementById("atlasData").textContent).map(decodeNetwork);
+bootAtlas(maps);
+@@SCRIPT@@
+function bootIndex(){
+  const box=document.getElementById('indexDialog'),q=document.getElementById('indexQuery');
+  const list=document.getElementById('indexRows');
+  const normalize=t=>t.toLowerCase().replaceAll('ё','е');
+  function render(){
+    list.replaceChildren();
+    const words=normalize(q.value.trim()).split(/\s+/);
+    for(const target of document.querySelectorAll('main h2,main h3,main summary')){
+      if(target.closest('[hidden]')||target.closest('#linearBody'))continue;
+      const title=target.textContent.trim();
+      if(!title||!words.every(word=>normalize(title).includes(word)))continue;
+      const a=document.createElement('button');
+      a.type='button';
+      a.textContent=title;
+      a.className=target.localName;
+      a.onclick=()=>{
+        box.close();
+        for(let p=target.parentElement;p;p=p.parentElement)if(p.localName==='details')p.open=true;
+        if(target.localName!=='summary')target.tabIndex=-1;
+        target.focus({preventScroll:true});
+        target.scrollIntoView({block:'start'});
+      };
+      list.append(a);
+    }
+    if(!list.children.length)list.textContent='Нет совпадений в заголовках';
+    list.scrollTop=0;
+  }
+  q.oninput=render;
+  q.onkeydown=e=>{if(e.key==='Enter')list.querySelector('button')?.click()};
+  document.getElementById('openIndex').onclick=()=>{q.value='';render();box.showModal();q.focus()};
+}
+bootIndex();
+</script>
+</html>

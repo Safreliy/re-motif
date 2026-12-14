@@ -1,0 +1,3 @@
+0 12 {'original': 59.9667, 'current': 53.3222, 'bn': 56.4111, 'norm': 56.7667, 'bank': 57.9, 'filters': 53.4667}
+1 12 {'original': 60.1333, 'current': 54.8667, 'bn': 58.9, 'norm': 58.8333, 'bank': 59.2444, 'filters': 54.8111}
+2 12 {'original': 59.7222, 'current': 58.6222, 'bn': 58.6222, 'norm': 58.6444, 'bank': 59.0778, 'filters': 58.9667}
