@@ -1,55 +1,137 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1140" height="492" viewBox="0 0 1140 492" role="img" aria-labelledby="title desc">
-  <title id="title">Как сеть собирается из общей библиотеки</title>
-  <desc id="desc">Три примера компонентов A, B и C образуют сборку D. Два размещения A используют одни веса. Блок D можно снова вызывать вместе с A и объединять результаты.</desc>
-  <defs>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" stroke="#d2ddeb" fill="none" stroke-width="1.2"/></pattern>
-    <marker id="end" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3.5"><path fill="#536480" d="M0 0L7 3.5 0 7Z"/></marker>
-    <g id="A" fill="#225bce">
-      <rect x="1" y="1" width="42" height="42" rx="7"/><rect x="1" y="45" width="42" height="42" rx="7"/><rect x="45" y="45" width="42" height="42" rx="7"/>
-      <text x="22" y="30" fill="white" text-anchor="middle" font-size="23" font-weight="bold">A</text>
-    </g>
-    <g id="B" fill="#087d74">
-      <rect x="1" y="1" width="42" height="42" rx="7"/><rect x="45" y="1" width="42" height="42" rx="7"/><rect x="89" y="1" width="42" height="42" rx="7"/><rect x="45" y="45" width="42" height="42" rx="7"/>
-      <text x="66" y="30" fill="white" text-anchor="middle" font-size="23" font-weight="bold">B</text>
-    </g>
-    <g id="C" fill="#d88517">
-      <rect x="1" y="1" width="42" height="42" rx="7"/><rect x="45" y="1" width="42" height="42" rx="7"/><rect x="45" y="45" width="42" height="42" rx="7"/><rect x="89" y="45" width="42" height="42" rx="7"/>
-      <text x="22" y="30" fill="#342104" text-anchor="middle" font-size="23" font-weight="bold">C</text>
-    </g>
-    <g id="D"><use xlink:href="#A"/><use xlink:href="#B" x="44"/><use xlink:href="#A" x="132" y="44"/><use xlink:href="#C" x="44" y="88"/></g>
-  </defs>
-  <rect width="1140" height="492" fill="#f5f8fc" rx="22"/>
-  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#192c48">
-    <path d="M327 36V456M736 36V456" stroke="#d4deec" stroke-width="2"/>
-    <g font-size="23" font-weight="bold">
-      <text x="32" y="58">1. Библиотека</text><text x="363" y="58">2. Сборка D</text><text x="768" y="58">3. Новый уровень</text>
-    </g>
-    <g font-size="18" fill="#475d7b">
-      <text x="32" y="91">Типы блоков и их веса</text><text x="363" y="91">Два вызова A в одной сети</text><text x="768" y="91">D становится компонентом</text>
-    </g>
-    <g transform="translate(74 127) scale(.78)"><use xlink:href="#A"/><use xlink:href="#B" y="115"/><use xlink:href="#C" y="230"/></g>
-    <g font-weight="bold" font-size="23">
-      <text x="211" y="168" fill="#225bce">W<tspan font-size="15" dy="6">A</tspan></text>
-      <text x="211" y="258" fill="#087d74">W<tspan font-size="15" dy="6">B</tspan></text>
-      <text x="211" y="348" fill="#9b5604">W<tspan font-size="15" dy="6">C</tspan></text>
-    </g>
-    <g transform="translate(422 164)">
-      <rect x="-44" y="-44" width="308" height="264" fill="url(#grid)" stroke="#d2ddeb"/>
-      <use xlink:href="#D"/>
-    </g>
-    <g fill="none" stroke="#536480" stroke-width="3" marker-end="url(#end)">
-      <path d="M934 125V152H850V198"/><path d="M934 152H1019V198"/>
-      <path d="M850 295V333H908"/><path d="M1019 295V333H960"/><path d="M934 352V388"/>
-    </g>
-    <circle cx="934" cy="124" r="6"/><circle cx="934" cy="152" r="5"/>
-    <g transform="translate(797 209) scale(.48)"><use xlink:href="#D"/></g>
-    <use xlink:href="#A" x="975" y="207"/>
-    <circle cx="934" cy="333" r="19" stroke="#536480" stroke-width="2" fill="white"/>
-    <text x="934" y="342" text-anchor="middle" font-size="27">+</text>
-    <g font-size="17">
-      <text x="32" y="422">Один набор параметров</text><text x="32" y="448">на каждый тип.</text>
-      <text x="363" y="422">Веса A общие, входные данные</text><text x="363" y="448">и активации у вызовов свои.</text>
-      <text x="768" y="422">Ветви могут использовать</text><text x="768" y="448">один и тот же блок A.</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="528" viewBox="0 0 1200 528" role="img" aria-labelledby="title desc">
+  <title id="title">Прямоугольные блоки, сборка из них и маски соседства</title>
+  <desc id="desc">Слева матрицы двух типов. Посередине две ветви вызывают A и затем B. У них общие веса. Справа отдельно показаны шесть пространственных масок серии V.</desc>
+  <rect width="1200" height="528" rx="18" fill="#f5f8fc"/>
+  <path d="M344 30V498M792 30V498" stroke="#c8d5e6" stroke-width="2"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#162b49">
+    <text x="30" y="45" font-size="16" font-weight="700" fill="#1759be" text-anchor="start">01   /   ВЕСА</text>
+    <text x="30" y="82" font-size="26" font-weight="700" fill="#162b49" text-anchor="start">Две детали</text>
+    <text x="373" y="45" font-size="16" font-weight="700" fill="#1759be" text-anchor="start">02   /   ПРИМЕР СОЕДИНЕНИЯ</text>
+    <text x="373" y="82" font-size="26" font-weight="700" fill="#162b49" text-anchor="start">Две ветви одной сети</text>
+    <text x="821" y="45" font-size="16" font-weight="700" fill="#1759be" text-anchor="start">03   /   СОСЕДИ НА СЕТКЕ</text>
+    <text x="821" y="82" font-size="26" font-weight="700" fill="#162b49" text-anchor="start">Что видит блок</text>
+    <rect x="61" y="132" width="40" height="33" rx="4" fill="#1759be"/>
+    <rect x="104" y="132" width="40" height="33" rx="4" fill="#1759be"/>
+    <rect x="61" y="168" width="40" height="33" rx="4" fill="#1759be"/>
+    <rect x="104" y="168" width="40" height="33" rx="4" fill="#1759be"/>
+    <rect x="61" y="204" width="40" height="33" rx="4" fill="#1759be"/>
+    <rect x="104" y="204" width="40" height="33" rx="4" fill="#1759be"/>
+    <text x="188" y="158" font-size="26" font-weight="700" fill="#1759be" text-anchor="start">A</text>
+    <text x="188" y="190" font-size="24" font-weight="700" fill="#162b49" text-anchor="start">2 → 3</text>
+    <text x="188" y="216" font-size="18" font-weight="400" fill="#405879" text-anchor="start">6 весов</text>
+    <rect x="39.5" y="308" width="40" height="33" rx="4" fill="#007765"/>
+    <rect x="82.5" y="308" width="40" height="33" rx="4" fill="#007765"/>
+    <rect x="125.5" y="308" width="40" height="33" rx="4" fill="#007765"/>
+    <rect x="39.5" y="344" width="40" height="33" rx="4" fill="#007765"/>
+    <rect x="82.5" y="344" width="40" height="33" rx="4" fill="#007765"/>
+    <rect x="125.5" y="344" width="40" height="33" rx="4" fill="#007765"/>
+    <text x="188" y="334" font-size="26" font-weight="700" fill="#007765" text-anchor="start">B</text>
+    <text x="188" y="366" font-size="24" font-weight="700" fill="#162b49" text-anchor="start">3 → 2</text>
+    <text x="188" y="392" font-size="18" font-weight="400" fill="#405879" text-anchor="start">6 весов</text>
+    <text x="30" y="459" font-size="18" font-weight="400" fill="#405879" text-anchor="start">Столбец — вход.</text>
+    <text x="30" y="487" font-size="18" font-weight="400" fill="#405879" text-anchor="start">Строка — выход.</text>
+    <path d="M431 140v33" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="431" cy="140" r="6" fill="#405879"/>
+    <path d="M431 377v34" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="431" cy="411" r="6" fill="#405879"/>
+    <path d="M489 140v33" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="489" cy="140" r="6" fill="#405879"/>
+    <path d="M489 377v34" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="489" cy="411" r="6" fill="#405879"/>
+    <path d="M412 235v80" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="412" cy="275" r="6" fill="#405879"/>
+    <path d="M460 235v80" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="460" cy="275" r="6" fill="#405879"/>
+    <path d="M508 235v80" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="508" cy="275" r="6" fill="#405879"/>
+    <rect x="380" y="173" width="160" height="62" rx="7" fill="#1759be"/>
+    <rect x="380" y="315" width="160" height="62" rx="7" fill="#007765"/>
+    <text x="460" y="212" font-size="22" font-weight="700" fill="white" text-anchor="middle">A · 2 → 3</text>
+    <text x="460" y="354" font-size="22" font-weight="700" fill="white" text-anchor="middle">B · 3 → 2</text>
+    <path d="M647 140v33" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="647" cy="140" r="6" fill="#405879"/>
+    <path d="M647 377v34" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="647" cy="411" r="6" fill="#405879"/>
+    <path d="M705 140v33" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="705" cy="140" r="6" fill="#405879"/>
+    <path d="M705 377v34" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="705" cy="411" r="6" fill="#405879"/>
+    <path d="M628 235v80" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="628" cy="275" r="6" fill="#405879"/>
+    <path d="M676 235v80" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="676" cy="275" r="6" fill="#405879"/>
+    <path d="M724 235v80" fill="none" stroke="#7b8fa8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="724" cy="275" r="6" fill="#405879"/>
+    <rect x="596" y="173" width="160" height="62" rx="7" fill="#1759be"/>
+    <rect x="596" y="315" width="160" height="62" rx="7" fill="#007765"/>
+    <text x="676" y="212" font-size="22" font-weight="700" fill="white" text-anchor="middle">A · 2 → 3</text>
+    <text x="676" y="354" font-size="22" font-weight="700" fill="white" text-anchor="middle">B · 3 → 2</text>
+    <text x="568" y="119" font-size="17" font-weight="400" fill="#405879" text-anchor="middle">входы</text>
+    <text x="568" y="281" font-size="16" font-weight="400" fill="#405879" text-anchor="middle">стык</text>
+    <text x="568" y="421" font-size="17" font-weight="400" fill="#405879" text-anchor="middle">выходы</text>
+    <text x="373" y="459" font-size="18" font-weight="400" fill="#405879" text-anchor="start">По ширине повторяем детали.</text>
+    <text x="373" y="487" font-size="18" font-weight="400" fill="#405879" text-anchor="start">В глубину стыкуем их порты.</text>
+    <rect x="836" y="144" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="865" y="144" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="894" y="144" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="836" y="173" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="865" y="173" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="894" y="173" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="836" y="202" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="865" y="202" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="894" y="202" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <text x="878" y="256" font-size="16" font-weight="400" fill="#405879" text-anchor="middle">Ряд</text>
+    <rect x="952" y="144" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="981" y="144" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1010" y="144" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="952" y="173" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="981" y="173" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1010" y="173" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="952" y="202" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="981" y="202" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1010" y="202" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <text x="994" y="256" font-size="16" font-weight="400" fill="#405879" text-anchor="middle">Столбец</text>
+    <rect x="1068" y="144" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1097" y="144" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1126" y="144" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1068" y="173" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1097" y="173" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1126" y="173" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1068" y="202" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1097" y="202" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1126" y="202" width="26" height="26" rx="4" fill="#ab570f"/>
+    <text x="1110" y="256" font-size="16" font-weight="400" fill="#405879" text-anchor="middle">Диагональ</text>
+    <rect x="836" y="301" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="865" y="301" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="894" y="301" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="836" y="330" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="865" y="330" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="894" y="330" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="836" y="359" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="865" y="359" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="894" y="359" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <text x="878" y="413" font-size="16" font-weight="400" fill="#405879" text-anchor="middle">Крест +</text>
+    <rect x="952" y="301" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="981" y="301" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1010" y="301" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="952" y="330" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="981" y="330" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1010" y="330" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="952" y="359" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="981" y="359" width="26" height="26" rx="4" fill="#d3deeb"/>
+    <rect x="1010" y="359" width="26" height="26" rx="4" fill="#ab570f"/>
+    <text x="994" y="413" font-size="16" font-weight="400" fill="#405879" text-anchor="middle">Крест ×</text>
+    <rect x="1068" y="301" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1097" y="301" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1126" y="301" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1068" y="330" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1097" y="330" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1126" y="330" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1068" y="359" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1097" y="359" width="26" height="26" rx="4" fill="#ab570f"/>
+    <rect x="1126" y="359" width="26" height="26" rx="4" fill="#ab570f"/>
+    <text x="1110" y="413" font-size="16" font-weight="400" fill="#405879" text-anchor="middle">Квадрат</text>
+    <text x="821" y="459" font-size="18" font-weight="400" fill="#405879" text-anchor="start">Цветом отмечены входы</text>
+    <text x="821" y="487" font-size="18" font-weight="400" fill="#405879" text-anchor="start">в окне 3 × 3. Примеры из V.</text>
   </g>
 </svg>

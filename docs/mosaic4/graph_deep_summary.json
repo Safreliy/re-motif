@@ -1,0 +1,226 @@
+{
+  "G2/K100": {
+    "calls_per_gen": [
+      5059,
+      773,
+      427,
+      0,
+      0
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 63419.306666666664,
+      "100": 30939.703466666666,
+      "16": 32662.106666666667
+    },
+    "distinct_types": 196,
+    "maxima": {
+      "calls": 45,
+      "depth": 12,
+      "mac_patch": 588
+    },
+    "n": 150,
+    "no_gen2_candidates": 597,
+    "no_gen2_winners": 36,
+    "no_short": 1,
+    "searches_without_gen2_free": 1,
+    "short": 596,
+    "with_last": 114
+  },
+  "G2/K20": {
+    "calls_per_gen": [
+      4837,
+      772,
+      477,
+      0,
+      0
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 63037.12,
+      "100": 30557.5168,
+      "16": 32279.92
+    },
+    "distinct_types": 198,
+    "maxima": {
+      "calls": 44,
+      "depth": 12,
+      "mac_patch": 572
+    },
+    "n": 150,
+    "no_gen2_candidates": 597,
+    "no_gen2_winners": 19,
+    "no_short": 1,
+    "searches_without_gen2_free": 1,
+    "short": 596,
+    "with_last": 131
+  },
+  "G4/K100": {
+    "calls_per_gen": [
+      4850,
+      728,
+      477,
+      306,
+      145
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 63176.0,
+      "100": 30634.6208,
+      "16": 32360.3
+    },
+    "distinct_types": 198,
+    "maxima": {
+      "calls": 46,
+      "depth": 12,
+      "mac_patch": 598
+    },
+    "n": 150,
+    "no_gen2_candidates": 597,
+    "no_gen2_winners": 18,
+    "no_short": 1,
+    "searches_without_gen2_free": 1,
+    "short": 596,
+    "with_last": 97
+  },
+  "G4/K20": {
+    "calls_per_gen": [
+      4973,
+      754,
+      479,
+      315,
+      142
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 63075.306666666664,
+      "100": 30533.927466666668,
+      "16": 32259.606666666667
+    },
+    "distinct_types": 195,
+    "maxima": {
+      "calls": 47,
+      "depth": 12,
+      "mac_patch": 600
+    },
+    "n": 150,
+    "no_gen2_candidates": 597,
+    "no_gen2_winners": 24,
+    "no_short": 1,
+    "searches_without_gen2_free": 1,
+    "short": 596,
+    "with_last": 100
+  },
+  "S2/K100": {
+    "calls_per_gen": [
+      4495,
+      0,
+      0,
+      0,
+      0
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 62879.94666666666,
+      "100": 31579.473066666666,
+      "16": 33239.346666666665
+    },
+    "distinct_types": 0,
+    "maxima": {
+      "calls": 45,
+      "depth": 12,
+      "mac_patch": 476
+    },
+    "n": 150,
+    "no_gen2_candidates": 4800,
+    "no_gen2_winners": 150,
+    "no_short": 1,
+    "searches_without_gen2_free": 0,
+    "short": 596,
+    "with_last": 0
+  },
+  "S2/K20": {
+    "calls_per_gen": [
+      4481,
+      0,
+      0,
+      0,
+      0
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 62566.08,
+      "100": 31265.6064,
+      "16": 32925.48
+    },
+    "distinct_types": 0,
+    "maxima": {
+      "calls": 42,
+      "depth": 12,
+      "mac_patch": 472
+    },
+    "n": 150,
+    "no_gen2_candidates": 4800,
+    "no_gen2_winners": 150,
+    "no_short": 1,
+    "searches_without_gen2_free": 0,
+    "short": 596,
+    "with_last": 0
+  },
+  "S4/K100": {
+    "calls_per_gen": [
+      4546,
+      0,
+      0,
+      0,
+      0
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 62841.386666666665,
+      "100": 31546.298666666666,
+      "16": 33205.886666666665
+    },
+    "distinct_types": 0,
+    "maxima": {
+      "calls": 45,
+      "depth": 12,
+      "mac_patch": 482
+    },
+    "n": 150,
+    "no_gen2_candidates": 4800,
+    "no_gen2_winners": 150,
+    "no_short": 1,
+    "searches_without_gen2_free": 0,
+    "short": 596,
+    "with_last": 0
+  },
+  "S4/K20": {
+    "calls_per_gen": [
+      4511,
+      0,
+      0,
+      0,
+      0
+    ],
+    "candidates": 4800,
+    "cost_bits_per_task": {
+      "1": 62597.013333333336,
+      "100": 31301.925333333333,
+      "16": 32961.513333333336
+    },
+    "distinct_types": 0,
+    "maxima": {
+      "calls": 44,
+      "depth": 12,
+      "mac_patch": 466
+    },
+    "n": 150,
+    "no_gen2_candidates": 4800,
+    "no_gen2_winners": 150,
+    "no_short": 1,
+    "searches_without_gen2_free": 0,
+    "short": 596,
+    "with_last": 0
+  }
+}
