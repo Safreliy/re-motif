@@ -1,0 +1,438 @@
+[
+  {
+    "bank": "s_frequency48_0.pt",
+    "signature": "48e563a803e142b43b868184d5d07c64303fec9cfeb0f105649ef546684531da",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 352,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 122,
+          "8": 230
+        },
+        "direct": 473,
+        "nested": 0,
+        "grid": {
+          "16": 176,
+          "8": 297
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      }
+    ]
+  },
+  {
+    "bank": "s_frequency48_1.pt",
+    "signature": "776717388a1b14170c5456fb75ec87acae9448a55a3d70a23a926b51b4e7b636",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 861,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 260,
+          "8": 601
+        },
+        "direct": 400,
+        "nested": 0,
+        "grid": {
+          "16": 143,
+          "8": 257
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 342,
+        "source_nested": 700,
+        "source_grids": {
+          "16": 391,
+          "8": 651
+        },
+        "direct": 478,
+        "nested": 375,
+        "grid": {
+          "16": 312,
+          "8": 541
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 375
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 700,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 250,
+          "8": 450
+        },
+        "direct": 375,
+        "nested": 0,
+        "grid": {
+          "16": 130,
+          "8": 245
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      }
+    ]
+  },
+  {
+    "bank": "s_frequency48_2.pt",
+    "signature": "3df4377b6ab71144020858a00749eb961c231c7d19331507f6f1d917ecb68999",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 431,
+        "source_nested": 720,
+        "source_grids": {
+          "16": 371,
+          "8": 780
+        },
+        "direct": 454,
+        "nested": 364,
+        "grid": {
+          "16": 269,
+          "8": 549
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 364
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 721,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 271,
+          "8": 450
+        },
+        "direct": 416,
+        "nested": 0,
+        "grid": {
+          "16": 155,
+          "8": 261
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 720,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 220,
+          "8": 500
+        },
+        "direct": 364,
+        "nested": 0,
+        "grid": {
+          "16": 108,
+          "8": 256
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      }
+    ]
+  },
+  {
+    "bank": "s_frequency64_0.pt",
+    "signature": "b3846a71f2c775513aa43988d79142554517190f81d8931c90546be0a3a8dfb9",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 480,
+        "source_nested": 1170,
+        "source_grids": {
+          "16": 540,
+          "8": 1110
+        },
+        "direct": 549,
+        "nested": 571,
+        "grid": {
+          "16": 299,
+          "8": 821
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 571
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 990,
+        "source_nested": 510,
+        "source_grids": {
+          "16": 560,
+          "8": 940
+        },
+        "direct": 577,
+        "nested": 381,
+        "grid": {
+          "16": 374,
+          "8": 584
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "19": 381
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1170,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 320,
+          "8": 850
+        },
+        "direct": 571,
+        "nested": 0,
+        "grid": {
+          "16": 157,
+          "8": 414
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      },
+      {
+        "type_id": 19,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 510,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 150,
+          "8": 360
+        },
+        "direct": 381,
+        "nested": 0,
+        "grid": {
+          "16": 117,
+          "8": 264
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      }
+    ]
+  },
+  {
+    "bank": "s_frequency64_1.pt",
+    "signature": "53a9a733a64c1858da7e76c76a779b6227d2d14ab9d521342bf2281b1fb66098",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1100,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 370,
+          "8": 730
+        },
+        "direct": 593,
+        "nested": 0,
+        "grid": {
+          "16": 200,
+          "8": 393
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      }
+    ]
+  },
+  {
+    "bank": "s_frequency64_2.pt",
+    "signature": "96ec37843af50943c9c777fa03dd69ec69c6e39426c5535a28cf3f91f0917d1e",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1180,
+        "source_nested": 440,
+        "source_grids": {
+          "16": 540,
+          "8": 1080
+        },
+        "direct": 519,
+        "nested": 329,
+        "grid": {
+          "16": 280,
+          "8": 568
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 329
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 491,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 131,
+          "8": 360
+        },
+        "direct": 552,
+        "nested": 0,
+        "grid": {
+          "16": 192,
+          "8": 360
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 440,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 150,
+          "8": 290
+        },
+        "direct": 329,
+        "nested": 0,
+        "grid": {
+          "16": 115,
+          "8": 214
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {}
+      }
+    ]
+  }
+]

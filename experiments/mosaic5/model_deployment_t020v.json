@@ -1,0 +1,124 @@
+{
+  "history": {
+    "split": "test",
+    "plans": [
+      "t020v0",
+      "t020v1",
+      "t020v2",
+      "t020v3",
+      "t020v4"
+    ],
+    "maps": 270,
+    "paired": 135,
+    "sources": 5,
+    "methods": [
+      {
+        "method": "free",
+        "k": 20,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 275,
+        "last_vs_mode": 4724,
+        "changed": 11221,
+        "grown": 3971
+      },
+      {
+        "method": "free",
+        "k": 20,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 1818,
+        "last_vs_mode": 31205,
+        "changed": 76706,
+        "grown": 31984
+      },
+      {
+        "method": "randomize",
+        "k": 20,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 285,
+        "last_vs_mode": 4757,
+        "changed": 11392,
+        "grown": 3952
+      },
+      {
+        "method": "randomize",
+        "k": 20,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 1830,
+        "last_vs_mode": 32572,
+        "changed": 79023,
+        "grown": 32066
+      }
+    ]
+  },
+  "deployment": {
+    "t020v0": {
+      "archive": "dbd690dbfdda927da782dca3646a7807b42783b7a12199e9a17f2e0df642d6d1",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t020v1": {
+      "archive": "b58c44f431db823a77595ff8a947d45f93a72690439956b9fd212868149275c7",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t020v2": {
+      "archive": "5a1fab85e795a99fc6893f796a13c68419552b7508ec5fe08cbda234ece2c17a",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t020v3": {
+      "archive": "76e685b2344bd1cc8866fcac597a17e8aa3524df2fae9e67fcd84bd3ab800221",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t020v4": {
+      "archive": "b1a0794392ae73b245eeaa01a1b3af65d7c7cad233cd06624739c6839ebb407a",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    }
+  }
+}

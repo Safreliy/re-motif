@@ -1,0 +1,1464 @@
+[
+  {
+    "bank": "b50/s_frequency_0.pt",
+    "signature": "86dc3c1e59a6d303a5e4014fd427f016588d1b8414576296b4b1adeb744c4b82",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 698,
+        "source_nested": 1215,
+        "source_grids": {
+          "16": 616,
+          "8": 1297
+        },
+        "direct": 585,
+        "nested": 544,
+        "grid": {
+          "16": 339,
+          "8": 790
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 544
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 295,
+            "nested": 275,
+            "grid": {
+              "16": 181,
+              "8": 389
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 290,
+            "nested": 269,
+            "grid": {
+              "16": 158,
+              "8": 401
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1067,
+        "source_nested": 626,
+        "source_grids": {
+          "16": 632,
+          "8": 1061
+        },
+        "direct": 553,
+        "nested": 427,
+        "grid": {
+          "16": 347,
+          "8": 633
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "19": 427
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 284,
+            "nested": 205,
+            "grid": {
+              "16": 171,
+              "8": 318
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 269,
+            "nested": 222,
+            "grid": {
+              "16": 176,
+              "8": 315
+            }
+          }
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1215,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 340,
+          "8": 875
+        },
+        "direct": 544,
+        "nested": 0,
+        "grid": {
+          "16": 166,
+          "8": 378
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 275,
+            "nested": 0,
+            "grid": {
+              "16": 90,
+              "8": 185
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 269,
+            "nested": 0,
+            "grid": {
+              "16": 76,
+              "8": 193
+            }
+          }
+        }
+      },
+      {
+        "type_id": 19,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 626,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 191,
+          "8": 435
+        },
+        "direct": 427,
+        "nested": 0,
+        "grid": {
+          "16": 116,
+          "8": 311
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 205,
+            "nested": 0,
+            "grid": {
+              "16": 50,
+              "8": 155
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 222,
+            "nested": 0,
+            "grid": {
+              "16": 66,
+              "8": 156
+            }
+          }
+        }
+      }
+    ],
+    "spatial": true
+  },
+  {
+    "bank": "b50/s_frequency_1.pt",
+    "signature": "bf86cc0d8d144effdadaff31404109a8c2767ee4b5d23a9070b95de7c5ba281b",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1160,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 401,
+          "8": 759
+        },
+        "direct": 598,
+        "nested": 0,
+        "grid": {
+          "16": 202,
+          "8": 396
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 287,
+            "nested": 0,
+            "grid": {
+              "16": 94,
+              "8": 193
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 311,
+            "nested": 0,
+            "grid": {
+              "16": 108,
+              "8": 203
+            }
+          }
+        }
+      }
+    ],
+    "spatial": true
+  },
+  {
+    "bank": "b50/s_frequency_2.pt",
+    "signature": "a7c622552b45d96f4beb082dcff9cce20cf42af5c5fab8de4e6842f071e67fa9",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1198,
+        "source_nested": 539,
+        "source_grids": {
+          "16": 605,
+          "8": 1132
+        },
+        "direct": 534,
+        "nested": 401,
+        "grid": {
+          "16": 308,
+          "8": 627
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 401
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 268,
+            "nested": 202,
+            "grid": {
+              "16": 146,
+              "8": 324
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 266,
+            "nested": 199,
+            "grid": {
+              "16": 162,
+              "8": 303
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 663,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 216,
+          "8": 447
+        },
+        "direct": 535,
+        "nested": 0,
+        "grid": {
+          "16": 161,
+          "8": 374
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 266,
+            "nested": 0,
+            "grid": {
+              "16": 78,
+              "8": 188
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 269,
+            "nested": 0,
+            "grid": {
+              "16": 83,
+              "8": 186
+            }
+          }
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 539,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 203,
+          "8": 336
+        },
+        "direct": 401,
+        "nested": 0,
+        "grid": {
+          "16": 127,
+          "8": 274
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 202,
+            "nested": 0,
+            "grid": {
+              "16": 61,
+              "8": 141
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 199,
+            "nested": 0,
+            "grid": {
+              "16": 66,
+              "8": 133
+            }
+          }
+        }
+      }
+    ],
+    "spatial": true
+  },
+  {
+    "bank": "b50/s_frequency_3.pt",
+    "signature": "3e5bc0e7b01eded06810ed714409ef31c6cb140477b4292057d2b6404e6ca388",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1156,
+        "source_nested": 1284,
+        "source_grids": {
+          "16": 837,
+          "8": 1603
+        },
+        "direct": 582,
+        "nested": 667,
+        "grid": {
+          "16": 424,
+          "8": 825
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 667
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 289,
+            "nested": 344,
+            "grid": {
+              "16": 219,
+              "8": 414
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 293,
+            "nested": 323,
+            "grid": {
+              "16": 205,
+              "8": 411
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1006,
+        "source_nested": 648,
+        "source_grids": {
+          "16": 568,
+          "8": 1086
+        },
+        "direct": 453,
+        "nested": 606,
+        "grid": {
+          "16": 403,
+          "8": 656
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "19": 606
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 218,
+            "nested": 322,
+            "grid": {
+              "16": 218,
+              "8": 322
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 235,
+            "nested": 284,
+            "grid": {
+              "16": 185,
+              "8": 334
+            }
+          }
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1284,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 393,
+          "8": 891
+        },
+        "direct": 667,
+        "nested": 0,
+        "grid": {
+          "16": 205,
+          "8": 462
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 344,
+            "nested": 0,
+            "grid": {
+              "16": 101,
+              "8": 243
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 323,
+            "nested": 0,
+            "grid": {
+              "16": 104,
+              "8": 219
+            }
+          }
+        }
+      },
+      {
+        "type_id": 19,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 648,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 220,
+          "8": 428
+        },
+        "direct": 606,
+        "nested": 0,
+        "grid": {
+          "16": 227,
+          "8": 379
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 322,
+            "nested": 0,
+            "grid": {
+              "16": 134,
+              "8": 188
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 284,
+            "nested": 0,
+            "grid": {
+              "16": 93,
+              "8": 191
+            }
+          }
+        }
+      }
+    ],
+    "spatial": true
+  },
+  {
+    "bank": "b50/s_frequency_4.pt",
+    "signature": "0831df0b79604a81c05a50e94f0db584ab1e666a7bf27f5215942e39e792e03e",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 647,
+        "source_nested": 1352,
+        "source_grids": {
+          "16": 602,
+          "8": 1397
+        },
+        "direct": 476,
+        "nested": 631,
+        "grid": {
+          "16": 334,
+          "8": 773
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 631
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 234,
+            "nested": 336,
+            "grid": {
+              "16": 201,
+              "8": 369
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 242,
+            "nested": 295,
+            "grid": {
+              "16": 133,
+              "8": 404
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1046,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 297,
+          "8": 749
+        },
+        "direct": 477,
+        "nested": 0,
+        "grid": {
+          "16": 160,
+          "8": 317
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 248,
+            "nested": 0,
+            "grid": {
+              "16": 78,
+              "8": 170
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 229,
+            "nested": 0,
+            "grid": {
+              "16": 82,
+              "8": 147
+            }
+          }
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1352,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 429,
+          "8": 923
+        },
+        "direct": 631,
+        "nested": 0,
+        "grid": {
+          "16": 196,
+          "8": 435
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 336,
+            "nested": 0,
+            "grid": {
+              "16": 118,
+              "8": 218
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 295,
+            "nested": 0,
+            "grid": {
+              "16": 78,
+              "8": 217
+            }
+          }
+        }
+      }
+    ],
+    "spatial": true
+  },
+  {
+    "bank": "b50/s_local_frequency_0.pt",
+    "signature": "a9802024ad06848896f0dc2814e7693fa2ef0b7a0080b42df434f49b003a76b8",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 671,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 303,
+          "8": 368
+        },
+        "direct": 445,
+        "nested": 0,
+        "grid": {
+          "16": 230,
+          "8": 215
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 230,
+            "nested": 0,
+            "grid": {
+              "16": 125,
+              "8": 105
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 215,
+            "nested": 0,
+            "grid": {
+              "16": 105,
+              "8": 110
+            }
+          }
+        }
+      }
+    ],
+    "spatial": false
+  },
+  {
+    "bank": "b50/s_local_frequency_1.pt",
+    "signature": "70732d679b5d619664fc58ba6e0d9a25458e83a7be36f7d74061176b49e6e6cd",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1250,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 452,
+          "8": 798
+        },
+        "direct": 565,
+        "nested": 0,
+        "grid": {
+          "16": 188,
+          "8": 377
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 285,
+            "nested": 0,
+            "grid": {
+              "16": 88,
+              "8": 197
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 280,
+            "nested": 0,
+            "grid": {
+              "16": 100,
+              "8": 180
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 616,
+        "source_nested": 2111,
+        "source_grids": {
+          "16": 957,
+          "8": 1770
+        },
+        "direct": 266,
+        "nested": 1085,
+        "grid": {
+          "16": 440,
+          "8": 911
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 556,
+          "19": 529
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 125,
+            "nested": 545,
+            "grid": {
+              "16": 219,
+              "8": 451
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 141,
+            "nested": 540,
+            "grid": {
+              "16": 221,
+              "8": 460
+            }
+          }
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1084,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 420,
+          "8": 664
+        },
+        "direct": 556,
+        "nested": 0,
+        "grid": {
+          "16": 180,
+          "8": 376
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 278,
+            "nested": 0,
+            "grid": {
+              "16": 88,
+              "8": 190
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 278,
+            "nested": 0,
+            "grid": {
+              "16": 92,
+              "8": 186
+            }
+          }
+        }
+      },
+      {
+        "type_id": 19,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1027,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 361,
+          "8": 666
+        },
+        "direct": 529,
+        "nested": 0,
+        "grid": {
+          "16": 154,
+          "8": 375
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 267,
+            "nested": 0,
+            "grid": {
+              "16": 82,
+              "8": 185
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 262,
+            "nested": 0,
+            "grid": {
+              "16": 72,
+              "8": 190
+            }
+          }
+        }
+      }
+    ],
+    "spatial": false
+  },
+  {
+    "bank": "b50/s_local_frequency_2.pt",
+    "signature": "6a2047e4e5bca8a30868d20d1132d952bb0e026f97a0ad9bffca95712f91dd23",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 653,
+        "source_nested": 1093,
+        "source_grids": {
+          "16": 511,
+          "8": 1235
+        },
+        "direct": 396,
+        "nested": 561,
+        "grid": {
+          "16": 322,
+          "8": 635
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "17": 561
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 210,
+            "nested": 280,
+            "grid": {
+              "16": 176,
+              "8": 314
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 186,
+            "nested": 281,
+            "grid": {
+              "16": 146,
+              "8": 321
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1093,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 307,
+          "8": 786
+        },
+        "direct": 561,
+        "nested": 0,
+        "grid": {
+          "16": 177,
+          "8": 384
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 280,
+            "nested": 0,
+            "grid": {
+              "16": 92,
+              "8": 188
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 281,
+            "nested": 0,
+            "grid": {
+              "16": 85,
+              "8": 196
+            }
+          }
+        }
+      }
+    ],
+    "spatial": false
+  },
+  {
+    "bank": "b50/s_local_frequency_3.pt",
+    "signature": "94e24653f1f0af800320a8ddec96b3da8a81d2b57b9baafe4c835c738a2da81f",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1278,
+        "source_nested": 2274,
+        "source_grids": {
+          "16": 1198,
+          "8": 2354
+        },
+        "direct": 613,
+        "nested": 1053,
+        "grid": {
+          "16": 541,
+          "8": 1125
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "18": 533,
+          "19": 520
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 316,
+            "nested": 506,
+            "grid": {
+              "16": 260,
+              "8": 562
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 297,
+            "nested": 547,
+            "grid": {
+              "16": 281,
+              "8": 563
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1041,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 362,
+          "8": 679
+        },
+        "direct": 490,
+        "nested": 0,
+        "grid": {
+          "16": 165,
+          "8": 325
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 247,
+            "nested": 0,
+            "grid": {
+              "16": 84,
+              "8": 163
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 243,
+            "nested": 0,
+            "grid": {
+              "16": 81,
+              "8": 162
+            }
+          }
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1171,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 382,
+          "8": 789
+        },
+        "direct": 533,
+        "nested": 0,
+        "grid": {
+          "16": 157,
+          "8": 376
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 257,
+            "nested": 0,
+            "grid": {
+              "16": 73,
+              "8": 184
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 276,
+            "nested": 0,
+            "grid": {
+              "16": 84,
+              "8": 192
+            }
+          }
+        }
+      },
+      {
+        "type_id": 19,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 1103,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 407,
+          "8": 696
+        },
+        "direct": 520,
+        "nested": 0,
+        "grid": {
+          "16": 187,
+          "8": 333
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 249,
+            "nested": 0,
+            "grid": {
+              "16": 79,
+              "8": 170
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 271,
+            "nested": 0,
+            "grid": {
+              "16": 108,
+              "8": 163
+            }
+          }
+        }
+      }
+    ],
+    "spatial": false
+  },
+  {
+    "bank": "b50/s_local_frequency_4.pt",
+    "signature": "365b999c933128a230cdb15ea2ede85a387452e0c41af8b2d4e8a33fe5757df0",
+    "maps": 6,
+    "tasks": [
+      "c10",
+      "c11"
+    ],
+    "components": [
+      {
+        "type_id": 16,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 1371,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 441,
+          "8": 930
+        },
+        "direct": 582,
+        "nested": 0,
+        "grid": {
+          "16": 201,
+          "8": 381
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 298,
+            "nested": 0,
+            "grid": {
+              "16": 102,
+              "8": 196
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 284,
+            "nested": 0,
+            "grid": {
+              "16": 99,
+              "8": 185
+            }
+          }
+        }
+      },
+      {
+        "type_id": 17,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 558,
+        "source_nested": 696,
+        "source_grids": {
+          "16": 447,
+          "8": 807
+        },
+        "direct": 817,
+        "nested": 526,
+        "grid": {
+          "16": 335,
+          "8": 1008
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {
+          "19": 526
+        },
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 401,
+            "nested": 249,
+            "grid": {
+              "16": 164,
+              "8": 486
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 416,
+            "nested": 277,
+            "grid": {
+              "16": 171,
+              "8": 522
+            }
+          }
+        }
+      },
+      {
+        "type_id": 18,
+        "generation": 1,
+        "source_tasks": 10,
+        "source_direct": 983,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 291,
+          "8": 692
+        },
+        "direct": 526,
+        "nested": 0,
+        "grid": {
+          "16": 134,
+          "8": 392
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 272,
+            "nested": 0,
+            "grid": {
+              "16": 74,
+              "8": 198
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 254,
+            "nested": 0,
+            "grid": {
+              "16": 60,
+              "8": 194
+            }
+          }
+        }
+      },
+      {
+        "type_id": 19,
+        "generation": 2,
+        "source_tasks": 10,
+        "source_direct": 696,
+        "source_nested": 0,
+        "source_grids": {
+          "16": 279,
+          "8": 417
+        },
+        "direct": 526,
+        "nested": 0,
+        "grid": {
+          "16": 185,
+          "8": 341
+        },
+        "maps": 6,
+        "both_grids": 6,
+        "tasks": {
+          "c10": 3,
+          "c11": 3
+        },
+        "parents": {},
+        "by_task": {
+          "c10": {
+            "maps": 3,
+            "direct": 249,
+            "nested": 0,
+            "grid": {
+              "16": 82,
+              "8": 167
+            }
+          },
+          "c11": {
+            "maps": 3,
+            "direct": 277,
+            "nested": 0,
+            "grid": {
+              "16": 103,
+              "8": 174
+            }
+          }
+        }
+      }
+    ],
+    "spatial": false
+  }
+]

@@ -1,0 +1,175 @@
+{
+  "validation_only": true,
+  "registration": "5fe3c04f",
+  "clean_maps": 144,
+  "noisy_maps": 144,
+  "preview": false,
+  "modes": {
+    "st": {
+      "static": {
+        "correct": 8939,
+        "noisy_correct": 8922,
+        "flips": 2702,
+        "changed_ids": 6577,
+        "maps_changed": 15,
+        "pairs_with_flips": 15,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.20014814814814816,
+        "delta_pp": -0.1259259259259259
+      },
+      "frequency": {
+        "correct": 9024,
+        "noisy_correct": 9026,
+        "flips": 2573,
+        "changed_ids": 6927,
+        "maps_changed": 15,
+        "pairs_with_flips": 15,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.1905925925925926,
+        "delta_pp": 0.014814814814814815
+      },
+      "all": {
+        "correct": 17963,
+        "noisy_correct": 17948,
+        "flips": 5275,
+        "changed_ids": 13504,
+        "maps_changed": 30,
+        "pairs_with_flips": 30,
+        "pairs": 36,
+        "queries": 27000,
+        "slots": 55296,
+        "d": 0.19537037037037036,
+        "delta_pp": -0.05555555555555555
+      }
+    },
+    "last": {
+      "static": {
+        "correct": 9229,
+        "noisy_correct": 9282,
+        "flips": 1426,
+        "changed_ids": 3648,
+        "maps_changed": 13,
+        "pairs_with_flips": 13,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.10562962962962963,
+        "delta_pp": 0.3925925925925926
+      },
+      "frequency": {
+        "correct": 9257,
+        "noisy_correct": 9254,
+        "flips": 1411,
+        "changed_ids": 3934,
+        "maps_changed": 13,
+        "pairs_with_flips": 13,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.10451851851851852,
+        "delta_pp": -0.022222222222222223
+      },
+      "all": {
+        "correct": 18486,
+        "noisy_correct": 18536,
+        "flips": 2837,
+        "changed_ids": 7582,
+        "maps_changed": 26,
+        "pairs_with_flips": 26,
+        "pairs": 36,
+        "queries": 27000,
+        "slots": 55296,
+        "d": 0.10507407407407407,
+        "delta_pp": 0.18518518518518517
+      }
+    },
+    "modal": {
+      "static": {
+        "correct": 9322,
+        "noisy_correct": 9300,
+        "flips": 910,
+        "changed_ids": 2009,
+        "maps_changed": 13,
+        "pairs_with_flips": 13,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.0674074074074074,
+        "delta_pp": -0.16296296296296298
+      },
+      "frequency": {
+        "correct": 9258,
+        "noisy_correct": 9311,
+        "flips": 1021,
+        "changed_ids": 2175,
+        "maps_changed": 13,
+        "pairs_with_flips": 13,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.07562962962962963,
+        "delta_pp": 0.3925925925925926
+      },
+      "all": {
+        "correct": 18580,
+        "noisy_correct": 18611,
+        "flips": 1931,
+        "changed_ids": 4184,
+        "maps_changed": 26,
+        "pairs_with_flips": 26,
+        "pairs": 36,
+        "queries": 27000,
+        "slots": 55296,
+        "d": 0.07151851851851852,
+        "delta_pp": 0.11481481481481481
+      }
+    },
+    "fixed": {
+      "static": {
+        "correct": 8990,
+        "noisy_correct": 8990,
+        "flips": 0,
+        "changed_ids": 0,
+        "maps_changed": 0,
+        "pairs_with_flips": 0,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.0,
+        "delta_pp": 0.0
+      },
+      "frequency": {
+        "correct": 9049,
+        "noisy_correct": 9049,
+        "flips": 0,
+        "changed_ids": 0,
+        "maps_changed": 0,
+        "pairs_with_flips": 0,
+        "pairs": 18,
+        "queries": 13500,
+        "slots": 27648,
+        "d": 0.0,
+        "delta_pp": 0.0
+      },
+      "all": {
+        "correct": 18039,
+        "noisy_correct": 18039,
+        "flips": 0,
+        "changed_ids": 0,
+        "maps_changed": 0,
+        "pairs_with_flips": 0,
+        "pairs": 36,
+        "queries": 27000,
+        "slots": 55296,
+        "d": 0.0,
+        "delta_pp": 0.0
+      }
+    }
+  },
+  "supported": true,
+  "relative_drop": 0.6339336492890995
+}

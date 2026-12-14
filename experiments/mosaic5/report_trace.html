@@ -1,0 +1,80 @@
+<section id="trace" class="section">
+  <p class="eyebrow">Интерактивная модель</p>
+  <h2>От пикселя до решения</h2>
+  <p class="lead" id="traceIntro"></p>
+  <div class="lab">
+    <div class="tools">
+      <label>Задача<select id="case"></select></label>
+      <label>Карта<select id="method"></select></label>
+      <label>Вмешательство<select id="variant">
+        <option value="base">Оригинал</option><option value="within">Внутри четвертей</option>
+        <option value="across">По всему полю</option><option value="gray">Без цвета</option>
+        <option value="rb">Красный ↔ синий</option></select></label>
+      <button id="traceReset" class="minor">Сбросить</button>
+    </div>
+    <div id="samples"></div>
+    <div id="ribbon" aria-label="Путь сигнала"></div>
+    <div class="reader">
+      <div>
+        <div class="labTitle">Вход <span>32 × 32 × 3</span></div>
+        <canvas id="picture" width="512" height="512" tabindex="0" aria-label="Выбор пикселя мышью или стрелками"></canvas>
+        <div id="rgbTools"><select id="color" aria-label="Канал"><option value="0">R</option><option value="1">G</option><option value="2">B</option></select>
+          <label><input type="checkbox" id="sens"> Чувствительность</label></div>
+        <div class="numbers" id="pixel"></div>
+      </div>
+      <div class="bodyView">
+        <div class="labTitle">Граф <span id="resolution">8 × 8 позиций</span></div>
+        <div id="film"></div>
+        <div class="legend"><span class="pos">усиливает</span><span class="neg">ослабляет</span><span class="anc">предки</span><span class="chain">путь</span></div>
+        <p id="pathNote" class="small"></p>
+      </div>
+      <div>
+        <div class="labTitle">Логиты <span id="result"></span></div>
+        <div id="scores"></div>
+        <div class="numbers" id="pooling"></div>
+      </div>
+    </div>
+    <div class="caseText">
+      <div><strong id="decisionHeading"></strong><p id="decisionNote"></p></div>
+      <div><button class="minor" id="knockout">Скрыть выбранный патч 4 × 4</button>
+        <p id="knockoutNote" aria-live="polite"></p></div>
+    </div>
+    <p class="helper">Выберите пиксель, затем уровень или узел на сетке. Нажмите на класс, чтобы проследить его логит. Стрелки на входной картинке перемещают выбранный пиксель.</p>
+    <div class="inspector">
+      <div>
+        <div class="labTitle">Связь <span id="routeLabel"></span></div>
+        <div class="edge">
+          <div id="stencil"></div>
+          <div id="routeMath" class="numbers"></div>
+        </div>
+        <div id="nodeMath"></div>
+        <div id="weightMath" class="small"></div>
+      </div>
+      <div>
+        <div class="labTitle">Состав <span id="typeTitle"></span></div>
+        <div id="lineage"></div>
+        <p id="lineageHint" class="small"></p>
+      </div>
+    </div>
+    <div class="reuse">
+      <div class="labTitle">Все вызовы <select id="port" aria-label="Выбрать тип"></select></div>
+      <div id="reuseCounts"></div>
+      <div id="routeMap"></div>
+      <div class="legend"><span class="direct">прямой</span><span class="nested">вложенный</span><span class="chain">выбранный маршрут</span></div>
+      <p class="small" id="reuseText"></p>
+      <div id="otherTasks"></div>
+    </div>
+    <div class="note" id="mixExample" hidden>
+      <b>Почему одно ребро может ввести в заблуждение</b>
+      У кадра № 21 из CIFAR-10 в локальной ветви с ростом на уровне L1 переход из канала 7 (4, 10) в канал 6 (5, 11) даёт слагаемое −0,020210. Сумма по 1 024 применениям того же веса равна +0,047941. Для выбранного логита даже знак производной изменится, если учесть только одно место.
+      <p><button class="minor" id="showMix">Показать этот вес в схеме</button></p>
+    </div>
+    <details><summary>Как читать и проверять эту схему</summary>
+      <p>Браузер декодирует веса и жёсткие карты, заново вычисляет все активации и градиенты. На каждой сетке показан один канал. Насыщенность отражает абсолютную величину произведения активации на производную выбранного логита по этой активации. Шкала своя у каждой сетки. Это локальная чувствительность. Только у последнего уровня сумма таких произведений вместе со сдвигом головы точно даёт логит.</p>
+      <p>При выборе пикселя путь идёт по одной ветви через все уровни. На каждом шаге выбирается пространственное ребро с наибольшим модулем произведения веса на производную по входу нелинейности. При выборе узла сначала ищутся его предки по величине слагаемого. Остаточные связи участвуют в прямом проходе, градиенте и подсветке предков. Выделенный путь служит примером и не объясняет решение целиком.</p>
+      <p>Координаты и номера каналов начинаются с нуля. Позиция указана как (строка, столбец). Карта показывает все четыре группы входов и все выходные каналы. Каждый выбор используется <span id="tiles">на 64 позициях</span> и на всех каналах группы. Прямой и вложенный вызовы используют одни и те же веса. Порт вложенного типа может вызываться несколько раз внутри одного выбора.</p>
+      <p>Изображения выбраны по первой карте из списка. Показаны первые верный и ошибочный ответы для двух разных истинных классов каждого исхода. Все ветви видят одни и те же примеры. Переключение между ними не меняет поддержку. Преобразования для отдельных картинок иллюстрируют поведение замороженных моделей и не используются для выбора модели.</p>
+      <div id="traceMeta" class="numbers"></div>
+    </details>
+  </div>
+</section>

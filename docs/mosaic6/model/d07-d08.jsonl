@@ -1,0 +1,8 @@
+{"changes_fixed":391,"changes_refit":410,"delta_fixed":-0.044444,"delta_refit":-0.733333,"inherited":6,"inner":"identity","k":20,"n":6,"plan":"a12","recipe":0,"sites":12}
+{"changes_fixed":306,"changes_refit":338,"delta_fixed":0.488889,"delta_refit":-0.066667,"inherited":6,"inner":"silu","k":20,"n":6,"plan":"a12","recipe":0,"sites":12}
+{"changes_fixed":237,"changes_refit":262,"delta_fixed":0.266667,"delta_refit":-0.111111,"inherited":4,"inner":"identity","k":20,"n":6,"plan":"a12","recipe":1,"sites":8}
+{"changes_fixed":306,"changes_refit":338,"delta_fixed":0.488889,"delta_refit":-0.066667,"inherited":6,"inner":"silu","k":20,"n":6,"plan":"a12","recipe":1,"sites":12}
+{"changes_fixed":236,"changes_refit":253,"delta_fixed":0.488889,"delta_refit":0.222222,"inherited":4,"inner":"identity","k":20,"n":6,"plan":"a13","recipe":0,"sites":8}
+{"changes_fixed":312,"changes_refit":338,"delta_fixed":0.777778,"delta_refit":0.511111,"inherited":6,"inner":"silu","k":20,"n":6,"plan":"a13","recipe":0,"sites":12}
+{"changes_fixed":238,"changes_refit":269,"delta_fixed":0.444444,"delta_refit":0.111111,"inherited":4,"inner":"identity","k":20,"n":6,"plan":"a13","recipe":1,"sites":8}
+{"changes_fixed":303,"changes_refit":319,"delta_fixed":0.755556,"delta_refit":0.555556,"inherited":6,"inner":"silu","k":20,"n":6,"plan":"a13","recipe":1,"sites":12}

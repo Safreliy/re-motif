@@ -1,0 +1,17 @@
+{
+  "html_sha256": "0dcecd02da2f34c98fc662d80553c8b658354d72f28d68d26cca4ae58f804029",
+  "checked": {
+    "matrix": 12,
+    "effect": 10,
+    "interval": 376,
+    "top1": 26,
+    "pair": 14,
+    "category": 64,
+    "class": 400,
+    "supports": 48,
+    "methods": 208,
+    "effects_by_k": 40,
+    "CNN": 40
+  },
+  "total": 1238
+}

@@ -1,0 +1,193 @@
+{
+  "all": {
+    "summary": {
+      "hard": 65.19259259259259,
+      "correct": 8801,
+      "n": 13500,
+      "fit_s": 0.5415552589628432,
+      "train": 82.23333723015256,
+      "gap": 17.040744637559968
+    },
+    "sources": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 2169,
+        "total": 15360,
+        "source_seconds_after_resume": 10.401084184646606
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 1209,
+        "total": 15360,
+        "source_seconds_after_resume": 9.654000520706177
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 2171,
+        "total": 15360,
+        "source_seconds_after_resume": 8.788141965866089
+      }
+    ],
+    "relative_to_random": {
+      "c10": {
+        "delta": 0.014814814814812394,
+        "changed": 827,
+        "wins": 317,
+        "losses": 316
+      },
+      "c11": {
+        "delta": 0.42962962962963047,
+        "changed": 1369,
+        "wins": 501,
+        "losses": 472
+      },
+      "all": {
+        "delta": 0.22222222222221433,
+        "changed": 2196,
+        "wins": 818,
+        "losses": 788
+      }
+    }
+  },
+  "gradient": {
+    "summary": {
+      "hard": 64.94814814814815,
+      "correct": 8768,
+      "n": 13500,
+      "fit_s": 0.5430665148629082,
+      "train": 82.97778136200375,
+      "gap": 18.029633213855604
+    },
+    "sources": [
+      {
+        "accepted": [
+          0,
+          6
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0062236785888671875,
+        "hold_pp": 0.8800029754638672,
+        "composite_uses": 2567,
+        "total": 15360,
+        "source_seconds_after_resume": 9.139353513717651
+      },
+      {
+        "accepted": [
+          0,
+          8
+        ],
+        "bits": 178,
+        "hold_ce_improvement": 0.010162651538848877,
+        "hold_pp": 0.3600001335144043,
+        "composite_uses": 1746,
+        "total": 15360,
+        "source_seconds_after_resume": 9.450538396835327
+      },
+      {
+        "accepted": [
+          1,
+          8
+        ],
+        "bits": 178,
+        "hold_ce_improvement": 0.006947696208953857,
+        "hold_pp": 0.04000067710876465,
+        "composite_uses": 2679,
+        "total": 15360,
+        "source_seconds_after_resume": 9.51613450050354
+      }
+    ],
+    "relative_to_random": {
+      "c10": {
+        "delta": 0.04444444444443718,
+        "changed": 1281,
+        "wins": 504,
+        "losses": 501
+      },
+      "c11": {
+        "delta": -0.08888888888888857,
+        "changed": 2046,
+        "wins": 724,
+        "losses": 730
+      },
+      "all": {
+        "delta": -0.022222222222225696,
+        "changed": 3327,
+        "wins": 1228,
+        "losses": 1231
+      }
+    }
+  },
+  "random": {
+    "summary": {
+      "hard": 64.97037037037038,
+      "correct": 8771,
+      "n": 13500,
+      "fit_s": 0.5417156087027656,
+      "train": 82.56667024559445,
+      "gap": 17.596299875224076
+    },
+    "sources": [
+      {
+        "accepted": [
+          0
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.0013601183891296387,
+        "hold_pp": 0.279998779296875,
+        "composite_uses": 2450,
+        "total": 15360,
+        "source_seconds_after_resume": 9.05322265625
+      },
+      {
+        "accepted": [
+          5,
+          11
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0014123320579528809,
+        "hold_pp": 0.7200002670288086,
+        "composite_uses": 1589,
+        "total": 15360,
+        "source_seconds_after_resume": 10.065191507339478
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 2171,
+        "total": 15360,
+        "source_seconds_after_resume": 9.268040657043457
+      }
+    ],
+    "relative_to_random": {
+      "c10": {
+        "delta": 0.0,
+        "changed": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "c11": {
+        "delta": 0.0,
+        "changed": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "all": {
+        "delta": 0.0,
+        "changed": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  }
+}

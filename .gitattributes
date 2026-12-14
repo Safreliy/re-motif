@@ -1,0 +1,6 @@
+# Preserve the exact study snapshots and checksums across Git platforms.
+REPORT-MOSAIC*.html -text
+experiments/mosaic6/** -text
+docs/mosaic6/** -text
+experiments/mosaic5/** -text
+docs/mosaic5/** -text

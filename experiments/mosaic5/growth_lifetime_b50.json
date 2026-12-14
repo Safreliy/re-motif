@@ -1,0 +1,246 @@
+{
+  "spatial_static": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "round1": {
+      "action": "rewire",
+      "accepted": 1,
+      "no_loss_gain": 58,
+      "price": 0,
+      "beaten": 1,
+      "unique_within_stages": 30,
+      "rounds_changed_by_price": 0
+    },
+    "round2": {
+      "action": "rewire",
+      "accepted": 0,
+      "no_loss_gain": 60,
+      "price": 0,
+      "beaten": 0,
+      "unique_within_stages": 30,
+      "rounds_changed_by_price": 0
+    }
+  },
+  "spatial_growth": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "round1": {
+      "action": "grow",
+      "accepted": 9,
+      "no_loss_gain": 47,
+      "price": 1,
+      "beaten": 3,
+      "unique_within_stages": 60,
+      "rounds_changed_by_price": 0
+    },
+    "generation1": {
+      "proposed": 60,
+      "accepted": 9,
+      "absent_in": [],
+      "after_200": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 7740,
+        "nested_calls": 0
+      },
+      "after_400": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 7740,
+        "nested_calls": 5030
+      },
+      "source": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 8641,
+        "nested_calls": 5664
+      },
+      "prior": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 774,
+        "nested_calls": 503
+      }
+    },
+    "round2": {
+      "action": "grow",
+      "accepted": 6,
+      "no_loss_gain": 52,
+      "price": 0,
+      "beaten": 2,
+      "unique_within_stages": 60,
+      "rounds_changed_by_price": 0
+    },
+    "generation2": {
+      "proposed": 60,
+      "accepted": 6,
+      "absent_in": [
+        1
+      ],
+      "after_200": {
+        "exist": 0,
+        "used": 0,
+        "unused": [],
+        "direct_calls": 0,
+        "nested_calls": 0
+      },
+      "after_400": {
+        "exist": 6,
+        "used": 6,
+        "unused": [],
+        "direct_calls": 5030,
+        "nested_calls": 0
+      },
+      "source": {
+        "exist": 6,
+        "used": 6,
+        "unused": [],
+        "direct_calls": 5664,
+        "nested_calls": 0
+      },
+      "prior": {
+        "exist": 6,
+        "used": 6,
+        "unused": [],
+        "direct_calls": 503,
+        "nested_calls": 0
+      }
+    }
+  },
+  "local_static": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "round1": {
+      "action": "rewire",
+      "accepted": 0,
+      "no_loss_gain": 60,
+      "price": 0,
+      "beaten": 0,
+      "unique_within_stages": 30,
+      "rounds_changed_by_price": 0
+    },
+    "round2": {
+      "action": "rewire",
+      "accepted": 1,
+      "no_loss_gain": 58,
+      "price": 0,
+      "beaten": 1,
+      "unique_within_stages": 30,
+      "rounds_changed_by_price": 0
+    }
+  },
+  "local_growth": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "round1": {
+      "action": "grow",
+      "accepted": 9,
+      "no_loss_gain": 45,
+      "price": 0,
+      "beaten": 6,
+      "unique_within_stages": 60,
+      "rounds_changed_by_price": 0
+    },
+    "generation1": {
+      "proposed": 60,
+      "accepted": 9,
+      "absent_in": [],
+      "after_200": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 7620,
+        "nested_calls": 0
+      },
+      "after_400": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 7620,
+        "nested_calls": 5760
+      },
+      "source": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 8421,
+        "nested_calls": 6174
+      },
+      "prior": {
+        "exist": 9,
+        "used": 9,
+        "unused": [],
+        "direct_calls": 762,
+        "nested_calls": 576
+      }
+    },
+    "round2": {
+      "action": "grow",
+      "accepted": 6,
+      "no_loss_gain": 52,
+      "price": 0,
+      "beaten": 2,
+      "unique_within_stages": 60,
+      "rounds_changed_by_price": 0
+    },
+    "generation2": {
+      "proposed": 60,
+      "accepted": 6,
+      "absent_in": [
+        0
+      ],
+      "after_200": {
+        "exist": 0,
+        "used": 0,
+        "unused": [],
+        "direct_calls": 0,
+        "nested_calls": 0
+      },
+      "after_400": {
+        "exist": 6,
+        "used": 6,
+        "unused": [],
+        "direct_calls": 5760,
+        "nested_calls": 0
+      },
+      "source": {
+        "exist": 6,
+        "used": 6,
+        "unused": [],
+        "direct_calls": 6174,
+        "nested_calls": 0
+      },
+      "prior": {
+        "exist": 6,
+        "used": 6,
+        "unused": [],
+        "direct_calls": 576,
+        "nested_calls": 0
+      }
+    }
+  }
+}

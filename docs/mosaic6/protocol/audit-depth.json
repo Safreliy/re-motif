@@ -1,0 +1,31 @@
+{
+  "plans": 6,
+  "scores": {
+    "models": 648,
+    "current_logits": 5040000,
+    "retention_logits": 756000,
+    "candidates": 0,
+    "selected": 0,
+    "births": 0
+  },
+  "classes": {
+    "models": 648,
+    "checkpoint_predictions": 5040000,
+    "correct": 2461444
+  },
+  "mismatches": 0,
+  "inputs_sha256": {
+    "u20s00classes.jsonl.gz": "e22ecb3ad34fb5c27f3454d9b82f1221a72da6fdb0d41bdd28eeed4e447a1208",
+    "u20s00scores.jsonl.gz": "6a5d7a2318df10a5541df51c553bafcce97e7c8353bb404046e73220d831cd17",
+    "u20s01classes.jsonl.gz": "c61ec4b63482ef35c4ead386fe8b6f9b07098b649feea762d901ece24a2cbe32",
+    "u20s01scores.jsonl.gz": "ea479b0e557543fd99fbf5ef5c32af5d7cd62332b5f9952e44171317404206f5",
+    "u20s02classes.jsonl.gz": "f845193a403d3b431cbdad277a28ff5dd4a2b3c0829c46ce542eb6b611f02164",
+    "u20s02scores.jsonl.gz": "c59839488c7e010c94c3f5422f9f0e6bdcb477d86ce3d7b08a71b9c7714692f9",
+    "u100s00classes.jsonl.gz": "4735ff0193560f86983a2c26f443d093cf11e5ea40e2e97cf62aa4aaad1036b1",
+    "u100s00scores.jsonl.gz": "7e27ce4d42bf4c081c6c33026c1854469a98f459e70949a3fd6be58de7c16a51",
+    "u100s01classes.jsonl.gz": "d2f3cfb9100a5a8321d230aa83944895c9486924c728a502a9ecd12a62f8d8d3",
+    "u100s01scores.jsonl.gz": "82ff96017015d8aa4728963e9640621b500dd4bda6e62e73b12f8c3860fb4dc0",
+    "u100s02classes.jsonl.gz": "d042bd580d155ad4959f3089c43d5d91ead889ce7d68e9237829ddd5a4a23875",
+    "u100s02scores.jsonl.gz": "76f8861fa66b82f0f5b9fa849635f1c999fbdf66a9ca27f7e20edd57144d123d"
+  }
+}

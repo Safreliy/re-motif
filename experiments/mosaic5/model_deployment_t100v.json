@@ -1,0 +1,124 @@
+{
+  "history": {
+    "split": "test",
+    "plans": [
+      "t100v0",
+      "t100v1",
+      "t100v2",
+      "t100v3",
+      "t100v4"
+    ],
+    "maps": 270,
+    "paired": 135,
+    "sources": 5,
+    "methods": [
+      {
+        "method": "free",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 271,
+        "last_vs_mode": 4814,
+        "changed": 11062,
+        "grown": 4053
+      },
+      {
+        "method": "free",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 2071,
+        "last_vs_mode": 36831,
+        "changed": 84638,
+        "grown": 32182
+      },
+      {
+        "method": "randomize",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 279,
+        "last_vs_mode": 4754,
+        "changed": 10995,
+        "grown": 3907
+      },
+      {
+        "method": "randomize",
+        "k": 100,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 120,
+        "dataset": "c100",
+        "slots": 184320,
+        "ties": 1980,
+        "last_vs_mode": 36241,
+        "changed": 83138,
+        "grown": 32115
+      }
+    ]
+  },
+  "deployment": {
+    "t100v0": {
+      "archive": "f4a46c7e8ecff7057c119358cbebe04e0f3c96a938ebfd06976d3b40eb9dade4",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t100v1": {
+      "archive": "e40e3d6f6c593770b3435081a057d4d74905f1e01496738233d92436949da8a7",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t100v2": {
+      "archive": "f8797873885a2cd9091fcd65e8ae45f56dec26702791b96b4abe0e186344ec67",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t100v3": {
+      "archive": "4507737a2d00d633df99fe975e33b4bee09741c99f4e11a8ba0775e4c57e0103",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    },
+    "t100v4": {
+      "archive": "636b8a6fc526960a447727caed0571c7676e11ee9f351c6dd370533ed0a26b5d",
+      "checked": {
+        "discrete": 27,
+        "fixed": 27,
+        "free": 27,
+        "randomize": 27
+      }
+    }
+  }
+}

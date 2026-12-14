@@ -1,0 +1,475 @@
+{
+  "torch": "2.15.0+cpu",
+  "rows": [
+    {
+      "id": "frequency_modal_c10_100_0_0",
+      "plan": "replay27",
+      "train_correct": 452,
+      "train_n": 500,
+      "n": 750,
+      "changed": 507,
+      "composite": 347,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 5.7220458984375e-06
+    },
+    {
+      "id": "frequency_modal_c11_100_0_0",
+      "plan": "replay27",
+      "train_correct": 406,
+      "train_n": 500,
+      "n": 750,
+      "changed": 558,
+      "composite": 357,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 4.291534423828125e-06
+    },
+    {
+      "id": "static_modal_c10_100_0_0",
+      "plan": "replay27",
+      "train_correct": 446,
+      "train_n": 500,
+      "n": 750,
+      "changed": 557,
+      "composite": 0,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 1.049041748046875e-05
+    },
+    {
+      "id": "static_modal_c11_100_0_0",
+      "plan": "replay27",
+      "train_correct": 410,
+      "train_n": 500,
+      "n": 750,
+      "changed": 574,
+      "composite": 0,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 5.7220458984375e-06
+    },
+    {
+      "id": "local_frequency_c10_100_0_0",
+      "plan": "replay11",
+      "train_correct": 430,
+      "train_n": 500,
+      "n": 750,
+      "changed": 343,
+      "composite": 84,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 7.152557373046875e-06
+    },
+    {
+      "id": "local_frequency_c11_100_0_0",
+      "plan": "replay11",
+      "train_correct": 371,
+      "train_n": 500,
+      "n": 750,
+      "changed": 333,
+      "composite": 70,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 1.1444091796875e-05
+    },
+    {
+      "id": "local_static_c10_100_0_0",
+      "plan": "replay11",
+      "train_correct": 425,
+      "train_n": 500,
+      "n": 750,
+      "changed": 310,
+      "composite": 0,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 1.239776611328125e-05
+    },
+    {
+      "id": "local_static_c11_100_0_0",
+      "plan": "replay11",
+      "train_correct": 366,
+      "train_n": 500,
+      "n": 750,
+      "changed": 304,
+      "composite": 0,
+      "routes": 1536,
+      "prior_mismatch": 0,
+      "pred_mismatch": 0,
+      "max_logit_error": 8.851289749145508e-06
+    }
+  ],
+  "diagnostics": {
+    "local_frequency_c10": {
+      "node": [
+        0,
+        3,
+        3
+      ],
+      "mixed": 5.960464477539063e-08,
+      "reachable": 48,
+      "grad": [
+        8.38767147064209,
+        0.0
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.49759615384615385,
+        "complete": 0.0,
+        "by_class": [
+          0.5,
+          0.4951923076923077
+        ],
+        "rms": 5.890990771991689e-08
+      },
+      "decisions": {
+        "base": [
+          566,
+          0
+        ],
+        "within": [
+          566,
+          0
+        ],
+        "across": [
+          506,
+          153
+        ],
+        "rb": [
+          327,
+          385
+        ],
+        "gray": [
+          454,
+          231
+        ]
+      }
+    },
+    "local_static_c11": {
+      "node": [
+        3,
+        3,
+        3
+      ],
+      "mixed": -7.450580596923828e-08,
+      "reachable": 48,
+      "grad": [
+        21.02927589416504,
+        0.0
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.48197115384615385,
+        "complete": 0.0,
+        "by_class": [
+          0.6009615384615384,
+          0.3629807692307692
+        ],
+        "rms": 2.2734246181659288e-08
+      },
+      "decisions": {
+        "base": [
+          440,
+          0
+        ],
+        "within": [
+          440,
+          0
+        ],
+        "across": [
+          342,
+          275
+        ],
+        "rb": [
+          285,
+          379
+        ],
+        "gray": [
+          352,
+          289
+        ]
+      }
+    },
+    "frequency_modal_c11": {
+      "node": [
+        6,
+        4,
+        4
+      ],
+      "mixed": -1.620975136756897,
+      "reachable": 3072,
+      "grad": [
+        2.677051067352295,
+        10.419814109802246
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.8725961538461539,
+        "complete": 0.5625,
+        "by_class": [
+          0.8605769230769231,
+          0.8846153846153846
+        ],
+        "rms": 0.7960509619392983
+      },
+      "decisions": {
+        "base": [
+          486,
+          0
+        ],
+        "within": [
+          313,
+          376
+        ],
+        "across": [
+          246,
+          469
+        ],
+        "rb": [
+          310,
+          386
+        ],
+        "gray": [
+          400,
+          268
+        ]
+      }
+    },
+    "local_static_c10": {
+      "node": [
+        16,
+        3,
+        3
+      ],
+      "mixed": -5.960464477539063e-08,
+      "reachable": 48,
+      "grad": [
+        12.021122932434082,
+        0.0
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.4951923076923077,
+        "complete": 0.0,
+        "by_class": [
+          0.4567307692307692,
+          0.5336538461538461
+        ],
+        "rms": 3.104607827676073e-08
+      },
+      "decisions": {
+        "base": [
+          569,
+          0
+        ],
+        "within": [
+          569,
+          0
+        ],
+        "across": [
+          496,
+          169
+        ],
+        "rb": [
+          357,
+          368
+        ],
+        "gray": [
+          459,
+          241
+        ]
+      }
+    },
+    "local_frequency_c11": {
+      "node": [
+        63,
+        3,
+        3
+      ],
+      "mixed": 1.043081283569336e-07,
+      "reachable": 48,
+      "grad": [
+        33.98658752441406,
+        0.0
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.4951923076923077,
+        "complete": 0.0,
+        "by_class": [
+          0.5,
+          0.49038461538461536
+        ],
+        "rms": 2.627473042523318e-08
+      },
+      "decisions": {
+        "base": [
+          433,
+          0
+        ],
+        "within": [
+          433,
+          0
+        ],
+        "across": [
+          336,
+          289
+        ],
+        "rb": [
+          292,
+          376
+        ],
+        "gray": [
+          335,
+          294
+        ]
+      }
+    },
+    "static_modal_c11": {
+      "node": [
+        55,
+        3,
+        4
+      ],
+      "mixed": 0.6714924573898315,
+      "reachable": 3072,
+      "grad": [
+        1.8997465372085571,
+        3.809492826461792
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.8737980769230769,
+        "complete": 0.5865384615384616,
+        "by_class": [
+          0.875,
+          0.8725961538461539
+        ],
+        "rms": 0.8486815296700506
+      },
+      "decisions": {
+        "base": [
+          469,
+          0
+        ],
+        "within": [
+          325,
+          350
+        ],
+        "across": [
+          245,
+          462
+        ],
+        "rb": [
+          318,
+          371
+        ],
+        "gray": [
+          382,
+          272
+        ]
+      }
+    },
+    "frequency_modal_c10": {
+      "node": [
+        46,
+        3,
+        3
+      ],
+      "mixed": -2.2948830127716064,
+      "reachable": 3072,
+      "grad": [
+        1.3190478086471558,
+        0.45656993985176086
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.9326923076923077,
+        "complete": 0.7788461538461539,
+        "by_class": [
+          0.9302884615384616,
+          0.9350961538461539
+        ],
+        "rms": 0.9075116048919762
+      },
+      "decisions": {
+        "base": [
+          553,
+          0
+        ],
+        "within": [
+          458,
+          217
+        ],
+        "across": [
+          374,
+          318
+        ],
+        "rb": [
+          326,
+          370
+        ],
+        "gray": [
+          439,
+          253
+        ]
+      }
+    },
+    "static_modal_c10": {
+      "node": [
+        51,
+        3,
+        3
+      ],
+      "mixed": -2.4655303955078125,
+      "reachable": 3072,
+      "grad": [
+        0.9000834822654724,
+        0.24547749757766724
+      ],
+      "relation": {
+        "n": 832,
+        "accuracy": 0.9026442307692307,
+        "complete": 0.6682692307692307,
+        "by_class": [
+          0.8990384615384616,
+          0.90625
+        ],
+        "rms": 0.8821938021972181
+      },
+      "decisions": {
+        "base": [
+          572,
+          0
+        ],
+        "within": [
+          483,
+          182
+        ],
+        "across": [
+          375,
+          319
+        ],
+        "rb": [
+          334,
+          373
+        ],
+        "gray": [
+          431,
+          272
+        ]
+      }
+    }
+  },
+  "fully_repeated": [
+    "frequency_modal_c10",
+    "frequency_modal_c11"
+  ]
+}

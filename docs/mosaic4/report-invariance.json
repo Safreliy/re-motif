@@ -1,0 +1,114 @@
+{
+  "f02/free_grow/across": {
+    "changed": 19999,
+    "correct": 13689,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "f02/free_grow/gray": {
+    "changed": 14423,
+    "correct": 16222,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "f02/free_grow/rb": {
+    "changed": 20056,
+    "correct": 12714,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "f02/free_grow/within": {
+    "changed": 0,
+    "correct": 20578,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "f02/free_static/across": {
+    "changed": 20108,
+    "correct": 13766,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "f02/free_static/gray": {
+    "changed": 14468,
+    "correct": 16224,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "f02/free_static/rb": {
+    "changed": 19552,
+    "correct": 13061,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "f02/free_static/within": {
+    "changed": 0,
+    "correct": 20529,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_grow/across": {
+    "changed": 19908,
+    "correct": 13443,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_grow/gray": {
+    "changed": 14744,
+    "correct": 15903,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_grow/rb": {
+    "changed": 20215,
+    "correct": 12423,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_grow/within": {
+    "changed": 0,
+    "correct": 20592,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_static/across": {
+    "changed": 20065,
+    "correct": 13274,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_static/gray": {
+    "changed": 14690,
+    "correct": 15709,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_static/rb": {
+    "changed": 19851,
+    "correct": 12706,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  },
+  "h02/free_static/within": {
+    "changed": 0,
+    "correct": 20333,
+    "diff_gpu": 0,
+    "n": 37500,
+    "runs": 30
+  }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>Neural Mosaic VI · Нелинейная иерархия и накопительный перенос</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<a class="skip" href="#main">К результатам</a>
+<header>
+<div class="navwrap">
+<a class="brand" href="#start"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Mosaic <b>VI</b></a>
+<nav aria-label="Разделы">
+<a href="#main">Эффекты</a><a href="#design">Опыт</a><a href="#memory">Память</a>
+<a href="#adapt">Перенос</a><a href="#cost">Затраты</a><a href="#mechanism">Механизм</a>
+<a href="#trace">Вызовы</a><a href="#errors">Ошибки</a><a href="#search">Поиск</a><a href="#audit">Аудит</a>
+</nav>
+</div>
+</header>
+<noscript>Для встроенных графиков и запуска модели включите JavaScript. Все данные находятся в этом файле, сеть не требуется.</noscript>
+<div id="start" class="cover">
+<div class="covergrid wrap">
+<div>
+<div class="overline">Neural Mosaic · Исследование VI</div>
+<h1>Что запоминает<br>библиотека<br>нейронных блоков?</h1>
+<p class="lead">После каждой задачи сеть может передать следующей и общий набор весов, и программы, которые ими пользуются. Проверяем, что даёт такой опыт и как на него влияют активации внутри программ.</p>
+<div class="links"><a href="#main" class="primary">Смотреть результаты ↓</a><a href="#trace">Пройти от RGB до логита ↗</a></div>
+</div>
+<div id="coverArt" aria-label="Два уровня вложения в реальной программе"></div>
+</div>
+</div>
+<main class="wrap">
+<div id="verdict"></div>
+<div class="scope" id="scope">
+<div><strong>Выборка</strong> <span id="scopeNote"></span></div>
+<div id="budget" class="switch" role="group" aria-label="Примеров на класс"></div>
+</div>
+<section id="main">
+<div class="eyebrow">01 &nbsp; · &nbsp; CIFAR-100</div>
+<h2>Нелинейность и накопление</h2>
+<p class="intro">У каждой архитектуры один исходный банк для обеих стратегий. Проба обучает только новую голову на фиксированных признаках. Затем разрешаем адаптацию. Главные разности считаем на T2…T8. У T1 ещё нет опыта других целевых задач.</p>
+<div id="effects"></div>
+<div id="table"></div>
+<details><summary>Как считали эффекты и неопределённость</summary>
+<div class="columns">
+<div><h4>Четыре парных разности</h4>
+<p>R означает сброс, C означает накопление. L заменяет внутренние активации тождественным отображением. N сохраняет их. Внешние активации остаются во всех вариантах.</p>
+<ul><li>Вклад N после адаптации равен ((NR − LR) + (NC − LC)) / 2.</li>
+<li>Перенос равен ((NC − NR) + (LC − LR)) / 2. Считаем его на пробе и после адаптации.</li>
+<li>Взаимодействие равно (NC − NR) − (LC − LR). Положительный знак означает более сильный эффект накопления в N.</li></ul></div>
+<div><h4>Что отражают интервалы</h4>
+<p>В каждом из 50 000 повторов независимо перевыбираем целые seed, порядки и задачи с возвращением. Сохраняем пары и позиции. Для CIFAR-10 перевыбираем только seed и порядки. Изображения фиксированы. Процентильные интервалы приближённые. Порядки заданы вручную, история задач зависит от порядка, а самих задач мало.</p>
+<p>К основной семье K20 относятся четыре разности и забывание двух ветвей. Для них используем поправку Бонферрони, уровень одного интервала 99,17%. Для первых трёх эффектов нужны оценка от +2 п.п. и нижняя граница выше нуля. У взаимодействия проверяем обе стороны. Для применимости накопления верхняя граница забывания должна быть не выше 2 п.п.</p></div>
+</div></details>
+</section>
+<section id="design">
+<div class="eyebrow">02 &nbsp; · &nbsp; Дизайн</div><h2>От источника к восьми задачам</h2>
+<div id="designData"></div>
+</section>
+<section id="memory">
+<div class="eyebrow">03 &nbsp; · &nbsp; Сохранение навыков</div><h2>Что осталось после следующей задачи</h2>
+<p class="intro">Каждая строка показывает состояние после очередного шага. Столбцы соответствуют порядку прихода задач. По диагонали видна точность сразу после обучения. Под ней видно, как меняется результат уже знакомой задачи.</p>
+<div id="retention"></div>
+</section>
+<section id="adapt">
+<div class="eyebrow">04 &nbsp; · &nbsp; Новые задачи</div><h2>Когда помогает предыдущий опыт</h2>
+<div id="transfer"></div>
+<h3>Сколько обновлений нужно</h3><div id="curves"></div>
+<h3>Внешний перенос на CIFAR-10</h3>
+<p>Здесь одна задача на десять классов. Сравниваем два старта — после всей цепочки CIFAR-100 и прямо от исходного банка. Используем те же K примеров на класс. Результаты двух наборов считаем раздельно.</p>
+<div id="external"></div>
+</section>
+<section id="cost">
+<div class="eyebrow">05 &nbsp; · &nbsp; Цена опыта</div><h2>Время, параметры и хранение</h2><div id="resources"></div>
+</section>
+<section id="mechanism">
+<div class="eyebrow">06 &nbsp; · &nbsp; Причины</div><h2>Что происходит внутри блока</h2>
+<div id="mechanismData"></div>
+</section>
+<section id="trace">
+<div class="eyebrow">07 &nbsp; · &nbsp; Живая модель</div><h2>От RGB до логита</h2>
+<p class="intro">Панель K20 · seed 0. Прямой проход и производные считаются в браузере. Выберите пример, уровень, экземпляр блока или вес. Можно убрать внутреннюю активацию сразу во всех ссылках на один тип и увидеть, как меняются признаки и ответ.</p>
+<div id="worked"></div><div id="viewer"></div>
+</section>
+<section id="errors">
+<div class="eyebrow">08 &nbsp; · &nbsp; Разбор ошибок</div><h2>Какие решения поменялись</h2><div id="errorData"></div>
+</section>
+<section id="search">
+<div class="eyebrow">09 &nbsp; · &nbsp; Разработка</div><h2>Как менялась гипотеза</h2><div id="journal"></div>
+</section>
+<section id="audit">
+<div class="eyebrow">10 &nbsp; · &nbsp; Проверка</div><h2>Воспроизведение и ограничения</h2><div id="auditData"></div>
+</section>
+<footer><span>Neural Mosaic VI · re-motif</span><a href="#start">В начало ↑</a></footer>
+</main>
+<script id="evidence" type="application/json">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

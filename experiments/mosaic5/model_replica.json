@@ -1,0 +1,95 @@
+{
+  "by_origin": {
+    "original": {
+      "ties": 4252,
+      "last_differs": 76670,
+      "slots": 497664,
+      "history": 19906560,
+      "maps": 324
+    },
+    "retrained": {
+      "ties": 2944,
+      "last_differs": 53220,
+      "slots": 331776,
+      "history": 13271040,
+      "maps": 216
+    }
+  },
+  "by_seed": [
+    {
+      "seed": 0,
+      "used": "b50",
+      "source_repeats_matched": [
+        "s_frequency_0",
+        "s_local_frequency_0",
+        "s_local_static_0",
+        "s_static_0"
+      ],
+      "ties": 1322,
+      "last_differs": 23843,
+      "slots": 165888,
+      "history": 6635520,
+      "maps": 108
+    },
+    {
+      "seed": 1,
+      "used": "b50",
+      "source_repeats_matched": [
+        "s_frequency_1",
+        "s_local_frequency_1",
+        "s_local_static_1",
+        "s_static_1"
+      ],
+      "ties": 1475,
+      "last_differs": 26660,
+      "slots": 165888,
+      "history": 6635520,
+      "maps": 108
+    },
+    {
+      "seed": 2,
+      "used": "b50",
+      "source_repeats_matched": [
+        "s_frequency_2",
+        "s_local_frequency_2",
+        "s_local_static_2",
+        "s_static_2"
+      ],
+      "ties": 1455,
+      "last_differs": 26167,
+      "slots": 165888,
+      "history": 6635520,
+      "maps": 108
+    },
+    {
+      "seed": 3,
+      "used": "r03",
+      "source_repeats_matched": [
+        "s_frequency_3",
+        "s_local_frequency_3",
+        "s_local_static_3",
+        "s_static_3"
+      ],
+      "ties": 1400,
+      "last_differs": 25203,
+      "slots": 165888,
+      "history": 6635520,
+      "maps": 108
+    },
+    {
+      "seed": 4,
+      "used": "r04",
+      "source_repeats_matched": [
+        "s_frequency_4",
+        "s_local_frequency_4",
+        "s_local_static_4",
+        "s_static_4"
+      ],
+      "ties": 1544,
+      "last_differs": 28017,
+      "slots": 165888,
+      "history": 6635520,
+      "maps": 108
+    }
+  ]
+}

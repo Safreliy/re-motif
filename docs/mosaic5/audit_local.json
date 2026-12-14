@@ -1,0 +1,207 @@
+{
+  "b10": {
+    "c10": {
+      "hard_pct": {
+        "local_frequency": 72.54814814814814,
+        "local_static": 73.61481481481482,
+        "frequency_st": 74.16296296296296,
+        "static_st": 73.33333333333333
+      },
+      "space": {
+        "static": -0.2814814814814923,
+        "frequency": 1.614814814814821
+      },
+      "interaction": 1.8962962962963132
+    },
+    "c11": {
+      "hard_pct": {
+        "local_frequency": 57.06666666666667,
+        "local_static": 55.39259259259259,
+        "frequency_st": 59.525925925925925,
+        "static_st": 59.096296296296295
+      },
+      "space": {
+        "static": 3.7037037037037024,
+        "frequency": 2.4592592592592553
+      },
+      "interaction": -1.2444444444444471
+    },
+    "all": {
+      "hard_pct": {
+        "local_frequency": 64.80740740740741,
+        "local_static": 64.5037037037037,
+        "frequency_st": 66.84444444444445,
+        "static_st": 66.21481481481482
+      },
+      "space": {
+        "static": 1.7111111111111086,
+        "frequency": 2.037037037037038
+      },
+      "interaction": 0.3259259259259295
+    }
+  },
+  "b11": {
+    "c10": {
+      "hard_pct": {
+        "local_frequency": 75.21481481481482,
+        "local_static": 75.15555555555555,
+        "frequency_modal": 74.8,
+        "static_modal": 75.45185185185186
+      },
+      "space": {
+        "static": 0.2962962962963047,
+        "frequency": -0.4148148148148181
+      },
+      "interaction": -0.7111111111111228
+    },
+    "c11": {
+      "hard_pct": {
+        "local_frequency": 57.58518518518518,
+        "local_static": 57.6,
+        "frequency_modal": 62.355555555555554,
+        "static_modal": 62.65185185185185
+      },
+      "space": {
+        "static": 5.0518518518518505,
+        "frequency": 4.770370370370372
+      },
+      "interaction": -0.2814814814814781
+    },
+    "all": {
+      "hard_pct": {
+        "local_frequency": 66.4,
+        "local_static": 66.37777777777778,
+        "frequency_modal": 68.57777777777778,
+        "static_modal": 69.05185185185185
+      },
+      "space": {
+        "static": 2.6740740740740705,
+        "frequency": 2.177777777777777
+      },
+      "interaction": -0.49629629629629335
+    }
+  },
+  "b12": {
+    "c10": {
+      "hard_pct": {
+        "local_frequency": 75.05185185185185,
+        "local_static": 74.35555555555555,
+        "frequency_modal": 74.88888888888889,
+        "static_modal": 74.53333333333333
+      },
+      "space": {
+        "static": 0.17777777777777715,
+        "frequency": -0.16296296296296475
+      },
+      "interaction": -0.3407407407407419
+    },
+    "c11": {
+      "hard_pct": {
+        "local_frequency": 57.2,
+        "local_static": 56.8,
+        "frequency_modal": 60.903703703703705,
+        "static_modal": 60.666666666666664
+      },
+      "space": {
+        "static": 3.866666666666667,
+        "frequency": 3.7037037037037024
+      },
+      "interaction": -0.16296296296296475
+    },
+    "all": {
+      "hard_pct": {
+        "local_frequency": 66.12592592592593,
+        "local_static": 65.57777777777778,
+        "frequency_modal": 67.8962962962963,
+        "static_modal": 67.6
+      },
+      "space": {
+        "static": 2.0222222222222115,
+        "frequency": 1.7703703703703724
+      },
+      "interaction": -0.2518518518518391
+    }
+  },
+  "b13": {
+    "c10": {
+      "hard_pct": {
+        "local_frequency": 73.55555555555556,
+        "local_static": 73.88148148148149,
+        "frequency_st": 72.13333333333334,
+        "static_st": 72.45925925925926
+      },
+      "space": {
+        "static": -1.4222222222222314,
+        "frequency": -1.4222222222222172
+      },
+      "interaction": 1.4210854715202004e-14
+    },
+    "c11": {
+      "hard_pct": {
+        "local_frequency": 57.644444444444446,
+        "local_static": 56.2962962962963,
+        "frequency_st": 59.27407407407407,
+        "static_st": 58.75555555555555
+      },
+      "space": {
+        "static": 2.4592592592592553,
+        "frequency": 1.6296296296296262
+      },
+      "interaction": -0.829629629629629
+    },
+    "all": {
+      "hard_pct": {
+        "local_frequency": 65.6,
+        "local_static": 65.08888888888889,
+        "frequency_st": 65.70370370370371,
+        "static_st": 65.60740740740741
+      },
+      "space": {
+        "static": 0.518518518518519,
+        "frequency": 0.10370370370371518
+      },
+      "interaction": -0.41481481481480387
+    }
+  },
+  "b14": {
+    "c10": {
+      "hard_pct": {
+        "local_frequency": 74.66666666666667,
+        "local_static": 74.4888888888889,
+        "frequency_modal": 73.88148148148149,
+        "static_modal": 73.68888888888888
+      },
+      "space": {
+        "static": -0.8000000000000114,
+        "frequency": -0.7851851851851848
+      },
+      "interaction": 0.014814814814826605
+    },
+    "c11": {
+      "hard_pct": {
+        "local_frequency": 58.1037037037037,
+        "local_static": 57.79259259259259,
+        "frequency_modal": 60.785185185185185,
+        "static_modal": 60.87407407407407
+      },
+      "space": {
+        "static": 3.0814814814814824,
+        "frequency": 2.681481481481484
+      },
+      "interaction": -0.3999999999999986
+    },
+    "all": {
+      "hard_pct": {
+        "local_frequency": 66.38518518518518,
+        "local_static": 66.14074074074074,
+        "frequency_modal": 67.33333333333333,
+        "static_modal": 67.28148148148148
+      },
+      "space": {
+        "static": 1.140740740740739,
+        "frequency": 0.9481481481481495
+      },
+      "interaction": -0.19259259259258954
+    }
+  }
+}

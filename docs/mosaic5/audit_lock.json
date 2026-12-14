@@ -1,0 +1,478 @@
+{
+  "banks": 20,
+  "jobs": 120,
+  "unique_queries": 1000,
+  "support_k": 100,
+  "lock": "852aaa645e148ae8644d392efb6b35aeb7e893a415439c05881c2509025e6f03",
+  "query_plan": "3e4d78c3a2b6da5ea692de5ed9364343b04afc77c6f8a96823101e4411d01548",
+  "source_plan": "0d688838a9585ec0eeae73da3dfeb044c9fcd039d844fc545de2773da61c1eda",
+  "repeats": {
+    "s_static_0": "a22/s_static0.pt",
+    "s_frequency_0": "a22/s_frequency0.pt",
+    "s_local_static_0": "b10/s_local_static0.pt",
+    "s_local_frequency_0": "b10/s_local_frequency0.pt",
+    "s_static_1": "a22/s_static1.pt",
+    "s_frequency_1": "a22/s_frequency1.pt",
+    "s_local_static_1": "b10/s_local_static1.pt",
+    "s_local_frequency_1": "b10/s_local_frequency1.pt",
+    "s_static_2": "a22/s_static2.pt",
+    "s_frequency_2": "a22/s_frequency2.pt",
+    "s_local_static_2": "b10/s_local_static2.pt",
+    "s_local_frequency_2": "b10/s_local_frequency2.pt"
+  },
+  "streams": {
+    "0": [
+      "52040184582e019d80edde136f6a1c250821181ac1f5427aa8cf877cfef01046",
+      "d4252a0074b72ba77371d1ef3083d30e617c952b86336f4e25485d0e94f3b6e3",
+      "59db357a50a69bc0d9d203e417132eb37e2be56fbcc37299ef8861c184a446ca"
+    ],
+    "1": [
+      "ab84b5e669fc636f7766d48f7624d500b407f87071eed789a8469b6edcee651a",
+      "b727710515b44feee8144ec593c138b873eb276777a5f67e252cabe08087d7a3",
+      "ddc3cb3623a9ae8ef58ad9b3f571f72e5dd04fbe8a2b7b718e1273e443972e95"
+    ],
+    "2": [
+      "5ab524bf57340a94f099199760c6f03a7960fd7adb7b60223b4b14e127979774",
+      "609f04a0addc70823d59fd829a44be5b0d1374b4dbb0795e90b0fb436ede0f86",
+      "605b60a5d59e1068d8b81521855884b28d1d9037dd182702edb95c59bbe9316d"
+    ],
+    "3": [
+      "5eea031a6005eebe2bc319b79ce7635a158cfcc7d7a38ceac7bdb37cca178ad0",
+      "d257b1f93d28dc417ee88badaf29fc918604d41875d91ca99c6c98e1ae3c821e",
+      "edd5fd97d824802b9373239c9e2b2ba5b559f79bd7af04a9644ea89b30641333"
+    ],
+    "4": [
+      "9ca57944253e9e2949284df9b00b2b57aadf5d7681c23315201efe7d7a715fd3",
+      "62d1815656ba21ef2644761c17a1bf84c898bb99373f53e1033f4fbdcd9479e3",
+      "836303a684386363655834fb8582cf33f0d5d8e8f902bc25ec02a14a07b727f2"
+    ]
+  },
+  "generation_audit": {
+    "s_static_0": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_frequency_0": [
+      {
+        "accepted": [
+          2,
+          9
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0039345622062683105,
+        "hold_pp": 0.07999539375305176,
+        "composite_uses": 1470,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          0,
+          11
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0036414265632629395,
+        "hold_pp": 0.7200002670288086,
+        "composite_uses": 3150,
+        "total": 15360
+      }
+    ],
+    "s_local_static_0": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_local_frequency_0": [
+      {
+        "accepted": [
+          3
+        ],
+        "bits": 177,
+        "hold_ce_improvement": 0.0006268024444580078,
+        "hold_pp": 0.0,
+        "composite_uses": 480,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 480,
+        "total": 15360
+      }
+    ],
+    "s_static_1": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_frequency_1": [
+      {
+        "accepted": [
+          4
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.00016987323760986328,
+        "hold_pp": 0.1600027084350586,
+        "composite_uses": 1100,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 1100,
+        "total": 15360
+      }
+    ],
+    "s_local_static_1": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_local_frequency_1": [
+      {
+        "accepted": [
+          0,
+          10
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0036002397537231445,
+        "hold_pp": 0.1999974250793457,
+        "composite_uses": 1690,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          5,
+          8
+        ],
+        "bits": 178,
+        "hold_ce_improvement": 0.004431247711181641,
+        "hold_pp": 0.3600001335144043,
+        "composite_uses": 3700,
+        "total": 15360
+      }
+    ],
+    "s_static_2": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_frequency_2": [
+      {
+        "accepted": [
+          1,
+          7
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0023064613342285156,
+        "hold_pp": 0.4400014877319336,
+        "composite_uses": 1670,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          6
+        ],
+        "bits": 177,
+        "hold_ce_improvement": 0.0013674497604370117,
+        "hold_pp": 0.23999810218811035,
+        "composite_uses": 2110,
+        "total": 15360
+      }
+    ],
+    "s_local_static_2": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_local_frequency_2": [
+      {
+        "accepted": [
+          11
+        ],
+        "bits": 177,
+        "hold_ce_improvement": 0.0009404420852661133,
+        "hold_pp": -0.8400022983551025,
+        "composite_uses": 550,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          4
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.012734055519104004,
+        "hold_pp": 0.23999810218811035,
+        "composite_uses": 1570,
+        "total": 15360
+      }
+    ],
+    "s_static_3": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_frequency_3": [
+      {
+        "accepted": [
+          4,
+          9
+        ],
+        "bits": 178,
+        "hold_ce_improvement": 0.0032006502151489258,
+        "hold_pp": -0.3600001335144043,
+        "composite_uses": 2040,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          0,
+          6
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.002714872360229492,
+        "hold_pp": 0.5999982357025146,
+        "composite_uses": 3680,
+        "total": 15360
+      }
+    ],
+    "s_local_static_3": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          6
+        ],
+        "bits": 0,
+        "hold_ce_improvement": 0.0007251501083374023,
+        "hold_pp": 0.3600001335144043,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_local_frequency_3": [
+      {
+        "accepted": [
+          1,
+          8
+        ],
+        "bits": 178,
+        "hold_ce_improvement": 0.0024279356002807617,
+        "hold_pp": 0.48000216484069824,
+        "composite_uses": 2170,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          1,
+          5
+        ],
+        "bits": 178,
+        "hold_ce_improvement": 0.006453037261962891,
+        "hold_pp": 0.5999982357025146,
+        "composite_uses": 4340,
+        "total": 15360
+      }
+    ],
+    "s_static_4": [
+      {
+        "accepted": [
+          6
+        ],
+        "bits": 0,
+        "hold_ce_improvement": 0.0012392997741699219,
+        "hold_pp": -0.15999674797058105,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_frequency_4": [
+      {
+        "accepted": [
+          6,
+          9
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0030930042266845703,
+        "hold_pp": 0.04000067710876465,
+        "composite_uses": 1460,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          0
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.0005393028259277344,
+        "hold_pp": 0.0800013542175293,
+        "composite_uses": 2730,
+        "total": 15360
+      }
+    ],
+    "s_local_static_4": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_local_frequency_4": [
+      {
+        "accepted": [
+          0,
+          7,
+          8
+        ],
+        "bits": 355,
+        "hold_ce_improvement": 0.021091461181640625,
+        "hold_pp": 1.5600025653839111,
+        "composite_uses": 2730,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          3
+        ],
+        "bits": 177,
+        "hold_ce_improvement": 0.0046346187591552734,
+        "hold_pp": 0.23999810218811035,
+        "composite_uses": 3290,
+        "total": 15360
+      }
+    ]
+  },
+  "numeric": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "cublas": ":4096:8",
+    "deterministic": true,
+    "cudnn_deterministic": true,
+    "benchmark": false,
+    "tf32": [
+      false,
+      false
+    ]
+  }
+}

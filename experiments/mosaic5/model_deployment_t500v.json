@@ -1,0 +1,94 @@
+{
+  "history": {
+    "split": "test",
+    "plans": [
+      "t500v0",
+      "t500v1",
+      "t500v2",
+      "t500v3",
+      "t500v4"
+    ],
+    "maps": 30,
+    "paired": 15,
+    "sources": 5,
+    "methods": [
+      {
+        "method": "free",
+        "k": 500,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 255,
+        "last_vs_mode": 4719,
+        "changed": 10580,
+        "grown": 4092
+      },
+      {
+        "method": "randomize",
+        "k": 500,
+        "finish": "modal",
+        "steps": 160,
+        "width": 64,
+        "pyramid": true,
+        "maps": 15,
+        "dataset": "c10",
+        "slots": 23040,
+        "ties": 266,
+        "last_vs_mode": 4661,
+        "changed": 10465,
+        "grown": 3946
+      }
+    ]
+  },
+  "deployment": {
+    "t500v0": {
+      "archive": "b63de2b8da200e74f4d3488a49f98e88d7203bba5de47a1175358b226d4370d9",
+      "checked": {
+        "discrete": 3,
+        "fixed": 3,
+        "free": 3,
+        "randomize": 3
+      }
+    },
+    "t500v1": {
+      "archive": "a21f93aa9cacfc3e9bfeb78cba2931f67e627257fbfab4628efbaba60a927ada",
+      "checked": {
+        "discrete": 3,
+        "fixed": 3,
+        "free": 3,
+        "randomize": 3
+      }
+    },
+    "t500v2": {
+      "archive": "28c62748aff2a43d7f52d9b673aeaf829abf78f4741cdf32c37e0f43ccb71b6b",
+      "checked": {
+        "discrete": 3,
+        "fixed": 3,
+        "free": 3,
+        "randomize": 3
+      }
+    },
+    "t500v3": {
+      "archive": "e012bfaf10c4d9672158b18ce9d02ef6c8ed8e60aec2b1aed9afd6c86d06afd6",
+      "checked": {
+        "discrete": 3,
+        "fixed": 3,
+        "free": 3,
+        "randomize": 3
+      }
+    },
+    "t500v4": {
+      "archive": "888f636cc4cf6518cf528c68c3bd96829a5f625796a00b179cfcbdb0bf35ec28",
+      "checked": {
+        "discrete": 3,
+        "fixed": 3,
+        "free": 3,
+        "randomize": 3
+      }
+    }
+  }
+}

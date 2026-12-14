@@ -1,0 +1,73 @@
+{
+  "report": "REPORT-MOSAIC-6.html",
+  "build": "a2effd92",
+  "local": {
+    "archives": 19,
+    "bytes": 6246118,
+    "html_sha256": "90f895b3409be407547df5edb93772be6411e2e766e3ddc5bc6d7ad4554cd291",
+    "json_files": 38,
+    "models": 1800,
+    "plans": 236,
+    "samples": 3160
+  },
+  "regenerated_sha256": "90f895b3409be407547df5edb93772be6411e2e766e3ddc5bc6d7ad4554cd291",
+  "operator_recount_sha256": "90f895b3409be407547df5edb93772be6411e2e766e3ddc5bc6d7ad4554cd291",
+  "cmp_aggregates": 7,
+  "unit_tests": 19,
+  "official": {
+    "plans": 125,
+    "scores": {
+      "models": 8676,
+      "current_logits": 68415000,
+      "retention_logits": 9548000,
+      "candidates": 54144,
+      "selected": 6004,
+      "births": 4724
+    },
+    "mismatches": 0
+  },
+  "browser": {
+    "inference": {
+      "models": 19,
+      "examples": 76,
+      "logits": 5.439624212399963e-06,
+      "classes": 0,
+      "weight": 7.187511748245656e-07,
+      "pixel": 4.835152241922103e-07,
+      "uses": 1520
+    },
+    "interactions": [
+      "desktop",
+      "mobile",
+      "expanded-mobile",
+      "budget",
+      "retention",
+      "interval",
+      "back",
+      "other-use",
+      "resource",
+      "ablation",
+      "confusion",
+      "external",
+      "probe",
+      "disable",
+      "kernel",
+      "channel",
+      "other-port",
+      "layer",
+      "class",
+      "other-rgb",
+      "reset",
+      "case-root",
+      "case-nested",
+      "case-base",
+      "another-snapshot",
+      "transfer-task",
+      "expanded-desktop"
+    ],
+    "pairedCells": 16,
+    "extensions": 20,
+    "external": 0,
+    "errors": []
+  }
+}

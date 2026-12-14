@@ -1,0 +1,37 @@
+<section id="atlas" aria-labelledby="atlasTitle">
+  <div class="eyebrow">Исполнение · s = 0 · r = 0 · K = 100</div>
+  <h2 id="atlasTitle">Путь от пикселя до класса</h2>
+  <p>Выберите схему, задачу, снимок и патч. SP — пространственный шаблон основной пары, DAG — произвольные соединения. Здесь показаны обе библиотеки с ростом. Щелчок по вызову в схеме открывает его внутренние связи. Цветные линии показывают входы выбранного узла. Браузер вычисляет прогноз локально по всем 3 072 байтам.</p>
+  <div class="toolbar">
+    <label>Схема и задача <select id="a-task"></select></label>
+    <label>Вход <select id="a-color"><option value="scores">RGB</option><option value="bgr">Обмен R ↔ B</option><option value="gray">Среднее трёх каналов</option></select></label>
+  </div>
+  <div class="atlas-wrap">
+    <div class="examples">
+      <div id="a-gallery" class="gallery"></div>
+      <div class="photo">
+        <canvas id="a-image" width="32" height="32" aria-label="Полноцветный пример"></canvas>
+        <div id="a-box"></div>
+      </div>
+      <label class="a-tile">Патч <input type="range" min="0" max="63" value="27" id="a-tile"><output id="a-xy"></output></label>
+      <div id="a-example"></div>
+      <div id="a-pred"></div>
+      <details><summary>Как складывается оценка класса</summary><div id="a-head"></div></details>
+    </div>
+    <div class="diagram">
+      <div id="a-size" class="mono"></div>
+      <div class="toolbar">
+        <label>Тип <select id="a-type"></select></label>
+        <label>Вызов <select id="a-use"></select></label>
+      </div>
+      <div id="a-gene"></div>
+      <div id="a-path"></div>
+      <div id="a-svg" tabindex="0"></div>
+      <div id="a-rows"></div>
+    </div>
+  </div>
+  <details><summary>Как читать схему и масштаб повторного использования</summary>
+    <p>Нумерация с нуля. Слева направо идут входы, вызовы по уровням зависимостей и выходы. Числа в адресах вызовов обозначают позиции в списках узлов, а T — индекс определения в общей библиотеке. Для каждого типа перечислены все прямые и вложенные вызовы на показанных картах этой библиотеки. Каждая позиция повторяется в 64 патчах. Если выход передаётся в несколько вызовов, его значение вычислено единожды.</p>
+    <p>У скалярной вершины показаны отдельные произведения, смещение и результат после функции активации. Это локальные слагаемые. Они не измеряют причинный эффект удаления вершины. Числа на схеме округлены. Вычисление в браузере использует Number, контрольные выходы получены независимо в NumPy FP32.</p>
+  </details>
+</section>

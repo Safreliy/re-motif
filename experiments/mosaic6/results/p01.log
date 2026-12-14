@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "%USERPROFILE%\mosaic6-b46d9193\profile_model.py", line 32, in <module>
+    for _ in range(10): step()
+                        ^^^^^^
+  File "%USERPROFILE%\mosaic6-b46d9193\profile_model.py", line 26, in step
+    loss.backward()
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\autograd\__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "%USERPROFILE%\remotif-time-bec9ea79\.venv\Lib\site-packages\torch\autograd\graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True)'. You can turn off determinism just for this operation, or you can use the 'warn_only=True' option, if that's acceptable for your application. You can also file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation.

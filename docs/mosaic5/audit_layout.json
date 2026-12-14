@@ -1,0 +1,14 @@
+{
+  "pairs": 36,
+  "base_median": 1.919685959815979,
+  "candidate_median": 0.5335355997085571,
+  "median_ratio": 3.6143055563135515,
+  "map_mismatches": 12,
+  "changed": 1860,
+  "n": 27000,
+  "max_logits": 7.422001361846924,
+  "delta_pp": -0.3444444444444445,
+  "identical_repeats": true,
+  "criterion": true,
+  "new_configuration": true
+}

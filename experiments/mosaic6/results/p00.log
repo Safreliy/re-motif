@@ -1,0 +1,25 @@
+{'start': 1797190209.2151937, 'device': 'NVIDIA GeForce RTX 5070 Ti', 'version': '2.11.0+cu128', 'free': 12598599680, 'rows': [], 'c100': '58a81ae192c23a4be8b1804d68e518ed807d710a4eb253b1f2a199162a40d8ec', 'c10': 'c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd'} torch.Size([100, 3, 32, 32]) -0.029033267870545387
+{'width': 32, 'groups': 1, 'b': 32, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 0.5911104999831878, 'ips': 10827.078862889472, 'peak': 91311104, 'max_diff': 0.0}
+{'width': 32, 'groups': 1, 'b': 32, 'format': 'torch.channels_last', 'steps': 200, 'sec': 0.6655858999874908, 'ips': 9615.58831117108, 'peak': 91555840, 'max_diff': 0.0003031492233276367}
+{'width': 32, 'groups': 1, 'b': 128, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 0.6418109000078402, 'ips': 39887.13809579625, 'peak': 166266880, 'max_diff': 0.0}
+{'width': 32, 'groups': 1, 'b': 128, 'format': 'torch.channels_last', 'steps': 200, 'sec': 0.7666677000233904, 'ips': 33391.25934119693, 'peak': 157701632, 'max_diff': 0.0005473345518112183}
+{'width': 32, 'groups': 1, 'b': 320, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 0.6724522000004072, 'ips': 95174.05103286337, 'peak': 288912384, 'max_diff': 0.0}
+{'width': 32, 'groups': 1, 'b': 320, 'format': 'torch.channels_last', 'steps': 200, 'sec': 1.4833093000052031, 'ips': 43146.766490155154, 'peak': 286209536, 'max_diff': 0.0002573728561401367}
+{'width': 32, 'groups': 8, 'b': 32, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 1.136550700000953, 'ips': 5631.073035276503, 'peak': 107435008, 'max_diff': 0.0}
+{'width': 32, 'groups': 8, 'b': 32, 'format': 'torch.channels_last', 'steps': 200, 'sec': 1.9798861999879591, 'ips': 3232.5090199825236, 'peak': 107015680, 'max_diff': 0.0003033876419067383}
+{'width': 32, 'groups': 8, 'b': 128, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 1.7915218000125606, 'ips': 14289.527484298833, 'peak': 220479488, 'max_diff': 0.0}
+{'width': 32, 'groups': 8, 'b': 128, 'format': 'torch.channels_last', 'steps': 200, 'sec': 3.155557399993995, 'ips': 8112.671314439951, 'peak': 221739008, 'max_diff': 0.0029828548431396484}
+{'width': 32, 'groups': 8, 'b': 320, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 2.4589956999989226, 'ips': 26026.88569159679, 'peak': 444560384, 'max_diff': 0.0}
+{'width': 32, 'groups': 8, 'b': 320, 'format': 'torch.channels_last', 'steps': 200, 'sec': 4.223483400011901, 'ips': 15153.368425650651, 'peak': 449812480, 'max_diff': 0.0006222724914550781}
+{'width': 64, 'groups': 1, 'b': 32, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 0.6382856999989599, 'ips': 10026.857878862755, 'peak': 114418688, 'max_diff': 0.0}
+{'width': 64, 'groups': 1, 'b': 32, 'format': 'torch.channels_last', 'steps': 200, 'sec': 0.7195776000153273, 'ips': 8894.106764668157, 'peak': 116493312, 'max_diff': 0.0002790689468383789}
+{'width': 64, 'groups': 1, 'b': 128, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 0.6338648999808356, 'ips': 40387.15505587073, 'peak': 246125056, 'max_diff': 0.0}
+{'width': 64, 'groups': 1, 'b': 128, 'format': 'torch.channels_last', 'steps': 200, 'sec': 1.2788580000051297, 'ips': 20017.85968410669, 'peak': 252975616, 'max_diff': 0.001646280288696289}
+{'width': 64, 'groups': 1, 'b': 320, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 1.3918711000005715, 'ips': 45981.269386205175, 'peak': 501573632, 'max_diff': 0.0}
+{'width': 64, 'groups': 1, 'b': 320, 'format': 'torch.channels_last', 'steps': 200, 'sec': 2.89804900001036, 'ips': 22083.822599193874, 'peak': 500037632, 'max_diff': 0.0013954639434814453}
+{'width': 64, 'groups': 16, 'b': 32, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 0.773615999991307, 'ips': 8272.838204059786, 'peak': 146537472, 'max_diff': 0.0}
+{'width': 64, 'groups': 16, 'b': 32, 'format': 'torch.channels_last', 'steps': 200, 'sec': 2.8885964999790303, 'ips': 2215.6088605821064, 'peak': 144310272, 'max_diff': 0.00020545721054077148}
+{'width': 64, 'groups': 16, 'b': 128, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 1.5535537999821827, 'ips': 16478.347901626323, 'peak': 369312768, 'max_diff': 0.0}
+{'width': 64, 'groups': 16, 'b': 128, 'format': 'torch.channels_last', 'steps': 200, 'sec': 9.07870399998501, 'ips': 2819.7857315363813, 'peak': 369184256, 'max_diff': 0.0032334327697753906}
+{'width': 64, 'groups': 16, 'b': 320, 'format': 'torch.contiguous_format', 'steps': 200, 'sec': 3.6933423000155017, 'ips': 17328.477785482104, 'peak': 814717952, 'max_diff': 0.0}
+{'width': 64, 'groups': 16, 'b': 320, 'format': 'torch.channels_last', 'steps': 200, 'sec': 11.516774299991084, 'ips': 5557.111595045285, 'peak': 813181952, 'max_diff': 0.0020546913146972656}

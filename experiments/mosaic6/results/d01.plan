@@ -1,0 +1,1 @@
+{"entry":"diagnose.py","smoke":true,"jobs":[{"path":"a01/00027.pt","task":"c11","full":true,"trace":true},{"path":"a01/00009.pt","task":"c11","full":true}]}

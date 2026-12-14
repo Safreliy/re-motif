@@ -1,0 +1,182 @@
+{
+  "a11": {
+    "s_frequency0": [
+      {
+        "accepted": [
+          2
+        ],
+        "bits": 177,
+        "hold_ce_improvement": 0.0004924535751342773,
+        "hold_pp": -0.5200028419494629,
+        "composite_uses": 480,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          1
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.0009003877639770508,
+        "hold_pp": 0.31999945640563965,
+        "composite_uses": 1650,
+        "total": 15360
+      }
+    ],
+    "s_frequency1": [
+      {
+        "accepted": [
+          0,
+          5,
+          11
+        ],
+        "bits": 355,
+        "hold_ce_improvement": 0.008823633193969727,
+        "hold_pp": 0.4400014877319336,
+        "composite_uses": 2790,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          8
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.01106196641921997,
+        "hold_pp": -0.23999810218811035,
+        "composite_uses": 3700,
+        "total": 15360
+      }
+    ],
+    "s_random0": [
+      {
+        "accepted": [
+          0
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.00046241283416748047,
+        "hold_pp": 0.04000067710876465,
+        "composite_uses": 850,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          2,
+          6,
+          9
+        ],
+        "bits": 443,
+        "hold_ce_improvement": 0.003129899501800537,
+        "hold_pp": 0.40000081062316895,
+        "composite_uses": 2690,
+        "total": 15360
+      }
+    ],
+    "s_random1": [
+      {
+        "accepted": [
+          4,
+          10
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.001656174659729004,
+        "hold_pp": 0.04000067710876465,
+        "composite_uses": 1250,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          1,
+          6
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.007126271724700928,
+        "hold_pp": -0.04000067710876465,
+        "composite_uses": 2660,
+        "total": 15360
+      }
+    ],
+    "s_removal0": [
+      {
+        "accepted": [
+          2,
+          9
+        ],
+        "bits": 266,
+        "hold_ce_improvement": 0.0017559528350830078,
+        "hold_pp": -0.7200002670288086,
+        "composite_uses": 1430,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          4
+        ],
+        "bits": 89,
+        "hold_ce_improvement": 0.0008145570755004883,
+        "hold_pp": -0.5199968814849854,
+        "composite_uses": 2420,
+        "total": 15360
+      }
+    ],
+    "s_removal1": [
+      {
+        "accepted": [
+          4,
+          8
+        ],
+        "bits": 178,
+        "hold_ce_improvement": 0.0024433135986328125,
+        "hold_pp": 0.279998779296875,
+        "composite_uses": 1940,
+        "total": 15360
+      },
+      {
+        "accepted": [
+          2,
+          7,
+          11
+        ],
+        "bits": 531,
+        "hold_ce_improvement": 0.015268087387084961,
+        "hold_pp": 0.5199968814849854,
+        "composite_uses": 3480,
+        "total": 15360
+      }
+    ],
+    "s_static0": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ],
+    "s_static1": [
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      },
+      {
+        "accepted": [],
+        "bits": 0,
+        "hold_ce_improvement": 0.0,
+        "hold_pp": 0.0,
+        "composite_uses": 0,
+        "total": 15360
+      }
+    ]
+  }
+}

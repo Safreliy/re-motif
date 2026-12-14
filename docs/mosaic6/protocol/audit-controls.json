@@ -1,0 +1,43 @@
+{
+  "plans": 12,
+  "scores": {
+    "models": 1242,
+    "current_logits": 9912000,
+    "retention_logits": 1260000,
+    "candidates": 6912,
+    "selected": 763,
+    "births": 382
+  },
+  "classes": {
+    "models": 1242,
+    "checkpoint_predictions": 9912000,
+    "correct": 4711195
+  },
+  "mismatches": 0,
+  "inputs_sha256": {
+    "m20s00classes.jsonl.gz": "45dae2dc29b0d9486ef723f2d4d34f127adc3fb4baa3b3931d248173016a5bbc",
+    "m20s00scores.jsonl.gz": "04b87470e77f5d40b95b07096fbef71c59abe8db085e6bf864439a1e0bb76562",
+    "m20s01classes.jsonl.gz": "13848c34b6a0fdcd6a6a82da6a55f4e70c0d47f20340d4fe4b75ee2bea49d448",
+    "m20s01scores.jsonl.gz": "3f5e539532caef7c5e06bda557d30239a5211a578d451c7be6faa89bce8fecc1",
+    "m20s02classes.jsonl.gz": "8ae0eba3c8c7ac097edad59d5cf30dc41ef7c12e67025f5f14302131064a38ed",
+    "m20s02scores.jsonl.gz": "a66246abaaef758e00d0291630bb0d181e69c1ef7c9109c85932d3bbc5a8580b",
+    "m100s00classes.jsonl.gz": "69188cd19a70d1499ee4ed4f29bd9278d2ccce7083ad9b1c729d820be5c7b9cb",
+    "m100s00scores.jsonl.gz": "9641a5d7b5ca40771ed0a24818a6e6b9a8e3fdef69347290c58a05bacf6d89a7",
+    "m100s01classes.jsonl.gz": "3c188553bced7ce2557b20c391fce03f0248e2898187e12c7b69ddfe0dce7222",
+    "m100s01scores.jsonl.gz": "5f1c912230734753daa8dae9e6367a3b318967238918cf02d436fa4219cdb4bd",
+    "m100s02classes.jsonl.gz": "1a46b94e3d49a946a2b354645f216aee3300da1938854ba2dd0f0280c8e846cd",
+    "m100s02scores.jsonl.gz": "a64644dc7f3267468bb5d6c7a0a93b429e2473aaa3381218437c0651a320ccec",
+    "c20s00classes.jsonl.gz": "a74d9fe18295f945c43857f59569a3c6a2e4fceafd06bb877fcaf2fb6b39f754",
+    "c20s00scores.jsonl.gz": "f09f59218ca55cffe3bb683a1c1877adc549b408e2125185cc8feb57b9cae962",
+    "c20s01classes.jsonl.gz": "a2772182c770c5f59409ac1b542904df7a059eb1ae6766308ff9eea07989e568",
+    "c20s01scores.jsonl.gz": "8a73c30ad9e82f7e953b2474a48da90ae46fef4a1800955bb5ae56724772be98",
+    "c20s02classes.jsonl.gz": "362b79556d162b828cf0bc7332bf7101bd370d73fd0ba5f136f28a76785e8ad5",
+    "c20s02scores.jsonl.gz": "ece8a464d86f21e71019a46cebe211c63f559ffb5ed7dad310c3b7995cc34a6f",
+    "c100s00classes.jsonl.gz": "24c8b5604758cfec3f02e9f4833c572e6b9edfb8a6b6df051597844c886851fd",
+    "c100s00scores.jsonl.gz": "2c364ee3995c876724ca8a564ceb91b45cf0a6610314057ce87223a6c6c0260f",
+    "c100s01classes.jsonl.gz": "80abed204048cbd8e9804f5f03dfb8ba7a84b065b7f2de30e43917d38e71c2ba",
+    "c100s01scores.jsonl.gz": "31b9c33123ad72deda01909c5519db2a26813234b5d45f7bb9c0db0ec8a6eb9d",
+    "c100s02classes.jsonl.gz": "a512b69c49f91c1e04daba8710b4b08b20c46d6f2088f8a4b66d59cb6e79c20f",
+    "c100s02scores.jsonl.gz": "efd62b8aec4bb04feb49373786abd7aa0b2606e062e9fb92a880bce2c955bc3b"
+  }
+}

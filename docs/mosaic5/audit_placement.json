@@ -1,0 +1,77 @@
+[
+  {
+    "all": {
+      "positive": 0,
+      "best": -0.0006935934562683105
+    },
+    "gradient": {
+      "positive": 10,
+      "best": 0.005011011825561524
+    },
+    "random_1905": {
+      "positive": 2,
+      "best": 0.0012712375984191893
+    },
+    "random_2905": {
+      "positive": 1,
+      "best": 0.0007816215019226075
+    },
+    "random_3905": {
+      "positive": 3,
+      "best": 0.0022579689483642577
+    },
+    "median_random_best": 0.0012712375984191893,
+    "random_recovers": true,
+    "gradient_recovers_and_wins": true
+  },
+  {
+    "all": {
+      "positive": 0,
+      "best": -0.00719894005203247
+    },
+    "gradient": {
+      "positive": 11,
+      "best": 0.017108728157043458
+    },
+    "random_1905": {
+      "positive": 2,
+      "best": 0.0013172288398742675
+    },
+    "random_2905": {
+      "positive": 0,
+      "best": -0.0002104742660522461
+    },
+    "random_3905": {
+      "positive": 0,
+      "best": -0.0005423168678283691
+    },
+    "median_random_best": -0.0002104742660522461,
+    "random_recovers": false,
+    "gradient_recovers_and_wins": true
+  },
+  {
+    "all": {
+      "positive": 0,
+      "best": -0.007187793983459472
+    },
+    "gradient": {
+      "positive": 7,
+      "best": 0.005979170070648194
+    },
+    "random_1905": {
+      "positive": 0,
+      "best": -0.0010476215019226075
+    },
+    "random_2905": {
+      "positive": 0,
+      "best": -0.0008123023643493652
+    },
+    "random_3905": {
+      "positive": 0,
+      "best": -0.0017045242919921876
+    },
+    "median_random_best": -0.0010476215019226075,
+    "random_recovers": false,
+    "gradient_recovers_and_wins": true
+  }
+]

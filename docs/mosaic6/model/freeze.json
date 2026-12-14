@@ -1,0 +1,89 @@
+{
+  "diagnostics": {
+    "t20s00.plan": "3600e22b3a9a19b6db31e253ecc9d1e43ef606faf51b18957d733584cd3fcf82",
+    "t20s01.plan": "6f0fc4f36e4e670ce2c57c59cba1e211f8523a656c5d3e65ef935e6cda65961c",
+    "t20s02.plan": "0e29dd58e9aa319799086dc347c851b9624dd4e062ea89f9ae6f832ae6ea073c",
+    "t20s03.plan": "623bbcffd5d9ea5db54e1995a4fc3b7f1b93c7a99364b46d4499b918f5f95915",
+    "t20s04.plan": "d85d4472befc0aee0bad2f7b9be03007bd79e5800ee6e4b8bd1acc4d0fb62c2d",
+    "t20s05.plan": "fc24858e5872c0bc568e4f1acb0e401abf78523a69d2991fb8268669c8f66244",
+    "t20s06.plan": "6765acf48bf4f4d25c6d94c877a63a575d957e2ea05d59c895c0cb5755ace36a",
+    "t20s07.plan": "820bbe3fad5ade184f28c4e24cf1c9bcff790c3e0723157b3df084d65c52ef83",
+    "t20s08.plan": "e4af844bc7034c191fa32c67a7418e3b72d2ffdb6416e6f745ffa6ad271cb398",
+    "t20s09.plan": "458d0e1c87a833adc166173e6823aceb3607fe5fa5516cf2454da240ad980c9c",
+    "t20s10.plan": "54d8cd3b0f5875f86379c57869c25731eb71a1e24de918319777c9fb8e926d5c",
+    "t20s11.plan": "3563928407ef68880b14b47c5fec4fd54c9dff1cf59fd3b7959f2cc758fcb423",
+    "t20s12.plan": "95d680bd298d455af436bb929118addb70428ba7c7306147be2d70e9ba7bf781",
+    "t20s13.plan": "14fbf18fa5d07285d6faccd62330124b523e72705c93e5f93d89c6a0397a3879",
+    "t20s14.plan": "67d5f2c23fa69e860e2d7888cf81d197a7021c98e9bea6e69899b0aefe9c9bb0",
+    "t20s15.plan": "c7b83b7a1ef6a0f29fa61e43be389e05ae2ea89ea650641ea1cfc15bda8f8bed",
+    "t20s16.plan": "48d00e6fc93ba9191bc0ee80f09ad95d19a987258f86a95358dfd45c7a2a0a9c",
+    "t20s17.plan": "e1f4049a33dacaa306e2ed4c5104e4db95318363a1dce8b1b7362a231b80bfc1",
+    "t20s18.plan": "51570cc9d15308eff2ec95009eb21aa6da2ab0e3755b1a8759beaf4c6ce6dfc0",
+    "t20s19.plan": "32814ee570dd948a8a5a087a94b3715bcdf123d814436e0edd785b2f37c89c01"
+  },
+  "expected": 840,
+  "files": {
+    "__init__.py": "c8830db189ca966214605ae0ae92a39db22e5811adb35108a7d2fc60a223b269",
+    "audit.py": "434aaccda5d2d6b610a0ecdb9323387fdabe0c862a905cf603e33db1d36f3814",
+    "check_probe.py": "0d2b4ea3bf6fad0dd13244de3361bf801d0cb71e3e7ae1b92e2e29d37a81519a",
+    "freeze.py": "8d947a6ba912c01ed2c649a76658ca05643e12e5ac1534e2845dfa1f2ab2c450",
+    "loo.py": "43e425c5efed1ec879d9797d4442b0eb8c66e30302c6a324115337f02bf7ba35",
+    "official_probe.py": "cd213f2de4938d1110a643990d0fbf434e80764c6865bc75e10ec46a1003a2c0",
+    "reference.py": "21783dbd03e36ce1b825b81adda3fe828f21010ed50fd76f899d580847eb23b9",
+    "retention.py": "11935d776c8151909c22814ae92fec0feb694ce8c979e662f3b4880a54f30151",
+    "retention_probe.py": "5314c3deaa604280a5d55152a54697ade2a760488a271da3fb8f88316b892617",
+    "summarize.py": "e35276174a41a71b59b26496adf6ffc6b3bb4ab6f0176bf0ab86e712dceea4fc",
+    "test_replay.py": "b061814806eae2155a5cd9e129e815342437bd13268d6e55dc0c856bbbe8ea37",
+    "transfer_probe.py": "c07a7cc1a0c4cbec9630a7969b32f1d1ade5eb5ed6ebb636be3b0465afd489ad",
+    "untied.py": "27c11581adc7fe138319dbf9b8cf46b88099d5cce092a9f63de814e39f99757a"
+  },
+  "interventions": [
+    "all_ancestor_fixed",
+    "all_ancestor_refit"
+  ],
+  "k": 20,
+  "orders": [
+    0,
+    1,
+    2
+  ],
+  "plans": {
+    "m20s00.plan": "9b888513c12e9dd16f92b1501ab183f0434742854dab153ec95b708802833eba",
+    "m20s01.plan": "9ce18635e0d42c539f307c478c14e3df0f46362d37e10c91f8ad0ddf21b30341",
+    "m20s02.plan": "b4e74d8845d3973fbe58ca6d141a59101bff6fcef9daa0413182df632a0fad22",
+    "m20s03.plan": "ae7691157169a81c16e5f753802d7d4eb6de414c7864997be088d7c8e2558893",
+    "m20s04.plan": "32334bdf986c0fbd863b5543943f783e6e9c2b5048652fac8265c8fac9fc102a",
+    "m20s05.plan": "ce2f6ca8f5aef5546fd5230ec9b0c1ae69e5959d8c4ab7a40abe7056d6e5761d",
+    "m20s06.plan": "2a1ca89628577040fd997e7b8fa4a80cf1e72761df4f3d492262d066e30dcab9",
+    "m20s07.plan": "4e1e343fd646222bbad0b194e05e59714b14a52300b820e488d33fe10a4e1367",
+    "m20s08.plan": "21827d513d14705cc5d26999ba27200e0cd974cf493fabe736e365c53e670481",
+    "m20s09.plan": "34ba5d704130d9ab846787a9576318b746164686b4005200292a59ef5b090d13",
+    "m20s10.plan": "959e8a19b2e09397e42c093fba11a03131e2d6bbb16d794337d75d28de250bd4",
+    "m20s11.plan": "d3f8a983495247597763246b13b1cb625931efa3794e4bd989ccdce0a17a9e18",
+    "m20s12.plan": "6e8245a6c921b9b2a703ca615f3aaffcbd96c8f1dc6fcba4bdb69db0d4426997",
+    "m20s13.plan": "860ec8edebecc1ede27b14fdccd0324583124a80d8dcf9d9f2dc864812937711",
+    "m20s14.plan": "ae63297a7303fb0346f1ce2ac73139266340f50971c691ca4e7e4c85bd097ece",
+    "m20s15.plan": "61a4b68b07b92edeca298eb6fe39d976372799e8c2e6df89b3a7a9d6b8956527",
+    "m20s16.plan": "91e2b3a209e61cdd1ee7fc93960b4f3a50620036e5ce4827deed92a5eeeb54a0",
+    "m20s17.plan": "49639e08d417746e7e14c81b94dced5dde9d369e904b91a0047387945a20c5d2",
+    "m20s18.plan": "0c432a92a0b098ec69e0d135ad0e60301d5a3c8719e75d7eda014b5cd0d9f64e",
+    "m20s19.plan": "64635c329dd2f595247b7ec9ddb00f99e1715038fc71df664d6e9ab0dc23c376"
+  },
+  "positions": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "primary": "a13.1",
+  "runtime": [
+    "__init__.py",
+    "audit.py",
+    "loo.py",
+    "retention.py",
+    "untied.py"
+  ]
+}

@@ -1,0 +1,1 @@
+identical logits, gradient sum error 0.0 additional weights 39168

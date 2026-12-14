@@ -1,0 +1,47 @@
+{
+  "manifest_sha256": "10eabaed9479df612ed626c6dec66c0ac2e964d9d72190a8448b7c8445bcb78f",
+  "changed": 1,
+  "mismatch": [
+    {
+      "stage": "t500m3",
+      "job": "local_static_c10all_500_3_2",
+      "backend": "cpu",
+      "id": 5032,
+      "truth": 2,
+      "cpu": 8,
+      "gpu": 0,
+      "gap": 2.6226043701171875e-06
+    }
+  ],
+  "correct_delta": 0,
+  "max_abs_logits": {
+    "cpu": 7.05718994140625e-05,
+    "gpu": 0.0
+  },
+  "coverage": {
+    "cpu": {
+      "models": 4290,
+      "decisions": 8320000
+    },
+    "gpu": {
+      "models": 2640,
+      "decisions": 5120000
+    },
+    "both": {
+      "models": 2640,
+      "decisions": 5120000
+    },
+    "only_cpu": {
+      "models": 1650,
+      "decisions": 3200000
+    },
+    "only_gpu": {
+      "models": 0,
+      "decisions": 0
+    },
+    "union": {
+      "models": 4290,
+      "decisions": 8320000
+    }
+  }
+}

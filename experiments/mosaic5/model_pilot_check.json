@@ -1,0 +1,27 @@
+{
+  "total": 504,
+  "plans": {
+    "a16": {
+      "maps": 288,
+      "map_digest": "29b5d0b0e4aa973021ddbaf40682d8ce3c82d913bf35ba92198b75f29c83614e"
+    },
+    "a17": {
+      "maps": 72,
+      "map_digest": "1160d733b65324eada837a0e9974b314d805e3818bd430ac892c6605bf6c79a4"
+    },
+    "a20": {
+      "maps": 54,
+      "map_digest": "1a98b934541693a2f89f2bf4136cb15f2b9db16ac5f7baa9deab4470b8c53635"
+    },
+    "a25": {
+      "maps": 18,
+      "map_digest": "fd73e6a9042627d3514b77fa3ebd88ae8155dde7d304ba70fb0a9194fe219426"
+    },
+    "a27": {
+      "maps": 72,
+      "map_digest": "88d3c4e86f2cb70a0b25b4792efa6b9325addc628be56285b1b6dee95b74139a"
+    }
+  },
+  "probe_matrices": 6,
+  "sha256": "bbbd5c20ebcfc4e7f81a48533c432d347e6a18552d4f11832b1e30fd32949287"
+}

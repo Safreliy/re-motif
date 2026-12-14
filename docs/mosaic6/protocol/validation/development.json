@@ -1,0 +1,212 @@
+{
+  "a01": {
+    "confirm": 1000,
+    "jobs_by_task": {
+      "c10": 54,
+      "c11": 54
+    },
+    "pairwise_overlaps": [
+      0,
+      0,
+      0
+    ],
+    "phase": "hold",
+    "support_union": 545,
+    "tune": 1500
+  },
+  "a03": {
+    "confirm": 1000,
+    "jobs_by_task": {
+      "c10": 54,
+      "c11": 54
+    },
+    "pairwise_overlaps": [
+      0,
+      0,
+      0
+    ],
+    "phase": "hold",
+    "support_union": 545,
+    "tune": 1500
+  },
+  "a04": {
+    "confirm": 1000,
+    "jobs_by_task": {
+      "c10": 18,
+      "c11": 18
+    },
+    "pairwise_overlaps": [
+      0,
+      0,
+      0
+    ],
+    "phase": "hold",
+    "support_union": 545,
+    "tune": 1500
+  },
+  "d01": [
+    {
+      "ids": "e33ccdaad3c4403a303127f881abb3e05b86a26e9eafc6a7c25cd84ce440994b",
+      "n": 50,
+      "parent": "a01/00027",
+      "phase": "hold"
+    },
+    {
+      "ids": "e33ccdaad3c4403a303127f881abb3e05b86a26e9eafc6a7c25cd84ce440994b",
+      "n": 50,
+      "parent": "a01/00009",
+      "phase": "hold"
+    }
+  ],
+  "d02": {
+    "a01/0/identity": {
+      "bank": 2.1333333333333315,
+      "bn": 3.6444444444444435,
+      "current": 6.733333333333333,
+      "filters": 5.955555555555555,
+      "n": 6,
+      "norm": 3.1555555555555537
+    },
+    "a01/0/silu": {
+      "bank": 1.9999999999999953,
+      "bn": 3.4666666666666637,
+      "current": 6.555555555555551,
+      "filters": 7.044444444444442,
+      "n": 6,
+      "norm": 3.2444444444444422
+    },
+    "a01/1/identity": {
+      "bank": 0.6666666666666643,
+      "bn": 0.8888888888888857,
+      "current": 4.511111111111107,
+      "filters": 4.511111111111109,
+      "n": 6,
+      "norm": 0.888888888888887
+    },
+    "a01/1/silu": {
+      "bank": 1.1111111111111107,
+      "bn": 1.5777777777777793,
+      "current": 6.022222222222222,
+      "filters": 6.133333333333332,
+      "n": 6,
+      "norm": 1.7111111111111097
+    },
+    "a01/2/identity": {
+      "bank": 0.48888888888888715,
+      "bn": 0.8666666666666671,
+      "current": 0.8666666666666671,
+      "filters": 0.6222222222222223,
+      "n": 6,
+      "norm": 0.8444444444444427
+    },
+    "a01/2/silu": {
+      "bank": 0.7999999999999995,
+      "bn": 1.333333333333331,
+      "current": 1.333333333333331,
+      "filters": 0.8888888888888881,
+      "n": 6,
+      "norm": 1.311111111111109
+    }
+  },
+  "d03": {
+    "a01/0/identity": {
+      "fixed": 0.0,
+      "inherited": 0,
+      "n": 6,
+      "refit": 0.0,
+      "sites": 0
+    },
+    "a01/0/silu": {
+      "fixed": 0.0,
+      "inherited": 0,
+      "n": 6,
+      "refit": 0.0,
+      "sites": 0
+    },
+    "a01/1/identity": {
+      "fixed": 0.0,
+      "inherited": 0,
+      "n": 6,
+      "refit": 0.0,
+      "sites": 0
+    },
+    "a01/1/silu": {
+      "fixed": 0.0,
+      "inherited": 0,
+      "n": 6,
+      "refit": 0.0,
+      "sites": 0
+    },
+    "a01/2/identity": {
+      "fixed": 0.0,
+      "inherited": 0,
+      "n": 6,
+      "refit": 0.0,
+      "sites": 0
+    },
+    "a01/2/silu": {
+      "fixed": 0.0,
+      "inherited": 0,
+      "n": 6,
+      "refit": 0.0,
+      "sites": 0
+    },
+    "a03/0/identity": {
+      "fixed": -0.5333333333333302,
+      "inherited": 6,
+      "n": 6,
+      "refit": -0.6888888888888888,
+      "sites": 36
+    },
+    "a03/0/silu": {
+      "fixed": 0.3777777777777788,
+      "inherited": 5,
+      "n": 6,
+      "refit": -0.577777777777777,
+      "sites": 30
+    },
+    "a03/1/identity": {
+      "fixed": -0.1555555555555562,
+      "inherited": 6,
+      "n": 6,
+      "refit": -1.2222222222222239,
+      "sites": 36
+    },
+    "a03/1/silu": {
+      "fixed": 2.31111111111111,
+      "inherited": 6,
+      "n": 6,
+      "refit": 0.5111111111111128,
+      "sites": 36
+    },
+    "a03/2/identity": {
+      "fixed": 0.7777777777777762,
+      "inherited": 6,
+      "n": 6,
+      "refit": -0.8444444444444473,
+      "sites": 36
+    },
+    "a03/2/silu": {
+      "fixed": 2.0666666666666664,
+      "inherited": 6,
+      "n": 6,
+      "refit": 0.37777777777778,
+      "sites": 36
+    },
+    "a04/0/gate": {
+      "fixed": 0.7333333333333343,
+      "inherited": 5,
+      "n": 6,
+      "refit": -0.33333333333333454,
+      "sites": 30
+    },
+    "a04/0/relu": {
+      "fixed": 1.911111111111109,
+      "inherited": 6,
+      "n": 6,
+      "refit": -0.5777777777777793,
+      "sites": 36
+    }
+  },
+  "paired_a03_a01": 72
+}

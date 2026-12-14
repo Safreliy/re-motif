@@ -1,0 +1,42 @@
+{
+  "torch": "2.15.0+cpu",
+  "archive": "864c59f96a4a27d928d67b93f1e29aaab0e7ecb504a4b078d5a7410b4c3a267b",
+  "inputs": 3000,
+  "changed": 0,
+  "batch": 128,
+  "threads": 1,
+  "models": [
+    {
+      "raw": "local_c10_100_0_0.json",
+      "n": 750,
+      "correct": 530,
+      "max_abs": 8.58306884765625e-06,
+      "changed": 0,
+      "mismatch": []
+    },
+    {
+      "raw": "local_c11_100_0_0.json",
+      "n": 750,
+      "correct": 400,
+      "max_abs": 1.239776611328125e-05,
+      "changed": 0,
+      "mismatch": []
+    },
+    {
+      "raw": "static_c10_100_0_0.json",
+      "n": 750,
+      "correct": 515,
+      "max_abs": 3.814697265625e-06,
+      "changed": 0,
+      "mismatch": []
+    },
+    {
+      "raw": "static_c11_100_0_0.json",
+      "n": 750,
+      "correct": 411,
+      "max_abs": 3.814697265625e-06,
+      "changed": 0,
+      "mismatch": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+.prediction{display:grid;grid-template-columns:minmax(145px,21%) 1fr;gap:42px;align-items:center}
+.rgb{width:100%;max-width:230px}
+#viewer canvas{image-rendering:pixelated;display:block;margin:6px 0}
+.logit{width:100%;display:grid;grid-template-columns:minmax(96px,1fr) 1.6fr 82px 82px;
+  gap:6px;align-items:center;text-align:right;background:none;border:0}
+.logit span:first-child{text-align:left;overflow-wrap:anywhere}
+.logit.head{color:var(--muted);font-size:13px;padding:3px 12px}
+.logit[aria-pressed=true]{background:var(--mist);color:var(--ink);font-weight:600}
+.track{position:relative;height:16px;background:linear-gradient(to right,transparent 49.7%,#54616b 49.7% 50.3%,transparent 50.3%)}
+.track i{position:absolute;height:6px;top:1px;border-radius:1px}
+.track i+i{top:9px}
+.film{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:19px}
+.film canvas{width:100%}
+.film>div{position:relative}
+.film span,.film b{display:block}
+.film b{font-size:14px}
+.film>div:not(:last-child):after{position:absolute;content:"→";color:var(--muted);right:-17px;top:39%}
+#map-q{cursor:crosshair}
+.formula{display:grid;gap:8px;font:15px/1.5 var(--mono);border-left:3px solid var(--sea);padding-left:16px;margin:6px 0 24px;overflow-wrap:anywhere}
+.taps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;max-width:380px}
+.taps button{background:var(--tone);color:var(--text);border:0;font:14px var(--mono);padding:16px 0}
+.taps button[aria-pressed=true]{box-shadow:inset 0 0 0 4px #e4b529}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px;margin:20px 0}
+.uses button{font-size:13px;text-align:left;line-height:1.5}
+.uses .mono{font-size:12px}
+.generation{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.generation+.generation{margin-top:12px}
+.generation span:last-child{font:14px/1.6 var(--mono)}
+#routeControls{scroll-margin-top:12px}
+@media(max-width:780px){
+ .prediction{grid-template-columns:1fr;gap:8px}
+ .prediction>div:first-child{display:flex;align-items:center;gap:15px}
+ .rgb{width:40%}
+ .logit{grid-template-columns:minmax(65px,1.2fr) .6fr 57px 57px;gap:4px;padding:8px 3px;font-size:13px}
+ .logit.head{font-size:11px;padding:3px}
+ .film{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .film>div:nth-child(3):after{display:none}
+ .film b,.film span{font-size:12px}
+ .formula{font-size:13px}
+}

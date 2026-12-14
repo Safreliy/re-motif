@@ -1,0 +1,77 @@
+{
+  "cells": 8,
+  "sources": {
+    "a22/s_frequency0.pt": "f967eaab0d3a1f411129c98828926f6cefb7d40b533acccb8dcab2d7b486e0b0",
+    "a22/s_static0.pt": "fed0f86b056f42f9f2f3a910720dc3f86faef80c3e9e5bfc6201766712350c26",
+    "b10/s_local_frequency0.pt": "0c340907f7499563eca6619b6e8d7626e433b7609225eaa2cea8468666d6f93b",
+    "b10/s_local_static0.pt": "c7d3c4bb86e4b5ac30c719be35ef4147df1f2fdaeb5300381a13fb17b30fb2d5"
+  },
+  "summary": {
+    "validation_c100_K100": {
+      "frequency_modal": {
+        "mean": {
+          "1": 922528.0,
+          "100": 57703.6,
+          "16": 103565.5,
+          "bank": 873560.0,
+          "bank_header": 64.0,
+          "defs": 536.0,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 2
+      },
+      "local_frequency": {
+        "mean": {
+          "1": 922176.0,
+          "100": 57700.08,
+          "16": 103543.5,
+          "bank": 873208.0,
+          "bank_header": 64.0,
+          "defs": 184.0,
+          "head": 41120.0,
+          "routes": 7680.0,
+          "task": 48968.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 2
+      },
+      "local_static": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 2
+      },
+      "static_modal": {
+        "mean": {
+          "1": 920456.0,
+          "100": 56162.24,
+          "16": 101996.0,
+          "bank": 873024.0,
+          "bank_header": 64.0,
+          "defs": 0.0,
+          "head": 41120.0,
+          "routes": 6144.0,
+          "task": 47432.0,
+          "task_header": 168.0,
+          "weights": 872960.0
+        },
+        "n": 2
+      }
+    }
+  }
+}

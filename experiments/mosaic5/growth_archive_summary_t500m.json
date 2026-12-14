@@ -1,0 +1,38 @@
+[
+  {
+    "k": 500,
+    "dataset": "c10",
+    "method": "frequency",
+    "maps": 15,
+    "slots": 23040,
+    "types": 15,
+    "all_tasks": 15,
+    "all_maps": 15,
+    "two_grids": 15,
+    "nested_types": 6,
+    "missing": [],
+    "direct": 4092,
+    "nested": 1677,
+    "fine": 1963,
+    "coarse": 3806,
+    "gen2_direct": 1677
+  },
+  {
+    "k": 500,
+    "dataset": "c10",
+    "method": "local_frequency",
+    "maps": 15,
+    "slots": 23040,
+    "types": 15,
+    "all_tasks": 15,
+    "all_maps": 15,
+    "two_grids": 15,
+    "nested_types": 4,
+    "missing": [],
+    "direct": 3997,
+    "nested": 1648,
+    "fine": 1810,
+    "coarse": 3835,
+    "gen2_direct": 1648
+  }
+]

@@ -1,0 +1,332 @@
+{
+  "sources": {
+    "0": {
+      "common_before": [
+        "35bf9b30ff4e7cbd3880c8c7771e8eafef445279e24370bc4c6bea12805a11e1",
+        "9efff708b5c8941b127570b58b2b4be13418913b2fbfe91642a6d1d8dace262a"
+      ],
+      "trials": [
+        [
+          {
+            "accepted": [
+              2
+            ],
+            "bits": 177,
+            "hold_ce_improvement": 0.0004925727844238281,
+            "hold_pp": -0.5200028419494629,
+            "composite_uses": 480,
+            "total": 15360
+          },
+          {
+            "accepted": [
+              1
+            ],
+            "bits": 89,
+            "hold_ce_improvement": 0.000900566577911377,
+            "hold_pp": 0.31999945640563965,
+            "composite_uses": 1650,
+            "total": 15360
+          }
+        ],
+        [
+          {
+            "accepted": [
+              2
+            ],
+            "bits": 177,
+            "hold_ce_improvement": 0.0004925727844238281,
+            "hold_pp": -0.5200028419494629,
+            "composite_uses": 480,
+            "total": 15360
+          },
+          {
+            "accepted": [
+              4,
+              10
+            ],
+            "bits": 266,
+            "hold_ce_improvement": 0.0021126866340637207,
+            "hold_pp": 0.279998779296875,
+            "composite_uses": 480,
+            "total": 15360
+          }
+        ],
+        [
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          },
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          }
+        ]
+      ]
+    },
+    "1": {
+      "common_before": [
+        "4d8caaf9342c040f7b4de021f8b0956072322a3b18d038302d2c6189887a1e90",
+        "932aaeb9b343899f18316c631d8b48089e51a291068c9f7bd2b91092cf5c4ace"
+      ],
+      "trials": [
+        [
+          {
+            "accepted": [
+              0,
+              5,
+              11
+            ],
+            "bits": 355,
+            "hold_ce_improvement": 0.008823513984680176,
+            "hold_pp": 0.4400014877319336,
+            "composite_uses": 2790,
+            "total": 15360
+          },
+          {
+            "accepted": [
+              8
+            ],
+            "bits": 89,
+            "hold_ce_improvement": 0.01106196641921997,
+            "hold_pp": -0.23999810218811035,
+            "composite_uses": 3700,
+            "total": 15360
+          }
+        ],
+        [
+          {
+            "accepted": [
+              0,
+              5,
+              11
+            ],
+            "bits": 355,
+            "hold_ce_improvement": 0.008823513984680176,
+            "hold_pp": 0.4400014877319336,
+            "composite_uses": 2790,
+            "total": 15360
+          },
+          {
+            "accepted": [
+              3,
+              4,
+              11
+            ],
+            "bits": 443,
+            "hold_ce_improvement": 0.008632421493530273,
+            "hold_pp": -0.31999945640563965,
+            "composite_uses": 2790,
+            "total": 15360
+          }
+        ],
+        [
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          },
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          }
+        ]
+      ]
+    },
+    "2": {
+      "common_before": [
+        "0ae28e212e43a3fc4d43650529ebd29a9318caf420d2a4ddd27ba8f5a4183b45",
+        "49f1928a097cefc3915bbe5f036b2962f31375763576a0e8560a97c9e482bb5e"
+      ],
+      "trials": [
+        [
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          },
+          {
+            "accepted": [
+              6,
+              8
+            ],
+            "bits": 444,
+            "hold_ce_improvement": 0.005120038986206055,
+            "hold_pp": 0.12000203132629395,
+            "composite_uses": 1480,
+            "total": 15360
+          }
+        ],
+        [
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          },
+          {
+            "accepted": [
+              6
+            ],
+            "bits": 266,
+            "hold_ce_improvement": 0.004057407379150391,
+            "hold_pp": 0.31999945640563965,
+            "composite_uses": 490,
+            "total": 15360
+          }
+        ],
+        [
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          },
+          {
+            "accepted": [],
+            "bits": 0,
+            "hold_ce_improvement": 0.0,
+            "hold_pp": 0.0,
+            "composite_uses": 0,
+            "total": 15360
+          }
+        ]
+      ]
+    }
+  },
+  "pairs": {
+    "c10_100_0_0": [
+      523,
+      495,
+      524
+    ],
+    "c10_100_0_1": [
+      529,
+      483,
+      522
+    ],
+    "c10_100_0_2": [
+      541,
+      533,
+      494
+    ],
+    "c11_100_0_0": [
+      380,
+      420,
+      407
+    ],
+    "c11_100_0_1": [
+      399,
+      378,
+      330
+    ],
+    "c11_100_0_2": [
+      392,
+      366,
+      356
+    ],
+    "c10_100_1_0": [
+      519,
+      521,
+      537
+    ],
+    "c10_100_1_1": [
+      518,
+      512,
+      508
+    ],
+    "c10_100_1_2": [
+      527,
+      534,
+      533
+    ],
+    "c11_100_1_0": [
+      409,
+      410,
+      415
+    ],
+    "c11_100_1_1": [
+      379,
+      418,
+      412
+    ],
+    "c11_100_1_2": [
+      393,
+      383,
+      412
+    ],
+    "c10_100_2_0": [
+      539,
+      512,
+      520
+    ],
+    "c10_100_2_1": [
+      520,
+      511,
+      530
+    ],
+    "c10_100_2_2": [
+      543,
+      524,
+      520
+    ],
+    "c11_100_2_0": [
+      395,
+      406,
+      408
+    ],
+    "c11_100_2_1": [
+      402,
+      396,
+      373
+    ],
+    "c11_100_2_2": [
+      361,
+      392,
+      394
+    ]
+  },
+  "damage": {
+    "frequency": {
+      "active": 18,
+      "slots": 27648,
+      "nested": 2218,
+      "changed": 122,
+      "n": 13500,
+      "rms_per100": 0.03405902945740084,
+      "weak_per100": 0.008388341132974722,
+      "changed_weak": 35
+    },
+    "trunk": {
+      "active": 18,
+      "slots": 27648,
+      "nested": 2254,
+      "changed": 619,
+      "n": 13500,
+      "rms_per100": 0.1723685879234522,
+      "weak_per100": 0.04968097342608022,
+      "changed_weak": 168
+    }
+  }
+}
