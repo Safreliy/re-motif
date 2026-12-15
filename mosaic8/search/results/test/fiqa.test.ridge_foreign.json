@@ -1,0 +1,168 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.39276523920820083,
+      "candidate": 0.3921418475711416,
+      "base_seeds": [
+        0.39276523920820083
+      ],
+      "candidate_seeds": [
+        0.3921418475711416
+      ],
+      "delta": -0.0006233916370592164,
+      "ci95": [
+        -0.004454257955986158,
+        0.0031642363647780207
+      ],
+      "wins": 69,
+      "losses": 66
+    },
+    "recall50": {
+      "base": 0.6384871558482669,
+      "candidate": 0.6370786706434854,
+      "base_seeds": [
+        0.6384871558482669
+      ],
+      "candidate_seeds": [
+        0.6370786706434854
+      ],
+      "delta": -0.001408485204781501,
+      "ci95": [
+        -0.007236000881834215,
+        0.003678075396825396
+      ],
+      "wins": 10,
+      "losses": 7
+    }
+  },
+  "wins": [
+    {
+      "id": "8040",
+      "query": "Best way to make most of savings with ISA and Offset mortgage",
+      "lang": "en",
+      "pos": [
+        "523058"
+      ],
+      "family": "8040",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "15631",
+          "top_score": 0.7504571080207825,
+          "positive_ranks": {
+            "523058": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "523058",
+          "top_score": 0.7470576763153076,
+          "positive_ranks": {
+            "523058": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "6715",
+      "query": "What does it mean if “IPOs - normally are sold with an `underwriting discount` (a built in commission)”",
+      "lang": "en",
+      "pos": [
+        "568526",
+        "13732"
+      ],
+      "family": "6715",
+      "delta_ndcg10": 0.22629438553091674,
+      "base": [
+        {
+          "top": "502713",
+          "top_score": 0.6598191261291504,
+          "positive_ranks": {
+            "568526": 2,
+            "13732": 15
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "568526",
+          "top_score": 0.6685088276863098,
+          "positive_ranks": {
+            "568526": 1,
+            "13732": 12
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "8537",
+      "query": "What is an “Options Account”?",
+      "lang": "en",
+      "pos": [
+        "6574"
+      ],
+      "family": "8537",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "6574",
+          "top_score": 0.5929604172706604,
+          "positive_ranks": {
+            "6574": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "300698",
+          "top_score": 0.5967766046524048,
+          "positive_ranks": {
+            "6574": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "3837",
+      "query": "Opening a Roth IRA account, what is the fee structure for Vanguard, Scottrade and TIAA-CREF",
+      "lang": "en",
+      "pos": [
+        "345533"
+      ],
+      "family": "3837",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "345533",
+          "top_score": 0.6815288066864014,
+          "positive_ranks": {
+            "345533": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "67741",
+          "top_score": 0.6790361404418945,
+          "positive_ranks": {
+            "345533": 2
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "cd7bc90aa61701439101d3b77c699eac74208c5e9de8e3e839d1cfe9b4e68f42"
+  ],
+  "candidate_sha256": [
+    "86c7bfdc128adaf8ddb8f71ac7d5852db957a892e5e2c312dc2a2867f86df10b"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

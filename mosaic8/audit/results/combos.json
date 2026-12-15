@@ -1,0 +1,454 @@
+{
+  "indexes": {
+    "pg": [
+      "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+      "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+      50655360
+    ],
+    "fiqa": [
+      "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+      236085376
+    ]
+  },
+  "token_sets": {
+    "single-48-1": "1e00e82478896feeba36494f7940d5f97a978fb68350ce29b0e8de5ad6b26be3",
+    "large-48-32": "61a6fc47e9f1c3e4e28bd6e58386d2e0eb0e690fc4eb3665fb41daf6c9cee1c6"
+  },
+  "results": [
+    {
+      "run": "base",
+      "variant": "compact",
+      "graph": true,
+      "sha256": "a49362e979c2d7a36b05cd7117e13729d21e7857115a447fc6368acd37c34d9c",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.5325999993365258,
+        "p95_ms": 1.5531999961240217,
+        "queries_per_s": 660.9079552851115,
+        "throughput_s": 0.06052280000585597,
+        "peak_alloc_bytes": 1090316288,
+        "state_bytes": 1051582464,
+        "ffn_linear_bytes": 318971904,
+        "board_J_1k": 475.3,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 10.191499997745268,
+        "p95_ms": 10.25429999572225,
+        "queries_per_s": 3119.6244362957086,
+        "throughput_s": 0.4103057999891462,
+        "peak_alloc_bytes": 1100162048,
+        "state_bytes": 1051582464,
+        "ffn_linear_bytes": 318971904,
+        "board_J_1k": 92.34453125,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.8925992413745821,
+        "recall50": 1.0,
+        "sha256": "0c45aef6568ae263a5474cba343a9c6c7004df5fb8760401f0b32fae7ff322a3",
+        "ru": [
+          0.878448423874037,
+          1.0
+        ],
+        "en": [
+          0.9067500588751274,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.4197904508764258,
+        "recall50": 0.6698052336552337,
+        "sha256": "300f1f6efa2b8ab9a679a4732e1aff26c415cc7cf880e9ddd4bb8c34c23fd702"
+      }
+    },
+    {
+      "run": "base",
+      "variant": "fp16",
+      "graph": true,
+      "sha256": "24648f1131795349764674288a4293fc30f417b6a927a8868d63f548ae71aa28",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.6259999974863604,
+        "p95_ms": 1.6438000020571053,
+        "queries_per_s": 618.6386546727331,
+        "throughput_s": 0.06465810000372585,
+        "peak_alloc_bytes": 1155106816,
+        "state_bytes": 1135509504,
+        "ffn_linear_bytes": 402898944,
+        "board_J_1k": 402.85,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 11.634599999524653,
+        "p95_ms": 11.709399987012148,
+        "queries_per_s": 2740.760852373363,
+        "throughput_s": 0.4670235999947181,
+        "peak_alloc_bytes": 1164952576,
+        "state_bytes": 1135509504,
+        "ffn_linear_bytes": 402898944,
+        "board_J_1k": 115.096875,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.9011375161894558,
+        "recall50": 1.0,
+        "sha256": "e01bfa2f81867ba2aeb41ab2807432e46679a2225f97443febd0fd57bbc48e9c",
+        "ru": [
+          0.8818251707426861,
+          1.0
+        ],
+        "en": [
+          0.9204498616362258,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.418086410302842,
+        "recall50": 0.6798638417138416,
+        "sha256": "c67130cb56e563654c86df46f31f5d63d6380a6ccb03bddffa47f106ecf656d8"
+      }
+    },
+    {
+      "run": "fiqa3.private.81",
+      "variant": "compact",
+      "graph": true,
+      "sha256": "ef3371c22c534465c1d15b8ac4f8a5eb802a5751c1154e5e1ca16f373e20df2c",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.5225999959511682,
+        "p95_ms": 1.5675000031478703,
+        "queries_per_s": 663.0838039293754,
+        "throughput_s": 0.060324199992464855,
+        "peak_alloc_bytes": 1166862336,
+        "state_bytes": 1051582464,
+        "ffn_linear_bytes": 318971904,
+        "board_J_1k": null,
+        "energy_source": null
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 10.193099995376542,
+        "p95_ms": 10.261600007652305,
+        "queries_per_s": 3116.7189325377417,
+        "throughput_s": 0.41068830000585876,
+        "peak_alloc_bytes": 1176708096,
+        "state_bytes": 1051582464,
+        "ffn_linear_bytes": 318971904,
+        "board_J_1k": 91.05,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.8912792387899018,
+        "recall50": 1.0,
+        "sha256": "1fd8e90e2b9cd2b6c9f6176cc812970ea5cf58f0ecddfe3aa5b16935b0d1e03c",
+        "ru": [
+          0.8662001707426861,
+          1.0
+        ],
+        "en": [
+          0.9163583068371177,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.42187825181124844,
+        "recall50": 0.6660257464757463,
+        "sha256": "cffe3c3536744d62625171fb53ba38779a03b1bf225e5a3eb5a5afbd4640e1b7"
+      }
+    },
+    {
+      "run": "fiqa3.private.81",
+      "variant": "fp16",
+      "graph": true,
+      "sha256": "885a8d4135521f4bd27734c4dfad33de3942bdeb8cf004e543d2de90cc2a356e",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.6273000073852018,
+        "p95_ms": 1.6617000073892996,
+        "queries_per_s": 621.4345194392714,
+        "throughput_s": 0.06436720000056084,
+        "peak_alloc_bytes": 1231652864,
+        "state_bytes": 1135509504,
+        "ffn_linear_bytes": 402898944,
+        "board_J_1k": 460.55,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 11.627400002907962,
+        "p95_ms": 11.727299992344342,
+        "queries_per_s": 2734.168735735084,
+        "throughput_s": 0.4681496000121115,
+        "peak_alloc_bytes": 1241498624,
+        "state_bytes": 1135509504,
+        "ffn_linear_bytes": 402898944,
+        "board_J_1k": 115.984375,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.8910000441563455,
+        "recall50": 1.0,
+        "sha256": "ebfd0c1259898aed06b4b02fa11595e849b153e2bea32be893c53155eae867ea",
+        "ru": [
+          0.8771752266764653,
+          1.0
+        ],
+        "en": [
+          0.9048248616362258,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.4213139329538679,
+        "recall50": 0.6670614607614606,
+        "sha256": "aec33abbcf5dc7f233c63b535c39791e8e1afd75bb07bad38ec59b93bd23903d"
+      }
+    },
+    {
+      "run": "fiqa4.micro.81",
+      "variant": "compact",
+      "graph": true,
+      "sha256": "7a74aabd05d74b459725978ec952644ab7a044fbc47beeeeaca0217dac874168",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.7312999989371747,
+        "p95_ms": 1.7544000002089888,
+        "queries_per_s": 580.704074726651,
+        "throughput_s": 0.06888189999153838,
+        "peak_alloc_bytes": 1205202944,
+        "state_bytes": 1051648032,
+        "ffn_linear_bytes": 319037472,
+        "board_J_1k": 415.85,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 10.343300004024059,
+        "p95_ms": 10.402700005215593,
+        "queries_per_s": 3073.8078908026678,
+        "throughput_s": 0.4164216000062879,
+        "peak_alloc_bytes": 1215048704,
+        "state_bytes": 1051648032,
+        "ffn_linear_bytes": 319037472,
+        "board_J_1k": 91.69609375,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.8728154870672299,
+        "recall50": 1.0,
+        "sha256": "d27b64b370ea427a499580dd460fa4c40e10d0da21b3792c33d6799e86ea63b1",
+        "ru": [
+          0.8408061124982343,
+          1.0
+        ],
+        "en": [
+          0.9048248616362258,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.42266444967097894,
+        "recall50": 0.6658328171828172,
+        "sha256": "c578dc13f51b141fd4ccf24a11f6c32dff9416d4c74d2b287577a9e2b316c807"
+      }
+    },
+    {
+      "run": "fiqa4.micro.81",
+      "variant": "fp16",
+      "graph": true,
+      "sha256": "835237f5cbc286b06a8c5985309c32921185cfd5255d25b79bf42dd6b702ac15",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.8431999924359843,
+        "p95_ms": 1.8585000070743263,
+        "queries_per_s": 547.3910657631288,
+        "throughput_s": 0.07307389999914449,
+        "peak_alloc_bytes": 1269993472,
+        "state_bytes": 1135575072,
+        "ffn_linear_bytes": 402964512,
+        "board_J_1k": null,
+        "energy_source": null
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 11.78319999598898,
+        "p95_ms": 11.85129999066703,
+        "queries_per_s": 2702.0237735790934,
+        "throughput_s": 0.47371900000143796,
+        "peak_alloc_bytes": 1279839232,
+        "state_bytes": 1135575072,
+        "ffn_linear_bytes": 402964512,
+        "board_J_1k": 113.690625,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.880116403187226,
+        "recall50": 1.0,
+        "sha256": "d75529a53115061d9c874655f64360c8efc52f71c478aeb504577ea8dae97b73",
+        "ru": [
+          0.8513163899391183,
+          1.0
+        ],
+        "en": [
+          0.9089164164353338,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.4240407107393342,
+        "recall50": 0.6696018648018648,
+        "sha256": "3e0d79f5a3e33828de8892f00fca4b43f1c72512b3c46d6341a9249ac05e7a19"
+      }
+    },
+    {
+      "run": "pg3.address.81",
+      "variant": "compact",
+      "graph": true,
+      "sha256": "6f21db1bdfb1fd8f3794a7c75e443f986738f4b7c0ffd955684522e663be761c",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.5184999938355759,
+        "p95_ms": 1.5410999913001433,
+        "queries_per_s": 664.053615787971,
+        "throughput_s": 0.06023609999101609,
+        "peak_alloc_bytes": 1128589312,
+        "state_bytes": 1051582464,
+        "ffn_linear_bytes": 318971904,
+        "board_J_1k": 480.0,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 10.177700009080581,
+        "p95_ms": 10.250300008920021,
+        "queries_per_s": 3121.5378061289725,
+        "throughput_s": 0.4100542999949539,
+        "peak_alloc_bytes": 1138435072,
+        "state_bytes": 1051582464,
+        "ffn_linear_bytes": 318971904,
+        "board_J_1k": 92.52890625,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.8881489404892821,
+        "recall50": 1.0,
+        "sha256": "716cb3cb8791b34f3e3a53c31dd824ee96d988e995fe7deee3cbd888bb7b73e6",
+        "ru": [
+          0.8709173143171508,
+          1.0
+        ],
+        "en": [
+          0.9053805666614132,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.4162488744690097,
+        "recall50": 0.6679037185037184,
+        "sha256": "9509dac4cfe2a9850c42ea95bf83a7a521b9b29e2c9d9120c6ef519f458b654b"
+      }
+    },
+    {
+      "run": "pg3.address.81",
+      "variant": "fp16",
+      "graph": true,
+      "sha256": "e6aaa4a9e50960372e45c06e81b1690c793d0d1057d6e9b5a6411111bdb8bc09",
+      "single": {
+        "batch": 1,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 1.669800010859035,
+        "p95_ms": 1.7014999903040007,
+        "queries_per_s": 617.5202854678193,
+        "throughput_s": 0.0647752000077162,
+        "peak_alloc_bytes": 1193379840,
+        "state_bytes": 1135509504,
+        "ffn_linear_bytes": 402898944,
+        "board_J_1k": 358.975,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "large": {
+        "batch": 32,
+        "length": 48,
+        "repeats": 40,
+        "p50_ms": 11.65729999775067,
+        "p95_ms": 11.720700000296347,
+        "queries_per_s": 2740.3870753951956,
+        "throughput_s": 0.4670872999995481,
+        "peak_alloc_bytes": 1203225600,
+        "state_bytes": 1135509504,
+        "ffn_linear_bytes": 402898944,
+        "board_J_1k": 92.73984375,
+        "energy_source": "nvmlDeviceGetTotalEnergyConsumption"
+      },
+      "pg": {
+        "n": 64,
+        "ndcg10": 0.8990917387899018,
+        "recall50": 1.0,
+        "sha256": "24050e1bb14430cadc63189ab3de0c0a1e7c9ecbf76a63098401078aa485f30a",
+        "ru": [
+          0.8818251707426861,
+          1.0
+        ],
+        "en": [
+          0.9163583068371177,
+          1.0
+        ]
+      },
+      "fiqa": {
+        "n": 500,
+        "ndcg10": 0.4172186805741283,
+        "recall50": 0.6796805083805082,
+        "sha256": "b94a6076e07351603a3318b651817b6dcf13f750d427eb19dcd2c4a5f2603e40"
+      }
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.39276523920820083,
+      "candidate": 0.23766392614585186,
+      "base_seeds": [
+        0.39276523920820083
+      ],
+      "candidate_seeds": [
+        0.23766392614585186
+      ],
+      "delta": -0.15510131306234892,
+      "ci95": [
+        -0.17986825462416522,
+        -0.12972557344902758
+      ],
+      "wins": 92,
+      "losses": 325
+    },
+    "recall50": {
+      "base": 0.6384871558482669,
+      "candidate": 0.44585230869953096,
+      "base_seeds": [
+        0.6384871558482669
+      ],
+      "candidate_seeds": [
+        0.44585230869953096
+      ],
+      "delta": -0.19263484714873605,
+      "ci95": [
+        -0.22122418797766014,
+        -0.1634679661473642
+      ],
+      "wins": 39,
+      "losses": 262
+    }
+  },
+  "wins": [
+    {
+      "id": "4447",
+      "query": "Should I always hold short term bonds till maturity?",
+      "lang": "en",
+      "pos": [
+        "286226"
+      ],
+      "family": "4447",
+      "delta_ndcg10": 1.0,
+      "base": [
+        {
+          "top": "112659",
+          "top_score": 0.6645985245704651,
+          "positive_ranks": {
+            "286226": 20
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "286226",
+          "top_score": 28.066623639732605,
+          "positive_ranks": {
+            "286226": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "6849",
+      "query": "What do the points in a stock market index epresent?",
+      "lang": "en",
+      "pos": [
+        "44601"
+      ],
+      "family": "6849",
+      "delta_ndcg10": 1.0,
+      "base": [
+        {
+          "top": "89192",
+          "top_score": 0.7019774913787842,
+          "positive_ranks": {
+            "44601": 24
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "44601",
+          "top_score": 18.481328865145368,
+          "positive_ranks": {
+            "44601": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "8537",
+      "query": "What is an “Options Account”?",
+      "lang": "en",
+      "pos": [
+        "6574"
+      ],
+      "family": "8537",
+      "delta_ndcg10": -1.0,
+      "base": [
+        {
+          "top": "6574",
+          "top_score": 0.5929604172706604,
+          "positive_ranks": {
+            "6574": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "596567",
+          "top_score": 11.157041897073626,
+          "positive_ranks": {
+            "6574": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "4600",
+      "query": "Why government bonds fluctuate so much, even though interest rates don't change that often?",
+      "lang": "en",
+      "pos": [
+        "482415"
+      ],
+      "family": "4600",
+      "delta_ndcg10": -1.0,
+      "base": [
+        {
+          "top": "482415",
+          "top_score": 0.7001836895942688,
+          "positive_ranks": {
+            "482415": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "392885",
+          "top_score": 27.014678945773753,
+          "positive_ranks": {}
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "cd7bc90aa61701439101d3b77c699eac74208c5e9de8e3e839d1cfe9b4e68f42"
+  ],
+  "candidate_sha256": [
+    "ce869c822043c8fee6f5a7dee95895bbf5c87f22884997d1871d9fd708d8899f"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

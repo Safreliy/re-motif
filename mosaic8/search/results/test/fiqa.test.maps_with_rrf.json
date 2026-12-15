@@ -1,0 +1,227 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.4019299275113037,
+      "candidate": 0.4157459691807835,
+      "base_seeds": [
+        0.4019299275113037
+      ],
+      "candidate_seeds": [
+        0.4150189635022643,
+        0.41632256288101144,
+        0.4158963811590752
+      ],
+      "delta": 0.013816041669479816,
+      "ci95": [
+        0.008386946417560324,
+        0.019363684277214133
+      ],
+      "wins": 169,
+      "losses": 81
+    },
+    "recall50": {
+      "base": 0.6411717569124976,
+      "candidate": 0.6514477791869767,
+      "base_seeds": [
+        0.6411717569124976
+      ],
+      "candidate_seeds": [
+        0.654227189991079,
+        0.6505357339848082,
+        0.6495804135850434
+      ],
+      "delta": 0.010276022274479064,
+      "ci95": [
+        -6.54129107061216e-05,
+        0.020649689316741774
+      ],
+      "wins": 44,
+      "losses": 23
+    }
+  },
+  "wins": [
+    {
+      "id": "810",
+      "query": "Can I open a bank account in the US remotely? Will I pay taxes for the money on it?",
+      "lang": "en",
+      "pos": [
+        "30596"
+      ],
+      "family": "810",
+      "delta_ndcg10": 0.5,
+      "base": [
+        {
+          "top": "536483",
+          "top_score": 0.5,
+          "positive_ranks": {
+            "30596": 3
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "30596",
+          "top_score": 0.5111111111111111,
+          "positive_ranks": {
+            "30596": 1
+          }
+        },
+        {
+          "top": "30596",
+          "top_score": 0.5111111111111111,
+          "positive_ranks": {
+            "30596": 1
+          }
+        },
+        {
+          "top": "30596",
+          "top_score": 0.5111111111111111,
+          "positive_ranks": {
+            "30596": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "1281",
+      "query": "How FTB and IRS find mistakes in amended tax returns? Are their processes reliable?",
+      "lang": "en",
+      "pos": [
+        "361415"
+      ],
+      "family": "1281",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "237331",
+          "top_score": 0.54,
+          "positive_ranks": {
+            "361415": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "361415",
+          "top_score": 0.5307692307692308,
+          "positive_ranks": {
+            "361415": 1
+          }
+        },
+        {
+          "top": "361415",
+          "top_score": 0.5307692307692308,
+          "positive_ranks": {
+            "361415": 1
+          }
+        },
+        {
+          "top": "361415",
+          "top_score": 0.5307692307692308,
+          "positive_ranks": {
+            "361415": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "9735",
+      "query": "What are “equity assets”?",
+      "lang": "en",
+      "pos": [
+        "392317"
+      ],
+      "family": "9735",
+      "delta_ndcg10": -0.24604683095236168,
+      "base": [
+        {
+          "top": "392317",
+          "top_score": 0.5,
+          "positive_ranks": {
+            "392317": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "375992",
+          "top_score": 0.5,
+          "positive_ranks": {
+            "392317": 2
+          }
+        },
+        {
+          "top": "392317",
+          "top_score": 0.5,
+          "positive_ranks": {
+            "392317": 1
+          }
+        },
+        {
+          "top": "375992",
+          "top_score": 0.5,
+          "positive_ranks": {
+            "392317": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "94",
+      "query": "Using credit card points to pay for tax deductible business expenses",
+      "lang": "en",
+      "pos": [
+        "245447"
+      ],
+      "family": "94",
+      "delta_ndcg10": -0.24604683095236168,
+      "base": [
+        {
+          "top": "245447",
+          "top_score": 0.6,
+          "positive_ranks": {
+            "245447": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "245447",
+          "top_score": 0.6,
+          "positive_ranks": {
+            "245447": 1
+          }
+        },
+        {
+          "top": "354716",
+          "top_score": 0.7,
+          "positive_ranks": {
+            "245447": 2
+          }
+        },
+        {
+          "top": "354716",
+          "top_score": 0.7,
+          "positive_ranks": {
+            "245447": 2
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "4bb2ed90d69dabf8f6cf1b0a9585b65eb55fa318f5644da0265e52e4ce9f2702"
+  ],
+  "candidate_sha256": [
+    "d517a5093a1cc3f3237279ec61474f21336bed5943ae79295138d91950ba7a40",
+    "5600344f007a799ba5a5a8c54ee112ca67e51b579723e0bb48c00c2d51b6392b",
+    "74265677e6d413dff598cdd3a881b846064828c06954eda7bae59f9e3fabccf1"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

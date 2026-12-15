@@ -1,0 +1,158 @@
+{
+  "variants": [
+    {
+      "id": "ridge_pg",
+      "domains": [
+        "pg"
+      ],
+      "comparison": "exploratory vs train.encode BGE, fixed, own / foreign / return",
+      "inputs": [
+        "ridge/fiqa.npz",
+        "ridge/pg.npz"
+      ],
+      "sha256": {
+        "ridge/pg.npz": "284437a002887298d810db1849ed3994b83fc47ee0a8864f2063d94a0bd9fccc",
+        "ridge/fiqa.npz": "456b30330180bf3a0463877f49ab5cfcd0d19751892c05d328b2be2bce3c6e6d"
+      },
+      "seeds": [],
+      "training": "deterministic EVD and regression with L2=1; fixed pairs ce/pg4/pairs.jsonl",
+      "dev": {
+        "base": {
+          "ndcg10": 0.9011375161894558,
+          "recall50": 1.0
+        },
+        "own": {
+          "ndcg10": 0.9015625993015648,
+          "recall50": 1.0
+        },
+        "foreign": {
+          "ndcg10": 0.8961747777355568,
+          "recall50": 1.0
+        }
+      },
+      "command": [
+        "-m",
+        "mosaic8.search.post",
+        "--domain",
+        "pg",
+        "--split",
+        "test",
+        "--out",
+        "posttest"
+      ]
+    },
+    {
+      "id": "hybrid_pg",
+      "domains": [
+        "pg"
+      ],
+      "comparison": "exploratory vs corresponding fixed dense, plain BGE and frozen FFN finalist each seed",
+      "inputs": [],
+      "k": 5,
+      "weight": 0.2,
+      "depth": 50,
+      "seeds": "same as finalist",
+      "dev_base_fused": {
+        "ndcg10": 0.9069042387899018,
+        "recall50": 1.0
+      }
+    },
+    {
+      "id": "ridge_fiqa",
+      "domains": [
+        "fiqa"
+      ],
+      "comparison": "exploratory vs train.encode BGE, fixed, own / foreign / return / rank8",
+      "inputs": [
+        "ridge/fiqa.npz",
+        "ridge/fiqa8.npz",
+        "ridge/pg.npz"
+      ],
+      "sha256": {
+        "ridge/fiqa.npz": "456b30330180bf3a0463877f49ab5cfcd0d19751892c05d328b2be2bce3c6e6d",
+        "ridge/pg.npz": "284437a002887298d810db1849ed3994b83fc47ee0a8864f2063d94a0bd9fccc",
+        "ridge/fiqa8.npz": "a97949722fbfa11b4135a7a1396343bc1e4bd183a4d186e3b796ea0bd8cddae9"
+      },
+      "seeds": [],
+      "training": "deterministic EVD and regression with L2=1; fixed pairs ce/fiqa3/pairs.jsonl",
+      "dev": {
+        "base": {
+          "ndcg10": 0.41812062613892864,
+          "recall50": 0.6798638417138417
+        },
+        "own": {
+          "ndcg10": 0.427361752135764,
+          "recall50": 0.6815433288933289
+        },
+        "foreign": {
+          "ndcg10": 0.415097665217074,
+          "recall50": 0.6748027306027305
+        },
+        "small": {
+          "ndcg10": 0.425394737080607,
+          "recall50": 0.6851638417138417
+        }
+      },
+      "command": [
+        "-m",
+        "mosaic8.search.post",
+        "--domain",
+        "fiqa",
+        "--split",
+        "test",
+        "--out",
+        "posttest"
+      ]
+    },
+    {
+      "id": "hybrid_fiqa",
+      "domains": [
+        "fiqa"
+      ],
+      "comparison": "exploratory vs corresponding fixed dense, plain BGE and frozen FFN finalist each seed",
+      "inputs": [],
+      "k": 1,
+      "weight": 0.4,
+      "depth": 50,
+      "seeds": "same as finalist",
+      "dev_base_fused": {
+        "ndcg10": 0.4237388430973899,
+        "recall50": 0.6725179320679321
+      }
+    },
+    {
+      "id": "bm25",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "comparison": "lexical baseline, same corpus and same queries",
+      "inputs": [],
+      "k1": 1.2,
+      "b": 0.75,
+      "seeds": []
+    }
+  ],
+  "pg_audit": {
+    "blind_sha": "e2172dc226425b79ca76424e47ccff3a51478b93229eca8e82a2856800625722",
+    "independent_sha": "a25fd0cedb9b429df63961bf65bef0ed530af71df4504fb13e31d76a7ebf5f20",
+    "qrels_sha": "e971bb6876e34b2e70b87f9f04c8f2c151f941ef319c0d3bb31d6756cbebcdc2",
+    "query_sha": "11a7f90d73fb24242308e900ff6ae977dc8880b47a4fef04fb71b014a87de3ba",
+    "exclusions": {
+      "q018": "insufficient direct support",
+      "q026": "positive in earlier split",
+      "q033": "insufficient direct support",
+      "q058": "insufficient direct support",
+      "q061": "positive in earlier split",
+      "q067": "insufficient direct support"
+    },
+    "pairs": 77,
+    "queries": 154,
+    "families": 24,
+    "topics": 34,
+    "positive_overlap": 0
+  },
+  "encoding": "mosaic8.train.__main__.encode, batch=64, length=96",
+  "index": "original BGE",
+  "runtime_estimate": "2 GPU jobs, 10-20 s each. Lexical and RRF offline on CPU after test releases."
+}

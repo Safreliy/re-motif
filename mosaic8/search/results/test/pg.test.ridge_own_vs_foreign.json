@@ -1,0 +1,241 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.605207209774369,
+      "candidate": 0.6094292422831926,
+      "base_seeds": [
+        0.605207209774369
+      ],
+      "candidate_seeds": [
+        0.6094292422831926
+      ],
+      "delta": 0.004222032508823663,
+      "ci95": [
+        -0.010635667013488904,
+        0.01792064103725124
+      ],
+      "wins": 27,
+      "losses": 20
+    },
+    "recall50": {
+      "base": 0.9437229437229436,
+      "candidate": 0.9523809523809523,
+      "base_seeds": [
+        0.9437229437229436
+      ],
+      "candidate_seeds": [
+        0.9523809523809523
+      ],
+      "delta": 0.00865800865800866,
+      "ci95": [
+        0.0,
+        0.027777777777777776
+      ],
+      "wins": 2,
+      "losses": 0
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6342328323869211,
+      "candidate": 0.6524436660410825,
+      "base_seeds": [
+        0.6342328323869211
+      ],
+      "candidate_seeds": [
+        0.6524436660410825
+      ],
+      "delta": 0.01821083365416148,
+      "ci95": [
+        -0.002095002732130983,
+        0.03470641293469527
+      ],
+      "wins": 15,
+      "losses": 11
+    },
+    "recall50": {
+      "base": 0.9523809523809526,
+      "candidate": 0.9523809523809526,
+      "base_seeds": [
+        0.9523809523809526
+      ],
+      "candidate_seeds": [
+        0.9523809523809526
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.576181587161817,
+      "candidate": 0.5664148185253028,
+      "base_seeds": [
+        0.576181587161817
+      ],
+      "candidate_seeds": [
+        0.5664148185253028
+      ],
+      "delta": -0.009766768636514156,
+      "ci95": [
+        -0.02751926494509997,
+        0.007027995829312606
+      ],
+      "wins": 12,
+      "losses": 9
+    },
+    "recall50": {
+      "base": 0.935064935064935,
+      "candidate": 0.9523809523809526,
+      "base_seeds": [
+        0.935064935064935
+      ],
+      "candidate_seeds": [
+        0.9523809523809526
+      ],
+      "delta": 0.01731601731601732,
+      "ci95": [
+        0.0,
+        0.05555555555555555
+      ],
+      "wins": 2,
+      "losses": 0
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q039-en",
+      "query": "Can a FOREIGN KEY be referring to the same table as the \"source\"?",
+      "lang": "en",
+      "pos": [
+        "ddl-constraints.html"
+      ],
+      "family": "pg-family-07",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "contrib-spi.html",
+          "top_score": 0.6836676597595215,
+          "positive_ranks": {
+            "ddl-constraints.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "ddl-constraints.html",
+          "top_score": 0.6844164729118347,
+          "positive_ranks": {
+            "ddl-constraints.html": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q052-en",
+      "query": "psql: FATAL: Peer authentication failed for user",
+      "lang": "en",
+      "pos": [
+        "auth-peer.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "client-authentication-problems.html",
+          "top_score": 0.6163330078125,
+          "positive_ranks": {
+            "auth-peer.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "auth-peer.html",
+          "top_score": 0.6120762228965759,
+          "positive_ranks": {
+            "auth-peer.html": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q082-ru",
+      "query": "Чем отличаются выбранные и возвращённые кортежи при мониторинге PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "monitoring-stats.html"
+      ],
+      "family": "pg-family-20",
+      "delta_ndcg10": -0.31546487678572877,
+      "base": [
+        {
+          "top": "rules-views.html",
+          "top_score": 0.5913904309272766,
+          "positive_ranks": {
+            "monitoring-stats.html": 8
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "rules-views.html",
+          "top_score": 0.5910035371780396,
+          "positive_ranks": {
+            "monitoring-stats.html": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q036-en",
+      "query": "How can I return multiple rows of records in PL/pgSQL",
+      "lang": "en",
+      "pos": [
+        "plpgsql-control-structures.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": -0.3010299956639812,
+      "base": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6639316082000732,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 9
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.657985508441925,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 14
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "395aebd9c2d308c350623f6a09d1cb7b08802e4d5d13a37730e7b4cd28de5de7"
+  ],
+  "candidate_sha256": [
+    "f21a98671b525e9fa6700ddc02fcaa13f03bc57f7d003a230111ebf1542cdd0f"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

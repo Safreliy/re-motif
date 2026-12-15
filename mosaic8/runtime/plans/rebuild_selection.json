@@ -1,0 +1,368 @@
+{
+  "variants": [
+    {
+      "id": "rebuild_ce_pg5r_both_contrast",
+      "domains": [
+        "pg"
+      ],
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "reindex",
+      "source": "ce_pg5r_both_contrast",
+      "source_role": "primary",
+      "comparison": "Re-encode all documents with the same map. Compare with fixed BGE using one identical matrix of queries.",
+      "inputs": [
+        "ce/pg5r/both_contrast.81.pt",
+        "ce/pg5r/both_contrast.82.pt",
+        "ce/pg5r/both_contrast.83.pt",
+        "mosaic8/search/reindex.py",
+        "mosaic8/runtime/encode.py"
+      ],
+      "sha256": {
+        "ce/pg5r/both_contrast.81.pt": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+        "ce/pg5r/both_contrast.82.pt": "912ded374c64c3ae92c6be411c3c7506266924f0063b286891acd8db370dfebe",
+        "ce/pg5r/both_contrast.83.pt": "6672923e87311f1e19cae529ac5c969a032a57c5b888f5f099fc7f1fdaeca95f"
+      }
+    },
+    {
+      "id": "rebuild_ce_pg7_lora",
+      "domains": [
+        "pg"
+      ],
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "reindex",
+      "source": "ce_pg7_lora",
+      "source_role": "lora_control",
+      "comparison": "Re-encode all documents with the same map. Compare with fixed BGE using one identical matrix of queries.",
+      "inputs": [
+        "ce/pg7/lora.81.pt",
+        "ce/pg7/lora.82.pt",
+        "ce/pg7/lora.83.pt",
+        "mosaic8/search/reindex.py",
+        "mosaic8/runtime/encode.py"
+      ],
+      "sha256": {
+        "ce/pg7/lora.81.pt": "04284e95950930fa3a0b6d873d820d1e2b6c381dc5cccc0f7b17f28d496d49d4",
+        "ce/pg7/lora.82.pt": "1f73c401a59c14a6192406c9ea8f7239e6debdd317e44dc66952cb5c7575fa83",
+        "ce/pg7/lora.83.pt": "f189254796c2554006e32ff9cae1ead86996d0b40b260e1be095348e8d474016"
+      }
+    },
+    {
+      "id": "rebuild_ce_fiqa12_axes",
+      "domains": [
+        "fiqa"
+      ],
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "reindex",
+      "source": "ce_fiqa12_axes",
+      "source_role": "primary",
+      "comparison": "Re-encode all documents with the same map. Compare with fixed BGE using one identical matrix of queries.",
+      "inputs": [
+        "ce/fiqa12/axes.81.pt",
+        "ce/fiqa12/axes.82.pt",
+        "ce/fiqa12/axes.83.pt",
+        "mosaic8/search/reindex.py",
+        "mosaic8/runtime/encode.py"
+      ],
+      "sha256": {
+        "ce/fiqa12/axes.81.pt": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+        "ce/fiqa12/axes.82.pt": "ffe79bc9e731fb06f267ca65eecb7d3f8e53c7a663454b98678dc38c12054ee1",
+        "ce/fiqa12/axes.83.pt": "5e05fe2c4e1cc3a6ee30f976bcf66f08857fb2e304095ebce00b22dbda613cc6"
+      }
+    },
+    {
+      "id": "rebuild_ce_fiqa11r_lora",
+      "domains": [
+        "fiqa"
+      ],
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "reindex",
+      "source": "ce_fiqa11r_lora",
+      "source_role": "lora_control",
+      "comparison": "Re-encode all documents with the same map. Compare with fixed BGE using one identical matrix of queries.",
+      "inputs": [
+        "ce/fiqa11r/lora.81.pt",
+        "ce/fiqa11r/lora.82.pt",
+        "ce/fiqa11r/lora.83.pt",
+        "mosaic8/search/reindex.py",
+        "mosaic8/runtime/encode.py"
+      ],
+      "sha256": {
+        "ce/fiqa11r/lora.81.pt": "3a62f26214efef91b84c85fdf3f0f3b3e3edffcf531ee7e8b7ffbe501a858570",
+        "ce/fiqa11r/lora.82.pt": "51fba221438bdac073b7797c49feceb3c7651c90bbbd555c26b45b3514e1d26d",
+        "ce/fiqa11r/lora.83.pt": "607426c935e215de0315d5882315dd0fb8fe110322a2876abae71e2c9512aeef"
+      }
+    }
+  ],
+  "commands": [
+    "python -m mosaic8.search.reindex --map ce/pg5r/both_contrast.81.pt --domain pg --out rebuild/ce_pg5r_both_contrast --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/pg5r/both_contrast.82.pt --domain pg --out rebuild/ce_pg5r_both_contrast --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/pg5r/both_contrast.83.pt --domain pg --out rebuild/ce_pg5r_both_contrast --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/pg7/lora.81.pt --domain pg --out rebuild/ce_pg7_lora --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/pg7/lora.82.pt --domain pg --out rebuild/ce_pg7_lora --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/pg7/lora.83.pt --domain pg --out rebuild/ce_pg7_lora --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/fiqa12/axes.81.pt --domain fiqa --out rebuild/ce_fiqa12_axes --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/fiqa12/axes.82.pt --domain fiqa --out rebuild/ce_fiqa12_axes --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/fiqa12/axes.83.pt --domain fiqa --out rebuild/ce_fiqa12_axes --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/fiqa11r/lora.81.pt --domain fiqa --out rebuild/ce_fiqa11r_lora --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/fiqa11r/lora.82.pt --domain fiqa --out rebuild/ce_fiqa11r_lora --splits test --rebuilt-root cache/test-rebuilt",
+    "python -m mosaic8.search.reindex --map ce/fiqa11r/lora.83.pt --domain fiqa --out rebuild/ce_fiqa11r_lora --splits test --rebuilt-root cache/test-rebuilt"
+  ],
+  "jobs": [
+    {
+      "id": "rebuild_ce_pg5r_both_contrast_81",
+      "seed": 81,
+      "source": "ce_pg5r_both_contrast",
+      "domain": "pg",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/pg5r/both_contrast.81.pt",
+        "--domain",
+        "pg",
+        "--out",
+        "rebuild/ce_pg5r_both_contrast",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_pg5r_both_contrast_82",
+      "seed": 82,
+      "source": "ce_pg5r_both_contrast",
+      "domain": "pg",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/pg5r/both_contrast.82.pt",
+        "--domain",
+        "pg",
+        "--out",
+        "rebuild/ce_pg5r_both_contrast",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_pg5r_both_contrast_83",
+      "seed": 83,
+      "source": "ce_pg5r_both_contrast",
+      "domain": "pg",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/pg5r/both_contrast.83.pt",
+        "--domain",
+        "pg",
+        "--out",
+        "rebuild/ce_pg5r_both_contrast",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_pg7_lora_81",
+      "seed": 81,
+      "source": "ce_pg7_lora",
+      "domain": "pg",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/pg7/lora.81.pt",
+        "--domain",
+        "pg",
+        "--out",
+        "rebuild/ce_pg7_lora",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_pg7_lora_82",
+      "seed": 82,
+      "source": "ce_pg7_lora",
+      "domain": "pg",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/pg7/lora.82.pt",
+        "--domain",
+        "pg",
+        "--out",
+        "rebuild/ce_pg7_lora",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_pg7_lora_83",
+      "seed": 83,
+      "source": "ce_pg7_lora",
+      "domain": "pg",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/pg7/lora.83.pt",
+        "--domain",
+        "pg",
+        "--out",
+        "rebuild/ce_pg7_lora",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_fiqa12_axes_81",
+      "seed": 81,
+      "source": "ce_fiqa12_axes",
+      "domain": "fiqa",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/fiqa12/axes.81.pt",
+        "--domain",
+        "fiqa",
+        "--out",
+        "rebuild/ce_fiqa12_axes",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_fiqa12_axes_82",
+      "seed": 82,
+      "source": "ce_fiqa12_axes",
+      "domain": "fiqa",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/fiqa12/axes.82.pt",
+        "--domain",
+        "fiqa",
+        "--out",
+        "rebuild/ce_fiqa12_axes",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_fiqa12_axes_83",
+      "seed": 83,
+      "source": "ce_fiqa12_axes",
+      "domain": "fiqa",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/fiqa12/axes.83.pt",
+        "--domain",
+        "fiqa",
+        "--out",
+        "rebuild/ce_fiqa12_axes",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_fiqa11r_lora_81",
+      "seed": 81,
+      "source": "ce_fiqa11r_lora",
+      "domain": "fiqa",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/fiqa11r/lora.81.pt",
+        "--domain",
+        "fiqa",
+        "--out",
+        "rebuild/ce_fiqa11r_lora",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_fiqa11r_lora_82",
+      "seed": 82,
+      "source": "ce_fiqa11r_lora",
+      "domain": "fiqa",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/fiqa11r/lora.82.pt",
+        "--domain",
+        "fiqa",
+        "--out",
+        "rebuild/ce_fiqa11r_lora",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    },
+    {
+      "id": "rebuild_ce_fiqa11r_lora_83",
+      "seed": 83,
+      "source": "ce_fiqa11r_lora",
+      "domain": "fiqa",
+      "argv": [
+        "-m",
+        "mosaic8.search.reindex",
+        "--map",
+        "ce/fiqa11r/lora.83.pt",
+        "--domain",
+        "fiqa",
+        "--out",
+        "rebuild/ce_fiqa11r_lora",
+        "--splits",
+        "test",
+        "--rebuilt-root",
+        "cache/test-rebuilt"
+      ]
+    }
+  ]
+}

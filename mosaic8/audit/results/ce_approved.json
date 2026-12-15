@@ -1,0 +1,61 @@
+{
+  "primary": {
+    "pg": {
+      "address": {
+        "id": "ce_pg5r_both_contrast",
+        "maps": [
+          "ce/pg5r/both_contrast.81.pt",
+          "ce/pg5r/both_contrast.82.pt",
+          "ce/pg5r/both_contrast.83.pt"
+        ],
+        "ndcg10": 0.9025369614588116,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.010796274994888411,
+        "bytes": 20074
+      },
+      "lora": {
+        "id": "ce_pg7_lora",
+        "maps": [
+          "ce/pg7/lora.81.pt",
+          "ce/pg7/lora.82.pt",
+          "ce/pg7/lora.83.pt"
+        ],
+        "ndcg10": 0.8977739749537934,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.0,
+        "bytes": 329746
+      }
+    },
+    "fiqa": {
+      "address": {
+        "id": "ce_fiqa12_axes",
+        "maps": [
+          "ce/fiqa12/axes.81.pt",
+          "ce/fiqa12/axes.82.pt",
+          "ce/fiqa12/axes.83.pt"
+        ],
+        "ndcg10": 0.43257252301781707,
+        "recall50": 0.6866186443186443,
+        "sd_ndcg10": 0.002710944520593427,
+        "bytes": 364007
+      },
+      "lora": {
+        "id": "ce_fiqa11r_lora",
+        "maps": [
+          "ce/fiqa11r/lora.81.pt",
+          "ce/fiqa11r/lora.82.pt",
+          "ce/fiqa11r/lora.83.pt"
+        ],
+        "ndcg10": 0.433083253259887,
+        "recall50": 0.6887006549006549,
+        "sd_ndcg10": 0.0011555817596519112,
+        "bytes": 988658
+      }
+    }
+  },
+  "files": 96,
+  "steps": 108,
+  "variants": 33,
+  "selection_sha256": "d6db99845481d5748e5a2a0e1741388c34221ff6a192eb6eee31d0ee16f201c5",
+  "sequence_sha256": "2270cda4cb27d9c727d2482e1b10ef6e431465a8a00de9a60d6389199ccc0b9d"
+}

@@ -1,0 +1,470 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.41071958673235986,
+      "candidate": 0.40012243698343014,
+      "base_seeds": [
+        0.40965083062545204,
+        0.4128188300220359,
+        0.40968909954959243
+      ],
+      "candidate_seeds": [
+        0.40158438342643077,
+        0.3991510525936077,
+        0.39963187493025226
+      ],
+      "delta": -0.010597149748929688,
+      "ci95": [
+        -0.01677934278817905,
+        -0.00470227922303723
+      ],
+      "wins": 125,
+      "losses": 170
+    },
+    "recall50": {
+      "base": 0.65277613618663,
+      "candidate": 0.6348683695134312,
+      "base_seeds": [
+        0.6560723998223998,
+        0.6498334227500895,
+        0.6524225859874009
+      ],
+      "candidate_seeds": [
+        0.6339732669593781,
+        0.630205262844152,
+        0.6404265787367642
+      ],
+      "delta": -0.017907766673198773,
+      "ci95": [
+        -0.027148011382193492,
+        -0.009385686116010193
+      ],
+      "wins": 32,
+      "losses": 64
+    }
+  },
+  "wins": [
+    {
+      "id": "2118",
+      "query": "What happened in Argentina in 2001 bank sector? did the banks closed? all or some?",
+      "lang": "en",
+      "pos": [
+        "411061"
+      ],
+      "family": "2118",
+      "delta_ndcg10": 0.3018532329225326,
+      "base": [
+        {
+          "top": "409562",
+          "top_score": 0.5343495011329651,
+          "positive_ranks": {
+            "411061": 17
+          }
+        },
+        {
+          "top": "409562",
+          "top_score": 0.533606767654419,
+          "positive_ranks": {
+            "411061": 22
+          }
+        },
+        {
+          "top": "409562",
+          "top_score": 0.5308896899223328,
+          "positive_ranks": {
+            "411061": 27
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "409562",
+          "top_score": 0.5454834699630737,
+          "positive_ranks": {
+            "411061": 8
+          }
+        },
+        {
+          "top": "409562",
+          "top_score": 0.5701003670692444,
+          "positive_ranks": {
+            "411061": 10
+          }
+        },
+        {
+          "top": "409562",
+          "top_score": 0.5601325035095215,
+          "positive_ranks": {
+            "411061": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "5155",
+      "query": "For insurance, why should you refuse $4,000/year for only 10 years and prefer $500/year indefinitely?",
+      "lang": "en",
+      "pos": [
+        "462892"
+      ],
+      "family": "5155",
+      "delta_ndcg10": 0.24604683095236168,
+      "base": [
+        {
+          "top": "201012",
+          "top_score": 0.6434436440467834,
+          "positive_ranks": {
+            "462892": 2
+          }
+        },
+        {
+          "top": "201012",
+          "top_score": 0.6291545033454895,
+          "positive_ranks": {
+            "462892": 2
+          }
+        },
+        {
+          "top": "201012",
+          "top_score": 0.6341222524642944,
+          "positive_ranks": {
+            "462892": 3
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "462892",
+          "top_score": 0.6437966823577881,
+          "positive_ranks": {
+            "462892": 1
+          }
+        },
+        {
+          "top": "462892",
+          "top_score": 0.6103982329368591,
+          "positive_ranks": {
+            "462892": 1
+          }
+        },
+        {
+          "top": "592714",
+          "top_score": 0.6234086155891418,
+          "positive_ranks": {
+            "462892": 3
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "810",
+      "query": "Can I open a bank account in the US remotely? Will I pay taxes for the money on it?",
+      "lang": "en",
+      "pos": [
+        "30596"
+      ],
+      "family": "810",
+      "delta_ndcg10": -1.0,
+      "base": [
+        {
+          "top": "30596",
+          "top_score": 0.6810680627822876,
+          "positive_ranks": {
+            "30596": 1
+          }
+        },
+        {
+          "top": "30596",
+          "top_score": 0.6852313876152039,
+          "positive_ranks": {
+            "30596": 1
+          }
+        },
+        {
+          "top": "30596",
+          "top_score": 0.6806141138076782,
+          "positive_ranks": {
+            "30596": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "142561",
+          "top_score": 0.662685751914978,
+          "positive_ranks": {
+            "30596": 12
+          }
+        },
+        {
+          "top": "142561",
+          "top_score": 0.6609995365142822,
+          "positive_ranks": {
+            "30596": 13
+          }
+        },
+        {
+          "top": "142561",
+          "top_score": 0.659447431564331,
+          "positive_ranks": {
+            "30596": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "2593",
+      "query": "Am I “cheating the system” by opening up a tiny account with a credit union and then immediately applying for a huge loan?",
+      "lang": "en",
+      "pos": [
+        "147343",
+        "231614",
+        "528132"
+      ],
+      "family": "2593",
+      "delta_ndcg10": -0.3018676386772778,
+      "base": [
+        {
+          "top": "147343",
+          "top_score": 0.6384069919586182,
+          "positive_ranks": {
+            "147343": 1,
+            "231614": 5,
+            "528132": 8
+          }
+        },
+        {
+          "top": "147343",
+          "top_score": 0.6284608840942383,
+          "positive_ranks": {
+            "147343": 1,
+            "231614": 10,
+            "528132": 14
+          }
+        },
+        {
+          "top": "147343",
+          "top_score": 0.6299220323562622,
+          "positive_ranks": {
+            "147343": 1,
+            "231614": 7,
+            "528132": 13
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "147343",
+          "top_score": 0.6140140295028687,
+          "positive_ranks": {
+            "147343": 1,
+            "528132": 7,
+            "231614": 12
+          }
+        },
+        {
+          "top": "337863",
+          "top_score": 0.612872838973999,
+          "positive_ranks": {
+            "147343": 4,
+            "231614": 14,
+            "528132": 15
+          }
+        },
+        {
+          "top": "469515",
+          "top_score": 0.6150445938110352,
+          "positive_ranks": {
+            "147343": 2,
+            "528132": 13,
+            "231614": 15
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "12f2fb200b5e3d0b0850c9744cebafcd7c1f4b6788d1e124e192389742e3d43f",
+    "8ee73f2a7f3db2a8843c939ce1ad3789dd9c20afa4b3f676b26116fa74bc3f1c",
+    "fe7f0fa54e5e3cd3bef56e3371f05a313f946e188aec9bf6a6ea0497199f19a1"
+  ],
+  "candidate_sha256": [
+    "cd98e0f8878e860bfa101489496089dd6add63fa89f2ba19f36ab2db83d8bddf",
+    "91d7a75488242ff359429cfee9bcd8fde116031284e650f6d7f74a567d57e966",
+    "31b76eefb512f2dc0276f7e683b3acf55f16abdc7df0bfb0eddfe3892cffd0e3"
+  ],
+  "draws": 10000,
+  "seed": 808,
+  "runs": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "axes",
+      "seed": 81,
+      "map_path": "ce\\fiqa12\\axes.81.pt",
+      "map_sha256": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+      "index_path": "cache\\test-rebuilt\\fiqa\\a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.208907799999,
+        "resumed": 0,
+        "sha256": "c8ce61533606352b55fccd1169600bc3a25f35cccb8bfad25de0c36fe5f91eca",
+        "size": 236085376,
+        "peak": 1926120448,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 648,
+        "ndcg10": 0.40965083062545177,
+        "recall50": 0.6560723998223998
+      },
+      "fixed_sha256": "12f2fb200b5e3d0b0850c9744cebafcd7c1f4b6788d1e124e192389742e3d43f",
+      "reindex_metrics": {
+        "n": 648,
+        "ndcg10": 0.40158438342643077,
+        "recall50": 0.6339732669593781
+      },
+      "reindex_sha256": "cd98e0f8878e860bfa101489496089dd6add63fa89f2ba19f36ab2db83d8bddf"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "axes",
+      "seed": 82,
+      "map_path": "ce\\fiqa12\\axes.82.pt",
+      "map_sha256": "ffe79bc9e731fb06f267ca65eecb7d3f8e53c7a663454b98678dc38c12054ee1",
+      "index_path": "cache\\test-rebuilt\\fiqa\\ffe79bc9e731fb06f267ca65eecb7d3f8e53c7a663454b98678dc38c12054ee1",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.25225419999333,
+        "resumed": 0,
+        "sha256": "9e66567b28a05d515a824a24c29a084ae5cf29e6515d55dbe42d0e4aaed4e4e0",
+        "size": 236085376,
+        "peak": 1926120448,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 648,
+        "ndcg10": 0.4128188300220356,
+        "recall50": 0.6498334227500894
+      },
+      "fixed_sha256": "8ee73f2a7f3db2a8843c939ce1ad3789dd9c20afa4b3f676b26116fa74bc3f1c",
+      "reindex_metrics": {
+        "n": 648,
+        "ndcg10": 0.3991510525936077,
+        "recall50": 0.6302052628441517
+      },
+      "reindex_sha256": "91d7a75488242ff359429cfee9bcd8fde116031284e650f6d7f74a567d57e966"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "axes",
+      "seed": 83,
+      "map_path": "ce\\fiqa12\\axes.83.pt",
+      "map_sha256": "5e05fe2c4e1cc3a6ee30f976bcf66f08857fb2e304095ebce00b22dbda613cc6",
+      "index_path": "cache\\test-rebuilt\\fiqa\\5e05fe2c4e1cc3a6ee30f976bcf66f08857fb2e304095ebce00b22dbda613cc6",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.2838505999971,
+        "resumed": 0,
+        "sha256": "b9ec7788d2ec7f6d5866606c92a25d89a5dccfd0a8b09502b6caa2be8409ee0b",
+        "size": 236085376,
+        "peak": 1926120448,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 648,
+        "ndcg10": 0.4096890995495921,
+        "recall50": 0.6524225859874008
+      },
+      "fixed_sha256": "fe7f0fa54e5e3cd3bef56e3371f05a313f946e188aec9bf6a6ea0497199f19a1",
+      "reindex_metrics": {
+        "n": 648,
+        "ndcg10": 0.399631874930252,
+        "recall50": 0.6404265787367639
+      },
+      "reindex_sha256": "31b76eefb512f2dc0276f7e683b3acf55f16abdc7df0bfb0eddfe3892cffd0e3"
+    }
+  ]
+}

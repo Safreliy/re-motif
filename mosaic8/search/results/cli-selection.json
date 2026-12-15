@@ -1,0 +1,36 @@
+{
+  "devall_sha256": "eb4ee577aeb8c9bf14a6c47228b4c4b2189f2b67324348b0d9336fed1a3c8abc",
+  "seed": 81,
+  "domains": {
+    "pg": {
+      "candidates": 104,
+      "practical": {
+        "path": "ce/pg5r/random_gain_contrast.81.pt",
+        "sha256": "6de6222394268518e08c619e3a54963d753a546de7ac3e37c5cdcfbfb65c1c37",
+        "mean_ndcg10": 0.9039456958171697,
+        "mean_recall50": 1.0
+      },
+      "address": {
+        "path": "ce/pg5r/both_contrast.81.pt",
+        "sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+        "mean_ndcg10": 0.9025369614588116,
+        "mean_recall50": 1.0
+      }
+    },
+    "fiqa": {
+      "candidates": 82,
+      "practical": {
+        "path": "ce/fiqa11r/axes_random.81.pt",
+        "sha256": "fc3cd8676eb5f04733f8a5901d7862a51546025d42b16d0244f51c16876702f5",
+        "mean_ndcg10": 0.434381660432139,
+        "mean_recall50": 0.688299050949051
+      },
+      "address": {
+        "path": "ce/fiqa12/axes.81.pt",
+        "sha256": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+        "mean_ndcg10": 0.43257252301781707,
+        "mean_recall50": 0.6866186443186443
+      }
+    }
+  }
+}

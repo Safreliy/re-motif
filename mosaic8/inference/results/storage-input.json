@@ -1,0 +1,184 @@
+{
+  "base": 1135641162,
+  "tokenizer": 22154124,
+  "standalone": {
+    "B5": 1115429579,
+    "adaptive-37.5": 984601151,
+    "int4bf": 839978580
+  },
+  "masks": {
+    "adaptive-37.5": 75621
+  },
+  "index": {
+    "pg": 50655360,
+    "fiqa": 236085376
+  },
+  "maps": {
+    "address": {
+      "pg": 900,
+      "fiqa": 902
+    },
+    "gain": {
+      "pg": 895,
+      "fiqa": 897
+    },
+    "both": {
+      "pg": 1367,
+      "fiqa": 1369
+    },
+    "private": {
+      "pg": 5664,
+      "fiqa": 5666
+    },
+    "lora": {
+      "pg": 165104,
+      "fiqa": 165106
+    },
+    "shift": {
+      "pg": 4741,
+      "fiqa": 4743
+    },
+    "block": {
+      "pg": 525804,
+      "fiqa": 525806
+    },
+    "independent": {
+      "pg": 164977,
+      "fiqa": 164979
+    }
+  },
+  "private": {
+    "private": {
+      "pg": 4096,
+      "fiqa": 4096
+    },
+    "block": {
+      "pg": 524544,
+      "fiqa": 524544
+    }
+  },
+  "source_map_sha256": {
+    "address": {
+      "pg": "dfb0f746f6c0dc1b850fcf7b317aa7068062f32eb968d4030a3e6cb68b60d1ff",
+      "fiqa": "0f1160a502d4e24d8a94f48cc2447884aab004cf3c3bfe4575232f07e5f56838"
+    },
+    "gain": {
+      "pg": "b95a4720d05d49e073ffca6897f41ebc4d79d345f50fdd0201532d92887678da",
+      "fiqa": "dd205f3b0f8c9d0b0a4163dd3c4af2975eb21a086fd4d36cefe102fc1eb91d8d"
+    },
+    "both": {
+      "pg": "b36026cd2c153c91dbc1c477506d68a7250138a7ac4ff2a8ec2e390e2db6c4dc",
+      "fiqa": "3d1e2537cce3de5122550ea9afa6f426106f3a783307244fc81c609ad69caab0"
+    },
+    "private": {
+      "pg": "2f7060db17c431ac5e657a90307e19cc627497457875dbceb8ae0494031bd93f",
+      "fiqa": "6517a511f74c9f70da18f5a868ef3839b0ee302e772bcc3e4310464008764b09"
+    },
+    "lora": {
+      "pg": "a3bce729a459b04853b793d9f109186f4052a30e38b33959b499ff156f6c3dfa",
+      "fiqa": "411757bd9034b34db5828746385b73de1cc30a7f4d6ed7c919b66ced34f6764c"
+    },
+    "shift": {
+      "pg": "6f7f0697427a5bcecadc741ac1df2f6257cb1ab9f5480a01ccd8dae7afddb1f4",
+      "fiqa": "9feac6e9f9881159801592782d6a310882aed682ec6ef4bdbec369a40cecd372"
+    },
+    "block": {
+      "pg": "4325d47360655a71732c5b0e740ad189cafb7bcc974c63106e504bfb2c1f27af",
+      "fiqa": "15a7519b53b61e5cfbf5e1fb11a137431dc665ac37c55094bf6357b9b626b198"
+    },
+    "independent": {
+      "pg": "ec271b75e9ef2816e5d22432b152453339f48b6ba95337afadc33b20e9ab1620",
+      "fiqa": "a23ea4b649f25fe75af075a3817b8db8b7f1c4772d5955a9ca9e00653a6baaa4"
+    }
+  },
+  "source_bank": {
+    "storage": {
+      "nonbank": 732659712,
+      "bank": 382654848,
+      "private": 371901696,
+      "shared": 10753152,
+      "addresses": 3072,
+      "unique": 1459,
+      "calls": 1536,
+      "multiplicities": [
+        0,
+        1418,
+        19,
+        9,
+        12,
+        1
+      ],
+      "within_layer_repeats": 77,
+      "cross_layer_repeats": 0,
+      "original_dense": 1135509504,
+      "packed": 1115317632
+    },
+    "files": {
+      "bank.pt": {
+        "sha256": "867b6c490df5aa80ee1835cc9aaf67bd95fc0f6a311db8c7efcff809e75af665",
+        "size": 1115428894
+      },
+      "config.json": {
+        "sha256": "6cd211a9644d6a1b2f79b5076f213e1e6c23ccdc810e9d204812da480dac38d9",
+        "size": 685
+      },
+      "sentencepiece.bpe.model": {
+        "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "size": 5069051
+      },
+      "special_tokens_map.json": {
+        "sha256": "66715ae6a0dd4aff4fe228bcaaccac6e52c83fd0ba80992c2be7d0e43b362307",
+        "size": 1015
+      },
+      "tokenizer.json": {
+        "sha256": "249df0778f236f6ece390de0de746838ef25b9d6954b68c2ee71249e0a9d8fd4",
+        "size": 17082799
+      },
+      "tokenizer_config.json": {
+        "sha256": "9b2215f1fd4caaf7d5989eb8eca378ffbc3f204acae1fa6949a462afd36b2104",
+        "size": 1259
+      }
+    }
+  },
+  "sources": [
+    "d5/*.json FP16 plus compact and INT4 encoders, D5 dev index file sizes",
+    "ab/b/save.json physical B5 pack, tokenizer excludes config.json already counted in encoders",
+    "ce/pg2/summary.json, ce/fiqa2/summary.json, seed 81, serialized map headers included",
+    "private: FP16 payload in excess of both; block: all FP16 block values; subsets of domain_files",
+    "DC1 frozen shared 20-layer mask d4t/variance-25.mask.pt + map files, PG address with FiQA private or micro. FP16 private payloads 4 x 1024 bias or 4 x 4 x (1024+1+1024) channels."
+  ],
+  "combinations": {
+    "dc1.pg3.address.81+fiqa3.private.81": {
+      "maps": {
+        "pg": 1352,
+        "fiqa": 10844
+      },
+      "private": {
+        "pg": 0,
+        "fiqa": 8192
+      },
+      "shared_recipe": 63049,
+      "mask_sha256": "a549821b9b5606fb79b974f68acff44fde20dc759ddffc2f4f1d396741c7241a",
+      "source_map_sha256": {
+        "pg": "60aadb48a68bfaae0d563844d1171d78bc7883f12a898c0f06ddbd308e621b83",
+        "fiqa": "3cc90eef88508be8bdaef4284583f3fb7372a030a435380de68633d3fe8a1d09"
+      }
+    },
+    "dc1.pg3.address.81+fiqa4.micro.81": {
+      "maps": {
+        "pg": 1352,
+        "fiqa": 69012
+      },
+      "private": {
+        "pg": 0,
+        "fiqa": 65568
+      },
+      "shared_recipe": 63049,
+      "mask_sha256": "a549821b9b5606fb79b974f68acff44fde20dc759ddffc2f4f1d396741c7241a",
+      "source_map_sha256": {
+        "pg": "60aadb48a68bfaae0d563844d1171d78bc7883f12a898c0f06ddbd308e621b83",
+        "fiqa": "2c755e5ca15ee23d6b5f652d4b2b510f95029aa4c2c175becb0297c4bcbd29e9"
+      }
+    }
+  }
+}

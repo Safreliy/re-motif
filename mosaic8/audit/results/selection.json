@@ -1,0 +1,245 @@
+{
+  "map_count": 749,
+  "runs": 38,
+  "triplets": 196,
+  "report": "eb4ee577aeb8c9bf14a6c47228b4c4b2189f2b67324348b0d9336fed1a3c8abc",
+  "table": "36f22d5eca0eeef257c1f2f573c6459fc2e15810c903387449aa92e86c2f0607",
+  "pg": {
+    "selection": {
+      "address": {
+        "run": "ce/pg5r",
+        "stem": "both_contrast",
+        "bytes": 20074,
+        "steps": 36,
+        "n_train": 264,
+        "ndcg10": 0.9025369614588116,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.010796274994888411,
+        "choices": 45
+      },
+      "lora": {
+        "run": "ce/pg7",
+        "stem": "lora",
+        "bytes": 329746,
+        "steps": 36,
+        "n_train": 264,
+        "ndcg10": 0.8977739749537934,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.0,
+        "choices": 10
+      },
+      "control": {
+        "run": "ce/pg5r",
+        "stem": "random_gain_contrast",
+        "bytes": 20081,
+        "steps": 36,
+        "n_train": 264,
+        "ndcg10": 0.9039456958171697,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.010057086456046985,
+        "choices": 49
+      },
+      "exploratory_quarter": {
+        "run": "ce/pg5r",
+        "stem": "both_contrast",
+        "bytes": 20074,
+        "steps": 36,
+        "n_train": 264,
+        "ndcg10": 0.9025369614588116,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.010796274994888411,
+        "choices": 44
+      }
+    },
+    "maps": 395,
+    "train_seconds": 73.80078590002086
+  },
+  "fiqa": {
+    "selection": {
+      "address": {
+        "run": "ce/fiqa12",
+        "stem": "axes",
+        "bytes": 364007,
+        "steps": 448,
+        "n_train": 5500,
+        "ndcg10": 0.43257252301781707,
+        "recall50": 0.6866186443186443,
+        "sd_ndcg10": 0.002710944520593427,
+        "choices": 30
+      },
+      "lora": {
+        "run": "ce/fiqa11r",
+        "stem": "lora",
+        "bytes": 988658,
+        "steps": 336,
+        "n_train": 5500,
+        "ndcg10": 0.433083253259887,
+        "recall50": 0.6887006549006549,
+        "sd_ndcg10": 0.0011555817596519112,
+        "choices": 9
+      },
+      "control": {
+        "run": "ce/fiqa11r",
+        "stem": "axes_random",
+        "bytes": 181914,
+        "steps": 336,
+        "n_train": 5500,
+        "ndcg10": 0.434381660432139,
+        "recall50": 0.688299050949051,
+        "sd_ndcg10": 0.0002438005119948688,
+        "choices": 43
+      },
+      "exploratory_quarter": {
+        "run": "ce/fiqa11r",
+        "stem": "axes",
+        "bytes": 181907,
+        "steps": 336,
+        "n_train": 5500,
+        "ndcg10": 0.4304954570982605,
+        "recall50": 0.6868337477337477,
+        "sd_ndcg10": 0.003900262692902028,
+        "choices": 27
+      }
+    },
+    "maps": 354,
+    "train_seconds": 1054.675867600119
+  },
+  "replay": {
+    "archives": 15,
+    "rank": 749,
+    "examples": 202280,
+    "map": 749,
+    "summary": 38
+  },
+  "elapsed": {
+    "through": "71b1",
+    "programs": {
+      "bank.verify": {
+        "jobs": 1,
+        "seconds": 6.004864931106567,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "bank.bench": {
+        "jobs": 11,
+        "seconds": 212.19402241706848,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train": {
+        "jobs": 34,
+        "seconds": 1522.9217128753662,
+        "failed": 1,
+        "failed_s": 5.004543781280518
+      },
+      "bank.kd": {
+        "jobs": 3,
+        "seconds": 66.06113767623901,
+        "failed": 1,
+        "failed_s": 6.00617241859436
+      },
+      "bank.residual": {
+        "jobs": 1,
+        "seconds": 14.513410568237305,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.swap": {
+        "jobs": 4,
+        "seconds": 46.045687437057495,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "bank.discrete": {
+        "jobs": 6,
+        "seconds": 73.0659294128418,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "bank.fisher": {
+        "jobs": 1,
+        "seconds": 21.020061254501343,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.groups": {
+        "jobs": 1,
+        "seconds": 8.507532835006714,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "bank.fuse": {
+        "jobs": 2,
+        "seconds": 42.03674936294556,
+        "failed": 1,
+        "failed_s": 7.5075647830963135
+      },
+      "bank.gates": {
+        "jobs": 1,
+        "seconds": 66.06370139122009,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "bank.switch": {
+        "jobs": 2,
+        "seconds": 31.530067443847656,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.select_dev": {
+        "jobs": 2,
+        "seconds": 3.0038468837738037,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.plan": {
+        "jobs": 1,
+        "seconds": 1.5022311210632324,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.check_cycle": {
+        "jobs": 1,
+        "seconds": 3.002995014190674,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.replay": {
+        "jobs": 1,
+        "seconds": 7.006728649139404,
+        "failed": 1,
+        "failed_s": 3.0026981830596924
+      },
+      "bank.domain": {
+        "jobs": 1,
+        "seconds": 55.551936864852905,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.pack": {
+        "jobs": 1,
+        "seconds": 23.021592378616333,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "train.language": {
+        "jobs": 1,
+        "seconds": 43.54220914840698,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "bank.shuffle": {
+        "jobs": 1,
+        "seconds": 24.02326536178589,
+        "failed": 0,
+        "failed_s": 0.0
+      },
+      "bank.challenge": {
+        "jobs": 1,
+        "seconds": 24.022796392440796,
+        "failed": 0,
+        "failed_s": 0.0
+      }
+    }
+  }
+}

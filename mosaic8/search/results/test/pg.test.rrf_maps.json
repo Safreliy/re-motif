@@ -1,0 +1,396 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6130451745012351,
+      "candidate": 0.6271581060731265,
+      "base_seeds": [
+        0.6157385477768785,
+        0.6110698843324587,
+        0.6123270913943669
+      ],
+      "candidate_seeds": [
+        0.6289287759663373,
+        0.6263745496687737,
+        0.6261709925842673
+      ],
+      "delta": 0.014112931571891465,
+      "ci95": [
+        0.005086393948427745,
+        0.028607956101332863
+      ],
+      "wins": 28,
+      "losses": 10
+    },
+    "recall50": {
+      "base": 0.9494949494949495,
+      "candidate": 0.9455266955266957,
+      "base_seeds": [
+        0.9523809523809526,
+        0.9502164502164505,
+        0.945887445887446
+      ],
+      "candidate_seeds": [
+        0.9523809523809526,
+        0.9404761904761907,
+        0.943722943722944
+      ],
+      "delta": -0.003968253968253969,
+      "ci95": [
+        -0.01,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 3
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6487829451331263,
+      "candidate": 0.6683087341545113,
+      "base_seeds": [
+        0.6503779177447583,
+        0.6447016315432924,
+        0.6512692861113284
+      ],
+      "candidate_seeds": [
+        0.6704909873921289,
+        0.668381407245381,
+        0.6660538078260247
+      ],
+      "delta": 0.01952578902138514,
+      "ci95": [
+        0.006121730946346196,
+        0.04087124203933936
+      ],
+      "wins": 19,
+      "losses": 4
+    },
+    "recall50": {
+      "base": 0.9523809523809523,
+      "candidate": 0.9502164502164502,
+      "base_seeds": [
+        0.9523809523809523,
+        0.9523809523809523,
+        0.9523809523809523
+      ],
+      "candidate_seeds": [
+        0.9523809523809523,
+        0.9458874458874458,
+        0.9523809523809523
+      ],
+      "delta": -0.002164502164502164,
+      "ci95": [
+        -0.004672897196261681,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 1
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.5773074038693439,
+      "candidate": 0.5860074779917418,
+      "base_seeds": [
+        0.5810991778089994,
+        0.5774381371216257,
+        0.5733848966774063
+      ],
+      "candidate_seeds": [
+        0.5873665645405466,
+        0.5843676920921679,
+        0.5862881773425106
+      ],
+      "delta": 0.00870007412239779,
+      "ci95": [
+        -0.0005384440126137034,
+        0.024007967188413092
+      ],
+      "wins": 9,
+      "losses": 6
+    },
+    "recall50": {
+      "base": 0.9466089466089466,
+      "candidate": 0.9408369408369408,
+      "base_seeds": [
+        0.9523809523809523,
+        0.948051948051948,
+        0.9393939393939393
+      ],
+      "candidate_seeds": [
+        0.9523809523809523,
+        0.935064935064935,
+        0.935064935064935
+      ],
+      "delta": -0.005772005772005772,
+      "ci95": [
+        -0.018833280034111503,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 2
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q044-en",
+      "query": "Should I add an arbitrary length limit to VARCHAR columns?",
+      "lang": "en",
+      "pos": [
+        "datatype-character.html"
+      ],
+      "family": "pg-family-05",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "infoschema-columns.html",
+          "top_score": 0.5575473308563232,
+          "positive_ranks": {
+            "datatype-character.html": 2
+          }
+        },
+        {
+          "top": "infoschema-columns.html",
+          "top_score": 0.5558903217315674,
+          "positive_ranks": {
+            "datatype-character.html": 2
+          }
+        },
+        {
+          "top": "infoschema-columns.html",
+          "top_score": 0.5574649572372437,
+          "positive_ranks": {
+            "datatype-character.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "datatype-character.html",
+          "top_score": 0.17619047619047618,
+          "positive_ranks": {
+            "datatype-character.html": 1
+          }
+        },
+        {
+          "top": "datatype-character.html",
+          "top_score": 0.17619047619047618,
+          "positive_ranks": {
+            "datatype-character.html": 1
+          }
+        },
+        {
+          "top": "datatype-character.html",
+          "top_score": 0.17619047619047618,
+          "positive_ranks": {
+            "datatype-character.html": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q078-en",
+      "query": "How do I get the current unix timestamp from PostgreSQL?",
+      "lang": "en",
+      "pos": [
+        "functions-datetime.html"
+      ],
+      "family": "pg-family-09",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "libpq-misc.html",
+          "top_score": 0.641011118888855,
+          "positive_ranks": {
+            "functions-datetime.html": 2
+          }
+        },
+        {
+          "top": "libpq-misc.html",
+          "top_score": 0.6491425037384033,
+          "positive_ranks": {
+            "functions-datetime.html": 2
+          }
+        },
+        {
+          "top": "libpq-misc.html",
+          "top_score": 0.6427714824676514,
+          "positive_ranks": {
+            "functions-datetime.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "functions-datetime.html",
+          "top_score": 0.17142857142857143,
+          "positive_ranks": {
+            "functions-datetime.html": 1
+          }
+        },
+        {
+          "top": "functions-datetime.html",
+          "top_score": 0.17142857142857143,
+          "positive_ranks": {
+            "functions-datetime.html": 1
+          }
+        },
+        {
+          "top": "functions-datetime.html",
+          "top_score": 0.17142857142857143,
+          "positive_ranks": {
+            "functions-datetime.html": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q068-en",
+      "query": "Backup only one schema and restore it on another server",
+      "lang": "en",
+      "pos": [
+        "app-pgdump.html",
+        "app-pgrestore.html"
+      ],
+      "family": "pg-family-04",
+      "delta_ndcg10": -0.17723928678404777,
+      "base": [
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.5934596657752991,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 10
+          }
+        },
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.5922884345054626,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 10
+          }
+        },
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.5936335921287537,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 10
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.19166666666666665,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 11
+          }
+        },
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.19166666666666665,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 11
+          }
+        },
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.19166666666666665,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q049-ru",
+      "query": "Каков search_path для заданной базы и пользователя?",
+      "lang": "ru",
+      "pos": [
+        "ddl-schemas.html",
+        "runtime-config-client.html",
+        "sql-show.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": -0.061442547954487,
+      "base": [
+        {
+          "top": "ddl-schemas.html",
+          "top_score": 0.5891360640525818,
+          "positive_ranks": {
+            "ddl-schemas.html": 1,
+            "runtime-config-client.html": 2
+          }
+        },
+        {
+          "top": "ddl-schemas.html",
+          "top_score": 0.5903477668762207,
+          "positive_ranks": {
+            "ddl-schemas.html": 1,
+            "runtime-config-client.html": 2
+          }
+        },
+        {
+          "top": "ddl-schemas.html",
+          "top_score": 0.588534414768219,
+          "positive_ranks": {
+            "ddl-schemas.html": 1,
+            "runtime-config-client.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "ddl-schemas.html",
+          "top_score": 0.17843137254901958,
+          "positive_ranks": {
+            "ddl-schemas.html": 1,
+            "runtime-config-client.html": 3
+          }
+        },
+        {
+          "top": "ddl-schemas.html",
+          "top_score": 0.17843137254901958,
+          "positive_ranks": {
+            "ddl-schemas.html": 1,
+            "runtime-config-client.html": 3
+          }
+        },
+        {
+          "top": "ddl-schemas.html",
+          "top_score": 0.17843137254901958,
+          "positive_ranks": {
+            "ddl-schemas.html": 1,
+            "runtime-config-client.html": 3
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "f2e0eb57d4028d97c8ae378a42c91e0fd89d9d37f4bb208bd22ce4d14e047cb0",
+    "19d67a71fa7b5d88c7b364cbead337b0f0dcbc4167cc677775afe9e47e1bbd60",
+    "f8fa3742c7ecd985918f9054650d1491426721763a718fe6b6ebfb8f5a34f075"
+  ],
+  "candidate_sha256": [
+    "783637c9114216ad46c681cc7a51cbe07c7b7f48cd5772c0b3c1e48652bae43a",
+    "9bd470b4ae8c9d26bfb105ac1ebeaf85e0b7c44d921615cc118ee0e1dfd85413",
+    "fd66a433b1191b4d0e9ccb23012f35a3b91b6efdd745e9391ba18fb4dc760ad1"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

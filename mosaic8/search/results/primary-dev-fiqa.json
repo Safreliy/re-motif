@@ -1,0 +1,456 @@
+{
+  "all": {
+    "n": 500,
+    "families": 500,
+    "ndcg10": {
+      "base": 0.4325725230178171,
+      "candidate": 0.4255669884932487,
+      "base_seeds": [
+        0.4317018624381554,
+        0.4356118277334062,
+        0.43040387888188947
+      ],
+      "candidate_seeds": [
+        0.4264370289331738,
+        0.42580071096274674,
+        0.42446322558382565
+      ],
+      "delta": -0.007005534524568329,
+      "ci95": [
+        -0.014051010719594607,
+        2.6859894180429045e-06
+      ],
+      "wins": 99,
+      "losses": 117
+    },
+    "recall50": {
+      "base": 0.6866186443186443,
+      "candidate": 0.6772496854996854,
+      "base_seeds": [
+        0.6843495559995562,
+        0.6864734876234878,
+        0.6890328893328895
+      ],
+      "candidate_seeds": [
+        0.67904570984571,
+        0.6732497502497502,
+        0.6794535964035965
+      ],
+      "delta": -0.009368958818958821,
+      "ci95": [
+        -0.020830388176638185,
+        0.0012130698005697975
+      ],
+      "wins": 34,
+      "losses": 43
+    }
+  },
+  "wins": [
+    {
+      "id": "7526",
+      "query": "First time investor wanting to invest in index funds especially Vanguard",
+      "lang": "en",
+      "pos": [
+        "376485"
+      ],
+      "family": "7526",
+      "delta_ndcg10": 0.5462156279510713,
+      "base": [
+        {
+          "top": "172569",
+          "top_score": 0.6872470378875732,
+          "positive_ranks": {
+            "376485": 4
+          }
+        },
+        {
+          "top": "172569",
+          "top_score": 0.6816761493682861,
+          "positive_ranks": {
+            "376485": 3
+          }
+        },
+        {
+          "top": "172569",
+          "top_score": 0.6792606711387634,
+          "positive_ranks": {
+            "376485": 4
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "376485",
+          "top_score": 0.6813732385635376,
+          "positive_ranks": {
+            "376485": 1
+          }
+        },
+        {
+          "top": "376485",
+          "top_score": 0.6724107265472412,
+          "positive_ranks": {
+            "376485": 1
+          }
+        },
+        {
+          "top": "376485",
+          "top_score": 0.6643176078796387,
+          "positive_ranks": {
+            "376485": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "7647",
+      "query": "Is there difference in risk between physical or synthetic replication of an index by an ETF?",
+      "lang": "en",
+      "pos": [
+        "428187"
+      ],
+      "family": "7647",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "147282",
+          "top_score": 0.6134924292564392,
+          "positive_ranks": {
+            "428187": 2
+          }
+        },
+        {
+          "top": "147282",
+          "top_score": 0.5957314372062683,
+          "positive_ranks": {
+            "428187": 2
+          }
+        },
+        {
+          "top": "147282",
+          "top_score": 0.6015493869781494,
+          "positive_ranks": {
+            "428187": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "428187",
+          "top_score": 0.606830894947052,
+          "positive_ranks": {
+            "428187": 1
+          }
+        },
+        {
+          "top": "428187",
+          "top_score": 0.585983395576477,
+          "positive_ranks": {
+            "428187": 1
+          }
+        },
+        {
+          "top": "428187",
+          "top_score": 0.5939784646034241,
+          "positive_ranks": {
+            "428187": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "2",
+      "query": "Transferring money from One business checking to another business checking",
+      "lang": "en",
+      "pos": [
+        "308938"
+      ],
+      "family": "2",
+      "delta_ndcg10": -0.4794645627850498,
+      "base": [
+        {
+          "top": "308938",
+          "top_score": 0.6962538361549377,
+          "positive_ranks": {
+            "308938": 1
+          }
+        },
+        {
+          "top": "308938",
+          "top_score": 0.6916816234588623,
+          "positive_ranks": {
+            "308938": 1
+          }
+        },
+        {
+          "top": "308938",
+          "top_score": 0.6920803189277649,
+          "positive_ranks": {
+            "308938": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "246049",
+          "top_score": 0.6977607011795044,
+          "positive_ranks": {
+            "308938": 2
+          }
+        },
+        {
+          "top": "308462",
+          "top_score": 0.6841086149215698,
+          "positive_ranks": {
+            "308938": 4
+          }
+        },
+        {
+          "top": "357738",
+          "top_score": 0.6986591815948486,
+          "positive_ranks": {
+            "308938": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "8545",
+      "query": "Is the Investopedia simulator an accurate representation of real stock trading?",
+      "lang": "en",
+      "pos": [
+        "97180"
+      ],
+      "family": "8545",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "97180",
+          "top_score": 0.6310145854949951,
+          "positive_ranks": {
+            "97180": 1
+          }
+        },
+        {
+          "top": "97180",
+          "top_score": 0.6159716844558716,
+          "positive_ranks": {
+            "97180": 1
+          }
+        },
+        {
+          "top": "97180",
+          "top_score": 0.6255507469177246,
+          "positive_ranks": {
+            "97180": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "263967",
+          "top_score": 0.6373386979103088,
+          "positive_ranks": {
+            "97180": 2
+          }
+        },
+        {
+          "top": "263967",
+          "top_score": 0.6270796060562134,
+          "positive_ranks": {
+            "97180": 2
+          }
+        },
+        {
+          "top": "263967",
+          "top_score": 0.6311304569244385,
+          "positive_ranks": {
+            "97180": 2
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+  "base_sha256": [
+    "d5c4eaab197ae9b3e6e6a6db9c391a39573d320cc511b03d8f321ce1078a5475",
+    "6db8bd3bf60207e0f85f38250c77ded66386dea56c616bfdc95edc1bcdd44d59",
+    "6381139dcabc32549a0e5e33695c475f3248918986f20e18e8f723750ea53d78"
+  ],
+  "candidate_sha256": [
+    "c749b3be4f1bf19b079200a8a03cf3911b3ec16184164d9609cb991757bc6385",
+    "f06f4c9d9965e7b6ddf0f3f66043b9954d6956200ed6ad8b412145a98b471a9f",
+    "ec97f4d3633b498e7148177fd230a88c33533688eff5c291c824eac27fd14b25"
+  ],
+  "draws": 10000,
+  "seed": 808,
+  "runs": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "axes",
+      "seed": 81,
+      "map_path": "ce\\fiqa12\\axes.81.pt",
+      "map_sha256": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+      "index_path": "cache\\dev-rebuilt\\fiqa\\a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.21400729999004,
+        "resumed": 0,
+        "sha256": "c8ce61533606352b55fccd1169600bc3a25f35cccb8bfad25de0c36fe5f91eca",
+        "size": 236085376,
+        "peak": 1926120448,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 500,
+        "ndcg10": 0.43170186243815556,
+        "recall50": 0.6843495559995559
+      },
+      "fixed_sha256": "d5c4eaab197ae9b3e6e6a6db9c391a39573d320cc511b03d8f321ce1078a5475",
+      "reindex_metrics": {
+        "n": 500,
+        "ndcg10": 0.4264370289331741,
+        "recall50": 0.6790457098457099
+      },
+      "reindex_sha256": "c749b3be4f1bf19b079200a8a03cf3911b3ec16184164d9609cb991757bc6385"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "axes",
+      "seed": 82,
+      "map_path": "ce\\fiqa12\\axes.82.pt",
+      "map_sha256": "ffe79bc9e731fb06f267ca65eecb7d3f8e53c7a663454b98678dc38c12054ee1",
+      "index_path": "cache\\dev-rebuilt\\fiqa\\ffe79bc9e731fb06f267ca65eecb7d3f8e53c7a663454b98678dc38c12054ee1",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.17951600000379,
+        "resumed": 0,
+        "sha256": "9e66567b28a05d515a824a24c29a084ae5cf29e6515d55dbe42d0e4aaed4e4e0",
+        "size": 236085376,
+        "peak": 1926120448,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 500,
+        "ndcg10": 0.4356118277334061,
+        "recall50": 0.6864734876234876
+      },
+      "fixed_sha256": "6db8bd3bf60207e0f85f38250c77ded66386dea56c616bfdc95edc1bcdd44d59",
+      "reindex_metrics": {
+        "n": 500,
+        "ndcg10": 0.42580071096274674,
+        "recall50": 0.6732497502497503
+      },
+      "reindex_sha256": "f06f4c9d9965e7b6ddf0f3f66043b9954d6956200ed6ad8b412145a98b471a9f"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "axes",
+      "seed": 83,
+      "map_path": "ce\\fiqa12\\axes.83.pt",
+      "map_sha256": "5e05fe2c4e1cc3a6ee30f976bcf66f08857fb2e304095ebce00b22dbda613cc6",
+      "index_path": "cache\\dev-rebuilt\\fiqa\\5e05fe2c4e1cc3a6ee30f976bcf66f08857fb2e304095ebce00b22dbda613cc6",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.09775049999007,
+        "resumed": 0,
+        "sha256": "b9ec7788d2ec7f6d5866606c92a25d89a5dccfd0a8b09502b6caa2be8409ee0b",
+        "size": 236085376,
+        "peak": 1926120448,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 500,
+        "ndcg10": 0.4304038788818896,
+        "recall50": 0.6890328893328893
+      },
+      "fixed_sha256": "6381139dcabc32549a0e5e33695c475f3248918986f20e18e8f723750ea53d78",
+      "reindex_metrics": {
+        "n": 500,
+        "ndcg10": 0.4244632255838255,
+        "recall50": 0.6794535964035964
+      },
+      "reindex_sha256": "ec97f4d3633b498e7148177fd230a88c33533688eff5c291c824eac27fd14b25"
+    }
+  ]
+}

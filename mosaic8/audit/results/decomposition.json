@@ -1,0 +1,110 @@
+[
+  {
+    "dtype": "torch.float16",
+    "shape": [
+      8,
+      16
+    ],
+    "sha256": "56b498e328b9f3a59a0fd53ce4e8c558f8a0a902de78e7d5319a9cd267c4afc1",
+    "trials": [
+      {
+        "width": 32,
+        "grouping": "contiguous",
+        "layer_max": 0.015625,
+        "worst_layer_rms": 0.00034172876621596515,
+        "embedding_max": 0.0007637739181518555,
+        "min_cos": 0.9999980330467224,
+        "score_max": 0.00032466650009155273,
+        "changed": 0,
+        "top1": 0
+      },
+      {
+        "width": 64,
+        "grouping": "contiguous",
+        "layer_max": 0.015625,
+        "worst_layer_rms": 0.00033746109693311155,
+        "embedding_max": 0.0006171166896820068,
+        "min_cos": 0.9999985694885254,
+        "score_max": 0.00025010108947753906,
+        "changed": 0,
+        "top1": 0
+      },
+      {
+        "width": 128,
+        "grouping": "contiguous",
+        "layer_max": 0.03125,
+        "worst_layer_rms": 0.0003481738385744393,
+        "embedding_max": 0.0005298852920532227,
+        "min_cos": 0.9999979138374329,
+        "score_max": 0.0003248155117034912,
+        "changed": 0,
+        "top1": 0
+      },
+      {
+        "width": 64,
+        "grouping": "activity_norm",
+        "layer_max": 0.03125,
+        "worst_layer_rms": 0.00030578437144868076,
+        "embedding_max": 0.0005390942096710205,
+        "min_cos": 0.9999985098838806,
+        "score_max": 0.00023671984672546387,
+        "changed": 0,
+        "top1": 0
+      }
+    ]
+  },
+  {
+    "dtype": "torch.float32",
+    "shape": [
+      8,
+      16
+    ],
+    "sha256": "1d0ced4eb375373462b3efd56ef95282fd360f4a23b02e89fafb961bb4c7e7c8",
+    "trials": [
+      {
+        "width": 32,
+        "grouping": "contiguous",
+        "layer_max": 7.62939453125e-06,
+        "worst_layer_rms": 2.4457204972350155e-07,
+        "embedding_max": 1.1920928955078125e-07,
+        "min_cos": 0.9999998807907104,
+        "score_max": 1.7881393432617188e-07,
+        "changed": 0,
+        "top1": 0
+      },
+      {
+        "width": 64,
+        "grouping": "contiguous",
+        "layer_max": 7.62939453125e-06,
+        "worst_layer_rms": 2.472784501605929e-07,
+        "embedding_max": 1.1920928955078125e-07,
+        "min_cos": 0.9999998807907104,
+        "score_max": 1.7881393432617188e-07,
+        "changed": 0,
+        "top1": 0
+      },
+      {
+        "width": 128,
+        "grouping": "contiguous",
+        "layer_max": 6.67572021484375e-06,
+        "worst_layer_rms": 2.4392002728745865e-07,
+        "embedding_max": 1.4901161193847656e-07,
+        "min_cos": 0.9999998807907104,
+        "score_max": 1.4901161193847656e-07,
+        "changed": 0,
+        "top1": 0
+      },
+      {
+        "width": 64,
+        "grouping": "activity_norm",
+        "layer_max": 6.67572021484375e-06,
+        "worst_layer_rms": 2.4849978785823623e-07,
+        "embedding_max": 1.0803341865539551e-07,
+        "min_cos": 0.9999998211860657,
+        "score_max": 2.384185791015625e-07,
+        "changed": 0,
+        "top1": 0
+      }
+    ]
+  }
+]

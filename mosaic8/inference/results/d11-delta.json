@@ -1,0 +1,68 @@
+[
+  {
+    "seed": 17,
+    "variant": "variance-18.75",
+    "shared": "mosaic8/inference/results/d8a/s17.L48/variance-18.75.mask.pt",
+    "target": "mosaic8/inference/results/d11/s17.L48/variance-18.75.mask.pt",
+    "target_pt_bytes": 75739,
+    "compressed_full_bytes": 57461,
+    "delta_bytes": 23642,
+    "changed_bits": 1844,
+    "delta_sha256": "6d5792c1b1d74720d20ddf23bcb630e7c68f0b4b35d8475ca65235e56411805b"
+  },
+  {
+    "seed": 18,
+    "variant": "variance-18.75",
+    "shared": "mosaic8/inference/results/d8a/s18.L48/variance-18.75.mask.pt",
+    "target": "mosaic8/inference/results/d11/s18.L48/variance-18.75.mask.pt",
+    "target_pt_bytes": 75739,
+    "compressed_full_bytes": 57482,
+    "delta_bytes": 23654,
+    "changed_bits": 1842,
+    "delta_sha256": "e4ed4a6e8edfe1a47f1666b85fad29cfa53ecaf22e3bee53e0dc406c6e4b7a62"
+  },
+  {
+    "seed": 19,
+    "variant": "variance-18.75",
+    "shared": "mosaic8/inference/results/d8a/s19.L48/variance-18.75.mask.pt",
+    "target": "mosaic8/inference/results/d11/s19.L48/variance-18.75.mask.pt",
+    "target_pt_bytes": 75739,
+    "compressed_full_bytes": 57448,
+    "delta_bytes": 23641,
+    "changed_bits": 1826,
+    "delta_sha256": "dcc3ae517aac0dd3f62baa54a47a31884709dea4f8d562f4ee5295d7482d2f38"
+  },
+  {
+    "seed": 17,
+    "variant": "adaptive-37.5",
+    "shared": "mosaic8/inference/results/d8a/s17.L48/adaptive-37.5.mask.pt",
+    "target": "mosaic8/inference/results/d11/s17.L48/adaptive-37.5.mask.pt",
+    "target_pt_bytes": 75685,
+    "compressed_full_bytes": 58405,
+    "delta_bytes": 48917,
+    "changed_bits": 4680,
+    "delta_sha256": "613bf03fc9427de2654f82e282ee9b2e9cf52f386e3e1ae410afc9db0466b1ce"
+  },
+  {
+    "seed": 18,
+    "variant": "adaptive-37.5",
+    "shared": "mosaic8/inference/results/d8a/s18.L48/adaptive-37.5.mask.pt",
+    "target": "mosaic8/inference/results/d11/s18.L48/adaptive-37.5.mask.pt",
+    "target_pt_bytes": 75685,
+    "compressed_full_bytes": 58426,
+    "delta_bytes": 48225,
+    "changed_bits": 4116,
+    "delta_sha256": "4dae9e3c479dba56a3cfe114fee09cc66d24bed2fc5da1ec6c75d33798e0ad32"
+  },
+  {
+    "seed": 19,
+    "variant": "adaptive-37.5",
+    "shared": "mosaic8/inference/results/d8a/s19.L48/adaptive-37.5.mask.pt",
+    "target": "mosaic8/inference/results/d11/s19.L48/adaptive-37.5.mask.pt",
+    "target_pt_bytes": 75685,
+    "compressed_full_bytes": 58402,
+    "delta_bytes": 48910,
+    "changed_bits": 4804,
+    "delta_sha256": "967d030621f3b9cc3f8ff8e45503a3ce178493aa47752dbab08ef700dc7c4255"
+  }
+]

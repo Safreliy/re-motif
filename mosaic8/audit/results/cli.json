@@ -1,0 +1,90 @@
+{
+  "practical": {
+    "log_sha256": "b60545356e7049dd2094010e825376e41f93809bf296db14d89357537bfad64d",
+    "return_equal": true,
+    "pg": {
+      "query": "Как создать домен?",
+      "path": "ce/pg5r/random_gain_contrast.81.pt",
+      "sha256": "6de6222394268518e08c619e3a54963d753a546de7ac3e37c5cdcfbfb65c1c37",
+      "index": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+      "hits": [
+        [
+          "sql-createdomain.html",
+          0.6894249320030212
+        ],
+        [
+          "sql-alterdomain.html",
+          0.6596159338951111
+        ],
+        [
+          "sql-dropdomain.html",
+          0.6558838486671448
+        ]
+      ]
+    },
+    "fiqa": {
+      "query": "How does inflation affect bond prices?",
+      "path": "ce/fiqa11r/axes_random.81.pt",
+      "sha256": "fc3cd8676eb5f04733f8a5901d7862a51546025d42b16d0244f51c16876702f5",
+      "index": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+      "hits": [
+        [
+          "189006",
+          0.6834970116615295
+        ],
+        [
+          "220720",
+          0.6440920233726501
+        ],
+        [
+          "189761",
+          0.6314030885696411
+        ]
+      ]
+    }
+  },
+  "address": {
+    "log_sha256": "f20eaac12262be86d8a9cd72f4aa44a0a0985d643a57f69455305169b52d7bfe",
+    "return_equal": true,
+    "pg": {
+      "query": "Как создать домен?",
+      "path": "ce/pg5r/both_contrast.81.pt",
+      "sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "index": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+      "hits": [
+        [
+          "sql-createdomain.html",
+          0.6855513453483582
+        ],
+        [
+          "sql-alterdomain.html",
+          0.6552422046661377
+        ],
+        [
+          "sql-dropdomain.html",
+          0.6516333222389221
+        ]
+      ]
+    },
+    "fiqa": {
+      "query": "How does inflation affect bond prices?",
+      "path": "ce/fiqa12/axes.81.pt",
+      "sha256": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+      "index": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+      "hits": [
+        [
+          "189006",
+          0.6820387244224548
+        ],
+        [
+          "220720",
+          0.6457733511924744
+        ],
+        [
+          "169309",
+          0.6367291212081909
+        ]
+      ]
+    }
+  }
+}

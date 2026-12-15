@@ -1,0 +1,165 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.39276523920820083,
+      "candidate": 0.4019299275113037,
+      "base_seeds": [
+        0.39276523920820083
+      ],
+      "candidate_seeds": [
+        0.4019299275113037
+      ],
+      "delta": 0.009164688303102887,
+      "ci95": [
+        0.00328746944180687,
+        0.01554109678471278
+      ],
+      "wins": 97,
+      "losses": 123
+    },
+    "recall50": {
+      "base": 0.6384871558482669,
+      "candidate": 0.6411717569124976,
+      "base_seeds": [
+        0.6384871558482669
+      ],
+      "candidate_seeds": [
+        0.6411717569124976
+      ],
+      "delta": 0.002684601064230693,
+      "ci95": [
+        -0.008247599451303156,
+        0.013919245513574215
+      ],
+      "wins": 31,
+      "losses": 25
+    }
+  },
+  "wins": [
+    {
+      "id": "10601",
+      "query": "Bitcoin Cost Basis Purchases",
+      "lang": "en",
+      "pos": [
+        "568064"
+      ],
+      "family": "10601",
+      "delta_ndcg10": 0.43067655807339306,
+      "base": [
+        {
+          "top": "313270",
+          "top_score": 0.631425142288208,
+          "positive_ranks": {
+            "568064": 22
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "313270",
+          "top_score": 0.5,
+          "positive_ranks": {
+            "568064": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "4447",
+      "query": "Should I always hold short term bonds till maturity?",
+      "lang": "en",
+      "pos": [
+        "286226"
+      ],
+      "family": "4447",
+      "delta_ndcg10": 0.38685280723454163,
+      "base": [
+        {
+          "top": "112659",
+          "top_score": 0.6645985245704651,
+          "positive_ranks": {
+            "286226": 20
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "112659",
+          "top_score": 0.5083333333333333,
+          "positive_ranks": {
+            "286226": 5
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "4827",
+      "query": "Are all financial advisors compensated in the same way?",
+      "lang": "en",
+      "pos": [
+        "495791"
+      ],
+      "family": "4827",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "495791",
+          "top_score": 0.6953445076942444,
+          "positive_ranks": {
+            "495791": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "86855",
+          "top_score": 0.5333333333333333,
+          "positive_ranks": {
+            "495791": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "8937",
+      "query": "“In-the-Money” vs “Out-of-the-Money” Call Options",
+      "lang": "en",
+      "pos": [
+        "469888"
+      ],
+      "family": "8937",
+      "delta_ndcg10": -0.31546487678572877,
+      "base": [
+        {
+          "top": "163630",
+          "top_score": 0.635899007320404,
+          "positive_ranks": {
+            "469888": 8
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "163630",
+          "top_score": 0.5148148148148148,
+          "positive_ranks": {
+            "469888": 11
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "cd7bc90aa61701439101d3b77c699eac74208c5e9de8e3e839d1cfe9b4e68f42"
+  ],
+  "candidate_sha256": [
+    "4bb2ed90d69dabf8f6cf1b0a9585b65eb55fa318f5644da0265e52e4ce9f2702"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

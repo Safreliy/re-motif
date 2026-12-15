@@ -1,0 +1,15 @@
+{
+  "lock_sha256": "db2c4f387c634189172101915a12c1d98a58b699a55a785b6dee6c8d43ac152f",
+  "pg_qrels_sha256": "e971bb6876e34b2e70b87f9f04c8f2c151f941ef319c0d3bb31d6756cbebcdc2",
+  "opened_utc": "2026-12-14T23:05:22.787044+00:00",
+  "received_pg_utc": "2026-12-14T23:04:46Z",
+  "sha256": {
+    "data/pg/test.labeled.jsonl": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+    "data/fiqa/test.labeled.jsonl": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47"
+  },
+  "authorization": [
+    5158,
+    5159
+  ],
+  "audit": 2222
+}

@@ -1,0 +1,71 @@
+{
+  "report_sha256": "974d4e6311bffea5a3e47c136ace55a95684e55dfec3c98a19acee474c2f7f05",
+  "frozen": "db2c4f387c634189172101915a12c1d98a58b699a55a785b6dee6c8d43ac152f",
+  "internal": 16,
+  "sources_and_licenses": [
+    "https://dba.stackexchange.com/questions/131129/psql-fatal-peer-authentication-failed-for-user",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://dba.stackexchange.com/questions/270567/can-a-foreign-key-be-referring-to-the-same-table-as-the-source",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://dba.stackexchange.com/questions/186257/how-can-i-return-multiple-rows-of-records-in-pl-pgsql",
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://dba.stackexchange.com/questions/218928/difference-between-fetched-and-returned-tuples-in-postgresql",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  "paths": [
+    "mosaic8/audit/",
+    "mosaic8/audit/ADDENDUM.md",
+    "mosaic8/audit/README.md",
+    "mosaic8/results/",
+    "mosaic8/results/clean_export.tar.gz",
+    "mosaic8/results/failures.md",
+    "mosaic8/results/frozen.json",
+    "mosaic8/search/results/test/"
+  ],
+  "restored_bytes": {
+    "4": 586076,
+    "96": 26002077
+  },
+  "parsed_profiles": [
+    [
+      "ce/pg5r/random_gain_contrast.81.pt",
+      "ce/fiqa11r/axes_random.81.pt"
+    ],
+    [
+      "ce/pg5r/both_contrast.81.pt",
+      "ce/fiqa12/axes.81.pt"
+    ]
+  ],
+  "refs": {
+    "codex-1": "e87890ffd9e27dfe359b99060fb956a535b83c38",
+    "codex-2": "d9e10d15c7de17d8e33e1c4731ff6318e11d846c",
+    "codex-3": "b9062dd726aaca3f5165e827e51d7de4c403eb25",
+    "codex-4": "4e1d32291cd18ee2be761464e09bf049eb3e2d2c",
+    "codex-5": "d309c25b305080638061b9d418c359ab971ba298",
+    "codex-6": "0216e7d719d5937835e5da634c34deb6b13d2e88"
+  },
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "command_log": [
+    "974d4e6311bffea5a3e47c136ace55a95684e55dfec3c98a19acee474c2f7f05  REPORT-MOSAIC-8-BGE-M3.html",
+    "db2c4f387c634189172101915a12c1d98a58b699a55a785b6dee6c8d43ac152f  mosaic8/results/frozen.json",
+    "4 verified adapters",
+    "96 verified adapters",
+    "gate OK",
+    "labels OK",
+    "b3_test OK",
+    "d_test OK",
+    "sensitivity OK",
+    "ce_test OK",
+    "reindex_test OK",
+    "clean OK",
+    "cases OK",
+    "aux_test OK",
+    "974d4e6311bffea5a3e47c136ace55a95684e55dfec3c98a19acee474c2f7f05  REPORT-MOSAIC-8-BGE-M3.html"
+  ],
+  "cpu_unittests": 43,
+  "limits": [
+    "Offline link verification against local source metadata",
+    "CLI argument parsing and map resolution only, RTX execution audited from logs"
+  ]
+}

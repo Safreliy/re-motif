@@ -1,0 +1,88 @@
+{
+  "pg": {
+    "docs": {
+      "sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+      "passages": 12367,
+      "pages": 1144,
+      "normalized_repeats": 2
+    },
+    "train": {
+      "sha256": "79a981f37e44105c1166944973ed838da5785957007b308064442242ae74fcb2",
+      "queries": 562,
+      "families": 31,
+      "languages": {
+        "ru": 281,
+        "en": 281
+      }
+    },
+    "train2": {
+      "sha256": "8371d01c251c188cb78d31c3b7b95c976bb629310e0d9409db8d6d697f5d91ee",
+      "queries": 704,
+      "families": 31,
+      "languages": {
+        "ru": 352,
+        "en": 352
+      }
+    },
+    "dev": {
+      "sha256": "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+      "queries": 64,
+      "families": 16,
+      "languages": {
+        "ru": 32,
+        "en": 32
+      }
+    },
+    "diag": {
+      "sha256": "ae137b03971626fe9b79b49032f626c77848493e364107cef37805f04848705a",
+      "queries": 20,
+      "families": 20,
+      "languages": {
+        "ru": 20
+      }
+    },
+    "test": {
+      "sha256": "11a7f90d73fb24242308e900ff6ae977dc8880b47a4fef04fb71b014a87de3ba",
+      "queries": 154,
+      "families": 24,
+      "languages": {
+        "en": 77,
+        "ru": 77
+      }
+    }
+  },
+  "fiqa": {
+    "docs": {
+      "sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+      "passages": 57638,
+      "pages": 57638,
+      "normalized_repeats": 39
+    },
+    "train": {
+      "sha256": "7bc24c3372076a27bddb371958f95e67a79a218174525ab1a0956a74a411c1aa",
+      "queries": 5500,
+      "families": 5500,
+      "languages": {
+        "en": 5500
+      }
+    },
+    "dev": {
+      "sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "queries": 500,
+      "families": 500,
+      "languages": {
+        "en": 500
+      }
+    },
+    "test": {
+      "sha256": "0b74d48d0aba1d2f54c960901d50f0b19521b4c644523f6763a0c8561fa931a5",
+      "queries": 648,
+      "families": 648,
+      "languages": {
+        "en": 648
+      }
+    }
+  }
+}

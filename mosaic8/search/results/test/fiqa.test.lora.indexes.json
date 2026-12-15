@@ -1,0 +1,456 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.41380292349896003,
+      "candidate": 0.4004626776206644,
+      "base_seeds": [
+        0.4134156961931455,
+        0.41384446393142554,
+        0.41414861037230927
+      ],
+      "candidate_seeds": [
+        0.40090219362730684,
+        0.4004083186257054,
+        0.4000775206089808
+      ],
+      "delta": -0.013340245878295541,
+      "ci95": [
+        -0.01897323045432132,
+        -0.007928426858774174
+      ],
+      "wins": 84,
+      "losses": 144
+    },
+    "recall50": {
+      "base": 0.6561544593952001,
+      "candidate": 0.6455056988621802,
+      "base_seeds": [
+        0.6549835795206166,
+        0.6568868717016865,
+        0.6565929269632974
+      ],
+      "candidate_seeds": [
+        0.6463630376824824,
+        0.6431480171063506,
+        0.6470060417977087
+      ],
+      "delta": -0.010648760533019792,
+      "ci95": [
+        -0.01810345936213991,
+        -0.003745697996276702
+      ],
+      "wins": 12,
+      "losses": 30
+    }
+  },
+  "wins": [
+    {
+      "id": "5505",
+      "query": "Can I deduct interest and fees on a loan for qualified medical expenses?",
+      "lang": "en",
+      "pos": [
+        "100387"
+      ],
+      "family": "5505",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "495344",
+          "top_score": 0.7447185516357422,
+          "positive_ranks": {
+            "100387": 2
+          }
+        },
+        {
+          "top": "495344",
+          "top_score": 0.7457305192947388,
+          "positive_ranks": {
+            "100387": 2
+          }
+        },
+        {
+          "top": "495344",
+          "top_score": 0.7457147836685181,
+          "positive_ranks": {
+            "100387": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "100387",
+          "top_score": 0.7290982007980347,
+          "positive_ranks": {
+            "100387": 1
+          }
+        },
+        {
+          "top": "100387",
+          "top_score": 0.7298832535743713,
+          "positive_ranks": {
+            "100387": 1
+          }
+        },
+        {
+          "top": "100387",
+          "top_score": 0.7296075820922852,
+          "positive_ranks": {
+            "100387": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "5155",
+      "query": "For insurance, why should you refuse $4,000/year for only 10 years and prefer $500/year indefinitely?",
+      "lang": "en",
+      "pos": [
+        "462892"
+      ],
+      "family": "5155",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "201012",
+          "top_score": 0.6355331540107727,
+          "positive_ranks": {
+            "462892": 2
+          }
+        },
+        {
+          "top": "201012",
+          "top_score": 0.6362783908843994,
+          "positive_ranks": {
+            "462892": 2
+          }
+        },
+        {
+          "top": "201012",
+          "top_score": 0.6357038021087646,
+          "positive_ranks": {
+            "462892": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "462892",
+          "top_score": 0.6229380965232849,
+          "positive_ranks": {
+            "462892": 1
+          }
+        },
+        {
+          "top": "462892",
+          "top_score": 0.6240108013153076,
+          "positive_ranks": {
+            "462892": 1
+          }
+        },
+        {
+          "top": "462892",
+          "top_score": 0.6230029463768005,
+          "positive_ranks": {
+            "462892": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "810",
+      "query": "Can I open a bank account in the US remotely? Will I pay taxes for the money on it?",
+      "lang": "en",
+      "pos": [
+        "30596"
+      ],
+      "family": "810",
+      "delta_ndcg10": -0.5,
+      "base": [
+        {
+          "top": "30596",
+          "top_score": 0.6765239834785461,
+          "positive_ranks": {
+            "30596": 1
+          }
+        },
+        {
+          "top": "30596",
+          "top_score": 0.6793125867843628,
+          "positive_ranks": {
+            "30596": 1
+          }
+        },
+        {
+          "top": "30596",
+          "top_score": 0.6788156628608704,
+          "positive_ranks": {
+            "30596": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "142561",
+          "top_score": 0.6527683734893799,
+          "positive_ranks": {
+            "30596": 3
+          }
+        },
+        {
+          "top": "536483",
+          "top_score": 0.6500434279441833,
+          "positive_ranks": {
+            "30596": 3
+          }
+        },
+        {
+          "top": "142561",
+          "top_score": 0.6510183215141296,
+          "positive_ranks": {
+            "30596": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "3357",
+      "query": "Why big clients want the contractor to be incorporated before giving them work",
+      "lang": "en",
+      "pos": [
+        "209974"
+      ],
+      "family": "3357",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "209974",
+          "top_score": 0.562345564365387,
+          "positive_ranks": {
+            "209974": 1
+          }
+        },
+        {
+          "top": "209974",
+          "top_score": 0.560160756111145,
+          "positive_ranks": {
+            "209974": 1
+          }
+        },
+        {
+          "top": "209974",
+          "top_score": 0.5613189339637756,
+          "positive_ranks": {
+            "209974": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "595919",
+          "top_score": 0.5601321458816528,
+          "positive_ranks": {
+            "209974": 2
+          }
+        },
+        {
+          "top": "595919",
+          "top_score": 0.5541228652000427,
+          "positive_ranks": {
+            "209974": 2
+          }
+        },
+        {
+          "top": "595919",
+          "top_score": 0.5601447820663452,
+          "positive_ranks": {
+            "209974": 2
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "4e52b5b48b747dae782f819b709d5bc055c676be1df8b6f683af4210d91832c0",
+    "20b5ef39edaacc1ee25f9e94b347cfdd444421477fee46102a850c72730aefde",
+    "221d561a5ebe2315f5020834bcdc1820ff5daa821661c2b7fa4a5abccdcdaed2"
+  ],
+  "candidate_sha256": [
+    "1ae0175947c88b90f62e2b0a1606d69d846708a9593580fb4d3955f13c8094c8",
+    "59a51de8fc6c04c6546e9609be6f6877ac3f0348a662f9f75843b7f061c9b5ab",
+    "1769e3e68650347d3fd2d885cc85cefa97f7f954a7e20334595d5d0f32be2a83"
+  ],
+  "draws": 10000,
+  "seed": 808,
+  "runs": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "lora",
+      "seed": 81,
+      "map_path": "ce\\fiqa11r\\lora.81.pt",
+      "map_sha256": "3a62f26214efef91b84c85fdf3f0f3b3e3edffcf531ee7e8b7ffbe501a858570",
+      "index_path": "cache\\test-rebuilt\\fiqa\\3a62f26214efef91b84c85fdf3f0f3b3e3edffcf531ee7e8b7ffbe501a858570",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.24788470000203,
+        "resumed": 0,
+        "sha256": "c099a2714d5ba2c185896c43b637ad65ca1cd7708fffc62eabf0b8b7583f8add",
+        "size": 236085376,
+        "peak": 1724646400,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 648,
+        "ndcg10": 0.4134156961931455,
+        "recall50": 0.6549835795206166
+      },
+      "fixed_sha256": "4e52b5b48b747dae782f819b709d5bc055c676be1df8b6f683af4210d91832c0",
+      "reindex_metrics": {
+        "n": 648,
+        "ndcg10": 0.4009021936273069,
+        "recall50": 0.6463630376824822
+      },
+      "reindex_sha256": "1ae0175947c88b90f62e2b0a1606d69d846708a9593580fb4d3955f13c8094c8"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "lora",
+      "seed": 82,
+      "map_path": "ce\\fiqa11r\\lora.82.pt",
+      "map_sha256": "51fba221438bdac073b7797c49feceb3c7651c90bbbd555c26b45b3514e1d26d",
+      "index_path": "cache\\test-rebuilt\\fiqa\\51fba221438bdac073b7797c49feceb3c7651c90bbbd555c26b45b3514e1d26d",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.06531889998587,
+        "resumed": 0,
+        "sha256": "e1e73d4eed8021a2709dbeee6cfb14a2a576201203fd656738e656cb1aed6cd1",
+        "size": 236085376,
+        "peak": 1724646400,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 648,
+        "ndcg10": 0.4138444639314254,
+        "recall50": 0.6568868717016865
+      },
+      "fixed_sha256": "20b5ef39edaacc1ee25f9e94b347cfdd444421477fee46102a850c72730aefde",
+      "reindex_metrics": {
+        "n": 648,
+        "ndcg10": 0.4004083186257055,
+        "recall50": 0.6431480171063504
+      },
+      "reindex_sha256": "59a51de8fc6c04c6546e9609be6f6877ac3f0348a662f9f75843b7f061c9b5ab"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "lora",
+      "seed": 83,
+      "map_path": "ce\\fiqa11r\\lora.83.pt",
+      "map_sha256": "607426c935e215de0315d5882315dd0fb8fe110322a2876abae71e2c9512aeef",
+      "index_path": "cache\\test-rebuilt\\fiqa\\607426c935e215de0315d5882315dd0fb8fe110322a2876abae71e2c9512aeef",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.15988810001,
+        "resumed": 0,
+        "sha256": "6d9764178107dfa299fc64f46897df944e1cf10ef7e9435ea645b421838934b7",
+        "size": 236085376,
+        "peak": 1724646400,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 648,
+        "ndcg10": 0.4141486103723091,
+        "recall50": 0.6565929269632974
+      },
+      "fixed_sha256": "221d561a5ebe2315f5020834bcdc1820ff5daa821661c2b7fa4a5abccdcdaed2",
+      "reindex_metrics": {
+        "n": 648,
+        "ndcg10": 0.40007752060898094,
+        "recall50": 0.6470060417977085
+      },
+      "reindex_sha256": "1769e3e68650347d3fd2d885cc85cefa97f7f954a7e20334595d5d0f32be2a83"
+    }
+  ]
+}

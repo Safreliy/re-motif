@@ -1,0 +1,30 @@
+{
+  "eagertorch.float32": {
+    "seconds": 35.12562809999508,
+    "max_delta": 0.0,
+    "cos_min": 0.9999998211860657,
+    "top1_changed": 0,
+    "overlap_50": 1.0
+  },
+  "sdpatorch.float32": {
+    "seconds": 31.15546510000422,
+    "max_delta": 3.606081008911133e-06,
+    "cos_min": 0.9999998211860657,
+    "top1_changed": 0,
+    "overlap_50": 1.0
+  },
+  "sdpatorch.float16": {
+    "seconds": 9.112674000003608,
+    "max_delta": 0.0025379955768585205,
+    "cos_min": 0.9999986886978149,
+    "top1_changed": 1,
+    "overlap_50": 0.9984374642372131
+  },
+  "sdpatorch.bfloat16": {
+    "seconds": 9.083244399997056,
+    "max_delta": 0.008637189865112305,
+    "cos_min": 0.999885618686676,
+    "top1_changed": 6,
+    "overlap_50": 0.9875780940055847
+  }
+}

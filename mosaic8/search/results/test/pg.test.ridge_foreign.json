@@ -1,0 +1,250 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6062262916949263,
+      "candidate": 0.605207209774369,
+      "base_seeds": [
+        0.6062262916949263
+      ],
+      "candidate_seeds": [
+        0.605207209774369
+      ],
+      "delta": -0.0010190819205571702,
+      "ci95": [
+        -0.009147388140400095,
+        0.004068316923285409
+      ],
+      "wins": 14,
+      "losses": 17
+    },
+    "recall50": {
+      "base": 0.9437229437229436,
+      "candidate": 0.9437229437229436,
+      "base_seeds": [
+        0.9437229437229436
+      ],
+      "candidate_seeds": [
+        0.9437229437229436
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6332177413613452,
+      "candidate": 0.6342328323869211,
+      "base_seeds": [
+        0.6332177413613452
+      ],
+      "candidate_seeds": [
+        0.6342328323869211
+      ],
+      "delta": 0.0010150910255759646,
+      "ci95": [
+        -0.0038086913318473555,
+        0.004825951778401161
+      ],
+      "wins": 6,
+      "losses": 6
+    },
+    "recall50": {
+      "base": 0.9523809523809526,
+      "candidate": 0.9523809523809526,
+      "base_seeds": [
+        0.9523809523809526
+      ],
+      "candidate_seeds": [
+        0.9523809523809526
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.5792348420285073,
+      "candidate": 0.576181587161817,
+      "base_seeds": [
+        0.5792348420285073
+      ],
+      "candidate_seeds": [
+        0.576181587161817
+      ],
+      "delta": -0.003053254866690303,
+      "ci95": [
+        -0.01573026507057747,
+        0.00474037139785458
+      ],
+      "wins": 8,
+      "losses": 11
+    },
+    "recall50": {
+      "base": 0.935064935064935,
+      "candidate": 0.935064935064935,
+      "base_seeds": [
+        0.935064935064935
+      ],
+      "candidate_seeds": [
+        0.935064935064935
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q036-en",
+      "query": "How can I return multiple rows of records in PL/pgSQL",
+      "lang": "en",
+      "pos": [
+        "plpgsql-control-structures.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": 0.3010299956639812,
+      "base": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6613117456436157,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 13
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6639316082000732,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q065-ru",
+      "query": "Как запросить текущие значения всех параметров конфигурации Postgres?",
+      "lang": "ru",
+      "pos": [
+        "sql-show.html",
+        "view-pg-settings.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": 0.22629438553091674,
+      "base": [
+        {
+          "top": "config-setting.html",
+          "top_score": 0.6004235744476318,
+          "positive_ranks": {
+            "sql-show.html": 2,
+            "view-pg-settings.html": 6
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "sql-show.html",
+          "top_score": 0.6060351133346558,
+          "positive_ranks": {
+            "sql-show.html": 1,
+            "view-pg-settings.html": 6
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q074-en",
+      "query": "Usage of COPY FROM STDIN in postgres",
+      "lang": "en",
+      "pos": [
+        "app-psql.html",
+        "sql-copy.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": -0.22629438553091674,
+      "base": [
+        {
+          "top": "sql-copy.html",
+          "top_score": 0.6867491602897644,
+          "positive_ranks": {
+            "sql-copy.html": 1,
+            "app-psql.html": 3
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.6869217157363892,
+          "positive_ranks": {
+            "sql-copy.html": 2,
+            "app-psql.html": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q083-ru",
+      "query": "Что такое роль PUBLIC в PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "ddl-priv.html",
+        "sql-grant.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": -0.17723928678404777,
+      "base": [
+        {
+          "top": "ddl-priv.html",
+          "top_score": 0.5999698638916016,
+          "positive_ranks": {
+            "ddl-priv.html": 1,
+            "sql-grant.html": 10
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "ddl-priv.html",
+          "top_score": 0.6012056469917297,
+          "positive_ranks": {
+            "ddl-priv.html": 1,
+            "sql-grant.html": 11
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "da9ffcee633ece66bcbc203e80571931ca3c5666d594827d7c86ebeb488c47c6"
+  ],
+  "candidate_sha256": [
+    "395aebd9c2d308c350623f6a09d1cb7b08802e4d5d13a37730e7b4cd28de5de7"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

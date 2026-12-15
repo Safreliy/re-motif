@@ -1,0 +1,165 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.3921418475711416,
+      "candidate": 0.3988120311994748,
+      "base_seeds": [
+        0.3921418475711416
+      ],
+      "candidate_seeds": [
+        0.3988120311994748
+      ],
+      "delta": 0.006670183628333266,
+      "ci95": [
+        0.002153211291092785,
+        0.011386345660095037
+      ],
+      "wins": 99,
+      "losses": 63
+    },
+    "recall50": {
+      "base": 0.6370786706434854,
+      "candidate": 0.6495419275511868,
+      "base_seeds": [
+        0.6370786706434854
+      ],
+      "candidate_seeds": [
+        0.6495419275511868
+      ],
+      "delta": 0.012463256907701352,
+      "ci95": [
+        0.005228174603174603,
+        0.020940531305114616
+      ],
+      "wins": 23,
+      "losses": 6
+    }
+  },
+  "wins": [
+    {
+      "id": "8537",
+      "query": "What is an “Options Account”?",
+      "lang": "en",
+      "pos": [
+        "6574"
+      ],
+      "family": "8537",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "300698",
+          "top_score": 0.5967766046524048,
+          "positive_ranks": {
+            "6574": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "6574",
+          "top_score": 0.5933536887168884,
+          "positive_ranks": {
+            "6574": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "3837",
+      "query": "Opening a Roth IRA account, what is the fee structure for Vanguard, Scottrade and TIAA-CREF",
+      "lang": "en",
+      "pos": [
+        "345533"
+      ],
+      "family": "3837",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "67741",
+          "top_score": 0.6790361404418945,
+          "positive_ranks": {
+            "345533": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "345533",
+          "top_score": 0.6822848916053772,
+          "positive_ranks": {
+            "345533": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "8040",
+      "query": "Best way to make most of savings with ISA and Offset mortgage",
+      "lang": "en",
+      "pos": [
+        "523058"
+      ],
+      "family": "8040",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "523058",
+          "top_score": 0.7470576763153076,
+          "positive_ranks": {
+            "523058": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "15631",
+          "top_score": 0.7503358125686646,
+          "positive_ranks": {
+            "523058": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "9735",
+      "query": "What are “equity assets”?",
+      "lang": "en",
+      "pos": [
+        "392317"
+      ],
+      "family": "9735",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "392317",
+          "top_score": 0.5942243933677673,
+          "positive_ranks": {
+            "392317": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "375992",
+          "top_score": 0.5908191800117493,
+          "positive_ranks": {
+            "392317": 2
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "86c7bfdc128adaf8ddb8f71ac7d5852db957a892e5e2c312dc2a2867f86df10b"
+  ],
+  "candidate_sha256": [
+    "47a544583845a995637d66394f235a85ec65f5a8ce388a480346bbc8ff332d12"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

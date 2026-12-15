@@ -1,0 +1,597 @@
+[
+  {
+    "reference": "fp16",
+    "candidate": "bf16",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 1.624999989871867,
+          "p95_ms": 1.6445000073872507,
+          "qps": 2734.6229003388835,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.52679999882821,
+          "p95_ms": 1.5540000022156164,
+          "qps": 2404.4977633732356,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 1.6348999924957752,
+          "p95_ms": 1.6456000012112781,
+          "qps": 2731.265942858347,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5295000048354268,
+          "p95_ms": 1.5470999933313578,
+          "qps": 2403.712308303653,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 2,
+        "reference": {
+          "p50_ms": 1.6246000013779849,
+          "p95_ms": 1.6370999946957454,
+          "qps": 2729.0347766300238,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5321999962907284,
+          "p95_ms": 1.5530999953625724,
+          "qps": 2403.9348657714263,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 3,
+        "reference": {
+          "p50_ms": 1.6230999899562448,
+          "p95_ms": 1.6524000093340874,
+          "qps": 2730.1066671606695,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5310000017052516,
+          "p95_ms": 1.5481000009458512,
+          "qps": 2404.4659197614924,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 1.624799995624926,
+        "p95_ms": 1.6450500042992644,
+        "qps": 2730.686305009508,
+        "joules_1k": null,
+        "live": 1155253248.0,
+        "peak": 1155384320.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 1.5302500032703392,
+        "p95_ms": 1.5505999981542118,
+        "qps": 2404.200392766459,
+        "joules_1k": null,
+        "live": 1155253248.0,
+        "peak": 1155384320.0,
+        "state_bytes": 1135509504.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "shared",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 1.624999989871867,
+          "p95_ms": 1.6445000073872507,
+          "qps": 2734.6229003388835,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5216999890981242,
+          "p95_ms": 1.552399990032427,
+          "qps": 3115.4975802951426,
+          "joules_1k": null,
+          "live": 1071326208,
+          "peak": 1071457280,
+          "state_bytes": 1051582464
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 1.6348999924957752,
+          "p95_ms": 1.6456000012112781,
+          "qps": 2731.265942858347,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.510200003394857,
+          "p95_ms": 1.531799993244931,
+          "qps": 3113.389777284905,
+          "joules_1k": null,
+          "live": 1071326208,
+          "peak": 1071457280,
+          "state_bytes": 1051582464
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 2,
+        "reference": {
+          "p50_ms": 1.6246000013779849,
+          "p95_ms": 1.6370999946957454,
+          "qps": 2729.0347766300238,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5042000013636425,
+          "p95_ms": 1.5208000113489106,
+          "qps": 3112.525581077926,
+          "joules_1k": null,
+          "live": 1071326208,
+          "peak": 1071457280,
+          "state_bytes": 1051582464
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 3,
+        "reference": {
+          "p50_ms": 1.6230999899562448,
+          "p95_ms": 1.6524000093340874,
+          "qps": 2730.1066671606695,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5042000013636425,
+          "p95_ms": 1.530800000182353,
+          "qps": 3110.0775502910933,
+          "joules_1k": null,
+          "live": 1071326208,
+          "peak": 1071457280,
+          "state_bytes": 1051582464
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 1.624799995624926,
+        "p95_ms": 1.6450500042992644,
+        "qps": 2730.686305009508,
+        "joules_1k": null,
+        "live": 1155253248.0,
+        "peak": 1155384320.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 1.5072000023792498,
+        "p95_ms": 1.531299996713642,
+        "qps": 3112.957679181415,
+        "joules_1k": null,
+        "live": 1071326208.0,
+        "peak": 1071457280.0,
+        "state_bytes": 1051582464.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "adapt",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 1.624999989871867,
+          "p95_ms": 1.6445000073872507,
+          "qps": 2734.6229003388835,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.491100003477186,
+          "p95_ms": 1.5121000033104792,
+          "qps": 3497.072840707254,
+          "joules_1k": null,
+          "live": 1011000320,
+          "peak": 1011131392,
+          "state_bytes": 984440832
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 1.6348999924957752,
+          "p95_ms": 1.6456000012112781,
+          "qps": 2731.265942858347,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.4959999971324578,
+          "p95_ms": 1.510200003394857,
+          "qps": 3494.992672079356,
+          "joules_1k": null,
+          "live": 1009951744,
+          "peak": 1010082816,
+          "state_bytes": 984440832
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 2,
+        "reference": {
+          "p50_ms": 1.6246000013779849,
+          "p95_ms": 1.6370999946957454,
+          "qps": 2729.0347766300238,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5002000000094995,
+          "p95_ms": 1.516300006187521,
+          "qps": 3495.631211959887,
+          "joules_1k": null,
+          "live": 1009427456,
+          "peak": 1009558528,
+          "state_bytes": 984440832
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 3,
+        "reference": {
+          "p50_ms": 1.6230999899562448,
+          "p95_ms": 1.6524000093340874,
+          "qps": 2730.1066671606695,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5050000074552372,
+          "p95_ms": 1.5196000022115186,
+          "qps": 3494.782739896004,
+          "joules_1k": null,
+          "live": 1009951744,
+          "peak": 1010082816,
+          "state_bytes": 984440832
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 1.624799995624926,
+        "p95_ms": 1.6450500042992644,
+        "qps": 2730.686305009508,
+        "joules_1k": null,
+        "live": 1155253248.0,
+        "peak": 1155384320.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 1.4980999985709786,
+        "p95_ms": 1.514200004749,
+        "qps": 3495.3119420196217,
+        "joules_1k": null,
+        "live": 1009951744.0,
+        "peak": 1010082816.0,
+        "state_bytes": 984440832.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "bias",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 1.624999989871867,
+          "p95_ms": 1.6445000073872507,
+          "qps": 2734.6229003388835,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5195000014500692,
+          "p95_ms": 1.5284999972209334,
+          "qps": 3488.4337301010673,
+          "joules_1k": null,
+          "live": 1012575232,
+          "peak": 1012706304,
+          "state_bytes": 988637184
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 1.6348999924957752,
+          "p95_ms": 1.6456000012112781,
+          "qps": 2731.265942858347,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5195000014500692,
+          "p95_ms": 1.5436999965459108,
+          "qps": 3487.129359704726,
+          "joules_1k": null,
+          "live": 1012050944,
+          "peak": 1012182016,
+          "state_bytes": 988637184
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 2,
+        "reference": {
+          "p50_ms": 1.6246000013779849,
+          "p95_ms": 1.6370999946957454,
+          "qps": 2729.0347766300238,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.510800007963553,
+          "p95_ms": 1.529899993329309,
+          "qps": 3490.9092495926106,
+          "joules_1k": null,
+          "live": 1013099520,
+          "peak": 1013230592,
+          "state_bytes": 988637184
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 3,
+        "reference": {
+          "p50_ms": 1.6230999899562448,
+          "p95_ms": 1.6524000093340874,
+          "qps": 2730.1066671606695,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5148999955272302,
+          "p95_ms": 1.5349000022979453,
+          "qps": 3487.612029339929,
+          "joules_1k": null,
+          "live": 1014672384,
+          "peak": 1014803456,
+          "state_bytes": 988637184
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 1.624799995624926,
+        "p95_ms": 1.6450500042992644,
+        "qps": 2730.686305009508,
+        "joules_1k": null,
+        "live": 1155253248.0,
+        "peak": 1155384320.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 1.5171999984886497,
+        "p95_ms": 1.5323999978136271,
+        "qps": 3488.022879720498,
+        "joules_1k": null,
+        "live": 1012837376.0,
+        "peak": 1012968448.0,
+        "state_bytes": 988637184.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "var",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 1.624999989871867,
+          "p95_ms": 1.6445000073872507,
+          "qps": 2734.6229003388835,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.517600001534447,
+          "p95_ms": 1.5399999974761158,
+          "qps": 3060.7481998796175,
+          "joules_1k": null,
+          "live": 1087583232,
+          "peak": 1087714304,
+          "state_bytes": 1059975168
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 1.6348999924957752,
+          "p95_ms": 1.6456000012112781,
+          "qps": 2731.265942858347,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5287999995052814,
+          "p95_ms": 1.5361999976448715,
+          "qps": 3058.5109877953078,
+          "joules_1k": null,
+          "live": 1087583232,
+          "peak": 1087714304,
+          "state_bytes": 1059975168
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 2,
+        "reference": {
+          "p50_ms": 1.6246000013779849,
+          "p95_ms": 1.6370999946957454,
+          "qps": 2729.0347766300238,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5527999930782244,
+          "p95_ms": 1.571100001456216,
+          "qps": 3061.0256109437382,
+          "joules_1k": null,
+          "live": 1085486080,
+          "peak": 1085617152,
+          "state_bytes": 1059975168
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d8L/s17.L48",
+        "seed": 17,
+        "round": 3,
+        "reference": {
+          "p50_ms": 1.6230999899562448,
+          "p95_ms": 1.6524000093340874,
+          "qps": 2730.1066671606695,
+          "joules_1k": null,
+          "live": 1155253248,
+          "peak": 1155384320,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.5278999926522374,
+          "p95_ms": 1.5374999929917976,
+          "qps": 3054.932337397359,
+          "joules_1k": null,
+          "live": 1085486080,
+          "peak": 1085617152,
+          "state_bytes": 1059975168
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 1.624799995624926,
+        "p95_ms": 1.6450500042992644,
+        "qps": 2730.686305009508,
+        "joules_1k": null,
+        "live": 1155253248.0,
+        "peak": 1155384320.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 1.5283499960787594,
+        "p95_ms": 1.5387499952339567,
+        "qps": 3059.6295938374624,
+        "joules_1k": null,
+        "live": 1086534656.0,
+        "peak": 1086665728.0,
+        "state_bytes": 1059975168.0
+      }
+    },
+    "quality": {}
+  }
+]

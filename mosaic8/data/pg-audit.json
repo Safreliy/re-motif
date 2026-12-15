@@ -1,0 +1,19 @@
+{
+  "blind_sha": "e2172dc226425b79ca76424e47ccff3a51478b93229eca8e82a2856800625722",
+  "independent_sha": "a25fd0cedb9b429df63961bf65bef0ed530af71df4504fb13e31d76a7ebf5f20",
+  "qrels_sha": "e971bb6876e34b2e70b87f9f04c8f2c151f941ef319c0d3bb31d6756cbebcdc2",
+  "query_sha": "11a7f90d73fb24242308e900ff6ae977dc8880b47a4fef04fb71b014a87de3ba",
+  "exclusions": {
+    "q018": "insufficient direct support",
+    "q026": "positive in earlier split",
+    "q033": "insufficient direct support",
+    "q058": "insufficient direct support",
+    "q061": "positive in earlier split",
+    "q067": "insufficient direct support"
+  },
+  "pairs": 77,
+  "queries": 154,
+  "families": 24,
+  "topics": 34,
+  "positive_overlap": 0
+}

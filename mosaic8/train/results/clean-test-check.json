@@ -1,0 +1,58 @@
+{
+  "frozen_sha256": "db2c4f387c634189172101915a12c1d98a58b699a55a785b6dee6c8d43ac152f",
+  "swap_sha256": "ac06d48488c45297aac97213c05baba89de672a0b40bd380611379a66aa184b0",
+  "verified_sha256": "4f81c322cc95a66032556ee8bd281e3f74bb53f851c976b8852b0b19f27ad04f",
+  "inputs_sha256": "39d887686abd7eef7d050506abf834a35d72e879f94a6225bff8b13d3d6aeda8",
+  "timing_sha256": "423d64d5ba6bc55a0f8a6acbd7fce0c2de2f0b675531ace79368b1ecd5dd2ff7",
+  "power_sha256": "3ea6079970226d2e3ea81ff629cb2545b67fe5725b7419d572c9fac33d98dbc4",
+  "rank_files": 220,
+  "rank_lines": 88220,
+  "embedding_digests": 220,
+  "return_comparisons": 26,
+  "maps": 96,
+  "checks": "Rank bytes vs clean replay SHA256. Matrix hashes from swap.json vs clean replay SHA256. CLI on rebuilt indexes.",
+  "cli": [
+    {
+      "domain": "pg",
+      "map_sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "rebuilt_sha256": "ba84f64db5a15b8bf945bc1aa3f7df8c2106e264d79588200f4737e7b7b68e3e",
+      "top": [
+        "sql-createdomain.html",
+        "sql-alterdomain.html",
+        "sql-dropdomain.html"
+      ]
+    },
+    {
+      "domain": "fiqa",
+      "map_sha256": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+      "rebuilt_sha256": "c8ce61533606352b55fccd1169600bc3a25f35cccb8bfad25de0c36fe5f91eca",
+      "top": [
+        "189006",
+        "220720",
+        "554213"
+      ]
+    },
+    {
+      "domain": "pg",
+      "map_sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "rebuilt_sha256": "ba84f64db5a15b8bf945bc1aa3f7df8c2106e264d79588200f4737e7b7b68e3e",
+      "top": [
+        "sql-createdomain.html",
+        "sql-alterdomain.html",
+        "sql-dropdomain.html"
+      ]
+    }
+  ],
+  "whole_job_nvml": {
+    "T00_ce": {
+      "pid": 17000,
+      "seconds": 90.08560729026794,
+      "joules": 10288.363478184609
+    },
+    "UT00_ce": {
+      "pid": 27560,
+      "seconds": 90.08879399299622,
+      "joules": 10387.082174758541
+    }
+  }
+}

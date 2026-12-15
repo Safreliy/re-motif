@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "ab/b/switch/test": 18,
+    "ce/official": 220,
+    "embeddings": 220,
+    "d_test": 90,
+    "posttest": 9
+  },
+  "sha256": "4f81c322cc95a66032556ee8bd281e3f74bb53f851c976b8852b0b19f27ad04f",
+  "cli_top": [
+    "sql-createdomain.html#2",
+    "189006",
+    "sql-createdomain.html#2"
+  ],
+  "cli_return": true,
+  "reindex_energy_checks": 12
+}

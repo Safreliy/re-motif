@@ -1,0 +1,289 @@
+[
+  {
+    "direction": "wins",
+    "qid": "pg-test-q052-en",
+    "delta": 0.36907024642854247,
+    "family": "pg-family-01",
+    "lang": "en",
+    "control": {
+      "0": [
+        "client-authentication-problems.html",
+        2
+      ]
+    },
+    "candidate": {
+      "81": [
+        "auth-peer.html",
+        1
+      ],
+      "82": [
+        "auth-peer.html",
+        1
+      ],
+      "83": [
+        "auth-peer.html",
+        1
+      ]
+    },
+    "domain": "pg",
+    "question": "psql: FATAL: Peer authentication failed for user",
+    "documents": {
+      "client-authentication-problems.html": "20.15. Authentication Problems | 20.15. Authentication Problems # Authentication failures and related problems generally manifest themselves through error…",
+      "auth-peer.html": "20.9. Peer Authentication | 20.9. Peer Authentication # The peer authentication method works by obtaining the client's operating…"
+    },
+    "credit": {
+      "source": "https://dba.stackexchange.com/questions/131129/psql-fatal-peer-authentication-failed-for-user",
+      "author": "Daniel",
+      "license": "CC BY-SA 3.0"
+    }
+  },
+  {
+    "direction": "wins",
+    "qid": "pg-test-q039-en",
+    "delta": 0.24604683095236168,
+    "family": "pg-family-07",
+    "lang": "en",
+    "control": {
+      "0": [
+        "contrib-spi.html",
+        2
+      ]
+    },
+    "candidate": {
+      "81": [
+        "contrib-spi.html",
+        2
+      ],
+      "82": [
+        "ddl-constraints.html",
+        1
+      ],
+      "83": [
+        "ddl-constraints.html",
+        1
+      ]
+    },
+    "domain": "pg",
+    "question": "Can a FOREIGN KEY be referring to the same table as the \"source\"?",
+    "documents": {
+      "contrib-spi.html": "F.39. spi — Server Programming Interface features/examples | F.39. spi — Server Programming Interface features/examples # F.39.1. refint…",
+      "ddl-constraints.html": "5.5. Constraints | 5.5. Constraints # 5.5.1. Check Constraints 5.5.2. Not-Null Constraints 5.5.3. Unique Constraints 5.5.4. Primary Keys…"
+    },
+    "credit": {
+      "source": "https://dba.stackexchange.com/questions/270567/can-a-foreign-key-be-referring-to-the-same-table-as-the-source",
+      "author": "Rackwon G.",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "direction": "losses",
+    "qid": "pg-test-q036-ru",
+    "delta": -0.3010299956639812,
+    "family": "pg-family-01",
+    "lang": "ru",
+    "control": {
+      "0": [
+        "plpgsql-statements.html",
+        9
+      ]
+    },
+    "candidate": {
+      "81": [
+        "plpgsql-statements.html",
+        12
+      ],
+      "82": [
+        "plpgsql-statements.html",
+        12
+      ],
+      "83": [
+        "plpgsql-statements.html",
+        12
+      ]
+    },
+    "domain": "pg",
+    "question": "Как вернуть несколько строк записей в PL/pgSQL?",
+    "documents": {
+      "plpgsql-statements.html": "41.5. Basic Statements | 41.5. Basic Statements # 41.5.1. Assignment 41.5.2. Executing SQL Commands 41.5.3. Executing a Command…"
+    },
+    "credit": {
+      "source": "https://dba.stackexchange.com/questions/186257/how-can-i-return-multiple-rows-of-records-in-pl-pgsql",
+      "author": "hky404",
+      "license": "CC BY-SA 3.0"
+    }
+  },
+  {
+    "direction": "losses",
+    "qid": "pg-test-q082-ru",
+    "delta": -0.2890648263178879,
+    "family": "pg-family-20",
+    "lang": "ru",
+    "control": {
+      "0": [
+        "sql-copy.html",
+        10
+      ]
+    },
+    "candidate": {
+      "81": [
+        "rules-views.html",
+        16
+      ],
+      "82": [
+        "rules-views.html",
+        14
+      ],
+      "83": [
+        "rules-views.html",
+        14
+      ]
+    },
+    "domain": "pg",
+    "question": "Чем отличаются выбранные и возвращённые кортежи при мониторинге PostgreSQL?",
+    "documents": {
+      "sql-copy.html": "COPY COPY — copy data between a file and a table",
+      "rules-views.html": "39.2. Views and the Rule System | 39.2. Views and the Rule System # 39.2.1. How SELECT Rules…"
+    },
+    "credit": {
+      "source": "https://dba.stackexchange.com/questions/218928/difference-between-fetched-and-returned-tuples-in-postgresql",
+      "author": "Rogelio Delgado",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "direction": "wins",
+    "qid": "810",
+    "delta": 0.5,
+    "family": "810",
+    "lang": "en",
+    "control": {
+      "0": [
+        "536483",
+        3
+      ]
+    },
+    "candidate": {
+      "81": [
+        "30596",
+        1
+      ],
+      "82": [
+        "30596",
+        1
+      ],
+      "83": [
+        "30596",
+        1
+      ]
+    },
+    "domain": "fiqa",
+    "question": "Can I open a bank account in the US remotely? Will I pay taxes for the money on it?",
+    "documents": {
+      "536483": "Normal high street accounts certainly are available to non-residents. I have several, and I haven't been resident in…",
+      "30596": "Answering for US tax only: The bank account makes absolutely zero difference. If you are not a US…"
+    },
+    "credit": {}
+  },
+  {
+    "direction": "wins",
+    "qid": "1281",
+    "delta": 0.36907024642854247,
+    "family": "1281",
+    "lang": "en",
+    "control": {
+      "0": [
+        "237331",
+        2
+      ]
+    },
+    "candidate": {
+      "81": [
+        "361415",
+        1
+      ],
+      "82": [
+        "361415",
+        1
+      ],
+      "83": [
+        "361415",
+        1
+      ]
+    },
+    "domain": "fiqa",
+    "question": "How FTB and IRS find mistakes in amended tax returns? Are their processes reliable?",
+    "documents": {
+      "237331": "If you're under audit - you should get a proper representation. I.e.: EA or CPA licensed in California…",
+      "361415": "\"The FTB, as any government agency, is understaffed and underpaid. Even if someone took a glance and it…"
+    },
+    "credit": {}
+  },
+  {
+    "direction": "losses",
+    "qid": "5155",
+    "delta": -0.4127134976190283,
+    "family": "5155",
+    "lang": "en",
+    "control": {
+      "0": [
+        "462892",
+        1
+      ]
+    },
+    "candidate": {
+      "81": [
+        "201012",
+        2
+      ],
+      "82": [
+        "201012",
+        2
+      ],
+      "83": [
+        "201012",
+        3
+      ]
+    },
+    "domain": "fiqa",
+    "question": "For insurance, why should you refuse $4,000/year for only 10 years and prefer $500/year indefinitely?",
+    "documents": {
+      "462892": "The breakeven amount isn't at 8 years. You calculated how many years of paying $500 it would take…",
+      "201012": "To add to JoeTaxpayer's answer, the cost of providing (term) life insurance for one year increases with the…"
+    },
+    "credit": {}
+  },
+  {
+    "direction": "losses",
+    "qid": "4464",
+    "delta": -0.3010299956639812,
+    "family": "4464",
+    "lang": "en",
+    "control": {
+      "0": [
+        "402314",
+        9
+      ]
+    },
+    "candidate": {
+      "81": [
+        "402314",
+        13
+      ],
+      "82": [
+        "385182",
+        18
+      ],
+      "83": [
+        "385182",
+        16
+      ]
+    },
+    "domain": "fiqa",
+    "question": "Are Australian mutual fund fees large compared to US?",
+    "documents": {
+      "402314": "AU rates are higher than 3.75%. The market for deposits here in Australia is very competitive (banks have…",
+      "385182": "Since you have presumably now been living here for six months you may already have discovered that Australian…"
+    },
+    "credit": {}
+  }
+]

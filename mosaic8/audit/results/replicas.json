@@ -1,0 +1,200 @@
+{
+  "ce/fiqa11r/axes_random.81.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 175104,
+    "storages": 60
+  },
+  "ce/fiqa11r/axes_random.82.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 175104,
+    "storages": 60
+  },
+  "ce/fiqa11r/axes_random.83.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 175104,
+    "storages": 60
+  },
+  "ce/fiqa11r/lora.81.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 983040,
+    "storages": 48
+  },
+  "ce/fiqa11r/lora.82.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 983040,
+    "storages": 48
+  },
+  "ce/fiqa11r/lora.83.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 983040,
+    "storages": 48
+  },
+  "ce/fiqa12/axes.81.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 350208,
+    "storages": 120
+  },
+  "ce/fiqa12/axes.82.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 350208,
+    "storages": 120
+  },
+  "ce/fiqa12/axes.83.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 350208,
+    "storages": 120
+  },
+  "ce/fiqa12/axes_random.81.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 350208,
+    "storages": 120
+  },
+  "ce/fiqa12/axes_random.82.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 350208,
+    "storages": 120
+  },
+  "ce/fiqa12/axes_random.83.pt": {
+    "file_identical": false,
+    "queries": 500,
+    "raw_bytes": 350208,
+    "storages": 120
+  },
+  "ce/pg5r/both_angle.81.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/both_angle.82.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/both_angle.83.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/both_contiguous.81.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 2048,
+    "storages": 8
+  },
+  "ce/pg5r/both_contiguous.82.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 2048,
+    "storages": 8
+  },
+  "ce/pg5r/both_contiguous.83.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 2048,
+    "storages": 8
+  },
+  "ce/pg5r/both_contrast.81.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/both_contrast.82.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/both_contrast.83.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/random_gain_angle.81.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/random_gain_angle.82.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/random_gain_angle.83.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/random_gain_contiguous.81.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 2048,
+    "storages": 8
+  },
+  "ce/pg5r/random_gain_contiguous.82.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 2048,
+    "storages": 8
+  },
+  "ce/pg5r/random_gain_contiguous.83.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 2048,
+    "storages": 8
+  },
+  "ce/pg5r/random_gain_contrast.81.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/random_gain_contrast.82.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg5r/random_gain_contrast.83.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 18432,
+    "storages": 12
+  },
+  "ce/pg7/lora.81.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 327680,
+    "storages": 16
+  },
+  "ce/pg7/lora.82.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 327680,
+    "storages": 16
+  },
+  "ce/pg7/lora.83.pt": {
+    "file_identical": false,
+    "queries": 64,
+    "raw_bytes": 327680,
+    "storages": 16
+  }
+}

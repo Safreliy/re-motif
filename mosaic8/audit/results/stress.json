@@ -1,0 +1,252 @@
+{
+  "pg_base": {
+    "domain": "pg",
+    "split": "dev",
+    "queries_sha256": "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+    "index_sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+    "code_sha256": "4f08bd9a412c0f512e0e2b512228d16499f09e3d005b8b2e856036161745af95",
+    "map_sha256": null,
+    "runs": {
+      "short.96": {
+        "n": 64,
+        "ndcg10": 0.9011375161894558,
+        "recall50": 1.0,
+        "contrast": 1.0,
+        "truncated": 0,
+        "mean_tokens": 20.984375,
+        "max_tokens": 32,
+        "limit": 96,
+        "ranks_sha256": "59b2800cd6a8f3d34ff0c41584f4417e3f25cebeb12506086f194a55e2edad5b"
+      },
+      "first.96": {
+        "n": 64,
+        "ndcg10": 0.7110228622770098,
+        "recall50": 0.921875,
+        "contrast": 0.84375,
+        "truncated": 64,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 96,
+        "ranks_sha256": "f54b2c338d421f781fa7ac88239cec49e0e5366df2f5ab1ffbea2057b9f9c3c8"
+      },
+      "first.256": {
+        "n": 64,
+        "ndcg10": 0.6979817343013665,
+        "recall50": 0.9375,
+        "contrast": 0.859375,
+        "truncated": 0,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 256,
+        "ranks_sha256": "118e0ae49eae64b66993c08609c92f9b2cfefe53abdeb6b74ee45afc81bcae46"
+      },
+      "last.96": {
+        "n": 64,
+        "ndcg10": 0.004516637911216998,
+        "recall50": 0.03125,
+        "contrast": 0.53125,
+        "truncated": 64,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 96,
+        "ranks_sha256": "7d9fb90e5b5e8af4586f3a2d0857734ca175785062a7eb4e87f79aaad5d279bd"
+      },
+      "last.256": {
+        "n": 64,
+        "ndcg10": 0.5514689133171692,
+        "recall50": 0.921875,
+        "contrast": 0.84375,
+        "truncated": 0,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 256,
+        "ranks_sha256": "c07ed9c4f9c7fcd94b38a8878d913b6a1915888ae40936d45b608e8443e5067b"
+      }
+    }
+  },
+  "pg_address": {
+    "domain": "pg",
+    "split": "dev",
+    "queries_sha256": "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+    "index_sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+    "code_sha256": "4f08bd9a412c0f512e0e2b512228d16499f09e3d005b8b2e856036161745af95",
+    "map_sha256": "dfb0f746f6c0dc1b850fcf7b317aa7068062f32eb968d4030a3e6cb68b60d1ff",
+    "runs": {
+      "short.96": {
+        "n": 64,
+        "ndcg10": 0.8953707935890098,
+        "recall50": 1.0,
+        "contrast": 1.0,
+        "truncated": 0,
+        "mean_tokens": 20.984375,
+        "max_tokens": 32,
+        "limit": 96,
+        "ranks_sha256": "3b2952f3ece8d2f4297d90405d58140c7c2e278be94344194a7ea26eb1c155d8"
+      },
+      "first.96": {
+        "n": 64,
+        "ndcg10": 0.7252386834762417,
+        "recall50": 0.921875,
+        "contrast": 0.859375,
+        "truncated": 64,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 96,
+        "ranks_sha256": "c3c3be162a6da34e37703327daf10f2e446f79caac1fa2109db4c4267978f0ad"
+      },
+      "first.256": {
+        "n": 64,
+        "ndcg10": 0.6972313997708485,
+        "recall50": 0.921875,
+        "contrast": 0.859375,
+        "truncated": 0,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 256,
+        "ranks_sha256": "88895de7bfe932acc26320334d9a15cea301ed8c8c6ac92f456e3e50b2d68f4f"
+      },
+      "last.96": {
+        "n": 64,
+        "ndcg10": 0.004516637911216998,
+        "recall50": 0.03125,
+        "contrast": 0.53125,
+        "truncated": 64,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 96,
+        "ranks_sha256": "606bded0792df0f0a7a30ce86b612b62d8a9d38953c6f575b8c795922e21242c"
+      },
+      "last.256": {
+        "n": 64,
+        "ndcg10": 0.562099779712438,
+        "recall50": 0.921875,
+        "contrast": 0.84375,
+        "truncated": 0,
+        "mean_tokens": 133.984375,
+        "max_tokens": 151,
+        "limit": 256,
+        "ranks_sha256": "95a6a49b0205f57114926e72e5499b409a3b1128d92465810802b1f322f9b583"
+      }
+    }
+  },
+  "fiqa_base": {
+    "domain": "fiqa",
+    "split": "dev",
+    "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+    "index_sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+    "code_sha256": "4f08bd9a412c0f512e0e2b512228d16499f09e3d005b8b2e856036161745af95",
+    "map_sha256": null,
+    "runs": {
+      "short.96": {
+        "n": 500,
+        "ndcg10": 0.41812062613892864,
+        "recall50": 0.6798638417138417,
+        "truncated": 0,
+        "mean_tokens": 16.986,
+        "max_tokens": 44,
+        "limit": 96,
+        "ranks_sha256": "e74957388cb01ecf85dc6f9e12259d8cb800b6cbf854f62b1b84edba8d0d510b"
+      },
+      "first.96": {
+        "n": 500,
+        "ndcg10": 0.3270956882724277,
+        "recall50": 0.5325089854589854,
+        "truncated": 500,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 96,
+        "ranks_sha256": "266f82d6754be3a17b7173fd047d95618773b715fbe0ce834cc4bbd880446da9"
+      },
+      "first.256": {
+        "n": 500,
+        "ndcg10": 0.3131194149178062,
+        "recall50": 0.5139042735042735,
+        "truncated": 0,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 256,
+        "ranks_sha256": "521850f9a2a908dbbd566e4cf1bad39dc61185278bbcf3567c6f19717a61ebf1"
+      },
+      "last.96": {
+        "n": 500,
+        "ndcg10": 0.0,
+        "recall50": 0.0,
+        "truncated": 500,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 96,
+        "ranks_sha256": "326117d03ed1f399927cb9c39dcb544ea9a21a54c4f930d492299a95c81316ab"
+      },
+      "last.256": {
+        "n": 500,
+        "ndcg10": 0.30198607437374697,
+        "recall50": 0.49699871794871797,
+        "truncated": 0,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 256,
+        "ranks_sha256": "8c430339c517dbf1366e18d1844df9616e60b48e5ce34040287ebf3f93d2aacf"
+      }
+    }
+  },
+  "fiqa_address": {
+    "domain": "fiqa",
+    "split": "dev",
+    "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+    "index_sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+    "code_sha256": "4f08bd9a412c0f512e0e2b512228d16499f09e3d005b8b2e856036161745af95",
+    "map_sha256": "0f1160a502d4e24d8a94f48cc2447884aab004cf3c3bfe4575232f07e5f56838",
+    "runs": {
+      "short.96": {
+        "n": 500,
+        "ndcg10": 0.4172307115590987,
+        "recall50": 0.6767257464757466,
+        "truncated": 0,
+        "mean_tokens": 16.986,
+        "max_tokens": 44,
+        "limit": 96,
+        "ranks_sha256": "718f6b8a8664708d30fec4cbab1463d8b04f6ff4c843ea9997a623a47a9223db"
+      },
+      "first.96": {
+        "n": 500,
+        "ndcg10": 0.327973946800111,
+        "recall50": 0.5321589854589855,
+        "truncated": 500,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 96,
+        "ranks_sha256": "47184d664d40a00033896b8b7a1ffd237aa8470c426f682a8f1e5b7901196f34"
+      },
+      "first.256": {
+        "n": 500,
+        "ndcg10": 0.3142291093979611,
+        "recall50": 0.5195709401709402,
+        "truncated": 0,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 256,
+        "ranks_sha256": "30be0f62aff47a19b26a56723daf9fa6109c55114bd69957858e31814791e348"
+      },
+      "last.96": {
+        "n": 500,
+        "ndcg10": 0.0,
+        "recall50": 0.0,
+        "truncated": 500,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 96,
+        "ranks_sha256": "1091af27d8d2ea6bfb7351b368dc115993da7d3f26039fb66dbe3ffb3c084138"
+      },
+      "last.256": {
+        "n": 500,
+        "ndcg10": 0.30569937062348546,
+        "recall50": 0.5012320512820513,
+        "truncated": 0,
+        "mean_tokens": 118.986,
+        "max_tokens": 146,
+        "limit": 256,
+        "ranks_sha256": "9e3ca1beb84a1b2009c641f67eb7c87856b2f801dcc3f77194c957741e196258"
+      }
+    }
+  }
+}

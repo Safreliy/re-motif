@@ -1,0 +1,244 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6062262916949263,
+      "candidate": 0.6196594530110371,
+      "base_seeds": [
+        0.6062262916949263
+      ],
+      "candidate_seeds": [
+        0.6196594530110371
+      ],
+      "delta": 0.01343316131611087,
+      "ci95": [
+        0.0035239130868612153,
+        0.0321079756158511
+      ],
+      "wins": 25,
+      "losses": 10
+    },
+    "recall50": {
+      "base": 0.9437229437229436,
+      "candidate": 0.9372294372294371,
+      "base_seeds": [
+        0.9437229437229436
+      ],
+      "candidate_seeds": [
+        0.9372294372294371
+      ],
+      "delta": -0.006493506493506494,
+      "ci95": [
+        -0.0273972602739726,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 1
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6332177413613452,
+      "candidate": 0.6597928091621346,
+      "base_seeds": [
+        0.6332177413613452
+      ],
+      "candidate_seeds": [
+        0.6597928091621346
+      ],
+      "delta": 0.026575067800789484,
+      "ci95": [
+        0.0104663023847154,
+        0.05650642236764028
+      ],
+      "wins": 18,
+      "losses": 4
+    },
+    "recall50": {
+      "base": 0.9523809523809526,
+      "candidate": 0.9523809523809526,
+      "base_seeds": [
+        0.9523809523809526
+      ],
+      "candidate_seeds": [
+        0.9523809523809526
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.5792348420285073,
+      "candidate": 0.5795260968599395,
+      "base_seeds": [
+        0.5792348420285073
+      ],
+      "candidate_seeds": [
+        0.5795260968599395
+      ],
+      "delta": 0.00029125483143225693,
+      "ci95": [
+        -0.014525934301635315,
+        0.016200606342155664
+      ],
+      "wins": 7,
+      "losses": 6
+    },
+    "recall50": {
+      "base": 0.935064935064935,
+      "candidate": 0.922077922077922,
+      "base_seeds": [
+        0.935064935064935
+      ],
+      "candidate_seeds": [
+        0.922077922077922
+      ],
+      "delta": -0.012987012987012988,
+      "ci95": [
+        -0.0547945205479452,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 1
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q044-en",
+      "query": "Should I add an arbitrary length limit to VARCHAR columns?",
+      "lang": "en",
+      "pos": [
+        "datatype-character.html"
+      ],
+      "family": "pg-family-05",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "infoschema-columns.html",
+          "top_score": 0.5748669505119324,
+          "positive_ranks": {
+            "datatype-character.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "datatype-character.html",
+          "top_score": 0.17619047619047618,
+          "positive_ranks": {
+            "datatype-character.html": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q078-en",
+      "query": "How do I get the current unix timestamp from PostgreSQL?",
+      "lang": "en",
+      "pos": [
+        "functions-datetime.html"
+      ],
+      "family": "pg-family-09",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "libpq-misc.html",
+          "top_score": 0.6599434018135071,
+          "positive_ranks": {
+            "functions-datetime.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "functions-datetime.html",
+          "top_score": 0.17142857142857143,
+          "positive_ranks": {
+            "functions-datetime.html": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q082-ru",
+      "query": "Чем отличаются выбранные и возвращённые кортежи при мониторинге PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "monitoring-stats.html"
+      ],
+      "family": "pg-family-20",
+      "delta_ndcg10": -0.2890648263178879,
+      "base": [
+        {
+          "top": "sql-copy.html",
+          "top_score": 0.5920499563217163,
+          "positive_ranks": {
+            "monitoring-stats.html": 10
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "sql-copy.html",
+          "top_score": 0.16666666666666666,
+          "positive_ranks": {
+            "monitoring-stats.html": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q007-ru",
+      "query": "Как выгрузить и восстановить роли кластера PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "app-pg-dumpall.html",
+        "app-pgdump.html"
+      ],
+      "family": "pg-family-04",
+      "delta_ndcg10": -0.17723928678404774,
+      "base": [
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.600364625453949,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 10,
+            "app-pgdump.html": 22
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.16666666666666666,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 11,
+            "app-pgdump.html": 24
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "da9ffcee633ece66bcbc203e80571931ca3c5666d594827d7c86ebeb488c47c6"
+  ],
+  "candidate_sha256": [
+    "64e69513d58ddf2e8f408bf105604ea7f5ff0f400b29b5f54c54e0a23d15363d"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

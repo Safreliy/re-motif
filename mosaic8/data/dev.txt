@@ -1,0 +1,32 @@
+decoding logicaldecoding-example logicaldecoding-output-plugin Как на SQL примере прочитать изменения строк из слота и затем удалить этот слот?|Can I try reading row changes from a slot and dropping it afterwards in a pure SQL example?
+decoding logicaldecoding-output-plugin logicaldecoding-example Какие колбэки должен реализовать собственный плагин вывода для логического декодирования?|Which callbacks does my own logical decoding output plugin need to implement?
+largeobject lo-interfaces lo-funcs Чем в клиенте на C прочитать кусок большого объекта с заданного смещения?|In a C client, how do I seek and read part of a large object?
+largeobject lo-funcs lo-interfaces Как из SQL собрать большой объект из bytea без файла на клиенте?|Can I turn a bytea value into a large object using SQL without a client file?
+events event-trigger-matrix event-trigger-definition Где сверить таблицу команд DDL с поддерживаемыми событиями для триггеров?|Where can I check a matrix of DDL commands against supported event trigger events?
+events event-trigger-table-rewrite-example event-trigger-example Нужен пример как запретить переписывание таблицы в рабочие часы с помощью триггера событий.|Is there sample code to block table rewrites during business hours with an event trigger?
+xml functions-xml datatype-xml Как превратить повторяющиеся XML элементы в отдельные строки с помощью XPath?|How can I get one output row per repeating XML element using an XPath expression?
+xml datatype-xml functions-xml Какие ограничения у типа xml на кодировку при передаче данных клиенту?|What encoding restrictions apply to the xml type during client transfer?
+parallel parallel-safety parallel-plans В чём разница между PARALLEL RESTRICTED и UNSAFE для пользовательской функции?|What does marking my function parallel restricted instead of unsafe change?
+parallel parallel-plans parallel-safety Как в параллельном плане частичные суммы разных рабочих процессов превращаются в общий результат?|In a parallel plan how are individual worker sums combined into a final aggregate?
+jit jit-decision jit-configuration Почему для дешёвых запросов лучше пропускать JIT и по какой оценке выбирается порог?|Why skip JIT on cheap queries and which estimate is compared to the threshold?
+jit jit-extensibility jit-decision Как добавить собственного провайдера JIT вместо LLVM?|How do I integrate an alternative JIT provider in place of LLVM?
+wal wal-async-commit wal-reliability Какие последние транзакции рискую потерять при аварии с асинхронной фиксацией?|How much recent work could be lost in a crash with asynchronous commit?
+wal wal-reliability wal-async-commit Почему кэш записи на дисковом контроллере без батареи опасен для сохранности данных?|How can a disk controller write cache without battery backup compromise durability?
+fdw file-fdw postgres-fdw Можно ли представить CSV на диске сервера как внешнюю таблицу только для чтения?|Can I expose a CSV file on the server as a read-only foreign table?
+fdw postgres-fdw file-fdw Какие условия фильтрации с функциями и операторами можно отправлять на другой сервер PostgreSQL при чтении внешней таблицы?|Which filter conditions with functions and operators can be pushed down to a remote PostgreSQL server when querying a foreign table?
+collation collation locale Как создать нечувствительное к регистру сравнение ICU с недетерминированным порядком?|How do I define a nondeterministic ICU collation that ignores case?
+collation locale collation Какие категории локали отвечают за язык сообщений и представление денег?|Which locale categories select the language of messages and the display of currency?
+config config-setting runtime-config-file-locations Как работает порядок чтения файлов в include_dir при загрузке настроек?|In what order are files in include_dir processed when reading settings?
+config runtime-config-file-locations config-setting Можно ли хранить файлы настроек за пределами каталога данных и чем задаётся путь к ним?|Can configuration files live outside the data directory and how do I specify their location?
+protocol protocol-error-fields protocol-message-formats Какие однобайтовые поля в ответе сервера об ошибке обозначают позицию и подсказку?|Which one-byte error response field codes identify the position and hint?
+protocol protocol-message-formats protocol-error-fields Как выглядит двоичный формат сообщения DataRow на проводе?|What does the binary layout of a DataRow message on the wire look like?
+spi spi-spi-execute spi-spi-prepare Что означает параметр read_only при выполнении команды через SPI_execute?|What does the read_only argument of SPI_execute mean?
+spi spi-spi-prepare spi-spi-execute Как подготовить параметризованный план в серверной функции на C через SPI?|In a C function on the server, how can I prepare a parameterized plan using SPI?
+extensions extend-extensions extend-pgxs Как именовать SQL скрипты обновления расширения с одной версии на другую?|How do I name extension SQL scripts for upgrading from one version to another?
+extensions extend-pgxs extend-extensions Что написать в Makefile для сборки дополнительного модуля вне дерева исходников PostgreSQL?|What goes in the Makefile to build a module outside the PostgreSQL source tree?
+arrays functions-array arrays Как определить позиции всех вхождений элемента в массив, если значение может быть NULL?|How do I find the positions of all occurrences in an array if the value might be null?
+arrays arrays functions-array Как задать нижнюю границу индекса массива, отличную от единицы, в литерале?|How do I give an array literal a lower bound other than one?
+errors errcodes-appendix error-message-reporting Где полный список пятисимвольных кодов ошибок по классам SQLSTATE?|Where is the complete list of five-character error codes by SQLSTATE class?
+errors error-message-reporting errcodes-appendix Как в серверном коде на C выдать ошибку с отдельным пояснением и подсказкой?|How should backend C code report an error with separate detail and hint messages?
+sampling tsm-system-rows tsm-system-time Как ограничить размер случайной выборки числом строк вместо процентов в TABLESAMPLE?|Can I give TABLESAMPLE a row count rather than a percentage?
+sampling tsm-system-time tsm-system-rows Можно ли выделить на выборку из таблицы конкретное число миллисекунд?|Can I allocate a fixed number of milliseconds to sampling a table?

@@ -1,0 +1,53 @@
+{
+  "variants": [
+    {
+      "id": "b3_base",
+      "domains": ["pg", "fiqa"],
+      "comparison": "Original FP16 SDPA BGE-M3, same fixed document index and character-length batch grouping as B3",
+      "inputs": ["mosaic8/bank/switch.py", "mosaic8/bank/bench.py"],
+      "seeds": [],
+      "role": "baseline"
+    },
+    {
+      "id": "b3_fixed",
+      "domains": ["pg", "fiqa"],
+      "comparison": "Fixed activity_response_5 map before direct search. Compare with b3_base. Repeat after swapping three maps and require identical rankings.",
+      "inputs": [
+        "ab/b/switch/selection.json",
+        "ab/b/switch/deploy/bank.pt",
+        "ab/b/switch/deploy/manifest.json",
+        "ab/b/switch/deploy/config.json",
+        "ab/b/switch/deploy/tokenizer.json",
+        "ab/b/switch/deploy/special_tokens_map.json",
+        "ab/b/switch/deploy/tokenizer_config.json",
+        "ab/b/switch/deploy/sentencepiece.bpe.model",
+        "ab/b/switch/maps/fixed.u16",
+        "ab/b/order.npy",
+        "ab/b/maps/activity_response_5.json"
+      ],
+      "seeds": [808],
+      "role": "fixed_map_control"
+    },
+    {
+      "id": "b3_discrete",
+      "domains": ["pg", "fiqa"],
+      "comparison": "Additional hypothesis after dev and before test. Primary delta of nDCG@10 versus b3_fixed on FiQA, paired by query after averaging seeds, require positive lower 95% bound. Also report Recall@50, both PG metrics with family bootstrap, comparisons with b3_base in both domains, and seed SD. Direct coordinate search on activity_response_5 with --supervised 0. No CE or STE variants in this test.",
+      "inputs": [
+        "ab/b/switch/selection.json",
+        "ab/b/switch/deploy/bank.pt",
+        "ab/b/switch/maps/808.u16",
+        "ab/b/switch/maps/809.u16",
+        "ab/b/switch/maps/810.u16",
+        "ab/b/discrete808_0/maps/activity_response_5.json",
+        "ab/b/discrete809_0/maps/activity_response_5.json",
+        "ab/b/discrete810_0/maps/activity_response_5.json"
+      ],
+      "seeds": [808, 809, 810],
+      "role": "additional_confirmatory"
+    }
+  ],
+  "commands": [
+    "python -m mosaic8.bank.switch baseline --split test",
+    "python -m mosaic8.bank.switch replay --split test"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "archives": {
+    "bank0.tar.gz": "7055640478396dac990e70ea1939b7094ec59d1d2f2e9511caa9cb66dcc1f242",
+    "bank1.tar.gz": "e688ea9c04d89b3522491394b21ec661e63065807b6c241ddda0348044f23e93"
+  },
+  "ranks": {
+    "ab/b/kd808/ranks/contiguous_intra_5_address.pg.jsonl": {
+      "rows": 64,
+      "sha256": "56554b076b0fe2fc3aacc2e291c06caafbf9601a23618098b488cf0f9a2ecc72",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/contiguous_intra_5_address.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "eac0ff0c7264ec8313212941e9feafd31f4ff9dcd30889d4d36dfe6fd0eccfd0",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/contiguous_intra_5_bank.pg.jsonl": {
+      "rows": 64,
+      "sha256": "a390a15bf92666fd3e08c34d4797b4345cdd59691aa1f9a886cd50a92cb12a6a",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/contiguous_intra_5_bank.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "bdbf4847311c46ea690741a9f8f87910d67b2f6e01e2d71c9a0536949d700fc3",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/contiguous_intra_5_joint.pg.jsonl": {
+      "rows": 64,
+      "sha256": "8ee72c1d9be8afd8ea6de59a307dd39b6a4107022924d2fd4381d0afe3d6af4c",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/contiguous_intra_5_joint.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "7cce490f3dbd8e4dd3b051685264d75e3a0e358ce74292f95e82b5ee733c24a8",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/activity_response_5_address.pg.jsonl": {
+      "rows": 64,
+      "sha256": "957fd91bf7f157d42893f1776897ffba691f2a280d07bbb094ac1410c5751136",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/activity_response_5_address.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "c1a0dbefd36c1ac8031c335d0f2d84f648274c25609dfa2c885c64fa7471501b",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/activity_response_5_bank.pg.jsonl": {
+      "rows": 64,
+      "sha256": "b0adcc0667d01881beee5ec2359ef3e625a2e29506829f8cc4567d019fb7e8b6",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/activity_response_5_bank.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "5c082db3c131ba12e25a2150e6c44065c3c2d82acc7a80ba53cceb4f33e218f6",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/activity_response_5_joint.pg.jsonl": {
+      "rows": 64,
+      "sha256": "f822b9c746140b74a421d42c9200d9960f52e7d6f65f31d226553d0b1b0461aa",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd808/ranks/activity_response_5_joint.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "07b740d6927a63c828861a0ff257585fa25e6640135b1e162d59d72609eda041",
+      "archive": "bank0.tar.gz"
+    },
+    "ab/b/kd809/ranks/contiguous_intra_5_address.pg.jsonl": {
+      "rows": 64,
+      "sha256": "4628cdf54a7336087e841ec7f48fe3bc7944ebe1f3d9631781e2b601b0359d25",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/contiguous_intra_5_address.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "e76faf8a2df98224be57abdca4d04312f7865362833dac4088be8b82f7b854ae",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/contiguous_intra_5_bank.pg.jsonl": {
+      "rows": 64,
+      "sha256": "76fcf6f745bfd1e68e8c06eb6160318a5ca593a586b8de83492843c5f7702c10",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/contiguous_intra_5_bank.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "d71cbaa9ca505ce27fbd96fa7314942bb8914673e92b65ec972f54f6c57e0358",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/contiguous_intra_5_joint.pg.jsonl": {
+      "rows": 64,
+      "sha256": "abe2367531c7f326a49981e5c0d95cce18d20093cf5ccbf305014bc8b32535f6",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/contiguous_intra_5_joint.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "8b87d57ea0607f3c747e6a951a95ed0bc014418ea2f422e694994a8eac58e533",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/activity_response_5_address.pg.jsonl": {
+      "rows": 64,
+      "sha256": "8cd6b6f63ca5300d5d37e7e20196ffbb054859388732381aba737815816fdaa5",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/activity_response_5_address.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "dd536904f71c88f762694aab57ddf42c5629fb7be511167a37829fe001a8097a",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/activity_response_5_bank.pg.jsonl": {
+      "rows": 64,
+      "sha256": "e033037ec479448743752a133e62f5b834d1736fb44ed65d5e3b646aded73535",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/activity_response_5_bank.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "e203c5a4e355d55dbdba9512e4cb307b6c8950ddc917b033574a9d47dfcb7be4",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/activity_response_5_joint.pg.jsonl": {
+      "rows": 64,
+      "sha256": "afa973b4bfdc6d145475f325e209826d5c6a450c1e0329028e4278d85c6be6db",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd809/ranks/activity_response_5_joint.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "6ca3209a8ab8f338208feccac3a13c7789e641d92434252867f7d8e7b9d0a900",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/contiguous_intra_5_address.pg.jsonl": {
+      "rows": 64,
+      "sha256": "3edeadc9639581c2a161659972f1ef62e14657163c7b706e4bb9d714b64b243c",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/contiguous_intra_5_address.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "817e4fe03f4a42e13d3f088edb94fd249eacfb904735e2c4c11192bed068c431",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/contiguous_intra_5_bank.pg.jsonl": {
+      "rows": 64,
+      "sha256": "d9017321e1dedacadb7cb3b519fda19697ec9097862a4a3c7d0dfc8beae9c697",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/contiguous_intra_5_bank.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "879ed0929417295c1619ed1ff98bb6f4cb270085573dde4207b3fbea97888517",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/contiguous_intra_5_joint.pg.jsonl": {
+      "rows": 64,
+      "sha256": "037ccc9408d2f525b88b1795d4f847cdaa48715506b5ed548b8d4ce19ced9696",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/contiguous_intra_5_joint.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "977d565622f29684190ff0d2bf7656e48c06484909c21235b9e33f2615434712",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/activity_response_5_address.pg.jsonl": {
+      "rows": 64,
+      "sha256": "80a19d55644ecf39f28183bc49fb39619338607d3e093278d5241e2e5ae77c02",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/activity_response_5_address.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "588d3669c58c89dd7ec2d0dfb020c43b837f44c984325c47f2f8864c73c3ed8e",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/activity_response_5_bank.pg.jsonl": {
+      "rows": 64,
+      "sha256": "8f41647f394f65992ccf88e2c3575cbc4937f5a4f1ce1f13d768a6646ade6980",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/activity_response_5_bank.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "09eed5c413c3813160bf0621e8b4997c9553ae64052fa023ab68be4771f1145d",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/activity_response_5_joint.pg.jsonl": {
+      "rows": 64,
+      "sha256": "6c6c94ce43e7f5022dfa3ae092beefc338ea90bf878573bd79ea8b316d4b695c",
+      "archive": "bank1.tar.gz"
+    },
+    "ab/b/kd810/ranks/activity_response_5_joint.fiqa.jsonl": {
+      "rows": 500,
+      "sha256": "4688d97febd92e170b8a7b3282c0845cf4e2a73b5b56a996ab2fdd23273a2041",
+      "archive": "bank1.tar.gz"
+    }
+  }
+}

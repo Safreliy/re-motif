@@ -1,0 +1,19 @@
+{
+  "source": "PostgreSQL 17.12 documentation",
+  "synthetic": true,
+  "role": "exploratory only",
+  "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+  "proposed": 62,
+  "excluded": {
+    "cg038": "not independently confirmed",
+    "cg045": "not independently confirmed"
+  },
+  "kept": 60,
+  "families": 22,
+  "hashes": {
+    "proposed.jsonl": "fef2b9e770f614f3cbece654e2c1c0caff82634619ddebdb4604bdc6599857ec",
+    "blind.jsonl": "a1b66b00c1e145271fdc6d1f726cb6569776d77a6b3761d9dd3ee5776135b5f0",
+    "review.jsonl": "1148750d6bb93500faf5c2ddeb643855cb93d7184c5032834e445619c1cacf4a",
+    "en.jsonl": "3569f9676bf7f75d9ea50ee917f9ff363378de0cd68e8c4f5e2549d6932a96aa"
+  }
+}

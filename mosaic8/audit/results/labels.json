@@ -1,0 +1,114 @@
+{
+  "pg": {
+    "splits": {
+      "train": {
+        "queries": 562,
+        "languages": {
+          "ru": 281,
+          "en": 281
+        },
+        "positive_pages": 162,
+        "families": 31
+      },
+      "dev": {
+        "queries": 64,
+        "languages": {
+          "ru": 32,
+          "en": 32
+        },
+        "positive_pages": 32,
+        "families": 16
+      },
+      "test": {
+        "queries": 154,
+        "languages": {
+          "en": 77,
+          "ru": 77
+        },
+        "positive_pages": 76,
+        "families": 24
+      },
+      "diag": {
+        "queries": 20,
+        "languages": {
+          "ru": 20
+        },
+        "positive_pages": 20,
+        "families": 20
+      }
+    },
+    "problems": [],
+    "notes": [],
+    "joined_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+    "relevance_count": 238,
+    "cluster_sizes": {
+      "pg-family-01": 44,
+      "pg-family-02": 4,
+      "pg-family-03": 4,
+      "pg-family-04": 10,
+      "pg-family-05": 6,
+      "pg-family-06": 6,
+      "pg-family-07": 20,
+      "pg-family-08": 4,
+      "pg-family-09": 6,
+      "pg-family-10": 2,
+      "pg-family-11": 2,
+      "pg-family-12": 8,
+      "pg-family-13": 2,
+      "pg-family-14": 4,
+      "pg-family-15": 2,
+      "pg-family-16": 2,
+      "pg-family-17": 2,
+      "pg-family-18": 2,
+      "pg-family-19": 2,
+      "pg-family-20": 10,
+      "pg-family-21": 6,
+      "pg-family-22": 2,
+      "pg-family-23": 2,
+      "pg-family-24": 2
+    },
+    "expanded_train": {
+      "queries": 704,
+      "languages": {
+        "ru": 352,
+        "en": 352
+      },
+      "positive_pages": 167,
+      "families": 31
+    },
+    "labels_sha256": "e971bb6876e34b2e70b87f9f04c8f2c151f941ef319c0d3bb31d6756cbebcdc2"
+  },
+  "fiqa": {
+    "splits": {
+      "train": {
+        "queries": 5500,
+        "languages": {
+          "en": 5500
+        },
+        "positive_pages": 14166,
+        "families": 5500
+      },
+      "dev": {
+        "queries": 500,
+        "languages": {
+          "en": 500
+        },
+        "positive_pages": 1238,
+        "families": 500
+      },
+      "test": {
+        "queries": 648,
+        "languages": {
+          "en": 648
+        },
+        "positive_pages": 1706,
+        "families": 648
+      }
+    },
+    "problems": [],
+    "notes": [],
+    "joined_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+    "relevance_count": 1706,
+    "archive_sha256": "32c7df99ed21252fdfb2cf3f5673502a8d245ee0c44c4a133570d92ce2b3ad02"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "control": {
+    "pg": {
+      "seed": 81,
+      "path": "ce/pg5r/random_gain_contrast.81.pt",
+      "sha256": "6de6222394268518e08c619e3a54963d753a546de7ac3e37c5cdcfbfb65c1c37",
+      "bytes": 20081
+    },
+    "fiqa": {
+      "seed": 81,
+      "path": "ce/fiqa11r/axes_random.81.pt",
+      "sha256": "fc3cd8676eb5f04733f8a5901d7862a51546025d42b16d0244f51c16876702f5",
+      "bytes": 181914
+    }
+  },
+  "address": {
+    "pg": {
+      "seed": 81,
+      "path": "ce/pg5r/both_contrast.81.pt",
+      "sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "bytes": 20074
+    },
+    "fiqa": {
+      "seed": 81,
+      "path": "ce/fiqa12/axes.81.pt",
+      "sha256": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+      "bytes": 364007
+    }
+  },
+  "lora": {
+    "pg": {
+      "seed": 81,
+      "path": "ce/pg7/lora.81.pt",
+      "sha256": "04284e95950930fa3a0b6d873d820d1e2b6c381dc5cccc0f7b17f28d496d49d4",
+      "bytes": 329746
+    },
+    "fiqa": {
+      "seed": 81,
+      "path": "ce/fiqa11r/lora.81.pt",
+      "sha256": "3a62f26214efef91b84c85fdf3f0f3b3e3edffcf531ee7e8b7ffbe501a858570",
+      "bytes": 988658
+    }
+  }
+}

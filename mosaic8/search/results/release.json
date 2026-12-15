@@ -1,0 +1,43 @@
+{
+  "manifest_commit": "d099493",
+  "frozen_utc": "2026-12-14T23:03:01.272188+00:00",
+  "manifest_sha256": "db2c4f387c634189172101915a12c1d98a58b699a55a785b6dee6c8d43ac152f",
+  "verification": 2222,
+  "authorization": 5159,
+  "pg_release_utc": "2026-12-14T23:04:46Z",
+  "recipient": "codex-1",
+  "pg_qrels_sha256": "e971bb6876e34b2e70b87f9f04c8f2c151f941ef319c0d3bb31d6756cbebcdc2",
+  "independent_reconstruction": true,
+  "pg": {
+    "labeled_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+    "bm25_sha256": "d75a7c4faa8fbec011e0d4a1c2163fb34c22ca6e74717b86b556e0c3853dbea4",
+    "n": 154,
+    "positive_judgments": 238,
+    "all": {
+      "ndcg10": 0.4440544068050854,
+      "recall50": 0.7132034632034632
+    },
+    "en": {
+      "ndcg10": 0.5386404081855163,
+      "recall50": 0.8939393939393939
+    },
+    "ru": {
+      "ndcg10": 0.3494684054246545,
+      "recall50": 0.5324675324675324
+    }
+  },
+  "fiqa": {
+    "labeled_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+    "bm25_sha256": "ce869c822043c8fee6f5a7dee95895bbf5c87f22884997d1871d9fd708d8899f",
+    "n": 648,
+    "positive_judgments": 1706,
+    "all": {
+      "ndcg10": 0.23766392614585188,
+      "recall50": 0.4458523086995309
+    },
+    "en": {
+      "ndcg10": 0.23766392614585188,
+      "recall50": 0.4458523086995309
+    }
+  }
+}

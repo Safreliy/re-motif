@@ -1,0 +1,53 @@
+{
+  "experiment": "B3CE exploratory English PG challenge",
+  "board": 2073,
+  "domain": "pg",
+  "lang": "en",
+  "variants": [
+    "base",
+    "own",
+    "foreign",
+    "mixed",
+    "fixed"
+  ],
+  "seeds": [
+    808,
+    809,
+    810
+  ],
+  "supervised": 0,
+  "primary_contrast": "own vs foreign",
+  "additional": [
+    "own vs base",
+    "foreign vs base",
+    "own vs mixed",
+    "own vs fixed"
+  ],
+  "metrics": [
+    "ndcg10",
+    "recall50"
+  ],
+  "paired_bootstrap": {
+    "draws": 10000,
+    "unit": "family",
+    "seed": 808,
+    "quantiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "sensitivity": "Omit one family at a time after taking the seed mean per query, count changed qids.",
+  "bank": "91c1232f7182f6088384f05b8dccdf637e5c20ef8f5f2a3e871234ca5d2dd364",
+  "map_sha256": {
+    "fiqa_0_808.u16": "633564ee4cbe4a2add92f9183725bb87c44f0830f9a993393f4cb2c94cd821e4",
+    "fiqa_0_809.u16": "312895649155e11c45b5ff15649b9b8f8546d27873dc1f16e9b3339fae080621",
+    "fiqa_0_810.u16": "f7b21aa585ffb8c5d4e059e26bb13db1439fdca83ea48a1cac8bb27b28cbfd34",
+    "fixed.u16": "5c60d74ed37010f265de0b7d4a4ecb9add3ee8548fb271ef74a7a139982cbba5",
+    "mixed_808.u16": "cea242ebf95a5387a4b0ba97a7e9bef4c1285cf5e28a44092432390d06bb353e",
+    "mixed_809.u16": "1c18ac6f02f39da126de487a9fa489aad9dfd007a94ee25befd3ee018dace907",
+    "mixed_810.u16": "ded00afbbb5bf9bb1b4ff3adbe5d5e54776e8cfa364be2abdd94edc7b809160a",
+    "pg_0_808.u16": "ad3d781d9765f45df0917ebb19b5cc9cd14ccb563ffcda10a91826a8594162b1",
+    "pg_0_809.u16": "6f99b1d0be0ca677ae220a08fa9dfbdc158f4befd6834c951e963c1d16c62d05",
+    "pg_0_810.u16": "5235e49a727a287ca064dd5c819a5505d8a9f2a4fe9f1319013e06a542043945"
+  }
+}

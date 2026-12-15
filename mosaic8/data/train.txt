@@ -1,0 +1,61 @@
+replication logical-replication-col-lists logical-replication-row-filter Как передавать подписчику только определённые столбцы таблицы?|How can a publisher send just a subset of the table columns?
+replication logical-replication-row-filter logical-replication-col-lists Что произойдёт, когда обновлённая строка перестала удовлетворять фильтру публикации?|What happens if a row no longer matches the publication filter after an update?
+replication logical-replication-conflicts logical-replication-monitoring Подписчик остановился из-за дубликата ключа, как пропустить транзакцию при репликации?|My subscriber stopped on a duplicate key, can I skip the conflicting transaction?
+replication logical-replication-monitoring logical-replication-conflicts По какому представлению проверить активность процессов конкретной подписки?|Which view tracks worker activity for an individual subscription?
+replication logical-replication-restrictions logical-replication-architecture Переносятся ли при логической репликации изменения схемы и счётчиков?|Will logical replication propagate schema changes and sequence state?
+replication logical-replication-quick-setup logical-replication-restrictions Нужен короткий пример запуска логической репликации между двумя базами с нуля.|Show a minimal end-to-end example of setting up logical replication between two databases.
+replication logical-replication-security logical-replication-config Какие права нужны роли при подключении к издателю?|Which privileges must a role have to connect to the publisher?
+replication logical-replication-failover logical-replication-subscription Как подготовить подписки к переключению издателя на резервный узел?|How do I prepare my subscriptions for publisher failover?
+replication logical-replication-architecture logical-replication-quick-setup Как подписчик получает начальный снимок до потока изменений?|How does the subscriber get its initial snapshot before streaming changes?
+storage storage-toast storage-hot Как движок хранит текст, который не помещается на одной странице?|How does the engine store text values larger than a page?
+storage storage-hot storage-toast При каких условиях обновление не создаёт новых записей в индексах?|Under what conditions can an update avoid creating new index entries?
+storage storage-page-layout storage-file-layout Из каких частей состоит заголовок страницы данных на диске?|Which fields make up the header of a data page on disk?
+storage storage-file-layout storage-page-layout Как файлы таблиц разбиваются на сегменты на диске?|How are table files split into disk segments?
+storage storage-fsm storage-init Как сервер отслеживает свободное место в отдельных страницах таблицы?|How does the server track remaining space on individual table pages?
+storage storage-init storage-fsm Зачем нужен файл с суффиксом _init для нежурналируемой таблицы?|Why does an unlogged table have a file ending in _init?
+security ddl-rowsecurity sql-createpolicy Что по умолчанию видит обычный пользователь после включения RLS, если политики ещё не созданы?|What does a non-owner see if row security is enabled without any policies?
+policy sql-createpolicy sql-alterpolicy Как создать политику с разными условиями на видимость и новые значения?|Can I create a policy with separate conditions for visible rows and new values?
+policy sql-alterpolicy sql-createpolicy Как изменить список ролей в существующей политике без удаления?|How do I change the roles of an existing policy without dropping it?
+tablespace manage-ag-tablespaces sql-createtablespace Можно ли отнести часто используемые таблицы на быстрый диск?|Can I move frequently used relations to a faster disk?
+tablespace sql-createtablespace sql-altertablespace Как назначить каталог для нового табличного пространства и указать владельца?|Where do I supply a directory and owner when defining a new tablespace?
+statistics multivariate-statistics-examples planner-stats-details Как зависимости между двумя столбцами искажают оценку числа строк? Нужен пример со статистикой.|Can I see an example of cardinality errors from correlated columns and how statistics help?
+statistics sql-createstatistics sql-alterstatistics Как собирать статистику наиболее частых сочетаний значений нескольких столбцов?|How can I collect statistics on the most common combinations of column values?
+statistics sql-alterstatistics sql-createstatistics Как повысить целевой размер уже существующей расширенной статистики?|How do I raise the statistics target for an existing statistics object?
+statistics row-estimation-examples planner-stats Как по гистограмме вручную оценить число строк для неравенства?|How can I estimate rows matching an inequality from a histogram by hand?
+notifications sql-notify sql-listen Как отправить процессам, подписанным на канал, короткое сообщение после фиксации?|How can I send a short payload to channel listeners on commit?
+notifications sql-listen sql-notify Когда вступает в силу подписка на канал уведомлений и как избежать гонки при запуске?|When does a channel listener registration take effect and how can I avoid a startup race?
+notifications sql-unlisten sql-listen Как перестать принимать сообщения сразу от всех каналов в сеансе?|How do I stop receiving messages from all channels at once in this session?
+notifications libpq-notify sql-listen Как забрать асинхронное уведомление в приложении C и освободить память?|How do I retrieve asynchronous notifications in my C application and release the memory?
+geo earthdistance cube Как рассчитать расстояние между городами по широте и долготе с учётом кривизны Земли?|How can I estimate distances between cities from latitude and longitude on a sphere?
+geo cube earthdistance Как хранить многомерные прямоугольники и проверять пересечение?|Is there a type for multidimensional boxes with an overlap operator?
+geo functions-geometry datatype-geometric Каким оператором вычислить расстояние между точкой и отрезком?|Which operator computes distance between a point and a line segment?
+geo datatype-geometric functions-geometry В каком формате вводятся открытые и замкнутые пути?|What is the input notation for open and closed paths?
+network datatype-net-types functions-net Чем отличается допустимый ввод для типов inet и cidr?|What is the difference between valid inputs for inet and cidr?
+network functions-net datatype-net-types Как проверить принадлежность IP подсети и посчитать широковещательный адрес?|How can I test subnet membership and calculate the broadcast address?
+triggers trigger-definition trigger-datachanges В каком порядке запускаются несколько однотипных триггеров на событие?|Which order is used for multiple triggers of the same kind on a single event?
+triggers trigger-datachanges trigger-definition Видит ли функция триггера изменения ранее обработанных строк одной команды?|Can a trigger function see the effects of earlier rows from the same command?
+triggers sql-createtrigger sql-altertrigger Как объявить триггер, который срабатывает только при изменении указанного столбца?|How can I define a trigger that fires only for updates targeting a specified column?
+triggers sql-altertrigger sql-createtrigger Как переименовать триггер у таблицы?|How do I rename a trigger attached to a table?
+rules rules-update rules-views Как изменяется дерево запроса при применении правила к UPDATE?|How is the query tree transformed by an update rule?
+rules rules-triggers rules-update Когда выгоднее использовать правило перезаписи вместо построчного триггера?|When might a rewrite rule be more efficient than a row trigger?
+rules sql-createrule sql-droprule Как объявить правило для замены действия на таблице командой INSTEAD?|How should I define an INSTEAD rule to replace an action on a table?
+cursors sql-declare sql-fetch Как создать курсор, который останется открытым после завершения транзакции?|How can I declare a cursor that stays open after commit?
+cursors sql-fetch sql-move Хочу получить последнюю строку курсора и несколько предыдущих, какой синтаксис?|How can I fetch the final row of a cursor followed by several earlier ones?
+cursors sql-move sql-fetch Как переместить указатель курсора без выдачи данных?|Can I reposition a cursor without returning any rows?
+cursors sql-close sql-move Как закрыть все курсоры одной командой?|How do I close every cursor with one statement?
+install install-meson install-make Как собрать PostgreSQL с помощью Meson и запустить установку?|How can I build and install PostgreSQL using Meson?
+install install-make install-meson Как выполнить сборку из исходников через configure и make?|How do I compile from source with configure and make?
+install install-post install-getsource Какие переменные окружения нужны, чтобы после установки нашлись разделяемые библиотеки?|Which environment variables help locate shared libraries after installation?
+install install-getsource install-post Где взять архив исходников и чем его распаковать?|Where do I get the source tarball and how do I unpack it?
+regression regress-run regress-evaluation Как запустить регрессионные тесты на временном сервере?|How can I run regression tests on a temporary server?
+regression regress-evaluation regress-run Какие различия в результатах регрессионных тестов допустимы из-за особенностей платформы?|Which platform-specific differences in regression output are acceptable?
+regression regress-tap regress-coverage Какие зависимости нужны для запуска TAP тестов?|Which prerequisites do I need to run TAP tests?
+regression regress-coverage regress-tap Как получить отчёт о покрытии кода тестами?|How can I generate a test coverage report?
+custom custom-scan-plan custom-scan-execution Какие поля планировщик должен заполнить в CustomScan?|Which fields must be set when constructing a CustomScan plan?
+custom custom-scan-execution custom-scan-plan Как инициализировать узел собственного сканирования перед выполнением?|How do I initialize a custom scan node for execution?
+encoding multibyte charset Как посмотреть доступные пары преобразования между кодировками клиента и сервера?|Where can I find the available conversions between client and server encodings?
+encoding sql-createconversion sql-dropconversion Как зарегистрировать свою функцию преобразования из одной кодировки в другую?|How do I register my own encoding conversion function?
+formatting functions-formatting functions-math Как вывести число по маске с разделителем разрядов?|How do I format a number with a grouping separator using a template?
+formatting functions-math functions-formatting Какие математические функции округляют к нулю и какие вниз?|Which math functions round toward zero and which round down?
+formatting functions-bitstring datatype-bit Как сдвинуть битовую строку влево и посчитать единичные биты?|How can I left shift a bit string and count its set bits?
+formatting datatype-bit functions-bitstring Что происходит при приведении к битовой строке меньшей длины?|What happens on a cast to a shorter fixed-size bit string?

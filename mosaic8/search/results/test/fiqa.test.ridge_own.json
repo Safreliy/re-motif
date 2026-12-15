@@ -1,0 +1,165 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.39276523920820083,
+      "candidate": 0.3988120311994748,
+      "base_seeds": [
+        0.39276523920820083
+      ],
+      "candidate_seeds": [
+        0.3988120311994748
+      ],
+      "delta": 0.00604679199127405,
+      "ci95": [
+        0.0024781223062793696,
+        0.009810283773599143
+      ],
+      "wins": 89,
+      "losses": 41
+    },
+    "recall50": {
+      "base": 0.6384871558482669,
+      "candidate": 0.6495419275511868,
+      "base_seeds": [
+        0.6384871558482669
+      ],
+      "candidate_seeds": [
+        0.6495419275511868
+      ],
+      "delta": 0.01105477170291985,
+      "ci95": [
+        0.0054710158240250835,
+        0.01778252376053301
+      ],
+      "wins": 21,
+      "losses": 1
+    }
+  },
+  "wins": [
+    {
+      "id": "5085",
+      "query": "What is vested stock and yearly dividends?",
+      "lang": "en",
+      "pos": [
+        "102436"
+      ],
+      "family": "5085",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "113623",
+          "top_score": 0.6203581094741821,
+          "positive_ranks": {
+            "102436": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "102436",
+          "top_score": 0.6246424913406372,
+          "positive_ranks": {
+            "102436": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "query": "1 EIN doing business under multiple business names",
+      "lang": "en",
+      "pos": [
+        "88124"
+      ],
+      "family": "18",
+      "delta_ndcg10": 0.3562071871080222,
+      "base": [
+        {
+          "top": "8415",
+          "top_score": 0.5995358228683472,
+          "positive_ranks": {
+            "88124": 11
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "8415",
+          "top_score": 0.6065008640289307,
+          "positive_ranks": {
+            "88124": 6
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "9735",
+      "query": "What are “equity assets”?",
+      "lang": "en",
+      "pos": [
+        "392317"
+      ],
+      "family": "9735",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "392317",
+          "top_score": 0.587378203868866,
+          "positive_ranks": {
+            "392317": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "375992",
+          "top_score": 0.5908191800117493,
+          "positive_ranks": {
+            "392317": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "9556",
+      "query": "How does pre-market trading work?",
+      "lang": "en",
+      "pos": [
+        "37040"
+      ],
+      "family": "9556",
+      "delta_ndcg10": -0.2890648263178879,
+      "base": [
+        {
+          "top": "218670",
+          "top_score": 0.6479237675666809,
+          "positive_ranks": {
+            "37040": 10
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "218670",
+          "top_score": 0.6490585207939148,
+          "positive_ranks": {
+            "37040": 11
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "cd7bc90aa61701439101d3b77c699eac74208c5e9de8e3e839d1cfe9b4e68f42"
+  ],
+  "candidate_sha256": [
+    "47a544583845a995637d66394f235a85ec65f5a8ce388a480346bbc8ff332d12"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

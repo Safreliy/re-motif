@@ -1,0 +1,456 @@
+{
+  "all": {
+    "n": 500,
+    "families": 500,
+    "ndcg10": {
+      "base": 0.42946414559922136,
+      "candidate": 0.4139731480995863,
+      "base_seeds": [
+        0.43014647522405086,
+        0.42963881366562345,
+        0.4286071479079905
+      ],
+      "candidate_seeds": [
+        0.41320860296237055,
+        0.41469242030265274,
+        0.4140184210337359
+      ],
+      "delta": -0.015490997499634972,
+      "ci95": [
+        -0.024381847681973236,
+        -0.006754474592037109
+      ],
+      "wins": 76,
+      "losses": 122
+    },
+    "recall50": {
+      "base": 0.6727161505161505,
+      "candidate": 0.6761823602323602,
+      "base_seeds": [
+        0.6726764679764682,
+        0.6749621822621825,
+        0.6705098013098014
+      ],
+      "candidate_seeds": [
+        0.6752971750471751,
+        0.6775638417138419,
+        0.675686063936064
+      ],
+      "delta": 0.0034662097162097166,
+      "ci95": [
+        -0.010837873977873978,
+        0.018082896224146227
+      ],
+      "wins": 29,
+      "losses": 38
+    }
+  },
+  "wins": [
+    {
+      "id": "7526",
+      "query": "First time investor wanting to invest in index funds especially Vanguard",
+      "lang": "en",
+      "pos": [
+        "376485"
+      ],
+      "family": "7526",
+      "delta_ndcg10": 0.5436432511904858,
+      "base": [
+        {
+          "top": "208296",
+          "top_score": 0.7255764007568359,
+          "positive_ranks": {
+            "376485": 7
+          }
+        },
+        {
+          "top": "208296",
+          "top_score": 0.7234862446784973,
+          "positive_ranks": {
+            "376485": 7
+          }
+        },
+        {
+          "top": "208296",
+          "top_score": 0.7265077829360962,
+          "positive_ranks": {
+            "376485": 7
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "376485",
+          "top_score": 0.7588186264038086,
+          "positive_ranks": {
+            "376485": 1
+          }
+        },
+        {
+          "top": "376485",
+          "top_score": 0.7582645416259766,
+          "positive_ranks": {
+            "376485": 1
+          }
+        },
+        {
+          "top": "208296",
+          "top_score": 0.7611584663391113,
+          "positive_ranks": {
+            "376485": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "10061",
+      "query": "What are reasons a company would want to be listed on one exchange vs. another?",
+      "lang": "en",
+      "pos": [
+        "474279"
+      ],
+      "family": "10061",
+      "delta_ndcg10": 0.5,
+      "base": [
+        {
+          "top": "256035",
+          "top_score": 0.6882725954055786,
+          "positive_ranks": {
+            "474279": 3
+          }
+        },
+        {
+          "top": "256035",
+          "top_score": 0.6887950897216797,
+          "positive_ranks": {
+            "474279": 3
+          }
+        },
+        {
+          "top": "256035",
+          "top_score": 0.6913626790046692,
+          "positive_ranks": {
+            "474279": 3
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "474279",
+          "top_score": 0.7329044342041016,
+          "positive_ranks": {
+            "474279": 1
+          }
+        },
+        {
+          "top": "474279",
+          "top_score": 0.7322034239768982,
+          "positive_ranks": {
+            "474279": 1
+          }
+        },
+        {
+          "top": "474279",
+          "top_score": 0.7369096279144287,
+          "positive_ranks": {
+            "474279": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "4872",
+      "query": "Taking a car loan vs cash and effect on credit score",
+      "lang": "en",
+      "pos": [
+        "361448"
+      ],
+      "family": "4872",
+      "delta_ndcg10": -0.5985392758191745,
+      "base": [
+        {
+          "top": "361448",
+          "top_score": 0.7607865333557129,
+          "positive_ranks": {
+            "361448": 1
+          }
+        },
+        {
+          "top": "361448",
+          "top_score": 0.7630103230476379,
+          "positive_ranks": {
+            "361448": 1
+          }
+        },
+        {
+          "top": "361448",
+          "top_score": 0.7620567083358765,
+          "positive_ranks": {
+            "361448": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "265477",
+          "top_score": 0.8073340654373169,
+          "positive_ranks": {
+            "361448": 5
+          }
+        },
+        {
+          "top": "265477",
+          "top_score": 0.8056883811950684,
+          "positive_ranks": {
+            "361448": 4
+          }
+        },
+        {
+          "top": "265477",
+          "top_score": 0.8065119981765747,
+          "positive_ranks": {
+            "361448": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "3245",
+      "query": "Where to find turnover / average amount of time investors & mutual funds held stocks they purchased?",
+      "lang": "en",
+      "pos": [
+        "178519"
+      ],
+      "family": "3245",
+      "delta_ndcg10": -0.4907069163327423,
+      "base": [
+        {
+          "top": "178519",
+          "top_score": 0.6486281752586365,
+          "positive_ranks": {
+            "178519": 1
+          }
+        },
+        {
+          "top": "226628",
+          "top_score": 0.6450477838516235,
+          "positive_ranks": {
+            "178519": 3
+          }
+        },
+        {
+          "top": "178519",
+          "top_score": 0.6479717493057251,
+          "positive_ranks": {
+            "178519": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "226628",
+          "top_score": 0.7005529403686523,
+          "positive_ranks": {
+            "178519": 6
+          }
+        },
+        {
+          "top": "226628",
+          "top_score": 0.6949840784072876,
+          "positive_ranks": {
+            "178519": 8
+          }
+        },
+        {
+          "top": "226628",
+          "top_score": 0.7002237439155579,
+          "positive_ranks": {
+            "178519": 6
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+  "base_sha256": [
+    "ac27960d0dcce2dd6d1aae698c762da007318a2ba17810a88e979abfbaa8280f",
+    "31961dcf39a828a9b5be7674f2ae62012ce145aaa611814408797816441fbdd2",
+    "70502a2555ea061679ff93dd301b6e6851fbcdd410ee4185d47482664b8f6d70"
+  ],
+  "candidate_sha256": [
+    "8f24273415985e426b76ea2b0464ebd4344797e5e782266c3652c88312ec0fae",
+    "f57165fe13a38762f290077d95e6fb49b7a97fe15ddbfa90108004652395464a",
+    "2646680c8fc9b485e2ea27145a85e19d5cdec274cbd2e443e51a537328033d53"
+  ],
+  "draws": 10000,
+  "seed": 808,
+  "runs": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "lora",
+      "seed": 81,
+      "map_path": "ce\\fiqa6r\\lora.81.pt",
+      "map_sha256": "09f4627257ddc7a4bdf4264fbb65baf0d9e64424f7a9d61ab9c94f4e9b3cb724",
+      "index_path": "cache\\reindex\\fiqa\\09f4627257ddc7a4bdf4264fbb65baf0d9e64424f7a9d61ab9c94f4e9b3cb724",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.11151840000821,
+        "resumed": 0,
+        "sha256": "6d24b6e69e7fcd35972631839fe2710edea4257d88fdf0bddb8c57890958980b",
+        "size": 236085376,
+        "peak": 1724646400,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 500,
+        "ndcg10": 0.4301464752240506,
+        "recall50": 0.672676467976468
+      },
+      "fixed_sha256": "ac27960d0dcce2dd6d1aae698c762da007318a2ba17810a88e979abfbaa8280f",
+      "reindex_metrics": {
+        "n": 500,
+        "ndcg10": 0.4132086029623704,
+        "recall50": 0.6752971750471751
+      },
+      "reindex_sha256": "8f24273415985e426b76ea2b0464ebd4344797e5e782266c3652c88312ec0fae"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "lora",
+      "seed": 82,
+      "map_path": "ce\\fiqa6r\\lora.82.pt",
+      "map_sha256": "78413652aa903bba0519c0fc9a1d99ef64c8dc503a33b2d14a7cf73be2eb9195",
+      "index_path": "cache\\reindex\\fiqa\\78413652aa903bba0519c0fc9a1d99ef64c8dc503a33b2d14a7cf73be2eb9195",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.19222759999684,
+        "resumed": 0,
+        "sha256": "41d9bf1282f30a2da71c36fd5c3aa6ceecdb7c9d23b6d5a36bf0072fa9240279",
+        "size": 236085376,
+        "peak": 1724646400,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 500,
+        "ndcg10": 0.42963881366562306,
+        "recall50": 0.6749621822621823
+      },
+      "fixed_sha256": "31961dcf39a828a9b5be7674f2ae62012ce145aaa611814408797816441fbdd2",
+      "reindex_metrics": {
+        "n": 500,
+        "ndcg10": 0.41469242030265274,
+        "recall50": 0.6775638417138418
+      },
+      "reindex_sha256": "f57165fe13a38762f290077d95e6fb49b7a97fe15ddbfa90108004652395464a"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "fiqa",
+      "map_domain": "fiqa",
+      "method": "lora",
+      "seed": 83,
+      "map_path": "ce\\fiqa6r\\lora.83.pt",
+      "map_sha256": "12cddf91db1050e7b26904a8da87ac969c07fc06a4c249c491d4502657a543b8",
+      "index_path": "cache\\reindex\\fiqa\\12cddf91db1050e7b26904a8da87ac969c07fc06a4c249c491d4502657a543b8",
+      "rebuilt": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.29472609999357,
+        "resumed": 0,
+        "sha256": "cc6e81a3eb12f856f4334198cbd855d56f4380e670da7290e77dd6f59980bc7e",
+        "size": 236085376,
+        "peak": 1724646400,
+        "tokens": 8469275
+      },
+      "baseline": {
+        "config": {
+          "count": 57638,
+          "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+          "limit": 256
+        },
+        "elapsed": 78.05159679999633,
+        "resumed": 0,
+        "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+        "size": 236085376,
+        "peak": 1523221504,
+        "tokens": 8469275
+      },
+      "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 500,
+        "ndcg10": 0.4286071479079902,
+        "recall50": 0.6705098013098013
+      },
+      "fixed_sha256": "70502a2555ea061679ff93dd301b6e6851fbcdd410ee4185d47482664b8f6d70",
+      "reindex_metrics": {
+        "n": 500,
+        "ndcg10": 0.41401842103373576,
+        "recall50": 0.675686063936064
+      },
+      "reindex_sha256": "2646680c8fc9b485e2ea27145a85e19d5cdec274cbd2e443e51a537328033d53"
+    }
+  ]
+}

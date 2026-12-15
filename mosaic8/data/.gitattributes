@@ -1,0 +1,5 @@
+*.jsonl -text
+*.json -text
+*.tsv -text
+*.txt -text
+pg17-ru-diagnostic.jsonl whitespace=cr-at-eol

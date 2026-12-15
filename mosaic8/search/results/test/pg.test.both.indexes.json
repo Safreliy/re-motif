@@ -1,0 +1,555 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6130451745012351,
+      "candidate": 0.6102194273893315,
+      "base_seeds": [
+        0.6157385477768785,
+        0.6110698843324587,
+        0.6123270913943669
+      ],
+      "candidate_seeds": [
+        0.6121879639052158,
+        0.6111198114574549,
+        0.6073505068053232
+      ],
+      "delta": -0.0028257471119034283,
+      "ci95": [
+        -0.008473698243435851,
+        0.0011784636279000063
+      ],
+      "wins": 20,
+      "losses": 25
+    },
+    "recall50": {
+      "base": 0.9494949494949495,
+      "candidate": 0.9534632034632035,
+      "base_seeds": [
+        0.9523809523809526,
+        0.9502164502164505,
+        0.945887445887446
+      ],
+      "candidate_seeds": [
+        0.9523809523809526,
+        0.9523809523809526,
+        0.9556277056277057
+      ],
+      "delta": 0.003968253968253969,
+      "ci95": [
+        0.0,
+        0.011040088383838383
+      ],
+      "wins": 3,
+      "losses": 0
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6487829451331263,
+      "candidate": 0.6480433975126443,
+      "base_seeds": [
+        0.6503779177447583,
+        0.6447016315432924,
+        0.6512692861113284
+      ],
+      "candidate_seeds": [
+        0.6490482199446735,
+        0.6445397650082078,
+        0.6505422075850517
+      ],
+      "delta": -0.000739547620482013,
+      "ci95": [
+        -0.010441983740030551,
+        0.005771353139800731
+      ],
+      "wins": 12,
+      "losses": 9
+    },
+    "recall50": {
+      "base": 0.9523809523809523,
+      "candidate": 0.9523809523809523,
+      "base_seeds": [
+        0.9523809523809523,
+        0.9523809523809523,
+        0.9523809523809523
+      ],
+      "candidate_seeds": [
+        0.9523809523809523,
+        0.9523809523809523,
+        0.9523809523809523
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.5773074038693439,
+      "candidate": 0.5723954572660189,
+      "base_seeds": [
+        0.5810991778089994,
+        0.5774381371216257,
+        0.5733848966774063
+      ],
+      "candidate_seeds": [
+        0.5753277078657585,
+        0.577699857906703,
+        0.5641588060255956
+      ],
+      "delta": -0.0049119466033248444,
+      "ci95": [
+        -0.014004058271004951,
+        0.007822673826796044
+      ],
+      "wins": 8,
+      "losses": 16
+    },
+    "recall50": {
+      "base": 0.9466089466089466,
+      "candidate": 0.9545454545454546,
+      "base_seeds": [
+        0.9523809523809523,
+        0.948051948051948,
+        0.9393939393939393
+      ],
+      "candidate_seeds": [
+        0.9523809523809523,
+        0.9523809523809523,
+        0.9588744588744588
+      ],
+      "delta": 0.007936507936507938,
+      "ci95": [
+        0.0,
+        0.022080176767676766
+      ],
+      "wins": 3,
+      "losses": 0
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q082-ru",
+      "query": "Чем отличаются выбранные и возвращённые кортежи при мониторинге PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "monitoring-stats.html"
+      ],
+      "family": "pg-family-20",
+      "delta_ndcg10": 0.3214210289682636,
+      "base": [
+        {
+          "top": "rules-views.html",
+          "top_score": 0.5744745135307312,
+          "positive_ranks": {
+            "monitoring-stats.html": 16
+          }
+        },
+        {
+          "top": "rules-views.html",
+          "top_score": 0.5746680498123169,
+          "positive_ranks": {
+            "monitoring-stats.html": 14
+          }
+        },
+        {
+          "top": "rules-views.html",
+          "top_score": 0.5749780535697937,
+          "positive_ranks": {
+            "monitoring-stats.html": 14
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "rules-views.html",
+          "top_score": 0.560680627822876,
+          "positive_ranks": {
+            "monitoring-stats.html": 8
+          }
+        },
+        {
+          "top": "rules-views.html",
+          "top_score": 0.5607078075408936,
+          "positive_ranks": {
+            "monitoring-stats.html": 8
+          }
+        },
+        {
+          "top": "rules-views.html",
+          "top_score": 0.5601457953453064,
+          "positive_ranks": {
+            "monitoring-stats.html": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q036-ru",
+      "query": "Как вернуть несколько строк записей в PL/pgSQL?",
+      "lang": "ru",
+      "pos": [
+        "plpgsql-control-structures.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": 0.10515495892857625,
+      "base": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.628030002117157,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 12
+          }
+        },
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6287581920623779,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 12
+          }
+        },
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6282399296760559,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 12
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6135616302490234,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 11
+          }
+        },
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6152700185775757,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 8
+          }
+        },
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6155492663383484,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 11
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q024-ru",
+      "query": "PostgreSQL — pg_dump и pg_restore без ролей",
+      "lang": "ru",
+      "pos": [
+        "app-pgdump.html",
+        "app-pgrestore.html"
+      ],
+      "family": "pg-family-04",
+      "delta_ndcg10": -0.22629438553091674,
+      "base": [
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.6610303521156311,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 3
+          }
+        },
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.6630582213401794,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 3
+          }
+        },
+        {
+          "top": "app-pgrestore.html",
+          "top_score": 0.6564726829528809,
+          "positive_ranks": {
+            "app-pgrestore.html": 1,
+            "app-pgdump.html": 3
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "backup-dump.html",
+          "top_score": 0.6555179357528687,
+          "positive_ranks": {
+            "app-pgrestore.html": 2,
+            "app-pgdump.html": 3
+          }
+        },
+        {
+          "top": "backup-dump.html",
+          "top_score": 0.6648679375648499,
+          "positive_ranks": {
+            "app-pgrestore.html": 2,
+            "app-pgdump.html": 3
+          }
+        },
+        {
+          "top": "backup-dump.html",
+          "top_score": 0.6545259356498718,
+          "positive_ranks": {
+            "app-pgrestore.html": 2,
+            "app-pgdump.html": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q082-en",
+      "query": "Difference between fetched and returned tuples in postgresql",
+      "lang": "en",
+      "pos": [
+        "monitoring-stats.html"
+      ],
+      "family": "pg-family-20",
+      "delta_ndcg10": -0.20068666377598746,
+      "base": [
+        {
+          "top": "fdw-callbacks.html",
+          "top_score": 0.6016795635223389,
+          "positive_ranks": {
+            "monitoring-stats.html": 9
+          }
+        },
+        {
+          "top": "ecpg-variables.html",
+          "top_score": 0.6005820631980896,
+          "positive_ranks": {
+            "monitoring-stats.html": 11
+          }
+        },
+        {
+          "top": "pgstattuple.html",
+          "top_score": 0.60369873046875,
+          "positive_ranks": {
+            "monitoring-stats.html": 9
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "fdw-callbacks.html",
+          "top_score": 0.5893979668617249,
+          "positive_ranks": {
+            "monitoring-stats.html": 11
+          }
+        },
+        {
+          "top": "ecpg-variables.html",
+          "top_score": 0.5937469005584717,
+          "positive_ranks": {
+            "monitoring-stats.html": 14
+          }
+        },
+        {
+          "top": "pgstattuple.html",
+          "top_score": 0.5949000716209412,
+          "positive_ranks": {
+            "monitoring-stats.html": 13
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "f2e0eb57d4028d97c8ae378a42c91e0fd89d9d37f4bb208bd22ce4d14e047cb0",
+    "19d67a71fa7b5d88c7b364cbead337b0f0dcbc4167cc677775afe9e47e1bbd60",
+    "f8fa3742c7ecd985918f9054650d1491426721763a718fe6b6ebfb8f5a34f075"
+  ],
+  "candidate_sha256": [
+    "f224d01da0dff714be0252b93f64d9c62fdcb286b85e4e24c7b11d8686f5e4c8",
+    "551a53c2db270b2abcf51022336599972b6778a1323172bddccb4fb820712905",
+    "bda1fc96473892519ac2b61484c5a3e72215bf7cd5725d50011e4ecbfd759c57"
+  ],
+  "draws": 10000,
+  "seed": 808,
+  "runs": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "both",
+      "seed": 81,
+      "map_path": "ce\\pg5r\\both_contrast.81.pt",
+      "map_sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "index_path": "cache\\test-rebuilt\\pg\\f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.83034339999722,
+        "resumed": 0,
+        "sha256": "ba84f64db5a15b8bf945bc1aa3f7df8c2106e264d79588200f4737e7b7b68e3e",
+        "size": 50655360,
+        "peak": 1556775936,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 154,
+        "ndcg10": 0.6157385477768789,
+        "recall50": 0.9523809523809523
+      },
+      "fixed_sha256": "f2e0eb57d4028d97c8ae378a42c91e0fd89d9d37f4bb208bd22ce4d14e047cb0",
+      "reindex_metrics": {
+        "n": 154,
+        "ndcg10": 0.612187963905216,
+        "recall50": 0.9523809523809523
+      },
+      "reindex_sha256": "f224d01da0dff714be0252b93f64d9c62fdcb286b85e4e24c7b11d8686f5e4c8"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "both",
+      "seed": 82,
+      "map_path": "ce\\pg5r\\both_contrast.82.pt",
+      "map_sha256": "912ded374c64c3ae92c6be411c3c7506266924f0063b286891acd8db370dfebe",
+      "index_path": "cache\\test-rebuilt\\pg\\912ded374c64c3ae92c6be411c3c7506266924f0063b286891acd8db370dfebe",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.748123500001384,
+        "resumed": 0,
+        "sha256": "8fa381e8246d9c48cd91b99cb0cb6b920f9e261d8d39cfc2a868b65cc2dbb6cf",
+        "size": 50655360,
+        "peak": 1556775936,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 154,
+        "ndcg10": 0.611069884332459,
+        "recall50": 0.9502164502164503
+      },
+      "fixed_sha256": "19d67a71fa7b5d88c7b364cbead337b0f0dcbc4167cc677775afe9e47e1bbd60",
+      "reindex_metrics": {
+        "n": 154,
+        "ndcg10": 0.6111198114574552,
+        "recall50": 0.9523809523809523
+      },
+      "reindex_sha256": "551a53c2db270b2abcf51022336599972b6778a1323172bddccb4fb820712905"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "both",
+      "seed": 83,
+      "map_path": "ce\\pg5r\\both_contrast.83.pt",
+      "map_sha256": "6672923e87311f1e19cae529ac5c969a032a57c5b888f5f099fc7f1fdaeca95f",
+      "index_path": "cache\\test-rebuilt\\pg\\6672923e87311f1e19cae529ac5c969a032a57c5b888f5f099fc7f1fdaeca95f",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.76411220000591,
+        "resumed": 0,
+        "sha256": "66f20122561052b0fc3398522af961c6e64c8223dffa3a0ef9f97be918ac5683",
+        "size": 50655360,
+        "peak": 1556775936,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 154,
+        "ndcg10": 0.6123270913943674,
+        "recall50": 0.9458874458874458
+      },
+      "fixed_sha256": "f8fa3742c7ecd985918f9054650d1491426721763a718fe6b6ebfb8f5a34f075",
+      "reindex_metrics": {
+        "n": 154,
+        "ndcg10": 0.6073505068053237,
+        "recall50": 0.9556277056277056
+      },
+      "reindex_sha256": "bda1fc96473892519ac2b61484c5a3e72215bf7cd5725d50011e4ecbfd759c57"
+    }
+  ]
+}

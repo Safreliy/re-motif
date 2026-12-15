@@ -1,0 +1,790 @@
+{
+  "ce/fiqa12/axes": {
+    "costs": [
+      {
+        "elapsed": 78.208907799999,
+        "bytes": 236085376,
+        "peak": 1926120448,
+        "resumed": 0,
+        "sha256": "c8ce61533606352b55fccd1169600bc3a25f35cccb8bfad25de0c36fe5f91eca",
+        "energy": {
+          "job": "T13_rebuild_ce_fiqa12_axes_81",
+          "start": 1797289910.9518578,
+          "end": 1797289998.0330672,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/fiqa12/axes.81.pt",
+            "--domain",
+            "fiqa",
+            "--out",
+            "rebuild/ce_fiqa12_axes",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 21940.71796360554,
+          "watts": 251.95697337518462,
+          "seconds": 87.08120942115784,
+          "max_gap": 4.047000169754028,
+          "intervals": 23
+        }
+      },
+      {
+        "elapsed": 78.25225419999333,
+        "bytes": 236085376,
+        "peak": 1926120448,
+        "resumed": 0,
+        "sha256": "9e66567b28a05d515a824a24c29a084ae5cf29e6515d55dbe42d0e4aaed4e4e0",
+        "energy": {
+          "job": "T14_rebuild_ce_fiqa12_axes_82",
+          "start": 1797289998.044104,
+          "end": 1797290085.1244934,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/fiqa12/axes.82.pt",
+            "--domain",
+            "fiqa",
+            "--out",
+            "rebuild/ce_fiqa12_axes",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 21134.704193658163,
+          "watts": 242.70337297474572,
+          "seconds": 87.08038926124573,
+          "max_gap": 4.044000148773193,
+          "intervals": 22
+        }
+      },
+      {
+        "elapsed": 78.2838505999971,
+        "bytes": 236085376,
+        "peak": 1926120448,
+        "resumed": 0,
+        "sha256": "b9ec7788d2ec7f6d5866606c92a25d89a5dccfd0a8b09502b6caa2be8409ee0b",
+        "energy": {
+          "job": "T15_rebuild_ce_fiqa12_axes_83",
+          "start": 1797290085.1345901,
+          "end": 1797290172.2162468,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/fiqa12/axes.83.pt",
+            "--domain",
+            "fiqa",
+            "--out",
+            "rebuild/ce_fiqa12_axes",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 22159.76169093925,
+          "watts": 254.47106235820127,
+          "seconds": 87.08165669441223,
+          "max_gap": 4.045000076293945,
+          "intervals": 23
+        }
+      }
+    ],
+    "effect": {
+      "all": {
+        "queries": 648,
+        "clusters": 648,
+        "ndcg10": {
+          "control": 0.41071958673235986,
+          "candidate": 0.4001224369834302,
+          "control_seeds": [
+            0.4096508306254519,
+            0.4128188300220356,
+            0.4096890995495921
+          ],
+          "candidate_seeds": [
+            0.4015843834264309,
+            0.3991510525936077,
+            0.399631874930252
+          ],
+          "delta": -0.010597149748929688,
+          "ci95": [
+            -0.01677934278817905,
+            -0.00470227922303723
+          ],
+          "wins": 125,
+          "losses": 170
+        },
+        "recall50": {
+          "control": 0.65277613618663,
+          "candidate": 0.6348683695134312,
+          "control_seeds": [
+            0.6560723998223998,
+            0.6498334227500895,
+            0.6524225859874008
+          ],
+          "candidate_seeds": [
+            0.6339732669593781,
+            0.6302052628441518,
+            0.6404265787367639
+          ],
+          "delta": -0.017907766673198773,
+          "ci95": [
+            -0.027148011382193492,
+            -0.009385686116010193
+          ],
+          "wins": 32,
+          "losses": 64
+        }
+      }
+    }
+  },
+  "ce/pg5r/both_contrast": {
+    "costs": [
+      {
+        "elapsed": 19.83034339999722,
+        "bytes": 50655360,
+        "peak": 1556775936,
+        "resumed": 0,
+        "sha256": "ba84f64db5a15b8bf945bc1aa3f7df8c2106e264d79588200f4737e7b7b68e3e",
+        "energy": {
+          "job": "T07_rebuild_ce_pg5r_both_contrast_81",
+          "start": 1797289760.7454946,
+          "end": 1797289785.7698371,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/pg5r/both_contrast.81.pt",
+            "--domain",
+            "pg",
+            "--out",
+            "rebuild/ce_pg5r_both_contrast",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 5852.64719796912,
+          "watts": 233.87816040852508,
+          "seconds": 25.02434253692627,
+          "max_gap": 4.039999961853027,
+          "intervals": 7
+        }
+      },
+      {
+        "elapsed": 19.748123500001384,
+        "bytes": 50655360,
+        "peak": 1556775936,
+        "resumed": 0,
+        "sha256": "8fa381e8246d9c48cd91b99cb0cb6b920f9e261d8d39cfc2a868b65cc2dbb6cf",
+        "energy": {
+          "job": "T08_rebuild_ce_pg5r_both_contrast_82",
+          "start": 1797289785.7799866,
+          "end": 1797289810.8027859,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/pg5r/both_contrast.82.pt",
+            "--domain",
+            "pg",
+            "--out",
+            "rebuild/ce_pg5r_both_contrast",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 5978.650181710806,
+          "watts": 238.92811196506,
+          "seconds": 25.022799253463745,
+          "max_gap": 4.038000106811523,
+          "intervals": 7
+        }
+      },
+      {
+        "elapsed": 19.76411220000591,
+        "bytes": 50655360,
+        "peak": 1556775936,
+        "resumed": 0,
+        "sha256": "66f20122561052b0fc3398522af961c6e64c8223dffa3a0ef9f97be918ac5683",
+        "energy": {
+          "job": "T09_rebuild_ce_pg5r_both_contrast_83",
+          "start": 1797289810.812789,
+          "end": 1797289835.8376691,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/pg5r/both_contrast.83.pt",
+            "--domain",
+            "pg",
+            "--out",
+            "rebuild/ce_pg5r_both_contrast",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 5109.6679043546965,
+          "watts": 204.1835113485312,
+          "seconds": 25.024880170822144,
+          "max_gap": 4.042999982833862,
+          "intervals": 8
+        }
+      }
+    ],
+    "effect": {
+      "all": {
+        "queries": 154,
+        "clusters": 24,
+        "ndcg10": {
+          "control": 0.6130451745012351,
+          "candidate": 0.6102194273893315,
+          "control_seeds": [
+            0.6157385477768789,
+            0.611069884332459,
+            0.6123270913943673
+          ],
+          "candidate_seeds": [
+            0.612187963905216,
+            0.6111198114574552,
+            0.6073505068053237
+          ],
+          "delta": -0.0028257471119034283,
+          "ci95": [
+            -0.008473698243435851,
+            0.0011784636279000063
+          ],
+          "wins": 20,
+          "losses": 25
+        },
+        "recall50": {
+          "control": 0.9494949494949495,
+          "candidate": 0.9534632034632035,
+          "control_seeds": [
+            0.9523809523809523,
+            0.9502164502164501,
+            0.9458874458874458
+          ],
+          "candidate_seeds": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9556277056277056
+          ],
+          "delta": 0.003968253968253969,
+          "ci95": [
+            0.0,
+            0.011040088383838383
+          ],
+          "wins": 3,
+          "losses": 0
+        }
+      },
+      "en": {
+        "queries": 77,
+        "clusters": 24,
+        "ndcg10": {
+          "control": 0.6487829451331263,
+          "candidate": 0.6480433975126443,
+          "control_seeds": [
+            0.6503779177447583,
+            0.6447016315432924,
+            0.6512692861113284
+          ],
+          "candidate_seeds": [
+            0.6490482199446735,
+            0.6445397650082078,
+            0.6505422075850517
+          ],
+          "delta": -0.000739547620482013,
+          "ci95": [
+            -0.010441983740030551,
+            0.005771353139800731
+          ],
+          "wins": 12,
+          "losses": 9
+        },
+        "recall50": {
+          "control": 0.9523809523809523,
+          "candidate": 0.9523809523809523,
+          "control_seeds": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9523809523809523
+          ],
+          "candidate_seeds": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9523809523809523
+          ],
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "ru": {
+        "queries": 77,
+        "clusters": 24,
+        "ndcg10": {
+          "control": 0.5773074038693439,
+          "candidate": 0.5723954572660189,
+          "control_seeds": [
+            0.5810991778089994,
+            0.5774381371216257,
+            0.5733848966774063
+          ],
+          "candidate_seeds": [
+            0.5753277078657585,
+            0.577699857906703,
+            0.5641588060255956
+          ],
+          "delta": -0.0049119466033248444,
+          "ci95": [
+            -0.014004058271004951,
+            0.007822673826796044
+          ],
+          "wins": 8,
+          "losses": 16
+        },
+        "recall50": {
+          "control": 0.9466089466089466,
+          "candidate": 0.9545454545454546,
+          "control_seeds": [
+            0.9523809523809523,
+            0.948051948051948,
+            0.9393939393939393
+          ],
+          "candidate_seeds": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9588744588744588
+          ],
+          "delta": 0.007936507936507938,
+          "ci95": [
+            0.0,
+            0.022080176767676766
+          ],
+          "wins": 3,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "ce/pg7/lora": {
+    "costs": [
+      {
+        "elapsed": 19.74946770000679,
+        "bytes": 50655360,
+        "peak": 1590363136,
+        "resumed": 0,
+        "sha256": "d8916b1fbe73bd5eefd935ca3b658838e2b28f7e1319c849238e845ee29ae654",
+        "energy": {
+          "job": "T10_rebuild_ce_pg7_lora_81",
+          "start": 1797289835.848673,
+          "end": 1797289860.8713338,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/pg7/lora.81.pt",
+            "--domain",
+            "pg",
+            "--out",
+            "rebuild/ce_pg7_lora",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 5494.429574226251,
+          "watts": 219.5781509014595,
+          "seconds": 25.022660732269287,
+          "max_gap": 4.050000190734863,
+          "intervals": 7
+        }
+      },
+      {
+        "elapsed": 19.754945100008626,
+        "bytes": 50655360,
+        "peak": 1590363136,
+        "resumed": 0,
+        "sha256": "bcc214d3157b4f11e412ba3acbf78dfb5652ed82b00f47e4e1d4155fe2d164aa",
+        "energy": {
+          "job": "T11_rebuild_ce_pg7_lora_82",
+          "start": 1797289860.8813457,
+          "end": 1797289885.9055667,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/pg7/lora.82.pt",
+            "--domain",
+            "pg",
+            "--out",
+            "rebuild/ce_pg7_lora",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 5867.936110899209,
+          "watts": 234.490261421501,
+          "seconds": 25.024220943450928,
+          "max_gap": 4.050000190734863,
+          "intervals": 7
+        }
+      },
+      {
+        "elapsed": 19.749476200013305,
+        "bytes": 50655360,
+        "peak": 1590363136,
+        "resumed": 0,
+        "sha256": "97ef617aaf5a673173b5d8271177c1f3d86cd9795083f5278748ff456850511a",
+        "energy": {
+          "job": "T12_rebuild_ce_pg7_lora_83",
+          "start": 1797289885.9165714,
+          "end": 1797289910.9413471,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/pg7/lora.83.pt",
+            "--domain",
+            "pg",
+            "--out",
+            "rebuild/ce_pg7_lora",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 5952.547872058581,
+          "watts": 237.8661824215707,
+          "seconds": 25.024775743484497,
+          "max_gap": 4.04200005531311,
+          "intervals": 7
+        }
+      }
+    ],
+    "effect": {
+      "all": {
+        "queries": 154,
+        "clusters": 24,
+        "ndcg10": {
+          "control": 0.6077971404439727,
+          "candidate": 0.609697933437834,
+          "control_seeds": [
+            0.6096129871658799,
+            0.6067545522369893,
+            0.6070238819290492
+          ],
+          "candidate_seeds": [
+            0.6094744954030344,
+            0.6089412339363516,
+            0.6106780709741159
+          ],
+          "delta": 0.0019007929938612295,
+          "ci95": [
+            -0.0007248714928581053,
+            0.006763001814437464
+          ],
+          "wins": 13,
+          "losses": 7
+        },
+        "recall50": {
+          "control": 0.9484126984126985,
+          "candidate": 0.9487734487734488,
+          "control_seeds": [
+            0.9458874458874458,
+            0.9502164502164501,
+            0.949134199134199
+          ],
+          "candidate_seeds": [
+            0.9502164502164501,
+            0.9502164502164501,
+            0.9458874458874458
+          ],
+          "delta": 0.00036075036075036053,
+          "ci95": [
+            -0.0033875338753387536,
+            0.008620689655172414
+          ],
+          "wins": 1,
+          "losses": 2
+        }
+      },
+      "en": {
+        "queries": 77,
+        "clusters": 24,
+        "ndcg10": {
+          "control": 0.6356070388745629,
+          "candidate": 0.636446707114494,
+          "control_seeds": [
+            0.6391144446013681,
+            0.6319712451308171,
+            0.6357354268915042
+          ],
+          "candidate_seeds": [
+            0.6361962794518597,
+            0.636378422818479,
+            0.6367654190731437
+          ],
+          "delta": 0.0008396682399310099,
+          "ci95": [
+            -0.0036497493254402367,
+            0.009788398954668454
+          ],
+          "wins": 4,
+          "losses": 4
+        },
+        "recall50": {
+          "control": 0.9523809523809523,
+          "candidate": 0.9523809523809523,
+          "control_seeds": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9523809523809523
+          ],
+          "candidate_seeds": [
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9523809523809523
+          ],
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "ru": {
+        "queries": 77,
+        "clusters": 24,
+        "ndcg10": {
+          "control": 0.5799872420133825,
+          "candidate": 0.582949159761174,
+          "control_seeds": [
+            0.5801115297303916,
+            0.5815378593431616,
+            0.5783123369665941
+          ],
+          "candidate_seeds": [
+            0.5827527113542091,
+            0.5815040450542243,
+            0.5845907228750882
+          ],
+          "delta": 0.002961917747791449,
+          "ci95": [
+            3.217976349949186e-05,
+            0.006520931587639665
+          ],
+          "wins": 9,
+          "losses": 3
+        },
+        "recall50": {
+          "control": 0.9444444444444444,
+          "candidate": 0.9451659451659451,
+          "control_seeds": [
+            0.9393939393939393,
+            0.948051948051948,
+            0.9458874458874458
+          ],
+          "candidate_seeds": [
+            0.948051948051948,
+            0.948051948051948,
+            0.9393939393939393
+          ],
+          "delta": 0.0007215007215007211,
+          "ci95": [
+            -0.006775067750677507,
+            0.017241379310344827
+          ],
+          "wins": 1,
+          "losses": 2
+        }
+      }
+    }
+  },
+  "ce/fiqa11r/lora": {
+    "costs": [
+      {
+        "elapsed": 78.24788470000203,
+        "bytes": 236085376,
+        "peak": 1724646400,
+        "resumed": 0,
+        "sha256": "c099a2714d5ba2c185896c43b637ad65ca1cd7708fffc62eabf0b8b7583f8add",
+        "energy": {
+          "job": "T16_rebuild_ce_fiqa11r_lora_81",
+          "start": 1797290172.2262514,
+          "end": 1797290259.3061123,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/fiqa11r/lora.81.pt",
+            "--domain",
+            "fiqa",
+            "--out",
+            "rebuild/ce_fiqa11r_lora",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 21542.57077011602,
+          "watts": 247.3886676105664,
+          "seconds": 87.07986092567444,
+          "max_gap": 4.05400013923645,
+          "intervals": 22
+        }
+      },
+      {
+        "elapsed": 78.06531889998587,
+        "bytes": 236085376,
+        "peak": 1724646400,
+        "resumed": 0,
+        "sha256": "e1e73d4eed8021a2709dbeee6cfb14a2a576201203fd656738e656cb1aed6cd1",
+        "energy": {
+          "job": "T17_rebuild_ce_fiqa11r_lora_82",
+          "start": 1797290259.3162453,
+          "end": 1797290346.3945374,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/fiqa11r/lora.82.pt",
+            "--domain",
+            "fiqa",
+            "--out",
+            "rebuild/ce_fiqa11r_lora",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 22036.78886194277,
+          "watts": 253.06868477258928,
+          "seconds": 87.07829213142395,
+          "max_gap": 4.05400013923645,
+          "intervals": 23
+        }
+      },
+      {
+        "elapsed": 78.15988810001,
+        "bytes": 236085376,
+        "peak": 1724646400,
+        "resumed": 0,
+        "sha256": "6d9764178107dfa299fc64f46897df944e1cf10ef7e9435ea645b421838934b7",
+        "energy": {
+          "job": "T18_rebuild_ce_fiqa11r_lora_83",
+          "start": 1797290346.4105425,
+          "end": 1797290433.493804,
+          "offset": 3,
+          "command": [
+            "-m",
+            "mosaic8.search.reindex",
+            "--map",
+            "ce/fiqa11r/lora.83.pt",
+            "--domain",
+            "fiqa",
+            "--out",
+            "rebuild/ce_fiqa11r_lora",
+            "--splits",
+            "test",
+            "--rebuilt-root",
+            "cache/test-rebuilt"
+          ],
+          "exit_code": 0,
+          "joules": 21651.604779081066,
+          "watts": 248.63107339635133,
+          "seconds": 87.08326148986816,
+          "max_gap": 4.04200005531311,
+          "intervals": 23
+        }
+      }
+    ],
+    "effect": {
+      "all": {
+        "queries": 648,
+        "clusters": 648,
+        "ndcg10": {
+          "control": 0.41380292349896003,
+          "candidate": 0.40046267762066445,
+          "control_seeds": [
+            0.4134156961931455,
+            0.4138444639314254,
+            0.4141486103723091
+          ],
+          "candidate_seeds": [
+            0.4009021936273069,
+            0.4004083186257054,
+            0.40007752060898094
+          ],
+          "delta": -0.013340245878295541,
+          "ci95": [
+            -0.01897323045432132,
+            -0.007928426858774174
+          ],
+          "wins": 84,
+          "losses": 144
+        },
+        "recall50": {
+          "control": 0.6561544593952001,
+          "candidate": 0.6455056988621803,
+          "control_seeds": [
+            0.6549835795206166,
+            0.6568868717016866,
+            0.6565929269632974
+          ],
+          "candidate_seeds": [
+            0.6463630376824822,
+            0.6431480171063504,
+            0.6470060417977085
+          ],
+          "delta": -0.010648760533019792,
+          "ci95": [
+            -0.01810345936213991,
+            -0.003745697996276702
+          ],
+          "wins": 12,
+          "losses": 30
+        }
+      }
+    }
+  }
+}

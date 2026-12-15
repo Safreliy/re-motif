@@ -1,0 +1,77 @@
+{
+  "pg": {
+    "domain": "pg",
+    "train_split": "train2",
+    "n": 264,
+    "index_sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+    "train_sha256": "8371d01c251c188cb78d31c3b7b95c976bb629310e0d9409db8d6d697f5d91ee",
+    "pairs_sha256": "13acd0be5691ecce6a2a5d0ac41389f84563b2fe07aad4855fa78338719b3ae5",
+    "code_sha256": "b4376ea7aa07f68b4ac05f2d08db752aa566f4423dd4344d1e9abdea17f2ce2f",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "fit_seconds": 0.14676440000766888,
+    "prep_seconds": 0.17998699999589007,
+    "reg": 1.0,
+    "selected": {
+      "target": "contrast",
+      "rank": 0,
+      "scale": 1.0,
+      "n": 64,
+      "ndcg10": 0.9015625993015648,
+      "recall50": 1.0,
+      "contrast": 1.0,
+      "payload": 2048
+    },
+    "export_bytes": 2792,
+    "sha256": "284437a002887298d810db1849ed3994b83fc47ee0a8864f2063d94a0bd9fccc",
+    "reload": {
+      "n": 64,
+      "ndcg10": 0.9015625993015648,
+      "recall50": 1.0,
+      "contrast": 1.0
+    },
+    "elapsed": 0.5682926000008592,
+    "base": {
+      "n": 64,
+      "ndcg10": 0.9011375161894558,
+      "recall50": 1.0,
+      "contrast": 1.0
+    },
+    "grid": 36
+  },
+  "fiqa": {
+    "domain": "fiqa",
+    "train_split": "train",
+    "n": 5500,
+    "index_sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+    "train_sha256": "7bc24c3372076a27bddb371958f95e67a79a218174525ab1a0956a74a411c1aa",
+    "pairs_sha256": "c37d62c476c35ad750adabe45918cb42f214f67f0eebb26caded69f013dc8a5d",
+    "code_sha256": "b4376ea7aa07f68b4ac05f2d08db752aa566f4423dd4344d1e9abdea17f2ce2f",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "fit_seconds": 0.13770750000549015,
+    "prep_seconds": 0.3631141999940155,
+    "reg": 1.0,
+    "selected": {
+      "target": "contrast",
+      "rank": 128,
+      "scale": 0.5,
+      "n": 500,
+      "ndcg10": 0.4273292225337055,
+      "recall50": 0.6808766622266622,
+      "payload": 526336
+    },
+    "export_bytes": 527080,
+    "sha256": "456b30330180bf3a0463877f49ab5cfcd0d19751892c05d328b2be2bce3c6e6d",
+    "reload": {
+      "n": 500,
+      "ndcg10": 0.4273292225337055,
+      "recall50": 0.6808766622266622
+    },
+    "elapsed": 2.701946899993345,
+    "base": {
+      "n": 500,
+      "ndcg10": 0.418086410302842,
+      "recall50": 0.6808638417138417
+    },
+    "grid": 36
+  }
+}

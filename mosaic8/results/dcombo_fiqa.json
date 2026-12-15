@@ -1,0 +1,123 @@
+{
+  "per_seed": {
+    "17": {
+      "batch": 32,
+      "windows": [
+        {
+          "source": "fp16.json",
+          "window_s": 60.09947395324707,
+          "queries": 163200,
+          "start": 1797288141.4803405,
+          "qps": 2715.4635917817127,
+          "smi_J_1k": 109.85240812198161,
+          "nvml_J_1k": 110.45295343137255,
+          "relative_difference": -0.00543711409006431,
+          "joules": 17927.9130055074,
+          "watts": 298.3039921356713,
+          "seconds": 60.09947395324707,
+          "max_gap": 4.038000106811523,
+          "intervals": 16,
+          "variant": "fp16",
+          "round": 0,
+          "batch": 32,
+          "distinct_batches": 4,
+          "tokens_sha256": "61a6fc47e9f1c3e4e28bd6e58386d2e0eb0e690fc4eb3665fb41daf6c9cee1c6",
+          "single_p50_ms": 1.6352999955415726,
+          "single_p95_ms": 1.6465000080643222
+        },
+        {
+          "source": "bias.json",
+          "window_s": 60.0423538684845,
+          "queries": 208000,
+          "start": 1797288203.8566394,
+          "qps": 3464.159654325529,
+          "smi_J_1k": 86.43057192535673,
+          "nvml_J_1k": 86.52376923076923,
+          "relative_difference": -0.0010771295129773373,
+          "joules": 17977.5589604742,
+          "watts": 299.41462654598564,
+          "seconds": 60.0423538684845,
+          "max_gap": 4.042999982833862,
+          "intervals": 16,
+          "variant": "bias",
+          "round": 0,
+          "batch": 32,
+          "distinct_batches": 4,
+          "tokens_sha256": "61a6fc47e9f1c3e4e28bd6e58386d2e0eb0e690fc4eb3665fb41daf6c9cee1c6",
+          "single_p50_ms": 1.5276000049198046,
+          "single_p95_ms": 1.5610999980708584
+        },
+        {
+          "source": "bias.r1.json",
+          "window_s": 60.039162158966064,
+          "queries": 208000,
+          "start": 1797288266.2242384,
+          "qps": 3464.387896239954,
+          "smi_J_1k": 86.18856131528246,
+          "nvml_J_1k": 86.51317788461539,
+          "relative_difference": -0.0037522210751046448,
+          "joules": 17927.220753578753,
+          "watts": 298.5921206913704,
+          "seconds": 60.039162158966064,
+          "max_gap": 4.04200005531311,
+          "intervals": 16,
+          "variant": "bias",
+          "round": 1,
+          "batch": 32,
+          "distinct_batches": 4,
+          "tokens_sha256": "61a6fc47e9f1c3e4e28bd6e58386d2e0eb0e690fc4eb3665fb41daf6c9cee1c6",
+          "single_p50_ms": 1.5514999977312982,
+          "single_p95_ms": 1.5712000022176653
+        },
+        {
+          "source": "fp16.r1.json",
+          "window_s": 60.2700629234314,
+          "queries": 163200,
+          "start": 1797288328.8740036,
+          "qps": 2707.7802884976145,
+          "smi_J_1k": 109.7135405449429,
+          "nvml_J_1k": 110.79961397058824,
+          "relative_difference": -0.009802140880505572,
+          "joules": 17905.249816934684,
+          "watts": 297.0836423330429,
+          "seconds": 60.2700629234314,
+          "max_gap": 4.041000127792358,
+          "intervals": 16,
+          "variant": "fp16",
+          "round": 1,
+          "batch": 32,
+          "distinct_batches": 4,
+          "tokens_sha256": "61a6fc47e9f1c3e4e28bd6e58386d2e0eb0e690fc4eb3665fb41daf6c9cee1c6",
+          "single_p50_ms": 1.6396000137319788,
+          "single_p95_ms": 1.661500005866401
+        }
+      ],
+      "means": {
+        "fp16": {
+          "qps": 2711.621940139664,
+          "nvml_J_1k": 110.6262837009804,
+          "smi_J_1k": 109.78297433346225,
+          "single_p50_ms": 1.6374500046367757,
+          "single_p95_ms": 1.6540000069653615
+        },
+        "bias": {
+          "qps": 3464.2737752827416,
+          "nvml_J_1k": 86.51847355769232,
+          "smi_J_1k": 86.3095666203196,
+          "single_p50_ms": 1.5395500013255514,
+          "single_p95_ms": 1.5661500001442619
+        }
+      },
+      "ratios": {
+        "bias": {
+          "qps_ratio": 1.2775651811934785,
+          "energy_ratio": 0.782078821264115
+        }
+      }
+    }
+  },
+  "median_ratio": {
+    "qps_ratio": 1.2775651811934785,
+    "energy_ratio": 0.782078821264115
+  }
+}

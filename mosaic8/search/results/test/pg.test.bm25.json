@@ -1,0 +1,237 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6062262916949263,
+      "candidate": 0.44405440680508534,
+      "base_seeds": [
+        0.6062262916949263
+      ],
+      "candidate_seeds": [
+        0.44405440680508534
+      ],
+      "delta": -0.16217188488984075,
+      "ci95": [
+        -0.2222263182413212,
+        -0.07277235682151677
+      ],
+      "wins": 28,
+      "losses": 81
+    },
+    "recall50": {
+      "base": 0.9437229437229436,
+      "candidate": 0.7132034632034632,
+      "base_seeds": [
+        0.9437229437229436
+      ],
+      "candidate_seeds": [
+        0.7132034632034632
+      ],
+      "delta": -0.2305194805194805,
+      "ci95": [
+        -0.28796418128654966,
+        -0.16545849317988068
+      ],
+      "wins": 3,
+      "losses": 43
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6332177413613452,
+      "candidate": 0.5386404081855164,
+      "base_seeds": [
+        0.6332177413613452
+      ],
+      "candidate_seeds": [
+        0.5386404081855164
+      ],
+      "delta": -0.09457733317582874,
+      "ci95": [
+        -0.15853852153169376,
+        -0.007884297274701906
+      ],
+      "wins": 18,
+      "losses": 34
+    },
+    "recall50": {
+      "base": 0.9523809523809526,
+      "candidate": 0.8939393939393939,
+      "base_seeds": [
+        0.9523809523809526
+      ],
+      "candidate_seeds": [
+        0.8939393939393939
+      ],
+      "delta": -0.05844155844155844,
+      "ci95": [
+        -0.10227272727272728,
+        -0.007809495192307736
+      ],
+      "wins": 1,
+      "losses": 7
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.5792348420285073,
+      "candidate": 0.3494684054246545,
+      "base_seeds": [
+        0.5792348420285073
+      ],
+      "candidate_seeds": [
+        0.3494684054246545
+      ],
+      "delta": -0.2297664366038528,
+      "ci95": [
+        -0.3361083002988745,
+        -0.1149938058441774
+      ],
+      "wins": 10,
+      "losses": 47
+    },
+    "recall50": {
+      "base": 0.935064935064935,
+      "candidate": 0.5324675324675324,
+      "base_seeds": [
+        0.935064935064935
+      ],
+      "candidate_seeds": [
+        0.5324675324675324
+      ],
+      "delta": -0.4025974025974026,
+      "ci95": [
+        -0.5096964306375102,
+        -0.2977738095238096
+      ],
+      "wins": 2,
+      "losses": 36
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q071-en",
+      "query": "How to use aes-encryption in PostgreSQL?",
+      "lang": "en",
+      "pos": [
+        "pgcrypto.html"
+      ],
+      "family": "pg-family-08",
+      "delta_ndcg10": 1.0,
+      "base": [
+        {
+          "top": "encryption-options.html",
+          "top_score": 0.6422315835952759,
+          "positive_ranks": {
+            "pgcrypto.html": 12
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "pgcrypto.html",
+          "top_score": 15.055267383755183,
+          "positive_ranks": {
+            "pgcrypto.html": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q071-ru",
+      "query": "Как использовать шифрование AES в PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "pgcrypto.html"
+      ],
+      "family": "pg-family-08",
+      "delta_ndcg10": 1.0,
+      "base": [
+        {
+          "top": "encryption-options.html",
+          "top_score": 0.6437916159629822,
+          "positive_ranks": {
+            "pgcrypto.html": 19
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "pgcrypto.html",
+          "top_score": 10.894727205438556,
+          "positive_ranks": {
+            "pgcrypto.html": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q004-ru",
+      "query": "Чем ограничивается число подключений?",
+      "lang": "ru",
+      "pos": [
+        "runtime-config-connection.html"
+      ],
+      "family": "pg-family-06",
+      "delta_ndcg10": -1.0,
+      "base": [
+        {
+          "top": "runtime-config-connection.html",
+          "top_score": 0.6106806993484497,
+          "positive_ranks": {
+            "runtime-config-connection.html": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "sql-lock.html",
+          "top_score": 0.0,
+          "positive_ranks": {}
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q019-ru",
+      "query": "Как заключать в кавычки имена столбцов с пробелами в PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "sql-syntax-lexical.html"
+      ],
+      "family": "pg-family-18",
+      "delta_ndcg10": -1.0,
+      "base": [
+        {
+          "top": "sql-syntax-lexical.html",
+          "top_score": 0.6326173543930054,
+          "positive_ranks": {
+            "sql-syntax-lexical.html": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "reference-client.html",
+          "top_score": 3.3444187352161174,
+          "positive_ranks": {}
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "da9ffcee633ece66bcbc203e80571931ca3c5666d594827d7c86ebeb488c47c6"
+  ],
+  "candidate_sha256": [
+    "d75a7c4faa8fbec011e0d4a1c2163fb34c22ca6e74717b86b556e0c3853dbea4"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

@@ -1,0 +1,91 @@
+{
+  "sha256": "db2c4f387c634189172101915a12c1d98a58b699a55a785b6dee6c8d43ac152f",
+  "registration": {
+    "preview": false,
+    "checked": {
+      "data": 10,
+      "indexes": 2,
+      "b3": 11,
+      "matched": 12
+    },
+    "absent": [],
+    "sections": [
+      "b3_selection",
+      "b3_shuffle",
+      "ce_selection",
+      "d_selection",
+      "rebuild_selection",
+      "search_selection"
+    ],
+    "unreviewed": [],
+    "inputs": 374,
+    "variants": 63,
+    "created_utc": "2026-12-14T23:03:01.272188+00:00"
+  },
+  "ce": {
+    "files": 96,
+    "steps": 110,
+    "primary": {
+      "pg": {
+        "address": {
+          "id": "ce_pg5r_both_contrast",
+          "maps": [
+            "ce/pg5r/both_contrast.81.pt",
+            "ce/pg5r/both_contrast.82.pt",
+            "ce/pg5r/both_contrast.83.pt"
+          ],
+          "ndcg10": 0.9025369614588116,
+          "recall50": 1.0,
+          "sd_ndcg10": 0.010796274994888411,
+          "bytes": 20074
+        },
+        "lora": {
+          "id": "ce_pg7_lora",
+          "maps": [
+            "ce/pg7/lora.81.pt",
+            "ce/pg7/lora.82.pt",
+            "ce/pg7/lora.83.pt"
+          ],
+          "ndcg10": 0.8977739749537934,
+          "recall50": 1.0,
+          "sd_ndcg10": 0.0,
+          "bytes": 329746
+        }
+      },
+      "fiqa": {
+        "address": {
+          "id": "ce_fiqa12_axes",
+          "maps": [
+            "ce/fiqa12/axes.81.pt",
+            "ce/fiqa12/axes.82.pt",
+            "ce/fiqa12/axes.83.pt"
+          ],
+          "ndcg10": 0.43257252301781707,
+          "recall50": 0.6866186443186443,
+          "sd_ndcg10": 0.002710944520593427,
+          "bytes": 364007
+        },
+        "lora": {
+          "id": "ce_fiqa11r_lora",
+          "maps": [
+            "ce/fiqa11r/lora.81.pt",
+            "ce/fiqa11r/lora.82.pt",
+            "ce/fiqa11r/lora.83.pt"
+          ],
+          "ndcg10": 0.433083253259887,
+          "recall50": 0.6887006549006549,
+          "sd_ndcg10": 0.0011555817596519112,
+          "bytes": 988658
+        }
+      }
+    }
+  },
+  "d": {
+    "primary": "adaptivekd-43.75",
+    "variants": 17,
+    "pairs": 24,
+    "inputs": 27,
+    "runs": 45
+  },
+  "rebuild": 12
+}

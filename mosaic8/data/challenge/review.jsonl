@@ -1,0 +1,62 @@
+{"id": "cg000", "pos": ["pltcl-global.html"], "note": "GD сохраняет данные между вызовами одной функции."}
+{"id": "cg001", "pos": ["contrib-dblink-get-pkey.html"], "note": "dblink_get_pkey возвращает position и colname."}
+{"id": "cg002", "pos": ["ltree.html"], "note": "lca выдаёт наибольшего общего предка."}
+{"id": "cg003", "pos": ["contrib-dblink-get-result.html"], "note": "По разу на запрос и ещё один раз до пустого результата."}
+{"id": "cg004", "pos": ["pgbench.html"], "note": "pgbench повторяет -f с весом сценария."}
+{"id": "cg005", "pos": ["docguide-build.html"], "note": "В doc/src/sgml доступен make check."}
+{"id": "cg006", "pos": ["geqo-intro.html"], "note": "Рост пространства планов при увеличении числа отношений."}
+{"id": "cg007", "pos": ["isn.html"], "note": "Слабый режим isn пересчитывает и помечает ошибочный номер."}
+{"id": "cg008", "pos": ["upgrading.html"], "note": "Сравнение сценариев с выгрузкой и логической репликацией."}
+{"id": "cg009", "pos": ["geqo-intro2.html"], "note": "Общая схема поиска, популяция и fitness."}
+{"id": "cg010", "pos": ["plperl-global.html"], "note": "$_SHARED хранит ссылку на подпрограмму."}
+{"id": "cg011", "pos": ["rangetypes.html"], "note": "Multirange и отсутствие границ."}
+{"id": "cg012", "pos": ["docguide-style.html"], "note": "Порядок разделов страницы команды."}
+{"id": "cg013", "pos": ["nls-translator.html"], "note": "make update-po объединяет старый каталог с новым шаблоном."}
+{"id": "cg014", "pos": ["plpython-database.html"], "note": "plpy.cursor читает данные частями."}
+{"id": "cg015", "pos": ["contrib-dblink-is-busy.html"], "note": "Ноль у dblink_is_busy гарантирует отсутствие ожидания."}
+{"id": "cg016", "pos": ["app-pg-isready.html"], "note": "Коды 1 при отказе и 2 при отсутствии ответа."}
+{"id": "cg017", "pos": ["pltcl-dbaccess.html"], "note": "spi_exec с блоком цикла."}
+{"id": "cg018", "pos": ["ecpg-variables.html", "ecpg-descriptors.html"], "note": "Индикатор NULL через переменную или поле sqlind."}
+{"id": "cg019", "pos": ["ltree.html"], "note": "Операторы предка и потомка для ltree."}
+{"id": "cg020", "pos": ["kernel-resources.html"], "note": "systemd RemoveIPC при выходе пользователя."}
+{"id": "cg021", "pos": ["ecpg-dynamic.html"], "note": "PREPARE и EXECUTE с USING и INTO."}
+{"id": "cg022", "pos": ["pltcl-error-handling.html"], "note": "Код SQLSTATE доступен в информации об ошибке."}
+{"id": "cg023", "pos": ["bgworker.html"], "note": "Стадия запуска и флаг доступа к базе."}
+{"id": "cg024", "pos": ["app-pgconfig.html"], "note": "pg_config --configure и --cflags."}
+{"id": "cg025", "pos": ["plpython-data.html", "plpython-funcs.html"], "note": "None в обе стороны на data, для результата также funcs."}
+{"id": "cg026", "pos": ["geqo-pg-intro.html"], "note": "Кодирование порядка соединений строкой чисел и расчёт стоимости планировщиком."}
+{"id": "cg027", "pos": ["ecpg-errors.html"], "note": "sqlca.sqlstate, sqlcode и sqlerrm."}
+{"id": "cg028", "pos": ["pgbench.html"], "note": "Ограничение частоты и задержки, счётчик пропущенных транзакций."}
+{"id": "cg029", "pos": ["pltcl-config.html"], "note": "Параметры start_proc задают функцию инициализации."}
+{"id": "cg030", "pos": ["bgworker.html"], "note": "bgw_restart_time задаёт задержку перезапуска."}
+{"id": "cg031", "pos": ["color-when.html"], "note": "PG_COLOR=auto проверяет терминал stderr."}
+{"id": "cg032", "pos": ["isn.html"], "note": "Символ ? задаёт вычисление контрольной цифры."}
+{"id": "cg033", "pos": ["plpython-subtransaction.html"], "note": "Контекст plpy.subtransaction группирует два действия."}
+{"id": "cg034", "pos": ["nls-translator.html"], "note": "Файл po и регистрация языка в списке языков."}
+{"id": "cg035", "pos": ["pgtesttiming.html"], "note": "pg_test_timing проверяет накладные расходы и обратный ход часов."}
+{"id": "cg036", "pos": ["pgupgrade.html"], "note": "После старта новой версии старый кластер небезопасен из-за общих файлов."}
+{"id": "cg037", "pos": ["hstore.html"], "note": "each разлагает hstore на пары."}
+{"id": "cg038", "pos": ["app-ecpg.html", "ecpg-process.html"], "note": "Обе опции -I и -o полностью в app-ecpg, только -o в ecpg-process."}
+{"id": "cg039", "pos": ["amcheck.html"], "note": "verify_heapam возвращает blkno и offnum."}
+{"id": "cg040", "pos": ["seg.html"], "note": "seg хранит точность и неопределённость границ."}
+{"id": "cg041", "pos": ["plperl-builtins.html"], "note": "quote_literal и quote_ident."}
+{"id": "cg042", "pos": ["checksums.html"], "note": "Проверки выключены по умолчанию и включаются для всего кластера."}
+{"id": "cg043", "pos": ["app-pgamcheck.html"], "note": "pg_amcheck с фильтрами схем и -j."}
+{"id": "cg044", "pos": ["app-pgchecksums.html"], "note": "pg_checksums --filenode."}
+{"id": "cg045", "pos": [], "note": "Ни одна страница не объясняет отложенную обработку статического инициализатора."}
+{"id": "cg046", "pos": ["tablefunc.html"], "note": "connectby возвращает уровень и путь."}
+{"id": "cg047", "pos": ["plpython-sharing.html"], "note": "SD приватен для функции."}
+{"id": "cg048", "pos": ["kernel-resources.html"], "note": "SEMMNI и расчёт числа наборов."}
+{"id": "cg049", "pos": ["contrib-dblink-get-connections.html"], "note": "dblink_get_connections возвращает массив имён."}
+{"id": "cg050", "pos": ["color-which.html"], "note": "PG_COLORS задаёт отдельные значения для предупреждений и ошибок."}
+{"id": "cg051", "pos": ["hstore.html"], "note": "Ключи hstore строковые, значения допускают NULL."}
+{"id": "cg052", "pos": ["tablefunc.html"], "note": "Функция crosstab с категориями."}
+{"id": "cg053", "pos": ["docguide-authoring.html"], "note": "nXML и настройки Emacs."}
+{"id": "cg054", "pos": ["plperl-under-the-hood.html"], "note": "plperl.on_init исполняется при инициализации."}
+{"id": "cg055", "pos": ["server-shutdown.html"], "note": "Описана реакция сервера на каждый из трёх сигналов."}
+{"id": "cg056", "pos": ["rangetypes.html"], "note": "Канонизация уравнивает эквивалентные дискретные диапазоны."}
+{"id": "cg057", "pos": ["app-pg-ctl.html"], "note": "pg_ctl -w с тайм-аутом -t."}
+{"id": "cg058", "pos": ["server-start.html"], "note": "Ошибки запуска с bind при занятом адресе."}
+{"id": "cg059", "pos": ["app-pgcontroldata.html"], "note": "pg_controldata для просмотра управляющих сведений."}
+{"id": "cg060", "pos": ["plperl-trusted.html"], "note": "Доверенный интерпретатор по ролям и отдельный недоверенный."}
+{"id": "cg061", "pos": ["pgupgrade.html"], "note": "pg_upgrade --check позволяет выполнить проверку заранее."}

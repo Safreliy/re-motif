@@ -1,0 +1,289 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.41071958673235986,
+      "candidate": 0.4157459691807835,
+      "base_seeds": [
+        0.40965083062545204,
+        0.4128188300220359,
+        0.40968909954959243
+      ],
+      "candidate_seeds": [
+        0.4150189635022643,
+        0.41632256288101144,
+        0.4158963811590752
+      ],
+      "delta": 0.005026382448423643,
+      "ci95": [
+        2.1703484919237847e-05,
+        0.010482592833737066
+      ],
+      "wins": 102,
+      "losses": 153
+    },
+    "recall50": {
+      "base": 0.65277613618663,
+      "candidate": 0.6514477791869767,
+      "base_seeds": [
+        0.6560723998223998,
+        0.6498334227500895,
+        0.6524225859874009
+      ],
+      "candidate_seeds": [
+        0.654227189991079,
+        0.6505357339848082,
+        0.6495804135850434
+      ],
+      "delta": -0.0013283569996532963,
+      "ci95": [
+        -0.011268144257148888,
+        0.008677723668078606
+      ],
+      "wins": 32,
+      "losses": 51
+    }
+  },
+  "wins": [
+    {
+      "id": "10601",
+      "query": "Bitcoin Cost Basis Purchases",
+      "lang": "en",
+      "pos": [
+        "568064"
+      ],
+      "family": "10601",
+      "delta_ndcg10": 0.43067655807339306,
+      "base": [
+        {
+          "top": "351318",
+          "top_score": 0.6116258502006531,
+          "positive_ranks": {
+            "568064": 19
+          }
+        },
+        {
+          "top": "313270",
+          "top_score": 0.6101513504981995,
+          "positive_ranks": {
+            "568064": 18
+          }
+        },
+        {
+          "top": "213659",
+          "top_score": 0.6100327372550964,
+          "positive_ranks": {
+            "568064": 16
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "351318",
+          "top_score": 0.6,
+          "positive_ranks": {
+            "568064": 4
+          }
+        },
+        {
+          "top": "313270",
+          "top_score": 0.5,
+          "positive_ranks": {
+            "568064": 4
+          }
+        },
+        {
+          "top": "213659",
+          "top_score": 0.58,
+          "positive_ranks": {
+            "568064": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "4447",
+      "query": "Should I always hold short term bonds till maturity?",
+      "lang": "en",
+      "pos": [
+        "286226"
+      ],
+      "family": "4447",
+      "delta_ndcg10": 0.38685280723454163,
+      "base": [
+        {
+          "top": "112659",
+          "top_score": 0.64760422706604,
+          "positive_ranks": {
+            "286226": 19
+          }
+        },
+        {
+          "top": "112659",
+          "top_score": 0.6455599069595337,
+          "positive_ranks": {
+            "286226": 16
+          }
+        },
+        {
+          "top": "112659",
+          "top_score": 0.6434663534164429,
+          "positive_ranks": {
+            "286226": 16
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "112659",
+          "top_score": 0.5083333333333333,
+          "positive_ranks": {
+            "286226": 5
+          }
+        },
+        {
+          "top": "112659",
+          "top_score": 0.5083333333333333,
+          "positive_ranks": {
+            "286226": 5
+          }
+        },
+        {
+          "top": "112659",
+          "top_score": 0.5083333333333333,
+          "positive_ranks": {
+            "286226": 5
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "4827",
+      "query": "Are all financial advisors compensated in the same way?",
+      "lang": "en",
+      "pos": [
+        "495791"
+      ],
+      "family": "4827",
+      "delta_ndcg10": -0.36907024642854247,
+      "base": [
+        {
+          "top": "495791",
+          "top_score": 0.6930986046791077,
+          "positive_ranks": {
+            "495791": 1
+          }
+        },
+        {
+          "top": "495791",
+          "top_score": 0.6792106628417969,
+          "positive_ranks": {
+            "495791": 1
+          }
+        },
+        {
+          "top": "495791",
+          "top_score": 0.6887753009796143,
+          "positive_ranks": {
+            "495791": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "86855",
+          "top_score": 0.5333333333333333,
+          "positive_ranks": {
+            "495791": 2
+          }
+        },
+        {
+          "top": "86855",
+          "top_score": 0.5333333333333333,
+          "positive_ranks": {
+            "495791": 2
+          }
+        },
+        {
+          "top": "86855",
+          "top_score": 0.5333333333333333,
+          "positive_ranks": {
+            "495791": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "10628",
+      "query": "What happens with the “long” buyer of a stock when somebody else's short fails (that is, unlimited loss bankrupts short seller)",
+      "lang": "en",
+      "pos": [
+        "588116"
+      ],
+      "family": "10628",
+      "delta_ndcg10": -0.24460300915226701,
+      "base": [
+        {
+          "top": "591694",
+          "top_score": 0.6538629531860352,
+          "positive_ranks": {
+            "588116": 7
+          }
+        },
+        {
+          "top": "591694",
+          "top_score": 0.6431958675384521,
+          "positive_ranks": {
+            "588116": 7
+          }
+        },
+        {
+          "top": "591694",
+          "top_score": 0.6471093893051147,
+          "positive_ranks": {
+            "588116": 6
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "591694",
+          "top_score": 0.5137931034482759,
+          "positive_ranks": {
+            "588116": 11
+          }
+        },
+        {
+          "top": "591694",
+          "top_score": 0.5137931034482759,
+          "positive_ranks": {
+            "588116": 11
+          }
+        },
+        {
+          "top": "591694",
+          "top_score": 0.5137931034482759,
+          "positive_ranks": {
+            "588116": 10
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "12f2fb200b5e3d0b0850c9744cebafcd7c1f4b6788d1e124e192389742e3d43f",
+    "8ee73f2a7f3db2a8843c939ce1ad3789dd9c20afa4b3f676b26116fa74bc3f1c",
+    "fe7f0fa54e5e3cd3bef56e3371f05a313f946e188aec9bf6a6ea0497199f19a1"
+  ],
+  "candidate_sha256": [
+    "d517a5093a1cc3f3237279ec61474f21336bed5943ae79295138d91950ba7a40",
+    "5600344f007a799ba5a5a8c54ee112ca67e51b579723e0bb48c00c2d51b6392b",
+    "74265677e6d413dff598cdd3a881b846064828c06954eda7bae59f9e3fabccf1"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

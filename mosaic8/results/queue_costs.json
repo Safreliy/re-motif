@@ -1,0 +1,20 @@
+{
+  "first_job": "01",
+  "last_job": "X07",
+  "start": 1797280929.0685773,
+  "end": 1797293220.4398959,
+  "offset": 3,
+  "full": {
+    "joules": 2516971.325764288,
+    "watts": 204.77546894705085,
+    "seconds": 12291.37131857872,
+    "max_gap": 4.058000087738037,
+    "intervals": 3046
+  },
+  "jobs": 267,
+  "failed": 9,
+  "queue_seconds": 11688.104867219925,
+  "between_jobs_seconds": 603.2664513587952,
+  "queue_joules": 2506322.1908852477,
+  "between_jobs_joules": 10649.134879040532
+}

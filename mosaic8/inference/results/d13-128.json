@@ -1,0 +1,221 @@
+[
+  {
+    "reference": "fp16",
+    "candidate": "bf16",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d13/s17.L128",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 2.4769000010564923,
+          "p95_ms": 2.525999996578321,
+          "qps": 1031.5768286384853,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.9699999975273386,
+          "p95_ms": 1.9834999984595925,
+          "qps": 1010.2110236071111,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d13/s17.L128",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 2.470699997502379,
+          "p95_ms": 2.4913999950513244,
+          "qps": 1026.7407818400695,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 1.975300008780323,
+          "p95_ms": 1.9966999971074983,
+          "qps": 1011.1834519789353,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 2.4737999992794357,
+        "p95_ms": 2.5086999958148226,
+        "qps": 1029.1588052392774,
+        "joules_1k": null,
+        "live": 1155589120.0,
+        "peak": 1155720192.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 1.9726500031538308,
+        "p95_ms": 1.9900999977835454,
+        "qps": 1010.6972377930232,
+        "joules_1k": null,
+        "live": 1155589120.0,
+        "peak": 1155720192.0,
+        "state_bytes": 1135509504.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "safe",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d13/s17.L128",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 2.4769000010564923,
+          "p95_ms": 2.525999996578321,
+          "qps": 1031.5768286384853,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.7178000018466264,
+          "p95_ms": 2.806900010909885,
+          "qps": 1308.5735206931924,
+          "joules_1k": null,
+          "live": 1034941440,
+          "peak": 1035072512,
+          "state_bytes": 1009618944
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d13/s17.L128",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 2.470699997502379,
+          "p95_ms": 2.4913999950513244,
+          "qps": 1026.7407818400695,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.708100000745617,
+          "p95_ms": 2.738299997872673,
+          "qps": 1302.3542596917089,
+          "joules_1k": null,
+          "live": 1038087168,
+          "peak": 1038218240,
+          "state_bytes": 1009618944
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 2.4737999992794357,
+        "p95_ms": 2.5086999958148226,
+        "qps": 1029.1588052392774,
+        "joules_1k": null,
+        "live": 1155589120.0,
+        "peak": 1155720192.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 2.7129500012961216,
+        "p95_ms": 2.772600004391279,
+        "qps": 1305.4638901924507,
+        "joules_1k": null,
+        "live": 1036514304.0,
+        "peak": 1036645376.0,
+        "state_bytes": 1009618944.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "bias",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d13/s17.L128",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 2.4769000010564923,
+          "p95_ms": 2.525999996578321,
+          "qps": 1031.5768286384853,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.737000002525747,
+          "p95_ms": 2.779799993732013,
+          "qps": 1354.0082279673793,
+          "joules_1k": null,
+          "live": 1013959680,
+          "peak": 1014090752,
+          "state_bytes": 988637184
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d13/s17.L128",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 2.470699997502379,
+          "p95_ms": 2.4913999950513244,
+          "qps": 1026.7407818400695,
+          "joules_1k": null,
+          "live": 1155589120,
+          "peak": 1155720192,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.7381999971112236,
+          "p95_ms": 2.7683999942382798,
+          "qps": 1353.9801197454674,
+          "joules_1k": null,
+          "live": 1013959680,
+          "peak": 1014090752,
+          "state_bytes": 988637184
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 2.4737999992794357,
+        "p95_ms": 2.5086999958148226,
+        "qps": 1029.1588052392774,
+        "joules_1k": null,
+        "live": 1155589120.0,
+        "peak": 1155720192.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 2.7375999998184852,
+        "p95_ms": 2.7740999939851463,
+        "qps": 1353.9941738564235,
+        "joules_1k": null,
+        "live": 1013959680.0,
+        "peak": 1014090752.0,
+        "state_bytes": 988637184.0
+      }
+    },
+    "quality": {}
+  }
+]

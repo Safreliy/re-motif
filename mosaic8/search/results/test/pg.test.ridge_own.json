@@ -1,0 +1,244 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6062262916949263,
+      "candidate": 0.6094292422831926,
+      "base_seeds": [
+        0.6062262916949263
+      ],
+      "candidate_seeds": [
+        0.6094292422831926
+      ],
+      "delta": 0.0032029505882664937,
+      "ci95": [
+        -0.014855356824411645,
+        0.016343897649411993
+      ],
+      "wins": 24,
+      "losses": 19
+    },
+    "recall50": {
+      "base": 0.9437229437229436,
+      "candidate": 0.9523809523809523,
+      "base_seeds": [
+        0.9437229437229436
+      ],
+      "candidate_seeds": [
+        0.9523809523809523
+      ],
+      "delta": 0.00865800865800866,
+      "ci95": [
+        0.0,
+        0.027777777777777776
+      ],
+      "wins": 2,
+      "losses": 0
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6332177413613452,
+      "candidate": 0.6524436660410825,
+      "base_seeds": [
+        0.6332177413613452
+      ],
+      "candidate_seeds": [
+        0.6524436660410825
+      ],
+      "delta": 0.019225924679737445,
+      "ci95": [
+        -0.002496262841307291,
+        0.03674255221472709
+      ],
+      "wins": 14,
+      "losses": 9
+    },
+    "recall50": {
+      "base": 0.9523809523809526,
+      "candidate": 0.9523809523809526,
+      "base_seeds": [
+        0.9523809523809526
+      ],
+      "candidate_seeds": [
+        0.9523809523809526
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.5792348420285073,
+      "candidate": 0.5664148185253028,
+      "base_seeds": [
+        0.5792348420285073
+      ],
+      "candidate_seeds": [
+        0.5664148185253028
+      ],
+      "delta": -0.012820023503204462,
+      "ci95": [
+        -0.030974966378386145,
+        0.0011366468269338491
+      ],
+      "wins": 10,
+      "losses": 10
+    },
+    "recall50": {
+      "base": 0.935064935064935,
+      "candidate": 0.9523809523809526,
+      "base_seeds": [
+        0.935064935064935
+      ],
+      "candidate_seeds": [
+        0.9523809523809526
+      ],
+      "delta": 0.01731601731601732,
+      "ci95": [
+        0.0,
+        0.05555555555555555
+      ],
+      "wins": 2,
+      "losses": 0
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q039-en",
+      "query": "Can a FOREIGN KEY be referring to the same table as the \"source\"?",
+      "lang": "en",
+      "pos": [
+        "ddl-constraints.html"
+      ],
+      "family": "pg-family-07",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "contrib-spi.html",
+          "top_score": 0.6854246258735657,
+          "positive_ranks": {
+            "ddl-constraints.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "ddl-constraints.html",
+          "top_score": 0.6844164729118347,
+          "positive_ranks": {
+            "ddl-constraints.html": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q052-en",
+      "query": "psql: FATAL: Peer authentication failed for user",
+      "lang": "en",
+      "pos": [
+        "auth-peer.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "client-authentication-problems.html",
+          "top_score": 0.6115168929100037,
+          "positive_ranks": {
+            "auth-peer.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "auth-peer.html",
+          "top_score": 0.6120762228965759,
+          "positive_ranks": {
+            "auth-peer.html": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q036-ru",
+      "query": "Как вернуть несколько строк записей в PL/pgSQL?",
+      "lang": "ru",
+      "pos": [
+        "plpgsql-control-structures.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": -0.3010299956639812,
+      "base": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6371278166770935,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 9
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "plpgsql-statements.html",
+          "top_score": 0.6373171210289001,
+          "positive_ranks": {
+            "plpgsql-control-structures.html": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q007-en",
+      "query": "postgresql: how do I dump and restore roles for a cluster?",
+      "lang": "en",
+      "pos": [
+        "app-pg-dumpall.html",
+        "app-pgdump.html"
+      ],
+      "family": "pg-family-04",
+      "delta_ndcg10": -0.29868664766997655,
+      "base": [
+        {
+          "top": "backup-dump.html",
+          "top_score": 0.7024694085121155,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 2,
+            "app-pgdump.html": 6
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "backup-dump.html",
+          "top_score": 0.6924737691879272,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 3,
+            "app-pgdump.html": 13
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "da9ffcee633ece66bcbc203e80571931ca3c5666d594827d7c86ebeb488c47c6"
+  ],
+  "candidate_sha256": [
+    "f21a98671b525e9fa6700ddc02fcaa13f03bc57f7d003a230111ebf1542cdd0f"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

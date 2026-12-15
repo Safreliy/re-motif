@@ -1,0 +1,1495 @@
+{
+  "variants": [
+    {
+      "id": "ce_base",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "role": "baseline",
+      "seeds": [],
+      "comparison": "BGE original index, query batch 64, character-length order, dynamic padding to longest, limit 96",
+      "inputs": [
+        "mosaic8/train/plans/ce_sequence.json",
+        "mosaic8/train/swap.py",
+        "mosaic8/train/__main__.py",
+        "mosaic8/train/maps.py",
+        "mosaic8/train/codec.py",
+        "ce/groups/groups.json",
+        "ce/groups/contrast.pt",
+        "ce/verified_cycle.json"
+      ],
+      "sha256": {
+        "mosaic8/train/plans/ce_sequence.json": "2270cda4cb27d9c727d2482e1b10ef6e431465a8a00de9a60d6389199ccc0b9d",
+        "ce/groups/contrast.pt": "4ebfa56009c68473ed1a0907ef511db7f4afd2a6983ae70740348a77036fae4d"
+      }
+    },
+    {
+      "id": "ce_pg5r_both_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "primary",
+      "roles": [
+        "address",
+        "exploratory_quarter",
+        "matched:ce/pg5r/both_contrast",
+        "secondary_english_interaction"
+      ],
+      "inputs": [
+        "ce/pg5r/both_contrast.81.pt",
+        "ce/pg5r/both_contrast.82.pt",
+        "ce/pg5r/both_contrast.83.pt",
+        "ce/pg5r/summary.json",
+        "ce/pg5r/pairs.jsonl",
+        "ce/pg5r/schedule.81.json",
+        "ce/pg5r/schedule.82.json",
+        "ce/pg5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg5r/both_contrast.81.pt": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+        "ce/pg5r/both_contrast.82.pt": "912ded374c64c3ae92c6be411c3c7506266924f0063b286891acd8db370dfebe",
+        "ce/pg5r/both_contrast.83.pt": "6672923e87311f1e19cae529ac5c969a032a57c5b888f5f099fc7f1fdaeca95f",
+        "ce/pg5r/summary.json": "d31d1832f9b504abbf889dd450fafa3c9f2d314a6a62976165de536c671d0eb0"
+      },
+      "bytes": [
+        20074,
+        20074,
+        20074
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg7_lora",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "lora_control",
+      "roles": [
+        "lora"
+      ],
+      "inputs": [
+        "ce/pg7/lora.81.pt",
+        "ce/pg7/lora.82.pt",
+        "ce/pg7/lora.83.pt",
+        "ce/pg7/summary.json",
+        "ce/pg7/pairs.jsonl",
+        "ce/pg7/schedule.81.json",
+        "ce/pg7/schedule.82.json",
+        "ce/pg7/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg7/lora.81.pt": "04284e95950930fa3a0b6d873d820d1e2b6c381dc5cccc0f7b17f28d496d49d4",
+        "ce/pg7/lora.82.pt": "1f73c401a59c14a6192406c9ea8f7239e6debdd317e44dc66952cb5c7575fa83",
+        "ce/pg7/lora.83.pt": "f189254796c2554006e32ff9cae1ead86996d0b40b260e1be095348e8d474016",
+        "ce/pg7/summary.json": "ee4875bd1e316e55beb763ff06d49b06717e2405873ac8493538076c9eb5f969"
+      },
+      "bytes": [
+        329746,
+        329746,
+        329746
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg5r_random_gain_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "matched_control",
+      "roles": [
+        "control",
+        "matched:ce/pg5r/random_gain_contrast",
+        "exploratory_random_interaction"
+      ],
+      "inputs": [
+        "ce/pg5r/random_gain_contrast.81.pt",
+        "ce/pg5r/random_gain_contrast.82.pt",
+        "ce/pg5r/random_gain_contrast.83.pt",
+        "ce/pg5r/summary.json",
+        "ce/pg5r/pairs.jsonl",
+        "ce/pg5r/schedule.81.json",
+        "ce/pg5r/schedule.82.json",
+        "ce/pg5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg5r/random_gain_contrast.81.pt": "6de6222394268518e08c619e3a54963d753a546de7ac3e37c5cdcfbfb65c1c37",
+        "ce/pg5r/random_gain_contrast.82.pt": "d06bcc081c433a08e2b2fb64018c49e1c8f799d3706f500484e00b850e5b5777",
+        "ce/pg5r/random_gain_contrast.83.pt": "f5e822f8621924e0bae657bfde31f97cb089974dae58212510a1b9ec3a267cdc",
+        "ce/pg5r/summary.json": "d31d1832f9b504abbf889dd450fafa3c9f2d314a6a62976165de536c671d0eb0"
+      },
+      "bytes": [
+        20081,
+        20081,
+        20081
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa12_axes",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "primary",
+      "roles": [
+        "address"
+      ],
+      "inputs": [
+        "ce/fiqa12/axes.81.pt",
+        "ce/fiqa12/axes.82.pt",
+        "ce/fiqa12/axes.83.pt",
+        "ce/fiqa12/summary.json",
+        "ce/fiqa12/pairs.jsonl",
+        "ce/fiqa12/schedule.81.json",
+        "ce/fiqa12/schedule.82.json",
+        "ce/fiqa12/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa12/axes.81.pt": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+        "ce/fiqa12/axes.82.pt": "ffe79bc9e731fb06f267ca65eecb7d3f8e53c7a663454b98678dc38c12054ee1",
+        "ce/fiqa12/axes.83.pt": "5e05fe2c4e1cc3a6ee30f976bcf66f08857fb2e304095ebce00b22dbda613cc6",
+        "ce/fiqa12/summary.json": "a0675ba70cb5d06cc09ea1903f463da6d0a6c0e7f7362b9f0b3b3aa192181f19"
+      },
+      "bytes": [
+        364007,
+        364007,
+        364007
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa11r_lora",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "lora_control",
+      "roles": [
+        "lora"
+      ],
+      "inputs": [
+        "ce/fiqa11r/lora.81.pt",
+        "ce/fiqa11r/lora.82.pt",
+        "ce/fiqa11r/lora.83.pt",
+        "ce/fiqa11r/summary.json",
+        "ce/fiqa11r/pairs.jsonl",
+        "ce/fiqa11r/schedule.81.json",
+        "ce/fiqa11r/schedule.82.json",
+        "ce/fiqa11r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa11r/lora.81.pt": "3a62f26214efef91b84c85fdf3f0f3b3e3edffcf531ee7e8b7ffbe501a858570",
+        "ce/fiqa11r/lora.82.pt": "51fba221438bdac073b7797c49feceb3c7651c90bbbd555c26b45b3514e1d26d",
+        "ce/fiqa11r/lora.83.pt": "607426c935e215de0315d5882315dd0fb8fe110322a2876abae71e2c9512aeef",
+        "ce/fiqa11r/summary.json": "dceab84fd0e2135b8cf24bdbeed9eafe1d9dd93479224e6a0fd13f4ce3ced7a4"
+      },
+      "bytes": [
+        988658,
+        988658,
+        988658
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa11r_axes_random",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "matched_control",
+      "roles": [
+        "control",
+        "matched:ce/fiqa11r/axes_random"
+      ],
+      "inputs": [
+        "ce/fiqa11r/axes_random.81.pt",
+        "ce/fiqa11r/axes_random.82.pt",
+        "ce/fiqa11r/axes_random.83.pt",
+        "ce/fiqa11r/summary.json",
+        "ce/fiqa11r/pairs.jsonl",
+        "ce/fiqa11r/schedule.81.json",
+        "ce/fiqa11r/schedule.82.json",
+        "ce/fiqa11r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa11r/axes_random.81.pt": "fc3cd8676eb5f04733f8a5901d7862a51546025d42b16d0244f51c16876702f5",
+        "ce/fiqa11r/axes_random.82.pt": "d9472f75f2504fdf447fc96f429d0d11507c42ef21a5ba230da7e64114fbd15c",
+        "ce/fiqa11r/axes_random.83.pt": "517c0849adedcd30b69c72b924f8cac0a735ffb18731a7ba872ca3a74d87c532",
+        "ce/fiqa11r/summary.json": "dceab84fd0e2135b8cf24bdbeed9eafe1d9dd93479224e6a0fd13f4ce3ced7a4"
+      },
+      "bytes": [
+        181914,
+        181914,
+        181914
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa11r_axes",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "exploratory_quarter",
+        "matched:ce/fiqa11r/axes"
+      ],
+      "inputs": [
+        "ce/fiqa11r/axes.81.pt",
+        "ce/fiqa11r/axes.82.pt",
+        "ce/fiqa11r/axes.83.pt",
+        "ce/fiqa11r/summary.json",
+        "ce/fiqa11r/pairs.jsonl",
+        "ce/fiqa11r/schedule.81.json",
+        "ce/fiqa11r/schedule.82.json",
+        "ce/fiqa11r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa11r/axes.81.pt": "60cf9d80ceb4a15d2a30808438c87c8a567b2d1ff1b2a62682496a14fcbe28f0",
+        "ce/fiqa11r/axes.82.pt": "bd77627eee80d63d6271bf7beba2eaa160769e7509dd9fc2504cf530f7c60186",
+        "ce/fiqa11r/axes.83.pt": "959649151c902557756ddfca2abc760b8544d6046cf987f70e3c776ff7b8a1fe",
+        "ce/fiqa11r/summary.json": "dceab84fd0e2135b8cf24bdbeed9eafe1d9dd93479224e6a0fd13f4ce3ced7a4"
+      },
+      "bytes": [
+        181907,
+        181907,
+        181907
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg5r_address_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg5r/address_contrast"
+      ],
+      "inputs": [
+        "ce/pg5r/address_contrast.81.pt",
+        "ce/pg5r/address_contrast.82.pt",
+        "ce/pg5r/address_contrast.83.pt",
+        "ce/pg5r/summary.json",
+        "ce/pg5r/pairs.jsonl",
+        "ce/pg5r/schedule.81.json",
+        "ce/pg5r/schedule.82.json",
+        "ce/pg5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg5r/address_contrast.81.pt": "aeb44465620dea239d8b07a3bd83e24e77c18129ccf48c020c4e91992915b8bc",
+        "ce/pg5r/address_contrast.82.pt": "07133c4dfd89d7c7192637160502a3a1138a4719945fe1c0eb2f761b2236df43",
+        "ce/pg5r/address_contrast.83.pt": "31d3b93b78ca7f141af2d8baf015c7b4bda3a3eaaa3be553897f7713a764b9bb",
+        "ce/pg5r/summary.json": "d31d1832f9b504abbf889dd450fafa3c9f2d314a6a62976165de536c671d0eb0"
+      },
+      "bytes": [
+        18657,
+        18657,
+        18657
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg5r_gain_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg5r/gain_contrast"
+      ],
+      "inputs": [
+        "ce/pg5r/gain_contrast.81.pt",
+        "ce/pg5r/gain_contrast.82.pt",
+        "ce/pg5r/gain_contrast.83.pt",
+        "ce/pg5r/summary.json",
+        "ce/pg5r/pairs.jsonl",
+        "ce/pg5r/schedule.81.json",
+        "ce/pg5r/schedule.82.json",
+        "ce/pg5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg5r/gain_contrast.81.pt": "d03a7389ce9e3be6a2c179769665553dabb54448079125e04b2a120b141a20b3",
+        "ce/pg5r/gain_contrast.82.pt": "db35599f94970cbcc0c0ab2ff5648ba7aca86922ada1646a9a715eeef68c83c4",
+        "ce/pg5r/gain_contrast.83.pt": "f71d97209e655e0a57e419fb03f328b06f6d1bc729d401e2f60326608264d646",
+        "ce/pg5r/summary.json": "d31d1832f9b504abbf889dd450fafa3c9f2d314a6a62976165de536c671d0eb0"
+      },
+      "bytes": [
+        18652,
+        18652,
+        18652
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg5r_random_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg5r/random_contrast"
+      ],
+      "inputs": [
+        "ce/pg5r/random_contrast.81.pt",
+        "ce/pg5r/random_contrast.82.pt",
+        "ce/pg5r/random_contrast.83.pt",
+        "ce/pg5r/summary.json",
+        "ce/pg5r/pairs.jsonl",
+        "ce/pg5r/schedule.81.json",
+        "ce/pg5r/schedule.82.json",
+        "ce/pg5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg5r/random_contrast.81.pt": "9a6b9a658e1b60248f6f768b724537007a3332711607f498af25db9d8bb4fa6b",
+        "ce/pg5r/random_contrast.82.pt": "e15eb8d7932013fc6a149e756f432bbb8339e1bae4cabef917114421b2ad144c",
+        "ce/pg5r/random_contrast.83.pt": "e511d4b8cf7e75e287b570612b0ea521cda5edb065bc7e3f7a49595f5f716724",
+        "ce/pg5r/summary.json": "d31d1832f9b504abbf889dd450fafa3c9f2d314a6a62976165de536c671d0eb0"
+      },
+      "bytes": [
+        18656,
+        18656,
+        18656
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg9_paired",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg9/paired"
+      ],
+      "inputs": [
+        "ce/pg9/paired.81.pt",
+        "ce/pg9/paired.82.pt",
+        "ce/pg9/paired.83.pt",
+        "ce/pg9/summary.json",
+        "ce/pg9/pairs.jsonl",
+        "ce/pg9/schedule.81.json",
+        "ce/pg9/schedule.82.json",
+        "ce/pg9/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg9/paired.81.pt": "3aa82644c3a422a7cdf2fd9eb8fdc218027a06d4dad47a5386dfe0f3aeb9b12f",
+        "ce/pg9/paired.82.pt": "ff503e4c3e1b63200ebf1551431d8b26bbcf18c6d9ff377adf61a1396ba35915",
+        "ce/pg9/paired.83.pt": "8b42bf60e7c652b34bc27d1e351d795d800645c7bd0c69922ebfd479b3ed7907",
+        "ce/pg9/summary.json": "bcbbf06e7c3598f123b3791a29bfc679ef1229b10e8a7c0d59780cd651a0ac72"
+      },
+      "bytes": [
+        331283,
+        331283,
+        331283
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg9_independent",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg9/independent"
+      ],
+      "inputs": [
+        "ce/pg9/independent.81.pt",
+        "ce/pg9/independent.82.pt",
+        "ce/pg9/independent.83.pt",
+        "ce/pg9/summary.json",
+        "ce/pg9/pairs.jsonl",
+        "ce/pg9/schedule.81.json",
+        "ce/pg9/schedule.82.json",
+        "ce/pg9/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg9/independent.81.pt": "4e023475e761bc6e245288925d4d26f39a356816b0f66788b41887fd1e192ba6",
+        "ce/pg9/independent.82.pt": "122c06861d2bd9f250a3ce2abe5a00b3b19964a41acdd33141e1bb7088048f0b",
+        "ce/pg9/independent.83.pt": "821b19ae97c0432c8ab817ab8e8fe9eef7a4d40bbdb311bdb844fb0e89063d49",
+        "ce/pg9/summary.json": "bcbbf06e7c3598f123b3791a29bfc679ef1229b10e8a7c0d59780cd651a0ac72"
+      },
+      "bytes": [
+        329489,
+        329489,
+        329489
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg9_lora",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg9/lora"
+      ],
+      "inputs": [
+        "ce/pg9/lora.81.pt",
+        "ce/pg9/lora.82.pt",
+        "ce/pg9/lora.83.pt",
+        "ce/pg9/summary.json",
+        "ce/pg9/pairs.jsonl",
+        "ce/pg9/schedule.81.json",
+        "ce/pg9/schedule.82.json",
+        "ce/pg9/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg9/lora.81.pt": "91a405a4f824794e0a6136694f1bcd530f394b85da8a19b0cbe2132b792f8698",
+        "ce/pg9/lora.82.pt": "08f4efe5fba533e63c4c4310a536252195276de9f747811cbefc71c0af8a7a99",
+        "ce/pg9/lora.83.pt": "6fb9b07c7338b2ed9ea557a717dea8d5510449465eec2fe17898c9da441bf96f",
+        "ce/pg9/summary.json": "bcbbf06e7c3598f123b3791a29bfc679ef1229b10e8a7c0d59780cd651a0ac72"
+      },
+      "bytes": [
+        329746,
+        329746,
+        329746
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa5r_address_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa5r/address_contrast"
+      ],
+      "inputs": [
+        "ce/fiqa5r/address_contrast.81.pt",
+        "ce/fiqa5r/address_contrast.82.pt",
+        "ce/fiqa5r/address_contrast.83.pt",
+        "ce/fiqa5r/summary.json",
+        "ce/fiqa5r/pairs.jsonl",
+        "ce/fiqa5r/schedule.81.json",
+        "ce/fiqa5r/schedule.82.json",
+        "ce/fiqa5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa5r/address_contrast.81.pt": "01aab15497d4d6ed4ca46281cc83b356676f96d26a9af2125175c5e6797708da",
+        "ce/fiqa5r/address_contrast.82.pt": "38d9495cb86f3d02f8ea5e8f89e0b322b34e08579cfb6d5ef33a2e6f2bc58422",
+        "ce/fiqa5r/address_contrast.83.pt": "f5578e8e293b5dd173b90d3237bba6a664431b222a7424e71208800e70c353ad",
+        "ce/fiqa5r/summary.json": "09f2f6fb20ab23d713634e87ea03b35c7e0fd613e609690a10fe38a7c41a31c5"
+      },
+      "bytes": [
+        18659,
+        18659,
+        18659
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa5r_gain_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa5r/gain_contrast"
+      ],
+      "inputs": [
+        "ce/fiqa5r/gain_contrast.81.pt",
+        "ce/fiqa5r/gain_contrast.82.pt",
+        "ce/fiqa5r/gain_contrast.83.pt",
+        "ce/fiqa5r/summary.json",
+        "ce/fiqa5r/pairs.jsonl",
+        "ce/fiqa5r/schedule.81.json",
+        "ce/fiqa5r/schedule.82.json",
+        "ce/fiqa5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa5r/gain_contrast.81.pt": "047a77e80f92f479084839c8b1dd886fdd7f9309aa8393f70224f2d5c0b0254e",
+        "ce/fiqa5r/gain_contrast.82.pt": "eb6b8d7af1d941ff4bad330b242a9ae3b1f45ed8cb6dd468d9dadbbeffae06ac",
+        "ce/fiqa5r/gain_contrast.83.pt": "d28aa45359f7d16d3109636eb5bb84323f83d96929508715a5af21a32f82f048",
+        "ce/fiqa5r/summary.json": "09f2f6fb20ab23d713634e87ea03b35c7e0fd613e609690a10fe38a7c41a31c5"
+      },
+      "bytes": [
+        18654,
+        18654,
+        18654
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa5r_random_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa5r/random_contrast"
+      ],
+      "inputs": [
+        "ce/fiqa5r/random_contrast.81.pt",
+        "ce/fiqa5r/random_contrast.82.pt",
+        "ce/fiqa5r/random_contrast.83.pt",
+        "ce/fiqa5r/summary.json",
+        "ce/fiqa5r/pairs.jsonl",
+        "ce/fiqa5r/schedule.81.json",
+        "ce/fiqa5r/schedule.82.json",
+        "ce/fiqa5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa5r/random_contrast.81.pt": "fbf826bc02d11d533bce797998fe649cc58caf95715cb189db12566bac97d5f9",
+        "ce/fiqa5r/random_contrast.82.pt": "6118e8e284a8b546933b9914c6c137ba93eb66d98c00fda967a78251c47db0c4",
+        "ce/fiqa5r/random_contrast.83.pt": "41c7799b035e1f88aef1874a49959093bda56dfc2142ef440e7981a758113145",
+        "ce/fiqa5r/summary.json": "09f2f6fb20ab23d713634e87ea03b35c7e0fd613e609690a10fe38a7c41a31c5"
+      },
+      "bytes": [
+        18658,
+        18658,
+        18658
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa9_paired",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa9/paired"
+      ],
+      "inputs": [
+        "ce/fiqa9/paired.81.pt",
+        "ce/fiqa9/paired.82.pt",
+        "ce/fiqa9/paired.83.pt",
+        "ce/fiqa9/summary.json",
+        "ce/fiqa9/pairs.jsonl",
+        "ce/fiqa9/schedule.81.json",
+        "ce/fiqa9/schedule.82.json",
+        "ce/fiqa9/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa9/paired.81.pt": "d5f2dab1e94fc88b1319c6bc67eac3564d2ea5e1616cc6b7d56e1d6873d90b64",
+        "ce/fiqa9/paired.82.pt": "b6aaa0dc33fe57e475a0c8abc46e3542a63d035dde3711537c11029b18932440",
+        "ce/fiqa9/paired.83.pt": "2acfc39f8ba55dc4e618c167acc329301e089f79cfd58fe603bb672a7113183a",
+        "ce/fiqa9/summary.json": "3b3fd273b23eb5641259b04451c6b26e329928724166b9b4b821af6c7e908ee3"
+      },
+      "bytes": [
+        331285,
+        331285,
+        331285
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa9_independent",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa9/independent"
+      ],
+      "inputs": [
+        "ce/fiqa9/independent.81.pt",
+        "ce/fiqa9/independent.82.pt",
+        "ce/fiqa9/independent.83.pt",
+        "ce/fiqa9/summary.json",
+        "ce/fiqa9/pairs.jsonl",
+        "ce/fiqa9/schedule.81.json",
+        "ce/fiqa9/schedule.82.json",
+        "ce/fiqa9/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa9/independent.81.pt": "1a64ebe4978c61240d1c670fa38bac7ec30f5b45ef1ae75c42ecc128cca4542a",
+        "ce/fiqa9/independent.82.pt": "2f256b1e875ea5322e9b54a0f6d2bf2e3fb7f5d217c79caae4d7154bd8000bb1",
+        "ce/fiqa9/independent.83.pt": "23a23a9a24c4c244c538a22ae3359dc05171bf59f3deaa6fa8d350dc84d0f8e6",
+        "ce/fiqa9/summary.json": "3b3fd273b23eb5641259b04451c6b26e329928724166b9b4b821af6c7e908ee3"
+      },
+      "bytes": [
+        329491,
+        329491,
+        329491
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa9_lora",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa9/lora"
+      ],
+      "inputs": [
+        "ce/fiqa9/lora.81.pt",
+        "ce/fiqa9/lora.82.pt",
+        "ce/fiqa9/lora.83.pt",
+        "ce/fiqa9/summary.json",
+        "ce/fiqa9/pairs.jsonl",
+        "ce/fiqa9/schedule.81.json",
+        "ce/fiqa9/schedule.82.json",
+        "ce/fiqa9/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa9/lora.81.pt": "78470afb0599c59f800f8152ba68e44e933ff331b54cd301df9653b19bfac660",
+        "ce/fiqa9/lora.82.pt": "f0a7f9def7c33a16f245aa90f3b813ef84825ad1e64288b5948f683f600372e8",
+        "ce/fiqa9/lora.83.pt": "e6fdfab08b97f26bd875a0ad10eb0757de83d6a165c041efd079a8ce1181eb19",
+        "ce/fiqa9/summary.json": "3b3fd273b23eb5641259b04451c6b26e329928724166b9b4b821af6c7e908ee3"
+      },
+      "bytes": [
+        329748,
+        329748,
+        329748
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg4_scale",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg4/scale"
+      ],
+      "inputs": [
+        "ce/pg4/scale.81.pt",
+        "ce/pg4/scale.82.pt",
+        "ce/pg4/scale.83.pt",
+        "ce/pg4/summary.json",
+        "ce/pg4/pairs.jsonl",
+        "ce/pg4/schedule.81.json",
+        "ce/pg4/schedule.82.json",
+        "ce/pg4/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg4/scale.81.pt": "3056f0a9af24eee5711090676b1340dd9129d7b8640bc4e378d934c3e8973c8b",
+        "ce/pg4/scale.82.pt": "6cee7d5205edc822f4f5a9022b5d55f51fb360a657fa6c0c0265c94e0f642bdf",
+        "ce/pg4/scale.83.pt": "0042371746d5f5628ca7eb2aee021e778d04d370465e891da51ba2c657e0f969",
+        "ce/pg4/summary.json": "46274200c020c08434525d15f283e7eff8c9843c19e5c73bf82f8a60d21d7f96"
+      },
+      "bytes": [
+        33613,
+        33613,
+        33613
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_pg4_shift",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "pg",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/pg4/shift"
+      ],
+      "inputs": [
+        "ce/pg4/shift.81.pt",
+        "ce/pg4/shift.82.pt",
+        "ce/pg4/shift.83.pt",
+        "ce/pg4/summary.json",
+        "ce/pg4/pairs.jsonl",
+        "ce/pg4/schedule.81.json",
+        "ce/pg4/schedule.82.json",
+        "ce/pg4/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/pg4/shift.81.pt": "f148728a26104053e39459d634e55876713a72f4592681983b38c54af05d6e1a",
+        "ce/pg4/shift.82.pt": "da6ae740143ed07edd6157cc2839cdc737ff59aed8dab238ef0eb5c90717a9c4",
+        "ce/pg4/shift.83.pt": "6c5a5bdd45bd06df1f6a41c63d9048ecd4d53095a76122ffe65d0576d1fae026",
+        "ce/pg4/summary.json": "46274200c020c08434525d15f283e7eff8c9843c19e5c73bf82f8a60d21d7f96"
+      },
+      "bytes": [
+        9037,
+        9037,
+        9037
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa6r_axes_only",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa6r/axes_only",
+        "exploratory_fp16_source"
+      ],
+      "inputs": [
+        "ce/fiqa6r/axes_only.81.pt",
+        "ce/fiqa6r/axes_only.82.pt",
+        "ce/fiqa6r/axes_only.83.pt",
+        "ce/fiqa6r/summary.json",
+        "ce/fiqa6r/pairs.jsonl",
+        "ce/fiqa6r/schedule.81.json",
+        "ce/fiqa6r/schedule.82.json",
+        "ce/fiqa6r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa6r/axes_only.81.pt": "036c93b2340a7ab34d408a40268279a27247611f2b4a34486a6e5f284bea76e9",
+        "ce/fiqa6r/axes_only.82.pt": "4f2bf4e004f7bc6e96b95f425932c244723ca5eab26713a60a80e7d54ba83155",
+        "ce/fiqa6r/axes_only.83.pt": "5591684ae376074516ab4090187f8de9259354f7037fa7038706eb310507a12a",
+        "ce/fiqa6r/summary.json": "a55587d881b1bd6a2013d78884e1cb7c9ea5082b332c1146b2035aec6357dcb6"
+      },
+      "bytes": [
+        177448,
+        177448,
+        177448
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa6r_lora",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa6r/lora",
+        "exploratory_fp16_source"
+      ],
+      "inputs": [
+        "ce/fiqa6r/lora.81.pt",
+        "ce/fiqa6r/lora.82.pt",
+        "ce/fiqa6r/lora.83.pt",
+        "ce/fiqa6r/summary.json",
+        "ce/fiqa6r/pairs.jsonl",
+        "ce/fiqa6r/schedule.81.json",
+        "ce/fiqa6r/schedule.82.json",
+        "ce/fiqa6r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa6r/lora.81.pt": "09f4627257ddc7a4bdf4264fbb65baf0d9e64424f7a9d61ab9c94f4e9b3cb724",
+        "ce/fiqa6r/lora.82.pt": "78413652aa903bba0519c0fc9a1d99ef64c8dc503a33b2d14a7cf73be2eb9195",
+        "ce/fiqa6r/lora.83.pt": "12cddf91db1050e7b26904a8da87ac969c07fc06a4c249c491d4502657a543b8",
+        "ce/fiqa6r/summary.json": "a55587d881b1bd6a2013d78884e1cb7c9ea5082b332c1146b2035aec6357dcb6"
+      },
+      "bytes": [
+        988658,
+        988658,
+        988658
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa11r_axes_only",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa11r/axes_only"
+      ],
+      "inputs": [
+        "ce/fiqa11r/axes_only.81.pt",
+        "ce/fiqa11r/axes_only.82.pt",
+        "ce/fiqa11r/axes_only.83.pt",
+        "ce/fiqa11r/summary.json",
+        "ce/fiqa11r/pairs.jsonl",
+        "ce/fiqa11r/schedule.81.json",
+        "ce/fiqa11r/schedule.82.json",
+        "ce/fiqa11r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa11r/axes_only.81.pt": "529e29fa595d964ba0a7da8e75b8ad1b5418d078bf52c68158f8f88f94957fdf",
+        "ce/fiqa11r/axes_only.82.pt": "62b89816f3980b42242b8d373ea8dd060be9fa48a6d9b4e3d614871a852c4040",
+        "ce/fiqa11r/axes_only.83.pt": "4944d6de32ef9e105390e1eef128ff898bae500c8bb52c10710cf79b3955a08d",
+        "ce/fiqa11r/summary.json": "dceab84fd0e2135b8cf24bdbeed9eafe1d9dd93479224e6a0fd13f4ce3ced7a4"
+      },
+      "bytes": [
+        177448,
+        177448,
+        177448
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa12_axes_only",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa12/axes_only"
+      ],
+      "inputs": [
+        "ce/fiqa12/axes_only.81.pt",
+        "ce/fiqa12/axes_only.82.pt",
+        "ce/fiqa12/axes_only.83.pt",
+        "ce/fiqa12/summary.json",
+        "ce/fiqa12/pairs.jsonl",
+        "ce/fiqa12/schedule.81.json",
+        "ce/fiqa12/schedule.82.json",
+        "ce/fiqa12/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa12/axes_only.81.pt": "263e7c0cc364f013ded039772abe8f6a9acab96a81baf6f7344637344d184d91",
+        "ce/fiqa12/axes_only.82.pt": "c70a6ef47fd78b474b46bd5a0ad1607e7f38f5419590e8bb7c0383f21c76e684",
+        "ce/fiqa12/axes_only.83.pt": "a04fdea2c5a585eb0f46359c2f49f68ab0aac02eeec43f5fd53bcfe9a0485114",
+        "ce/fiqa12/summary.json": "a0675ba70cb5d06cc09ea1903f463da6d0a6c0e7f7362b9f0b3b3aa192181f19"
+      },
+      "bytes": [
+        355120,
+        355120,
+        355120
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa12_scale",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa12/scale"
+      ],
+      "inputs": [
+        "ce/fiqa12/scale.81.pt",
+        "ce/fiqa12/scale.82.pt",
+        "ce/fiqa12/scale.83.pt",
+        "ce/fiqa12/summary.json",
+        "ce/fiqa12/pairs.jsonl",
+        "ce/fiqa12/schedule.81.json",
+        "ce/fiqa12/schedule.82.json",
+        "ce/fiqa12/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa12/scale.81.pt": "ebe7ffd96f7df9a269d52e8b0b6f2800b352053c4d81ba9ae8ca6a53231de4c5",
+        "ce/fiqa12/scale.82.pt": "87d9df9ddddbabae9dcea1fb75f01ae0cd5c788b4a56f56debf00fa6ce46b20c",
+        "ce/fiqa12/scale.83.pt": "5e8da6dee97db8d14bc95a3c40d74fb1d046840284e8a39c1eb10b47b677a0b2",
+        "ce/fiqa12/summary.json": "a0675ba70cb5d06cc09ea1903f463da6d0a6c0e7f7362b9f0b3b3aa192181f19"
+      },
+      "bytes": [
+        199455,
+        199455,
+        199455
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa12_lora",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa12/lora"
+      ],
+      "inputs": [
+        "ce/fiqa12/lora.81.pt",
+        "ce/fiqa12/lora.82.pt",
+        "ce/fiqa12/lora.83.pt",
+        "ce/fiqa12/summary.json",
+        "ce/fiqa12/pairs.jsonl",
+        "ce/fiqa12/schedule.81.json",
+        "ce/fiqa12/schedule.82.json",
+        "ce/fiqa12/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa12/lora.81.pt": "66ee873f5d881c8bc423b4da220461a4ef556a8ba0999e087545c8e6cdfa4b18",
+        "ce/fiqa12/lora.82.pt": "ff8043b62a282e56e525b81e6665e25f15478acef1fda37c4f9dcc657a783e06",
+        "ce/fiqa12/lora.83.pt": "5576d1a373d1fd1e146a303887cb0eefd511c9c01160d62c22e45815c2f14560",
+        "ce/fiqa12/summary.json": "a0675ba70cb5d06cc09ea1903f463da6d0a6c0e7f7362b9f0b3b3aa192181f19"
+      },
+      "bytes": [
+        1977554,
+        1977554,
+        1977554
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa12_axes_random",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa12/axes_random"
+      ],
+      "inputs": [
+        "ce/fiqa12/axes_random.81.pt",
+        "ce/fiqa12/axes_random.82.pt",
+        "ce/fiqa12/axes_random.83.pt",
+        "ce/fiqa12/summary.json",
+        "ce/fiqa12/pairs.jsonl",
+        "ce/fiqa12/schedule.81.json",
+        "ce/fiqa12/schedule.82.json",
+        "ce/fiqa12/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa12/axes_random.81.pt": "0ca0883062bf57d9fa6c2f95e34caf619ebf8bacb28fb7df4c08cbf64ddbf7db",
+        "ce/fiqa12/axes_random.82.pt": "99d523cc3f6cf8708f3fe49278b5601cde231b03cdd1f428e96d914b62bd31f2",
+        "ce/fiqa12/axes_random.83.pt": "f7f7e1b828aa22f0ffc2570123a7f0831ef9900da7fc6dc704fbe8465469962a",
+        "ce/fiqa12/summary.json": "a0675ba70cb5d06cc09ea1903f463da6d0a6c0e7f7362b9f0b3b3aa192181f19"
+      },
+      "bytes": [
+        364014,
+        364014,
+        364014
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa5r_both_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "additional_confirmatory",
+      "roles": [
+        "matched:ce/fiqa5r/both_contrast",
+        "secondary_english_interaction"
+      ],
+      "inputs": [
+        "ce/fiqa5r/both_contrast.81.pt",
+        "ce/fiqa5r/both_contrast.82.pt",
+        "ce/fiqa5r/both_contrast.83.pt",
+        "ce/fiqa5r/summary.json",
+        "ce/fiqa5r/pairs.jsonl",
+        "ce/fiqa5r/schedule.81.json",
+        "ce/fiqa5r/schedule.82.json",
+        "ce/fiqa5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa5r/both_contrast.81.pt": "1de40a66e4c4a454fb355798c2e9b9a4dfecdaf512a82e37304c428ee094d2d4",
+        "ce/fiqa5r/both_contrast.82.pt": "3c03dad7fab3e6e7c3167dfbc6cc40ce2722a1954eeb89decb9134c14e2194db",
+        "ce/fiqa5r/both_contrast.83.pt": "069203b8c753d86d3068b31f305cca0616595478c89f996801cdd65e181801cf",
+        "ce/fiqa5r/summary.json": "09f2f6fb20ab23d713634e87ea03b35c7e0fd613e609690a10fe38a7c41a31c5"
+      },
+      "bytes": [
+        20076,
+        20076,
+        20076
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa5r_random_gain_contrast",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "matched:ce/fiqa5r/random_gain_contrast",
+        "exploratory_random_interaction"
+      ],
+      "inputs": [
+        "ce/fiqa5r/random_gain_contrast.81.pt",
+        "ce/fiqa5r/random_gain_contrast.82.pt",
+        "ce/fiqa5r/random_gain_contrast.83.pt",
+        "ce/fiqa5r/summary.json",
+        "ce/fiqa5r/pairs.jsonl",
+        "ce/fiqa5r/schedule.81.json",
+        "ce/fiqa5r/schedule.82.json",
+        "ce/fiqa5r/schedule.83.json"
+      ],
+      "sha256": {
+        "ce/fiqa5r/random_gain_contrast.81.pt": "5df5961922823b5c0cb43381e671d0a5e10f983449e5c62d1d3fcc33aa6093c6",
+        "ce/fiqa5r/random_gain_contrast.82.pt": "dea07efd2fb41994e233599d032622aba06a46c21a439a49d7647dce6c455dd4",
+        "ce/fiqa5r/random_gain_contrast.83.pt": "d483b160484d35c1bebf5c949eb0f8e8e3f033f98f625789d20709c18b153a4f",
+        "ce/fiqa5r/summary.json": "09f2f6fb20ab23d713634e87ea03b35c7e0fd613e609690a10fe38a7c41a31c5"
+      },
+      "bytes": [
+        20083,
+        20083,
+        20083
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa6r_axes_only_q2",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "exploratory_q2"
+      ],
+      "inputs": [
+        "ce/qpack/fiqa6r/axes_only.81.q2.pt",
+        "ce/qpack/fiqa6r/axes_only.82.q2.pt",
+        "ce/qpack/fiqa6r/axes_only.83.q2.pt",
+        "ce/qpack/pack.json"
+      ],
+      "sha256": {
+        "ce/qpack/fiqa6r/axes_only.81.q2.pt": "fbc36db40be5fce9ecaf8762ee4874c0cfd2f38999eb07528db6db48e7e0c005",
+        "ce/qpack/fiqa6r/axes_only.82.q2.pt": "bfdad9a9ae29d5b22c487035b909ca02de90b93b0ca47b4cfed1ce53e1ad60c6",
+        "ce/qpack/fiqa6r/axes_only.83.q2.pt": "0810df60fceaa4554d615615305b6b271c9dd8e2b437b6196d72f1be2f64192c",
+        "ce/qpack/pack.json": "74b5fc2524fccf7540aab38ff36e7b4460e17e42abec5df3b352405633239e1e"
+      },
+      "bytes": [
+        25677,
+        25677,
+        25677
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    },
+    {
+      "id": "ce_fiqa6r_lora_q2",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "map_domain": "fiqa",
+      "seeds": [
+        81,
+        82,
+        83
+      ],
+      "role": "exploratory",
+      "roles": [
+        "exploratory_q2"
+      ],
+      "inputs": [
+        "ce/qpack/fiqa6r/lora.81.q2.pt",
+        "ce/qpack/fiqa6r/lora.82.q2.pt",
+        "ce/qpack/fiqa6r/lora.83.q2.pt",
+        "ce/qpack/pack.json"
+      ],
+      "sha256": {
+        "ce/qpack/fiqa6r/lora.81.q2.pt": "7e9d36745f79ea32a567109b294d7b0990a4ff8d290777d2dc56c1bf1521c3b2",
+        "ce/qpack/fiqa6r/lora.82.q2.pt": "bb3bd07cffa9b1c2be86b8c6c219bbd05bef7e8e91a978988cfd2bde4af68a91",
+        "ce/qpack/fiqa6r/lora.83.q2.pt": "3e5cb3a8a0fac0b60fa05bc0f26c023a9551cd0041624696e84658c076a23cab",
+        "ce/qpack/pack.json": "74b5fc2524fccf7540aab38ff36e7b4460e17e42abec5df3b352405633239e1e"
+      },
+      "bytes": [
+        139811,
+        139811,
+        139811
+      ],
+      "comparison": "Same fixed indexes and query batches as ce_base; matched seed; evaluate both domains and EN/RU slices"
+    }
+  ],
+  "commands": [
+    "python -m mosaic8.train.swap --plan mosaic8/train/plans/ce_sequence.json --out ce/official --split test --labeled --repeats 20"
+  ],
+  "preview": "python -m mosaic8.train.swap --plan mosaic8/train/plans/ce_sequence.json --out ce/preview --repeats 20",
+  "protocol": "C/E: mean development nDCG@10 on fixed indexes across seeds 81,82,83, then Recall@50 then smaller actual map. Single primary and single LoRA per domain. Report mean within-query seed deltas, paired 95% cluster bootstrap and separate seed dispersion.",
+  "primary": {
+    "pg": {
+      "address": {
+        "domain": "pg",
+        "base": "BGE",
+        "run": "ce/pg5r",
+        "stem": "both_contrast",
+        "method": "both",
+        "role": "address",
+        "group": "contrast",
+        "ndcg10": 0.9025369614588116,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.010796274994888411,
+        "mean_seconds": 0.1807298666681163,
+        "bytes": 20074,
+        "n_dev": 64,
+        "n_docs": 12367,
+        "n_train": 264,
+        "steps": 36,
+        "maps": [
+          {
+            "seed": 81,
+            "path": "ce/pg5r/both_contrast.81.pt",
+            "sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+            "bytes": 20074,
+            "ndcg10": 0.9121662217392641,
+            "recall50": 1.0
+          },
+          {
+            "seed": 82,
+            "path": "ce/pg5r/both_contrast.82.pt",
+            "sha256": "912ded374c64c3ae92c6be411c3c7506266924f0063b286891acd8db370dfebe",
+            "bytes": 20074,
+            "ndcg10": 0.8908653958803792,
+            "recall50": 1.0
+          },
+          {
+            "seed": 83,
+            "path": "ce/pg5r/both_contrast.83.pt",
+            "sha256": "6672923e87311f1e19cae529ac5c969a032a57c5b888f5f099fc7f1fdaeca95f",
+            "bytes": 20074,
+            "ndcg10": 0.9045792667567915,
+            "recall50": 1.0
+          }
+        ],
+        "eval_sha256": [
+          "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+          "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+          "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9"
+        ],
+        "summary_sha256": "d31d1832f9b504abbf889dd450fafa3c9f2d314a6a62976165de536c671d0eb0"
+      },
+      "lora": {
+        "domain": "pg",
+        "base": "BGE",
+        "run": "ce/pg7",
+        "stem": "lora",
+        "method": "lora",
+        "role": "lora",
+        "group": "contiguous",
+        "ndcg10": 0.8977739749537934,
+        "recall50": 1.0,
+        "sd_ndcg10": 0.0,
+        "mean_seconds": 0.21074756667076144,
+        "bytes": 329746,
+        "n_dev": 64,
+        "n_docs": 12367,
+        "n_train": 264,
+        "steps": 36,
+        "maps": [
+          {
+            "seed": 81,
+            "path": "ce/pg7/lora.81.pt",
+            "sha256": "04284e95950930fa3a0b6d873d820d1e2b6c381dc5cccc0f7b17f28d496d49d4",
+            "bytes": 329746,
+            "ndcg10": 0.8977739749537934,
+            "recall50": 1.0
+          },
+          {
+            "seed": 82,
+            "path": "ce/pg7/lora.82.pt",
+            "sha256": "1f73c401a59c14a6192406c9ea8f7239e6debdd317e44dc66952cb5c7575fa83",
+            "bytes": 329746,
+            "ndcg10": 0.8977739749537934,
+            "recall50": 1.0
+          },
+          {
+            "seed": 83,
+            "path": "ce/pg7/lora.83.pt",
+            "sha256": "f189254796c2554006e32ff9cae1ead86996d0b40b260e1be095348e8d474016",
+            "bytes": 329746,
+            "ndcg10": 0.8977739749537934,
+            "recall50": 1.0
+          }
+        ],
+        "eval_sha256": [
+          "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+          "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+          "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9"
+        ],
+        "summary_sha256": "ee4875bd1e316e55beb763ff06d49b06717e2405873ac8493538076c9eb5f969"
+      }
+    },
+    "fiqa": {
+      "address": {
+        "domain": "fiqa",
+        "base": "BGE",
+        "run": "ce/fiqa12",
+        "stem": "axes",
+        "method": "axes",
+        "role": "address",
+        "group": "contiguous",
+        "ndcg10": 0.43257252301781707,
+        "recall50": 0.6866186443186443,
+        "sd_ndcg10": 0.002710944520593427,
+        "mean_seconds": 15.120576433337797,
+        "bytes": 364007,
+        "n_dev": 500,
+        "n_docs": 57638,
+        "n_train": 5500,
+        "steps": 448,
+        "maps": [
+          {
+            "seed": 81,
+            "path": "ce/fiqa12/axes.81.pt",
+            "sha256": "a2f3a96c969634ae9bd7cfbfe0ca6bbe162e28678c4cda2a56494ec5904db5bc",
+            "bytes": 364007,
+            "ndcg10": 0.43170186243815556,
+            "recall50": 0.6843495559995559
+          },
+          {
+            "seed": 82,
+            "path": "ce/fiqa12/axes.82.pt",
+            "sha256": "ffe79bc9e731fb06f267ca65eecb7d3f8e53c7a663454b98678dc38c12054ee1",
+            "bytes": 364007,
+            "ndcg10": 0.4356118277334061,
+            "recall50": 0.6864734876234876
+          },
+          {
+            "seed": 83,
+            "path": "ce/fiqa12/axes.83.pt",
+            "sha256": "5e05fe2c4e1cc3a6ee30f976bcf66f08857fb2e304095ebce00b22dbda613cc6",
+            "bytes": 364007,
+            "ndcg10": 0.4304038788818896,
+            "recall50": 0.6890328893328893
+          }
+        ],
+        "eval_sha256": [
+          "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+          "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+          "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c"
+        ],
+        "summary_sha256": "a0675ba70cb5d06cc09ea1903f463da6d0a6c0e7f7362b9f0b3b3aa192181f19"
+      },
+      "lora": {
+        "domain": "fiqa",
+        "base": "BGE",
+        "run": "ce/fiqa11r",
+        "stem": "lora",
+        "method": "lora",
+        "role": "lora",
+        "group": "contiguous",
+        "ndcg10": 0.433083253259887,
+        "recall50": 0.6887006549006549,
+        "sd_ndcg10": 0.0011555817596519112,
+        "mean_seconds": 5.053305899996,
+        "bytes": 988658,
+        "n_dev": 500,
+        "n_docs": 57638,
+        "n_train": 5500,
+        "steps": 336,
+        "maps": [
+          {
+            "seed": 81,
+            "path": "ce/fiqa11r/lora.81.pt",
+            "sha256": "3a62f26214efef91b84c85fdf3f0f3b3e3edffcf531ee7e8b7ffbe501a858570",
+            "bytes": 988658,
+            "ndcg10": 0.43186098811186896,
+            "recall50": 0.6878147574647575
+          },
+          {
+            "seed": 82,
+            "path": "ce/fiqa11r/lora.82.pt",
+            "sha256": "51fba221438bdac073b7797c49feceb3c7651c90bbbd555c26b45b3514e1d26d",
+            "bytes": 988658,
+            "ndcg10": 0.4332307910386323,
+            "recall50": 0.689251936951937
+          },
+          {
+            "seed": 83,
+            "path": "ce/fiqa11r/lora.83.pt",
+            "sha256": "607426c935e215de0315d5882315dd0fb8fe110322a2876abae71e2c9512aeef",
+            "bytes": 988658,
+            "ndcg10": 0.43415798062915967,
+            "recall50": 0.6890352702852702
+          }
+        ],
+        "eval_sha256": [
+          "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+          "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+          "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c"
+        ],
+        "summary_sha256": "dceab84fd0e2135b8cf24bdbeed9eafe1d9dd93479224e6a0fd13f4ce3ced7a4"
+      }
+    }
+  },
+  "sequence_sha256": "2270cda4cb27d9c727d2482e1b10ef6e431465a8a00de9a60d6389199ccc0b9d",
+  "additional_confirmatory": "CE5r both_contrast EN interaction on both domains as stated in ADDENDUM.md. Include both terms, returns, Recall@50, BGE and dispersion. Additional role applies even to a primary map.",
+  "exploratory": "CE5r random_gain_contrast interaction and difference of interactions. Equal-size paired vs independent vs LoRA. All other auxiliary controls and language slices.",
+  "q2": "Exploratory FiQA CE6r axes_only and LoRA, Q2 vs respective FP16, Q2 pair and all vs ce_base. Same fixed index. Report both metrics with paired intervals. Q2 stored only; decode on CPU then bake ordinary FP16.",
+  "repeats": "Return to each PG map after swapping in the FiQA map, including both matched CE5r cycles. Return to BGE last. Exclude repeated runs from statistical counts."
+}

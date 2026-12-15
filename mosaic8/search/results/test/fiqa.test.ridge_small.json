@@ -1,0 +1,173 @@
+{
+  "all": {
+    "n": 648,
+    "families": 648,
+    "ndcg10": {
+      "base": 0.39276523920820083,
+      "candidate": 0.4022557797669638,
+      "base_seeds": [
+        0.39276523920820083
+      ],
+      "candidate_seeds": [
+        0.4022557797669638
+      ],
+      "delta": 0.009490540558763028,
+      "ci95": [
+        0.005690634354171778,
+        0.013459227158015896
+      ],
+      "wins": 107,
+      "losses": 47
+    },
+    "recall50": {
+      "base": 0.6384871558482669,
+      "candidate": 0.6485179258327406,
+      "base_seeds": [
+        0.6384871558482669
+      ],
+      "candidate_seeds": [
+        0.6485179258327406
+      ],
+      "delta": 0.010030769984473687,
+      "ci95": [
+        0.003663010728982949,
+        0.01718847981579462
+      ],
+      "wins": 26,
+      "losses": 7
+    }
+  },
+  "wins": [
+    {
+      "id": "5085",
+      "query": "What is vested stock and yearly dividends?",
+      "lang": "en",
+      "pos": [
+        "102436"
+      ],
+      "family": "5085",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "113623",
+          "top_score": 0.6203581094741821,
+          "positive_ranks": {
+            "102436": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "102436",
+          "top_score": 0.6162728071212769,
+          "positive_ranks": {
+            "102436": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "1284",
+      "query": "Tax consequences when foreign currency changes in value",
+      "lang": "en",
+      "pos": [
+        "342411"
+      ],
+      "family": "1284",
+      "delta_ndcg10": 0.36907024642854247,
+      "base": [
+        {
+          "top": "251385",
+          "top_score": 0.6790525913238525,
+          "positive_ranks": {
+            "342411": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "342411",
+          "top_score": 0.6754381060600281,
+          "positive_ranks": {
+            "342411": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "10792",
+      "query": "How can I calculate a “running” return using XIRR in a spreadsheet?",
+      "lang": "en",
+      "pos": [
+        "195044",
+        "374956"
+      ],
+      "family": "10792",
+      "delta_ndcg10": -0.22629438553091674,
+      "base": [
+        {
+          "top": "374956",
+          "top_score": 0.6950753927230835,
+          "positive_ranks": {
+            "374956": 1,
+            "195044": 5
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "379299",
+          "top_score": 0.6923322081565857,
+          "positive_ranks": {
+            "374956": 2,
+            "195044": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "3008",
+      "query": "What are my chances at getting a mortgage with Terrible credit but High income",
+      "lang": "en",
+      "pos": [
+        "231688",
+        "180192",
+        "407401",
+        "323406"
+      ],
+      "family": "3008",
+      "delta_ndcg10": -0.22225251372098423,
+      "base": [
+        {
+          "top": "231688",
+          "top_score": 0.6918697357177734,
+          "positive_ranks": {
+            "231688": 1,
+            "407401": 29
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "44105",
+          "top_score": 0.6828393936157227,
+          "positive_ranks": {
+            "231688": 4,
+            "407401": 32
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "dfe617e67761ade9a2116577d6e693d067bc87c3cd0cab3442fcb183c9f4ae47",
+  "base_sha256": [
+    "cd7bc90aa61701439101d3b77c699eac74208c5e9de8e3e839d1cfe9b4e68f42"
+  ],
+  "candidate_sha256": [
+    "5c10ea0f1fc88ff6f226551f57656725775ff0470f2f0bda8e13e1caba29a2c5"
+  ],
+  "draws": 10000,
+  "seed": 808
+}

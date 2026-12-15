@@ -1,0 +1,221 @@
+[
+  {
+    "reference": "fp16",
+    "candidate": "bf16",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d13/s17.L256",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 3.0116999987512827,
+          "p95_ms": 3.0291000002762303,
+          "qps": 498.80953065138516,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 3.3411000040359795,
+          "p95_ms": 3.3827000006567687,
+          "qps": 495.58110078206704,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d13/s17.L256",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 3.004400001373142,
+          "p95_ms": 3.045999997993931,
+          "qps": 498.5689270335737,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 3.342500000144355,
+          "p95_ms": 3.3790000015869737,
+          "qps": 495.1103501364519,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 3.0080500000622123,
+        "p95_ms": 3.0375499991350807,
+        "qps": 498.68922884247945,
+        "joules_1k": null,
+        "live": 1156178944.0,
+        "peak": 1156310016.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 3.3418000020901673,
+        "p95_ms": 3.380850001121871,
+        "qps": 495.3457254592595,
+        "joules_1k": null,
+        "live": 1156178944.0,
+        "peak": 1156310016.0,
+        "state_bytes": 1135509504.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "safe",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d13/s17.L256",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 3.0116999987512827,
+          "p95_ms": 3.0291000002762303,
+          "qps": 498.80953065138516,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.6101000112248585,
+          "p95_ms": 2.630999995744787,
+          "qps": 613.5397926669727,
+          "joules_1k": null,
+          "live": 1034482688,
+          "peak": 1034613760,
+          "state_bytes": 1009618944
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d13/s17.L256",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 3.004400001373142,
+          "p95_ms": 3.045999997993931,
+          "qps": 498.5689270335737,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.613100004964508,
+          "p95_ms": 2.659899997524917,
+          "qps": 613.4753944241596,
+          "joules_1k": null,
+          "live": 1035006976,
+          "peak": 1035138048,
+          "state_bytes": 1009618944
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 3.0080500000622123,
+        "p95_ms": 3.0375499991350807,
+        "qps": 498.68922884247945,
+        "joules_1k": null,
+        "live": 1156178944.0,
+        "peak": 1156310016.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 2.6116000080946833,
+        "p95_ms": 2.645449996634852,
+        "qps": 613.5075935455661,
+        "joules_1k": null,
+        "live": 1034744832.0,
+        "peak": 1034875904.0,
+        "state_bytes": 1009618944.0
+      }
+    },
+    "quality": {}
+  },
+  {
+    "reference": "fp16",
+    "candidate": "bias",
+    "timings": [
+      {
+        "root": "mosaic8/inference/results/d13/s17.L256",
+        "seed": 17,
+        "round": 0,
+        "reference": {
+          "p50_ms": 3.0116999987512827,
+          "p95_ms": 3.0291000002762303,
+          "qps": 498.80953065138516,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.5138000055449083,
+          "p95_ms": 2.5565999967511743,
+          "qps": 639.7866311607559,
+          "joules_1k": null,
+          "live": 1015073792,
+          "peak": 1015204864,
+          "state_bytes": 988637184
+        }
+      },
+      {
+        "root": "mosaic8/inference/results/d13/s17.L256",
+        "seed": 17,
+        "round": 1,
+        "reference": {
+          "p50_ms": 3.004400001373142,
+          "p95_ms": 3.045999997993931,
+          "qps": 498.5689270335737,
+          "joules_1k": null,
+          "live": 1156178944,
+          "peak": 1156310016,
+          "state_bytes": 1135509504
+        },
+        "candidate": {
+          "p50_ms": 2.508200006559491,
+          "p95_ms": 2.5606999988667667,
+          "qps": 639.9394057335938,
+          "joules_1k": null,
+          "live": 1015073792,
+          "peak": 1015204864,
+          "state_bytes": 988637184
+        }
+      }
+    ],
+    "medians": {
+      "reference": {
+        "p50_ms": 3.0080500000622123,
+        "p95_ms": 3.0375499991350807,
+        "qps": 498.68922884247945,
+        "joules_1k": null,
+        "live": 1156178944.0,
+        "peak": 1156310016.0,
+        "state_bytes": 1135509504.0
+      },
+      "candidate": {
+        "p50_ms": 2.5110000060521998,
+        "p95_ms": 2.5586499978089705,
+        "qps": 639.8630184471749,
+        "joules_1k": null,
+        "live": 1015073792.0,
+        "peak": 1015204864.0,
+        "state_bytes": 988637184.0
+      }
+    },
+    "quality": {}
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "config.json": 687,
+  "pytorch_model.bin": 2271145830,
+  "sentencepiece.bpe.model": 5069051,
+  "special_tokens_map.json": 964,
+  "tokenizer.json": 17098108,
+  "tokenizer_config.json": 444
+}

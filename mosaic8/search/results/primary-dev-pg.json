@@ -1,0 +1,554 @@
+{
+  "all": {
+    "n": 64,
+    "families": 16,
+    "ndcg10": {
+      "base": 0.9025369614588117,
+      "candidate": 0.9009245596214721,
+      "base_seeds": [
+        0.9121662217392642,
+        0.8908653958803793,
+        0.9045792667567915
+      ],
+      "candidate_seeds": [
+        0.9089500161894558,
+        0.8911451087370343,
+        0.9026785539379263
+      ],
+      "delta": -0.0016124018373394992,
+      "ci95": [
+        -0.010355377874827655,
+        0.0060765616299218
+      ],
+      "wins": 4,
+      "losses": 3
+    },
+    "recall50": {
+      "base": 1.0,
+      "candidate": 1.0,
+      "base_seeds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "candidate_seeds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "en": {
+    "n": 32,
+    "families": 16,
+    "ndcg10": {
+      "base": 0.9165435418455136,
+      "candidate": 0.9206969347017031,
+      "base_seeds": [
+        0.9319833068371177,
+        0.9012890118623051,
+        0.9163583068371177
+      ],
+      "candidate_seeds": [
+        0.9245414164353338,
+        0.9130079712344419,
+        0.9245414164353338
+      ],
+      "delta": 0.004153392856189618,
+      "ci95": [
+        -0.0048375841536927935,
+        0.01488360152062508
+      ],
+      "wins": 3,
+      "losses": 1
+    },
+    "recall50": {
+      "base": 1.0,
+      "candidate": 1.0,
+      "base_seeds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "candidate_seeds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "ru": {
+    "n": 32,
+    "families": 16,
+    "ndcg10": {
+      "base": 0.8885303810721098,
+      "candidate": 0.8811521845412411,
+      "base_seeds": [
+        0.8923491366414107,
+        0.8804417798984533,
+        0.8928002266764653
+      ],
+      "candidate_seeds": [
+        0.8933586159435779,
+        0.8692822462396268,
+        0.8808156914405187
+      ],
+      "delta": -0.0073781965308686165,
+      "ci95": [
+        -0.018600874795367883,
+        0.0
+      ],
+      "wins": 1,
+      "losses": 2
+    },
+    "recall50": {
+      "base": 1.0,
+      "candidate": 1.0,
+      "base_seeds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "candidate_seeds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-dev-39707360c566-en",
+      "query": "Can I try reading row changes from a slot and dropping it afterwards in a pure SQL example?",
+      "lang": "en",
+      "pos": [
+        "logicaldecoding-example.html"
+      ],
+      "family": "decoding",
+      "delta_ndcg10": 0.168645484493277,
+      "base": [
+        {
+          "top": "spi-examples.html",
+          "top_score": 0.6140780448913574,
+          "positive_ranks": {
+            "logicaldecoding-example.html": 3
+          }
+        },
+        {
+          "top": "spi-examples.html",
+          "top_score": 0.6163703203201294,
+          "positive_ranks": {
+            "logicaldecoding-example.html": 5
+          }
+        },
+        {
+          "top": "spi-examples.html",
+          "top_score": 0.6180827021598816,
+          "positive_ranks": {
+            "logicaldecoding-example.html": 3
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "spi-examples.html",
+          "top_score": 0.6134990453720093,
+          "positive_ranks": {
+            "logicaldecoding-example.html": 2
+          }
+        },
+        {
+          "top": "spi-examples.html",
+          "top_score": 0.6162574291229248,
+          "positive_ranks": {
+            "logicaldecoding-example.html": 2
+          }
+        },
+        {
+          "top": "spi-examples.html",
+          "top_score": 0.6132410764694214,
+          "positive_ranks": {
+            "logicaldecoding-example.html": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-dev-b0a08dd90887-en",
+      "query": "What does the read_only argument of SPI_execute mean?",
+      "lang": "en",
+      "pos": [
+        "spi-spi-execute.html"
+      ],
+      "family": "spi",
+      "delta_ndcg10": 0.12302341547618079,
+      "base": [
+        {
+          "top": "spi-spi-execute.html",
+          "top_score": 0.7316200733184814,
+          "positive_ranks": {
+            "spi-spi-execute.html": 1
+          }
+        },
+        {
+          "top": "spi-spi-execute.html",
+          "top_score": 0.7282049059867859,
+          "positive_ranks": {
+            "spi-spi-execute.html": 1
+          }
+        },
+        {
+          "top": "spi-spi-execute-plan.html",
+          "top_score": 0.7278561592102051,
+          "positive_ranks": {
+            "spi-spi-execute.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "spi-spi-execute.html",
+          "top_score": 0.7347618341445923,
+          "positive_ranks": {
+            "spi-spi-execute.html": 1
+          }
+        },
+        {
+          "top": "spi-spi-execute.html",
+          "top_score": 0.7263879776000977,
+          "positive_ranks": {
+            "spi-spi-execute.html": 1
+          }
+        },
+        {
+          "top": "spi-spi-execute.html",
+          "top_score": 0.7290693521499634,
+          "positive_ranks": {
+            "spi-spi-execute.html": 1
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-dev-40219dc47c2b-en",
+      "query": "Which callbacks does my own logical decoding output plugin need to implement?",
+      "lang": "en",
+      "pos": [
+        "logicaldecoding-output-plugin.html"
+      ],
+      "family": "decoding",
+      "delta_ndcg10": -0.24604683095236168,
+      "base": [
+        {
+          "top": "logicaldecoding-output-plugin.html",
+          "top_score": 0.6707733869552612,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 1
+          }
+        },
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.6696588397026062,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 2
+          }
+        },
+        {
+          "top": "logicaldecoding-output-plugin.html",
+          "top_score": 0.6691334247589111,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.6685882210731506,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 2
+          }
+        },
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.6704351305961609,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 2
+          }
+        },
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.6694129705429077,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-dev-40219dc47c2b-ru",
+      "query": "Какие колбэки должен реализовать собственный плагин вывода для логического декодирования?",
+      "lang": "ru",
+      "pos": [
+        "logicaldecoding-output-plugin.html"
+      ],
+      "family": "decoding",
+      "delta_ndcg10": -0.1230234154761809,
+      "base": [
+        {
+          "top": "logicaldecoding-output-plugin.html",
+          "top_score": 0.6012766361236572,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 1
+          }
+        },
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.5955336689949036,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 2
+          }
+        },
+        {
+          "top": "logicaldecoding-output-plugin.html",
+          "top_score": 0.596505880355835,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 1
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "logicaldecoding-output-plugin.html",
+          "top_score": 0.600576639175415,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 1
+          }
+        },
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.5995025634765625,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 2
+          }
+        },
+        {
+          "top": "release-17-11.html",
+          "top_score": 0.5988989472389221,
+          "positive_ranks": {
+            "logicaldecoding-output-plugin.html": 2
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+  "base_sha256": [
+    "fd59f778c9d3463b825ba6eb9d0f9cc80d7969331be77c1d03f533965f56216c",
+    "63832496285db154cee967978a04aaac8de1e53658a94d25ed5c3b7add24a350",
+    "c52d530275980004bd85b2bd26100c1cdced1510f6ef9251603c7a4d0b1df5ec"
+  ],
+  "candidate_sha256": [
+    "964c7c73e7208e86022f9b132a7e24cda561a61376f13d28ae22b2c259689c73",
+    "5ece2c9566096aeea7cbfe530cc5b026c8558937734e68aa2b82f9f2c22e18fc",
+    "fd14895c993d0f721633ad8fb4d24a19b8f9f5808eaf963ad681f7a2e8937411"
+  ],
+  "draws": 10000,
+  "seed": 808,
+  "runs": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "both",
+      "seed": 81,
+      "map_path": "ce\\pg5r\\both_contrast.81.pt",
+      "map_sha256": "f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "index_path": "cache\\dev-rebuilt\\pg\\f49551c3b554788de43d456e8edd1be94e0cf15caaaf2c13f1fbf859232bffa7",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.816898199991556,
+        "resumed": 0,
+        "sha256": "ba84f64db5a15b8bf945bc1aa3f7df8c2106e264d79588200f4737e7b7b68e3e",
+        "size": 50655360,
+        "peak": 1556775936,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 64,
+        "ndcg10": 0.9121662217392641,
+        "recall50": 1.0,
+        "contrast": 1.0
+      },
+      "fixed_sha256": "fd59f778c9d3463b825ba6eb9d0f9cc80d7969331be77c1d03f533965f56216c",
+      "reindex_metrics": {
+        "n": 64,
+        "ndcg10": 0.9089500161894558,
+        "recall50": 1.0,
+        "contrast": 1.0
+      },
+      "reindex_sha256": "964c7c73e7208e86022f9b132a7e24cda561a61376f13d28ae22b2c259689c73"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "both",
+      "seed": 82,
+      "map_path": "ce\\pg5r\\both_contrast.82.pt",
+      "map_sha256": "912ded374c64c3ae92c6be411c3c7506266924f0063b286891acd8db370dfebe",
+      "index_path": "cache\\dev-rebuilt\\pg\\912ded374c64c3ae92c6be411c3c7506266924f0063b286891acd8db370dfebe",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.769031300005736,
+        "resumed": 0,
+        "sha256": "8fa381e8246d9c48cd91b99cb0cb6b920f9e261d8d39cfc2a868b65cc2dbb6cf",
+        "size": 50655360,
+        "peak": 1556775936,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 64,
+        "ndcg10": 0.8908653958803792,
+        "recall50": 1.0,
+        "contrast": 1.0
+      },
+      "fixed_sha256": "63832496285db154cee967978a04aaac8de1e53658a94d25ed5c3b7add24a350",
+      "reindex_metrics": {
+        "n": 64,
+        "ndcg10": 0.8911451087370342,
+        "recall50": 1.0,
+        "contrast": 1.0
+      },
+      "reindex_sha256": "5ece2c9566096aeea7cbfe530cc5b026c8558937734e68aa2b82f9f2c22e18fc"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "both",
+      "seed": 83,
+      "map_path": "ce\\pg5r\\both_contrast.83.pt",
+      "map_sha256": "6672923e87311f1e19cae529ac5c969a032a57c5b888f5f099fc7f1fdaeca95f",
+      "index_path": "cache\\dev-rebuilt\\pg\\6672923e87311f1e19cae529ac5c969a032a57c5b888f5f099fc7f1fdaeca95f",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.754723999998532,
+        "resumed": 0,
+        "sha256": "66f20122561052b0fc3398522af961c6e64c8223dffa3a0ef9f97be918ac5683",
+        "size": 50655360,
+        "peak": 1556775936,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "dev",
+      "queries_sha256": "279edbb3dd789bcea37a3ada63e66f4b81746962240eb1f5b5bb3396d07db545",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 64,
+        "ndcg10": 0.9045792667567915,
+        "recall50": 1.0,
+        "contrast": 1.0
+      },
+      "fixed_sha256": "c52d530275980004bd85b2bd26100c1cdced1510f6ef9251603c7a4d0b1df5ec",
+      "reindex_metrics": {
+        "n": 64,
+        "ndcg10": 0.9026785539379262,
+        "recall50": 1.0,
+        "contrast": 1.0
+      },
+      "reindex_sha256": "fd14895c993d0f721633ad8fb4d24a19b8f9f5808eaf963ad681f7a2e8937411"
+    }
+  ]
+}

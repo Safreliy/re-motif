@@ -1,0 +1,39 @@
+{
+  "variants": [
+    {
+      "id": "b3_shuffle",
+      "domains": [
+        "pg",
+        "fiqa"
+      ],
+      "role": "exploratory_control",
+      "comparison": "Secondary explanation only. B3 discrete minus shuffle, nDCG@10 and Recall@50 for FiQA and PG, paired 95% bootstrap of seed means. Keep changed slots and frequency of candidate ranks, shuffle these ranks across changed slots within each seed. Same bank and retrieval settings. The primary B3 comparison remains against fixed.",
+      "seeds": [
+        808,
+        809,
+        810
+      ],
+      "inputs": [
+        "mosaic8/bank/shuffle.py",
+        "mosaic8/bank/domain.py",
+        "ab/b/switch/selection.json",
+        "ab/b/switch/deploy/bank.pt",
+        "ab/b/maps/activity_response_5.json",
+        "ab/b/discrete808_0/maps/activity_response_5.json",
+        "ab/b/discrete809_0/maps/activity_response_5.json",
+        "ab/b/discrete810_0/maps/activity_response_5.json",
+        "ab/b/domain/maps/shuffle_808.u16",
+        "ab/b/domain/maps/shuffle_809.u16",
+        "ab/b/domain/maps/shuffle_810.u16"
+      ],
+      "sha256": {
+        "ab/b/domain/maps/shuffle_808.u16": "9afffffe8863f46591a356a85a4c2340fbbcfeefb479efd75f14f5787662674a",
+        "ab/b/domain/maps/shuffle_809.u16": "8ccf66495a2b4f2d638912c4f8487c018a90189d410952c7b07f3e08a9c87c9f",
+        "ab/b/domain/maps/shuffle_810.u16": "127062819f114fd182b59c12188a3c878da111aa6a80c557ede24d21487c9af5"
+      }
+    }
+  ],
+  "commands": [
+    "python -m mosaic8.bank.shuffle --split test"
+  ]
+}

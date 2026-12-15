@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "domain": "fiqa",
+    "map_domain": "fiqa",
+    "method": "axes",
+    "seed": 81,
+    "map_path": "ce\\fiqa6r\\axes.81.pt",
+    "map_sha256": "38ff3712d0049cf4d3876ddee4b28cb49f3ad0f29ccd70de26fde44f3271e2a1",
+    "index_path": "cache\\reindex\\fiqa\\38ff3712d0049cf4d3876ddee4b28cb49f3ad0f29ccd70de26fde44f3271e2a1",
+    "rebuilt": {
+      "config": {
+        "count": 57638,
+        "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+        "limit": 256
+      },
+      "elapsed": 78.21144100000674,
+      "resumed": 0,
+      "sha256": "837346d09b5f9640a35bc21197171f6ff6fbef5caef9997d8858a44b215094f5",
+      "size": 236085376,
+      "peak": 1724670976,
+      "tokens": 8469275
+    },
+    "baseline": {
+      "config": {
+        "count": 57638,
+        "sha_text": "c2b6945360155d76bc9eccb9cec4c5524b72a875bbea6efb00d887282470a193",
+        "limit": 256
+      },
+      "elapsed": 78.05159679999633,
+      "resumed": 0,
+      "sha256": "6447e570e70541fe08a1c17088ea0a51f21e310e325b7543a4e2c98fa39e851c",
+      "size": 236085376,
+      "peak": 1523221504,
+      "tokens": 8469275
+    },
+    "docs_sha256": "1d830ca93a79006bc9028fcf7e9a08231b71b3aa1f89e04fc9b95b027671379f",
+    "batch": 64,
+    "dtype": "float16",
+    "attention": "sdpa",
+    "split": "dev",
+    "queries_sha256": "0fb606c4a0eaf6d93a310a0cd44e43896ee1f332db530ffdd8e334f0898a5bf4",
+    "query_limit": 96,
+    "fixed_metrics": {
+      "n": 500,
+      "ndcg10": 0.430363496075138,
+      "recall50": 0.6692986901986903
+    },
+    "fixed_sha256": "8a72ff0bfcfee36b09c509c089329abfe1f02ec8b23bdc039d30e8836eb8604a",
+    "reindex_metrics": {
+      "n": 500,
+      "ndcg10": 0.41409968013111126,
+      "recall50": 0.6687068209568209
+    },
+    "reindex_sha256": "a4696b847af20e539d73f6f39edd0ea4447d23a420ef3b891c4493c1552cf306"
+  },
+  "paired": {
+    "queries": 500,
+    "clusters": 500,
+    "ndcg10": {
+      "control": 0.4303634960751381,
+      "candidate": 0.4140996801311113,
+      "control_seeds": [
+        0.4303634960751381
+      ],
+      "candidate_seeds": [
+        0.4140996801311113
+      ],
+      "delta": -0.016263815944026754,
+      "ci95": [
+        -0.026355960682427387,
+        -0.00616309208904905
+      ],
+      "wins": 78,
+      "losses": 114
+    },
+    "recall50": {
+      "control": 0.6692986901986901,
+      "candidate": 0.6687068209568209,
+      "control_seeds": [
+        0.6692986901986901
+      ],
+      "candidate_seeds": [
+        0.6687068209568209
+      ],
+      "delta": -0.0005918692418692411,
+      "ci95": [
+        -0.019081565656565654,
+        0.017789888861138862
+      ],
+      "wins": 28,
+      "losses": 35
+    }
+  },
+  "job_energy": {
+    "seconds": 86.57323718070984,
+    "intervals": 22,
+    "max_gap": 4.039999961853027,
+    "watts": 246.50612094707108,
+    "joules": 21340.83287524753,
+    "peak_mib": 7300.0
+  },
+  "hashes": {
+    "power.csv": "e0e2e354fa788fea3a6e505baa32cc4216f1a77a175d183ab35850bc11d096e1",
+    "events.jsonl": "032fa54f8e96bfeeff9b10b6f34885c60fd3a49e3cc29d82519ac1fbd45bd1d0",
+    "energy64y.jsonl": "47caf063822434e4ed782ca5ba06a6f7a5e9116ceb801901d0dfdde1d2054ba6"
+  },
+  "cases": {
+    "wins": {
+      "id": "7526",
+      "query": "First time investor wanting to invest in index funds especially Vanguard",
+      "pos": [
+        "376485"
+      ],
+      "fixed": [
+        "208296",
+        7
+      ],
+      "reindex": [
+        "376485",
+        1
+      ]
+    },
+    "losses": {
+      "id": "2411",
+      "query": "Can I pay a loan under someone else's name? (assume the dispenser of the loan is malicious)",
+      "pos": [
+        "243735"
+      ],
+      "fixed": [
+        "243735",
+        1
+      ],
+      "reindex": [
+        "466943",
+        4
+      ]
+    }
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "all": {
+    "n": 154,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6077971404439726,
+      "candidate": 0.609697933437834,
+      "base_seeds": [
+        0.6096129871658794,
+        0.6067545522369889,
+        0.6070238819290488
+      ],
+      "candidate_seeds": [
+        0.6094744954030342,
+        0.6089412339363512,
+        0.6106780709741155
+      ],
+      "delta": 0.0019007929938612295,
+      "ci95": [
+        -0.0007248714928581053,
+        0.006763001814437464
+      ],
+      "wins": 13,
+      "losses": 7
+    },
+    "recall50": {
+      "base": 0.9484126984126985,
+      "candidate": 0.9487734487734488,
+      "base_seeds": [
+        0.945887445887446,
+        0.9502164502164505,
+        0.9491341991341993
+      ],
+      "candidate_seeds": [
+        0.9502164502164505,
+        0.9502164502164505,
+        0.945887445887446
+      ],
+      "delta": 0.00036075036075036053,
+      "ci95": [
+        -0.0033875338753387536,
+        0.008620689655172414
+      ],
+      "wins": 1,
+      "losses": 2
+    }
+  },
+  "en": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.6356070388745629,
+      "candidate": 0.636446707114494,
+      "base_seeds": [
+        0.6391144446013681,
+        0.6319712451308171,
+        0.6357354268915042
+      ],
+      "candidate_seeds": [
+        0.6361962794518597,
+        0.636378422818479,
+        0.6367654190731437
+      ],
+      "delta": 0.0008396682399310099,
+      "ci95": [
+        -0.0036497493254402367,
+        0.009788398954668454
+      ],
+      "wins": 4,
+      "losses": 4
+    },
+    "recall50": {
+      "base": 0.9523809523809523,
+      "candidate": 0.9523809523809523,
+      "base_seeds": [
+        0.9523809523809523,
+        0.9523809523809523,
+        0.9523809523809523
+      ],
+      "candidate_seeds": [
+        0.9523809523809523,
+        0.9523809523809523,
+        0.9523809523809523
+      ],
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "ru": {
+    "n": 77,
+    "families": 24,
+    "ndcg10": {
+      "base": 0.5799872420133825,
+      "candidate": 0.582949159761174,
+      "base_seeds": [
+        0.5801115297303916,
+        0.5815378593431616,
+        0.5783123369665941
+      ],
+      "candidate_seeds": [
+        0.5827527113542091,
+        0.5815040450542243,
+        0.5845907228750882
+      ],
+      "delta": 0.002961917747791449,
+      "ci95": [
+        3.217976349949186e-05,
+        0.006520931587639665
+      ],
+      "wins": 9,
+      "losses": 3
+    },
+    "recall50": {
+      "base": 0.9444444444444444,
+      "candidate": 0.9451659451659451,
+      "base_seeds": [
+        0.9393939393939393,
+        0.948051948051948,
+        0.9458874458874458
+      ],
+      "candidate_seeds": [
+        0.948051948051948,
+        0.948051948051948,
+        0.9393939393939393
+      ],
+      "delta": 0.0007215007215007211,
+      "ci95": [
+        -0.006775067750677507,
+        0.017241379310344827
+      ],
+      "wins": 1,
+      "losses": 2
+    }
+  },
+  "wins": [
+    {
+      "id": "pg-test-q034-en",
+      "query": "How to duplicate the database in postgresql?",
+      "lang": "en",
+      "pos": [
+        "manage-ag-templatedbs.html",
+        "sql-createdatabase.html"
+      ],
+      "family": "pg-family-03",
+      "delta_ndcg10": 0.17723928678404777,
+      "base": [
+        {
+          "top": "logical-replication-quick-setup.html",
+          "top_score": 0.6420447826385498,
+          "positive_ranks": {
+            "manage-ag-templatedbs.html": 4,
+            "sql-createdatabase.html": 11
+          }
+        },
+        {
+          "top": "logical-replication-quick-setup.html",
+          "top_score": 0.6417477130889893,
+          "positive_ranks": {
+            "manage-ag-templatedbs.html": 4,
+            "sql-createdatabase.html": 11
+          }
+        },
+        {
+          "top": "logical-replication-quick-setup.html",
+          "top_score": 0.6415644884109497,
+          "positive_ranks": {
+            "manage-ag-templatedbs.html": 4,
+            "sql-createdatabase.html": 11
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "logical-replication-quick-setup.html",
+          "top_score": 0.6338672041893005,
+          "positive_ranks": {
+            "manage-ag-templatedbs.html": 4,
+            "sql-createdatabase.html": 10
+          }
+        },
+        {
+          "top": "logical-replication-quick-setup.html",
+          "top_score": 0.6363930702209473,
+          "positive_ranks": {
+            "manage-ag-templatedbs.html": 4,
+            "sql-createdatabase.html": 10
+          }
+        },
+        {
+          "top": "logical-replication-quick-setup.html",
+          "top_score": 0.6360621452331543,
+          "positive_ranks": {
+            "manage-ag-templatedbs.html": 4,
+            "sql-createdatabase.html": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q007-ru",
+      "query": "Как выгрузить и восстановить роли кластера PostgreSQL?",
+      "lang": "ru",
+      "pos": [
+        "app-pg-dumpall.html",
+        "app-pgdump.html"
+      ],
+      "family": "pg-family-04",
+      "delta_ndcg10": 0.11815952452269848,
+      "base": [
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.598056435585022,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 11,
+            "app-pgdump.html": 22
+          }
+        },
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.5980550050735474,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 10,
+            "app-pgdump.html": 23
+          }
+        },
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.597896933555603,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 11,
+            "app-pgdump.html": 22
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.5945603847503662,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 10,
+            "app-pgdump.html": 21
+          }
+        },
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.5954867601394653,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 10,
+            "app-pgdump.html": 20
+          }
+        },
+        {
+          "top": "continuous-archiving.html",
+          "top_score": 0.5948960781097412,
+          "positive_ranks": {
+            "app-pg-dumpall.html": 10,
+            "app-pgdump.html": 21
+          }
+        }
+      ]
+    }
+  ],
+  "losses": [
+    {
+      "id": "pg-test-q052-en",
+      "query": "psql: FATAL: Peer authentication failed for user",
+      "lang": "en",
+      "pos": [
+        "auth-peer.html"
+      ],
+      "family": "pg-family-01",
+      "delta_ndcg10": -0.12302341547618079,
+      "base": [
+        {
+          "top": "auth-peer.html",
+          "top_score": 0.6096594929695129,
+          "positive_ranks": {
+            "auth-peer.html": 1
+          }
+        },
+        {
+          "top": "client-authentication-problems.html",
+          "top_score": 0.6111268401145935,
+          "positive_ranks": {
+            "auth-peer.html": 2
+          }
+        },
+        {
+          "top": "client-authentication-problems.html",
+          "top_score": 0.610162615776062,
+          "positive_ranks": {
+            "auth-peer.html": 2
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "client-authentication-problems.html",
+          "top_score": 0.6062607169151306,
+          "positive_ranks": {
+            "auth-peer.html": 2
+          }
+        },
+        {
+          "top": "client-authentication-problems.html",
+          "top_score": 0.6087493300437927,
+          "positive_ranks": {
+            "auth-peer.html": 2
+          }
+        },
+        {
+          "top": "client-authentication-problems.html",
+          "top_score": 0.6071431636810303,
+          "positive_ranks": {
+            "auth-peer.html": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "pg-test-q051-ru",
+      "query": "Применяются ли условия WHERE в порядке записи?",
+      "lang": "ru",
+      "pos": [
+        "sql-expressions.html"
+      ],
+      "family": "pg-family-02",
+      "delta_ndcg10": -0.04621562795107126,
+      "base": [
+        {
+          "top": "queries-table-expressions.html",
+          "top_score": 0.609523355960846,
+          "positive_ranks": {
+            "sql-expressions.html": 3
+          }
+        },
+        {
+          "top": "queries-table-expressions.html",
+          "top_score": 0.6092931032180786,
+          "positive_ranks": {
+            "sql-expressions.html": 3
+          }
+        },
+        {
+          "top": "queries-table-expressions.html",
+          "top_score": 0.609524667263031,
+          "positive_ranks": {
+            "sql-expressions.html": 3
+          }
+        }
+      ],
+      "candidate": [
+        {
+          "top": "queries-table-expressions.html",
+          "top_score": 0.6059929132461548,
+          "positive_ranks": {
+            "sql-expressions.html": 3
+          }
+        },
+        {
+          "top": "queries-table-expressions.html",
+          "top_score": 0.6074724197387695,
+          "positive_ranks": {
+            "sql-expressions.html": 4
+          }
+        },
+        {
+          "top": "queries-table-expressions.html",
+          "top_score": 0.607904314994812,
+          "positive_ranks": {
+            "sql-expressions.html": 4
+          }
+        }
+      ]
+    }
+  ],
+  "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+  "base_sha256": [
+    "225e19c0429628b212d6d26d8ff6be1208791a9afe957dc870297b94146dd20c",
+    "c54b10dcdd2e99a9cac4c3a623123710ae9718c75eef96e0dc2fd5deaac93d43",
+    "c38d12e318202cafd0ced39da7fe6b649314000846e2c39a44d27a5d802a998f"
+  ],
+  "candidate_sha256": [
+    "998800af1bce43cbb207b0049dadcfc57e3e846ac940ebc8ba19b7578fcd0d30",
+    "4f53c54e7449046cb6121b2abbf91ce954b3bd630282789aa4848cdc285a7f1d",
+    "26557bd47036af474aab95d8d53e991e6eb7f7d5d785cfb6d4995bafa1106d1a"
+  ],
+  "draws": 10000,
+  "seed": 808,
+  "runs": [
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "lora",
+      "seed": 81,
+      "map_path": "ce\\pg7\\lora.81.pt",
+      "map_sha256": "04284e95950930fa3a0b6d873d820d1e2b6c381dc5cccc0f7b17f28d496d49d4",
+      "index_path": "cache\\test-rebuilt\\pg\\04284e95950930fa3a0b6d873d820d1e2b6c381dc5cccc0f7b17f28d496d49d4",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.74946770000679,
+        "resumed": 0,
+        "sha256": "d8916b1fbe73bd5eefd935ca3b658838e2b28f7e1319c849238e845ee29ae654",
+        "size": 50655360,
+        "peak": 1590363136,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 154,
+        "ndcg10": 0.6096129871658799,
+        "recall50": 0.9458874458874458
+      },
+      "fixed_sha256": "225e19c0429628b212d6d26d8ff6be1208791a9afe957dc870297b94146dd20c",
+      "reindex_metrics": {
+        "n": 154,
+        "ndcg10": 0.6094744954030344,
+        "recall50": 0.9502164502164503
+      },
+      "reindex_sha256": "998800af1bce43cbb207b0049dadcfc57e3e846ac940ebc8ba19b7578fcd0d30"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "lora",
+      "seed": 82,
+      "map_path": "ce\\pg7\\lora.82.pt",
+      "map_sha256": "1f73c401a59c14a6192406c9ea8f7239e6debdd317e44dc66952cb5c7575fa83",
+      "index_path": "cache\\test-rebuilt\\pg\\1f73c401a59c14a6192406c9ea8f7239e6debdd317e44dc66952cb5c7575fa83",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.754945100008626,
+        "resumed": 0,
+        "sha256": "bcc214d3157b4f11e412ba3acbf78dfb5652ed82b00f47e4e1d4155fe2d164aa",
+        "size": 50655360,
+        "peak": 1590363136,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 154,
+        "ndcg10": 0.6067545522369893,
+        "recall50": 0.9502164502164503
+      },
+      "fixed_sha256": "c54b10dcdd2e99a9cac4c3a623123710ae9718c75eef96e0dc2fd5deaac93d43",
+      "reindex_metrics": {
+        "n": 154,
+        "ndcg10": 0.6089412339363516,
+        "recall50": 0.9502164502164503
+      },
+      "reindex_sha256": "4f53c54e7449046cb6121b2abbf91ce954b3bd630282789aa4848cdc285a7f1d"
+    },
+    {
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "domain": "pg",
+      "map_domain": "pg",
+      "method": "lora",
+      "seed": 83,
+      "map_path": "ce\\pg7\\lora.83.pt",
+      "map_sha256": "f189254796c2554006e32ff9cae1ead86996d0b40b260e1be095348e8d474016",
+      "index_path": "cache\\test-rebuilt\\pg\\f189254796c2554006e32ff9cae1ead86996d0b40b260e1be095348e8d474016",
+      "rebuilt": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.749476200013305,
+        "resumed": 0,
+        "sha256": "97ef617aaf5a673173b5d8271177c1f3d86cd9795083f5278748ff456850511a",
+        "size": 50655360,
+        "peak": 1590363136,
+        "tokens": 2157386
+      },
+      "baseline": {
+        "config": {
+          "count": 12367,
+          "sha_text": "192f4e5169ed321270cb11099e5cf9268f83249cc6a4e3fd337f1a1f7e5c7b28",
+          "limit": 256
+        },
+        "elapsed": 19.583590599999297,
+        "resumed": 0,
+        "sha256": "a0fb36f19a905dd6beceb828317a8ddf58c31982010a488ec9a45538985139c9",
+        "size": 50655360,
+        "peak": 1523221504,
+        "tokens": 2157386
+      },
+      "docs_sha256": "2001968a4dd381d6b3856065eb2e572b58ea9395f94773b3bde5e6997c4b4d1c",
+      "batch": 64,
+      "dtype": "float16",
+      "attention": "sdpa",
+      "split": "test",
+      "queries_sha256": "c675ab407ffe83275a54f1f22dcb01c89d3ecb42a5c386617d766c4fce48b771",
+      "query_limit": 96,
+      "fixed_metrics": {
+        "n": 154,
+        "ndcg10": 0.6070238819290491,
+        "recall50": 0.949134199134199
+      },
+      "fixed_sha256": "c38d12e318202cafd0ced39da7fe6b649314000846e2c39a44d27a5d802a998f",
+      "reindex_metrics": {
+        "n": 154,
+        "ndcg10": 0.6106780709741159,
+        "recall50": 0.9458874458874458
+      },
+      "reindex_sha256": "26557bd47036af474aab95d8d53e991e6eb7f7d5d785cfb6d4995bafa1106d1a"
+    }
+  ]
+}
