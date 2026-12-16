@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 552" width="924" height="552" role="img" aria-labelledby="title desc">
+<title id="title">Карта вызовов hier_both</title>
+<desc id="desc">Восемь блоков используются по три раза. В двух последних слоях меняется вторая пара.</desc>
+<rect width="924" height="552" rx="20" fill="#f1f5fb"/>
+<g font-family="Arial,sans-serif" fill="#132849">
+<text x="28" y="49" font-size="22" font-weight="700" text-anchor="start" fill="#132849">Общий банк</text>
+<text x="28" y="74" font-size="16" font-weight="400" text-anchor="start" fill="#132849">8 наборов весов</text>
+<rect x="195" y="36" width="62" height="38" rx="9" fill="#2858bd"/>
+<text x="226" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">0</text>
+<rect x="283" y="36" width="62" height="38" rx="9" fill="#267474"/>
+<text x="314" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<rect x="371" y="36" width="62" height="38" rx="9" fill="#7343b7"/>
+<text x="402" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<rect x="459" y="36" width="62" height="38" rx="9" fill="#ae3f66"/>
+<text x="490" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<rect x="547" y="36" width="62" height="38" rx="9" fill="#9d490b"/>
+<text x="578" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<rect x="635" y="36" width="62" height="38" rx="9" fill="#38752b"/>
+<text x="666" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<rect x="723" y="36" width="62" height="38" rx="9" fill="#166695"/>
+<text x="754" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<rect x="811" y="36" width="62" height="38" rx="9" fill="#9238a1"/>
+<text x="842" y="62" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<text x="65" y="132" font-size="17" font-weight="700" text-anchor="middle" fill="#132849">Слой</text>
+<text x="262" y="132" font-size="17" font-weight="700" text-anchor="middle" fill="#132849">Первая пара</text>
+<text x="492" y="132" font-size="17" font-weight="700" text-anchor="middle" fill="#132849">Связь стадий</text>
+<text x="720" y="132" font-size="17" font-weight="700" text-anchor="middle" fill="#132849">Вторая пара</text>
+<rect x="20" y="147" width="884" height="52" rx="9" fill="#ffffff"/>
+<text x="65" y="179" font-size="19" font-weight="700" text-anchor="middle" fill="#132849">1</text>
+<text x="132" y="179" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">x  →</text>
+<rect x="180" y="154" width="62" height="38" rx="9" fill="#2858bd"/>
+<text x="211" y="180" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">0</text>
+<rect x="282" y="154" width="62" height="38" rx="9" fill="#267474"/>
+<text x="313" y="180" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<text x="262" y="179" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="492" y="179" font-size="18" font-weight="400" text-anchor="middle" fill="#132849">→   + x    →   RMSNorm   →</text>
+<rect x="638" y="154" width="62" height="38" rx="9" fill="#7343b7"/>
+<text x="669" y="180" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<rect x="740" y="154" width="62" height="38" rx="9" fill="#ae3f66"/>
+<text x="771" y="180" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<text x="720" y="179" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="851" y="179" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">→  y</text>
+<rect x="20" y="205" width="884" height="52" rx="9" fill="#ffffff"/>
+<text x="65" y="237" font-size="19" font-weight="700" text-anchor="middle" fill="#132849">2</text>
+<text x="132" y="237" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">x  →</text>
+<rect x="180" y="212" width="62" height="38" rx="9" fill="#9d490b"/>
+<text x="211" y="238" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<rect x="282" y="212" width="62" height="38" rx="9" fill="#38752b"/>
+<text x="313" y="238" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<text x="262" y="237" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="492" y="237" font-size="18" font-weight="400" text-anchor="middle" fill="#132849">→   + x    →   RMSNorm   →</text>
+<rect x="638" y="212" width="62" height="38" rx="9" fill="#166695"/>
+<text x="669" y="238" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<rect x="740" y="212" width="62" height="38" rx="9" fill="#9238a1"/>
+<text x="771" y="238" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<text x="720" y="237" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="851" y="237" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">→  y</text>
+<rect x="20" y="263" width="884" height="52" rx="9" fill="#ffffff"/>
+<text x="65" y="295" font-size="19" font-weight="700" text-anchor="middle" fill="#132849">3</text>
+<text x="132" y="295" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">x  →</text>
+<rect x="180" y="270" width="62" height="38" rx="9" fill="#2858bd"/>
+<text x="211" y="296" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">0</text>
+<rect x="282" y="270" width="62" height="38" rx="9" fill="#267474"/>
+<text x="313" y="296" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<text x="262" y="295" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="492" y="295" font-size="18" font-weight="400" text-anchor="middle" fill="#132849">→   + x    →   RMSNorm   →</text>
+<rect x="638" y="270" width="62" height="38" rx="9" fill="#7343b7"/>
+<text x="669" y="296" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<rect x="740" y="270" width="62" height="38" rx="9" fill="#ae3f66"/>
+<text x="771" y="296" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<text x="720" y="295" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="851" y="295" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">→  y</text>
+<rect x="20" y="321" width="884" height="52" rx="9" fill="#ffffff"/>
+<text x="65" y="353" font-size="19" font-weight="700" text-anchor="middle" fill="#132849">4</text>
+<text x="132" y="353" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">x  →</text>
+<rect x="180" y="328" width="62" height="38" rx="9" fill="#9d490b"/>
+<text x="211" y="354" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<rect x="282" y="328" width="62" height="38" rx="9" fill="#38752b"/>
+<text x="313" y="354" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<text x="262" y="353" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="492" y="353" font-size="18" font-weight="400" text-anchor="middle" fill="#132849">→   + x    →   RMSNorm   →</text>
+<rect x="638" y="328" width="62" height="38" rx="9" fill="#166695"/>
+<text x="669" y="354" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<rect x="740" y="328" width="62" height="38" rx="9" fill="#9238a1"/>
+<text x="771" y="354" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<text x="720" y="353" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="851" y="353" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">→  y</text>
+<rect x="20" y="379" width="884" height="52" rx="9" fill="#dfeafe"/>
+<text x="65" y="411" font-size="19" font-weight="700" text-anchor="middle" fill="#132849">5</text>
+<text x="132" y="411" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">x  →</text>
+<rect x="180" y="386" width="62" height="38" rx="9" fill="#2858bd"/>
+<text x="211" y="412" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">0</text>
+<rect x="282" y="386" width="62" height="38" rx="9" fill="#267474"/>
+<text x="313" y="412" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<text x="262" y="411" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="492" y="411" font-size="18" font-weight="400" text-anchor="middle" fill="#132849">→   + x    →   RMSNorm   →</text>
+<rect x="638" y="386" width="62" height="38" rx="9" fill="#166695"/>
+<text x="669" y="412" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<rect x="740" y="386" width="62" height="38" rx="9" fill="#9238a1"/>
+<text x="771" y="412" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<text x="720" y="411" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="851" y="411" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">→  y</text>
+<rect x="20" y="437" width="884" height="52" rx="9" fill="#dfeafe"/>
+<text x="65" y="469" font-size="19" font-weight="700" text-anchor="middle" fill="#132849">6</text>
+<text x="132" y="469" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">x  →</text>
+<rect x="180" y="444" width="62" height="38" rx="9" fill="#9d490b"/>
+<text x="211" y="470" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<rect x="282" y="444" width="62" height="38" rx="9" fill="#38752b"/>
+<text x="313" y="470" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<text x="262" y="469" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="492" y="469" font-size="18" font-weight="400" text-anchor="middle" fill="#132849">→   + x    →   RMSNorm   →</text>
+<rect x="638" y="444" width="62" height="38" rx="9" fill="#7343b7"/>
+<text x="669" y="470" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<rect x="740" y="444" width="62" height="38" rx="9" fill="#ae3f66"/>
+<text x="771" y="470" font-size="21" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<text x="720" y="469" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">+</text>
+<text x="851" y="469" font-size="20" font-weight="400" text-anchor="middle" fill="#132849">→  y</text>
+<text x="30" y="526" font-size="18" font-weight="400" text-anchor="start" fill="#132849">Каждый блок вызывается трижды. В слоях 5 и 6 вторые пары меняются местами.</text>
+</g>
+</svg>
