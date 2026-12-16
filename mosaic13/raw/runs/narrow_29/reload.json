@@ -1,0 +1,13 @@
+{
+  "name": "narrow_29",
+  "path": "runs/narrow_29/last.pt",
+  "sha256": "4487200654ddb56dc60b4fc5889f611f1ad9180a5123c7da658470b9b548ec0d",
+  "bytes": 45698347,
+  "dev_ppl": 49.53986205998609,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1256159.7194275856,
+  "after": 1256159.7194275856,
+  "equal_docs": true,
+  "checked_epoch": 1797405425.9809852
+}

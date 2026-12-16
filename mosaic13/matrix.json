@@ -1,0 +1,429 @@
+{
+  "stop": "2026-12-16T09:05:00+00:00",
+  "reserve_s": 90,
+  "jobs": {
+    "dense_17": {
+      "model": {
+        "kind": "dense",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "shared_17": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "narrow_17": {
+      "model": {
+        "kind": "dense",
+        "blocks": 8,
+        "hidden": 256
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "tied_17": {
+      "model": {
+        "kind": "tied",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "independent_17": {
+      "model": {
+        "kind": "independent",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "evo_17": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "evolution": {
+        "random": false
+      },
+      "eval_every": 512
+    },
+    "evo_random_17": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "evolution": {
+        "random": true
+      },
+      "eval_every": 512
+    },
+    "hier_17": {
+      "model": {
+        "kind": "hier",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "flat_17": {
+      "model": {
+        "kind": "flat",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "tied_29": {
+      "model": {
+        "kind": "tied",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "independent_29": {
+      "model": {
+        "kind": "independent",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "evo_29": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "evolution": {
+        "random": false
+      },
+      "eval_every": 512
+    },
+    "evo_random_29": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "evolution": {
+        "random": true
+      },
+      "eval_every": 512
+    },
+    "hier_29": {
+      "model": {
+        "kind": "hier",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "flat_29": {
+      "model": {
+        "kind": "flat",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "dense_29": {
+      "model": {
+        "kind": "dense",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "shared_29": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "narrow_29": {
+      "model": {
+        "kind": "dense",
+        "blocks": 8,
+        "hidden": 256
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "evo_random_43": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "evolution": {
+        "random": true
+      },
+      "eval_every": 512
+    },
+    "hier_43": {
+      "model": {
+        "kind": "hier",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "flat_43": {
+      "model": {
+        "kind": "flat",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "dense_43": {
+      "model": {
+        "kind": "dense",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "shared_43": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "narrow_43": {
+      "model": {
+        "kind": "dense",
+        "blocks": 8,
+        "hidden": 256
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "tied_43": {
+      "model": {
+        "kind": "tied",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "independent_43": {
+      "model": {
+        "kind": "independent",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "eval_every": 512
+    },
+    "evo_43": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "evolution": {
+        "random": false
+      },
+      "eval_every": 512
+    }
+  }
+}

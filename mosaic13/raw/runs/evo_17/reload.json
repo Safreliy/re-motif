@@ -1,0 +1,13 @@
+{
+  "name": "evo_17",
+  "path": "runs/evo_17/last.pt",
+  "sha256": "7473a426b518b8720c12fd52322f4850305e7c64298d0c0a6de5e0181ea1a8b8",
+  "bytes": 45688558,
+  "dev_ppl": 49.25403740574594,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1254297.324322939,
+  "after": 1254297.324322939,
+  "equal_docs": true,
+  "checked_epoch": 1797405422.9001627
+}

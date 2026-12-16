@@ -1,0 +1,13 @@
+{
+  "name": "tied_17",
+  "path": "runs/tied_17/last.pt",
+  "sha256": "69fee9e012fb850c4dfeea404a42598659e4e48313a07a3d468920d4dfa4a3a2",
+  "bytes": 45690123,
+  "dev_ppl": 54.23841199279862,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1285324.2814395428,
+  "after": 1285324.2814395428,
+  "equal_docs": true,
+  "checked_epoch": 1797405422.340029
+}

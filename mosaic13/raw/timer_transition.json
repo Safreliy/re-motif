@@ -1,0 +1,38 @@
+{
+    "utc":  "2026-12-16T07:47:47.2210610Z",
+    "workers":  1,
+    "old_alive":  false,
+    "processes":  [
+                      {
+                          "pid":  800,
+                          "mechanisms":  false,
+                          "followup":  true
+                      }
+                  ],
+    "limits":  [
+                   {
+                       "file":  "mechanisms.json",
+                       "stop":  "2026-12-16T10:27:00+00:00",
+                       "count":  33
+                   },
+                   {
+                       "file":  "repeats.json",
+                       "stop":  "2026-12-16T10:27:00+00:00",
+                       "count":  30
+                   },
+                   {
+                       "file":  "longer.json",
+                       "stop":  "2026-12-16T10:27:00+00:00",
+                       "count":  15
+                   },
+                   {
+                       "file":  "scale.json",
+                       "stop":  "2026-12-16T10:27:00+00:00",
+                       "count":  15
+                   }
+               ],
+    "guard":  "deadline = datetime.datetime.fromisoformat(\"2026-12-16T10:27:00+00:00\").timestamp()",
+    "gate":  "if ([datetime]::UtcNow -ge [datetime]::Parse(\u00272026-12-16T10:27:00Z\u0027).ToUniversalTime()){throw \u0027Deadline\u0027}",
+    "freeD":  18792607744,
+    "freeC":  38367006720
+}

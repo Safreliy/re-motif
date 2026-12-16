@@ -1,0 +1,13 @@
+{
+  "name": "tied_29",
+  "path": "runs/tied_29/last.pt",
+  "sha256": "f5630fb0bc4902afa77c4ba1e3fa36dd5b42e5478fc4ad79f22a6392f9eed61e",
+  "bytes": 45690123,
+  "dev_ppl": 50.799924434543364,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1264244.0256011486,
+  "after": 1264244.0256011486,
+  "equal_docs": true,
+  "checked_epoch": 1797405423.9585106
+}

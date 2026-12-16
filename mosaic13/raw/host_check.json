@@ -1,0 +1,13 @@
+{
+    "utc":  "2026-12-16T05:34:06.3101291Z",
+    "type":  "Basic",
+    "bus":  "NVMe",
+    "style":  "GPT",
+    "name":  "KINGSTON SFYRD2000G",
+    "free_D":  20128157696,
+    "free_C":  38523822080,
+    "root":  "D:\\MosaicXIII",
+    "temp":  "D:\\MosaicXIII\\temp",
+    "torch_home":  "D:\\MosaicXIII\\cache\\TORCH_HOME",
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti, 610.62, 16303 MiB"
+}

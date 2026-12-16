@@ -1,0 +1,32 @@
+{
+  "vocab": 4096,
+  "seed": 130013,
+  "limit": 40000000,
+  "eos": 0,
+  "files": {
+    "tokenizer.json": "89b98a7f9a842f2ae3dd5881087b0b754becbc89f74e475d06136cf00b7da5e0",
+    "train.parquet": "74da360f23826045b3e6ac6375411fdb15f003030aa74f2596ed08b857cb9212",
+    "train.bin": "6759a98586455fd4460782c73a63d03d643e2b7a5cada4df4440a399f91b480f",
+    "train.idx": "21f0a89f63250ec4c308199e69dcbdfc24fb7b61210fe6a3f2632b58753d546d",
+    "dev.parquet": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "dev.bin": "89d83472cb8db1a979f1921f9f64f066699401742a17a2a1a686442a053c0702",
+    "dev.idx": "d6debf595d118a4ce5bcd0043a788109ffbb13db8150aa44f83456b5c1baf4be",
+    "test.parquet": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "test.bin": "fadbc6a507ac02bb05ba4ffc5f0b1ca56cd2055d77d12c7fadb03dabfacd565a",
+    "test.idx": "4a351b30b71acfe5815299b46433ac629c5dfc95265b837b6072cc02de2df0de"
+  },
+  "splits": {
+    "train": {
+      "docs": 7762,
+      "tokens": 40250412
+    },
+    "dev": {
+      "docs": 60,
+      "tokens": 321923
+    },
+    "test": {
+      "docs": 62,
+      "tokens": 367171
+    }
+  }
+}

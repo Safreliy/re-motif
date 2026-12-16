@@ -1,0 +1,4 @@
+{"pid": 800, "start": 1797407324.4790168, "plan": "adaptive_plan.json", "stop": "2026-12-16T10:27:00+00:00", "jobs": 4, "sha256": "2c930c515b4c574b9c27dee0aef950209f8c471450eb13d245e832520fad95d6"}
+{"pid": 800, "start": 1797407529.0591006, "plan": "repeats.json", "stop": "2026-12-16T10:27:00+00:00", "jobs": 30, "sha256": "c20587e6709965e77f13cf2b1389a09fe8d35ad7485ec713ea803cf155d9c174"}
+{"pid": 800, "start": 1797409053.6085083, "plan": "longer.json", "stop": "2026-12-16T10:27:00+00:00", "jobs": 15, "sha256": "b755c2163c3c8c35329b5e3ee8d52ee6823e446817d2ddf1a0aa1f54f54f1247"}
+{"pid": 800, "start": 1797410485.4997175, "plan": "scale.json", "stop": "2026-12-16T10:27:00+00:00", "jobs": 15, "sha256": "29a885eb3fbbdfb89aedeb8e30d315629f37c3b432ca0aeffb4a74e52c6dea84"}

@@ -1,0 +1,23 @@
+{
+  "last_job": "batched/b64_43.jsonl",
+  "last_job_end_utc": "2026-12-16T10:21:51.839739+00:00",
+  "reserve13_completed_utc": "2026-12-16T10:20:34.8949268Z",
+  "batch_worker_exit_confirmed_utc": "2026-12-16T10:21:52.1468863Z",
+  "workers_checked_utc": "2026-12-16T10:22:30.9868725Z",
+  "workers_at_first_check": 0,
+  "sampler_pid": 30504,
+  "sampler_start_utc": "2026-12-16T08:13:00.9502203Z",
+  "sampler_last_sample_utc": "2026-12-16T10:26:55.3530078Z",
+  "sampler_exit_utc": null,
+  "sampler_exit_confirmed_by_utc": "2026-12-16T10:27:33.0410564Z",
+  "sampler_note": "WaitForExit returned true. Windows did not supply ExitTime or ExitCode.",
+  "final_worker_inspection": {
+    "utc": "2026-12-16T10:27:31.6074263Z",
+    "workers": 0,
+    "freeD": 18735517696,
+    "freeC": 37334179840
+  },
+  "free_space_unit": "bytes",
+  "final_operator_check_utc": "2026-12-16T10:27:33.0410564Z",
+  "remaining_monitored_operator_processes": 0
+}

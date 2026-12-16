@@ -1,0 +1,13 @@
+{
+  "name": "hier_43",
+  "path": "runs/hier_43/last.pt",
+  "sha256": "2930bdf17b4ca42f5a7a544c6b65b6d7681b1d8195d2225bccfcfc7e259eae47",
+  "bytes": 45688430,
+  "dev_ppl": 61.6646052620195,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1326625.9803843498,
+  "after": 1326625.9803843498,
+  "equal_docs": true,
+  "checked_epoch": 1797405426.4734938
+}

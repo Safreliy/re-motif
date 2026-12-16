@@ -1,0 +1,13 @@
+{
+  "name": "shared_29",
+  "path": "runs/shared_29/last.pt",
+  "sha256": "6f7ed6142763cffb232e7b4fbc6da11fdd7695e2be861ac6023c5f06e649f910",
+  "bytes": 45688430,
+  "dev_ppl": 54.04462196762895,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1284172.228284359,
+  "after": 1284172.228284359,
+  "equal_docs": true,
+  "checked_epoch": 1797405425.7752395
+}

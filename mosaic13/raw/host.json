@@ -1,0 +1,17 @@
+{
+  "source":"Operator transcription of PowerShell and synchronized torch probe, 2026-12-16 UTC",
+  "disk":"D Basic GPT NVMe KINGSTON SFYRD2000G",
+  "D_free_before":20692254720,
+  "C_free_before":38538596352,
+  "gpu":"NVIDIA GeForce RTX 5070 Ti",
+  "driver":"610.62",
+  "memory_MiB":16303,
+  "python":"3.12.7",
+  "torch":"2.11.0+cu128",
+  "cuda":"12.8",
+  "pyarrow":"19.0.1",
+  "tokenizers":"0.23.3",
+  "probe":"BF16 random 4096 square a@a warmup, synchronize, 100 results retained, synchronize",
+  "seconds":0.1528917000105139,
+  "last_00":-22.875
+}

@@ -1,0 +1,550 @@
+{
+  "plan_sha256": "0d620ac958823a4a4af72ec0b6c1a70140f057b03350eea6253111e277e080e5",
+  "jobs": {
+    "dense_17": {
+      "config": {
+        "model": {
+          "kind": "dense",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "334c03d5cee4049c3488713dbbba5046f823b93987415e68f9f0d40d8c983617",
+      "dev_ppl": 52.00555619850479
+    },
+    "shared_17": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "158ed9287d42203fdb9c0ac7f5a2853632988544b97dba42b457319cacf5dd10",
+      "dev_ppl": 50.19452407447998
+    },
+    "narrow_17": {
+      "config": {
+        "model": {
+          "kind": "dense",
+          "blocks": 8,
+          "hidden": 256
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "2b3b2a151a97d42ec6962b5586ff4755f5d089fe446e1532e7795dba5d6522e3",
+      "dev_ppl": 49.179049520037964
+    },
+    "tied_17": {
+      "config": {
+        "model": {
+          "kind": "tied",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "69fee9e012fb850c4dfeea404a42598659e4e48313a07a3d468920d4dfa4a3a2",
+      "dev_ppl": 54.23841199279862
+    },
+    "independent_17": {
+      "config": {
+        "model": {
+          "kind": "independent",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "a0176f2f15d37c438fad608aff06c2812332e8f6251e046ecf0edafc1aa458ff",
+      "dev_ppl": 47.29562167914086
+    },
+    "evo_17": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "evolution": {
+          "random": false
+        },
+        "eval_every": 512
+      },
+      "sha256": "7473a426b518b8720c12fd52322f4850305e7c64298d0c0a6de5e0181ea1a8b8",
+      "dev_ppl": 49.25403740574594
+    },
+    "evo_random_17": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "evolution": {
+          "random": true
+        },
+        "eval_every": 512
+      },
+      "sha256": "bb3e44f7b8a15bd8cd2ca3ba361e8f238977637881e854ce81339d191d1d4862",
+      "dev_ppl": 49.40565846789941
+    },
+    "hier_17": {
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "d88699ffa160b1a3edb3b0f85f25585437ec84ca7dbcc47e12f00f736debba08",
+      "dev_ppl": 60.20884384138326
+    },
+    "flat_17": {
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 17,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "7266448a35bca74ed833f890ad9ebec998ba49efc50b10c42641662b0d17084a",
+      "dev_ppl": 60.569683839364956
+    },
+    "tied_29": {
+      "config": {
+        "model": {
+          "kind": "tied",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "f5630fb0bc4902afa77c4ba1e3fa36dd5b42e5478fc4ad79f22a6392f9eed61e",
+      "dev_ppl": 50.799924434543364
+    },
+    "independent_29": {
+      "config": {
+        "model": {
+          "kind": "independent",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "d91ce56fd7e0e703f79f7ff309b0e9816a4a232d9cc2775375aeed2c88b65895",
+      "dev_ppl": 51.10286657416457
+    },
+    "evo_29": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "evolution": {
+          "random": false
+        },
+        "eval_every": 512
+      },
+      "sha256": "1709c25afb4784fca8e7ec7d63c5092d912dd357c68796b12fbd6c3a000ea84a",
+      "dev_ppl": 54.8415941198802
+    },
+    "evo_random_29": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "evolution": {
+          "random": true
+        },
+        "eval_every": 512
+      },
+      "sha256": "654f49cfd94de3426f24d1cc5a8f305c67f6fd99d8a5ed2ab46d7cbf543fcd0a",
+      "dev_ppl": 55.54461189968247
+    },
+    "hier_29": {
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "6d2051c702fdfa379823e87844e87e3b295bd3bc694bb47992612a692fa22689",
+      "dev_ppl": 63.260207664050604
+    },
+    "flat_29": {
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "2dbc7886f7bdbdfcbec0ca8159f6f0e85612e35a1b26ebc60d312ed449910681",
+      "dev_ppl": 62.044797241337115
+    },
+    "dense_29": {
+      "config": {
+        "model": {
+          "kind": "dense",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "03039a778a2fb8b131948519c67ac724a3aecd04f7b21706361aeee18d0d9b20",
+      "dev_ppl": 50.59304739429119
+    },
+    "shared_29": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "6f7ed6142763cffb232e7b4fbc6da11fdd7695e2be861ac6023c5f06e649f910",
+      "dev_ppl": 54.04462196762895
+    },
+    "narrow_29": {
+      "config": {
+        "model": {
+          "kind": "dense",
+          "blocks": 8,
+          "hidden": 256
+        },
+        "seed": 29,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "4487200654ddb56dc60b4fc5889f611f1ad9180a5123c7da658470b9b548ec0d",
+      "dev_ppl": 49.53986205998609
+    },
+    "evo_random_43": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "evolution": {
+          "random": true
+        },
+        "eval_every": 512
+      },
+      "sha256": "7f0fa9ec4d2fd9fbdbeac52b60d14e6f7ed070e0223a21a80667ced1fd085a74",
+      "dev_ppl": 53.12582833734753
+    },
+    "hier_43": {
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "2930bdf17b4ca42f5a7a544c6b65b6d7681b1d8195d2225bccfcfc7e259eae47",
+      "dev_ppl": 61.6646052620195
+    },
+    "flat_43": {
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "b00f454a574db1a6001a6d03da1c7191a439b0f58b822c853e42a4cf3a3785e2",
+      "dev_ppl": 62.66234998672199
+    },
+    "dense_43": {
+      "config": {
+        "model": {
+          "kind": "dense",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "9033050d3dd4631fd46311fdab48abd0be35819947d7200d461cfad042f07ed1",
+      "dev_ppl": 51.72348198714271
+    },
+    "shared_43": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "e2170720aa9d4b301ab562d23cf4bf90fb7152be064cc281928496d2daa77ffc",
+      "dev_ppl": 52.2408474775539
+    },
+    "narrow_43": {
+      "config": {
+        "model": {
+          "kind": "dense",
+          "blocks": 8,
+          "hidden": 256
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "4e66f9f2fcdcddd1a1cdf9eba712bb3f22d140b0f5aa5900bd9db8847522a0fe",
+      "dev_ppl": 48.88096861848625
+    },
+    "tied_43": {
+      "config": {
+        "model": {
+          "kind": "tied",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "0bbc7b821261c774e2437e90f60a4f0a1856b8057f895b648e878833503181e8",
+      "dev_ppl": 52.99557903760836
+    },
+    "independent_43": {
+      "config": {
+        "model": {
+          "kind": "independent",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 512
+      },
+      "sha256": "7c8ab68d3f97dd989242169110a2b0bcb76f0715574c6fe20d84d0322957e586",
+      "dev_ppl": 51.77020889438423
+    },
+    "evo_43": {
+      "config": {
+        "model": {
+          "kind": "shared",
+          "blocks": 8,
+          "hidden": 768
+        },
+        "seed": 43,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.003,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "evolution": {
+          "random": false
+        },
+        "eval_every": 512
+      },
+      "sha256": "c2b12af73a6425549dbcb5224a36da263165224a771818b57ae609b1f4237bc6",
+      "dev_ppl": 54.795868880568754
+    }
+  },
+  "best_checkpoint": "independent_17",
+  "geometric_dev_ppl": {
+    "dense": 51.43705706591516,
+    "shared": 52.136236648562935,
+    "narrow": 49.199222811991625,
+    "tied": 52.6586706386484,
+    "independent": 50.01673895024519,
+    "evo": 52.8972678561037,
+    "evo_random": 52.630978903476525,
+    "hier": 61.69864394561203,
+    "flat": 61.75267637688276
+  },
+  "best_family": "narrow",
+  "locked_epoch": 1797405428.1917062
+}

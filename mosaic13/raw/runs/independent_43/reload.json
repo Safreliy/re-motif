@@ -1,0 +1,13 @@
+{
+  "name": "independent_43",
+  "path": "runs/independent_43/last.pt",
+  "sha256": "7c8ab68d3f97dd989242169110a2b0bcb76f0715574c6fe20d84d0322957e586",
+  "bytes": 74000046,
+  "dev_ppl": 51.77020889438423,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1270333.6732001305,
+  "after": 1270333.6732001305,
+  "equal_docs": true,
+  "checked_epoch": 1797405427.9468791
+}

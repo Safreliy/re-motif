@@ -1,0 +1,7 @@
+2026-12-16T09:09:37.8173458Z monitoring PID 17992 until 2026-12-16T10:27:00.0000000Z
+2026-12-16T09:39:53.6848825Z starting both.json
+2026-12-16T09:45:25.4429439Z starting matched.json
+2026-12-16T09:50:33.5082066Z starting lowlr.json
+2026-12-16T10:02:42.0121342Z starting alt.json
+2026-12-16T10:05:27.3309712Z long_b required=771 remaining=1292.6690288
+2026-12-16T10:05:27.4018836Z starting long_b.json

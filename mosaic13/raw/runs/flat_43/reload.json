@@ -1,0 +1,13 @@
+{
+  "name": "flat_43",
+  "path": "runs/flat_43/last.pt",
+  "sha256": "b00f454a574db1a6001a6d03da1c7191a439b0f58b822c853e42a4cf3a3785e2",
+  "bytes": 45688430,
+  "dev_ppl": 62.66234998672199,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1331792.100700736,
+  "after": 1331792.100700736,
+  "equal_docs": true,
+  "checked_epoch": 1797405426.7263105
+}

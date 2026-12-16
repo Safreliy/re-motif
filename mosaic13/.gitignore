@@ -1,0 +1,10 @@
+/data/
+/runs/
+/weights/
+/cache/
+/logs/
+*.pt
+*.tmp
+*.bin
+*.parquet
+__pycache__/

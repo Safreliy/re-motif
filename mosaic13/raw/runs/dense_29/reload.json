@@ -1,0 +1,13 @@
+{
+  "name": "dense_29",
+  "path": "runs/dense_29/last.pt",
+  "sha256": "03039a778a2fb8b131948519c67ac724a3aecd04f7b21706361aeee18d0d9b20",
+  "bytes": 74009899,
+  "dev_ppl": 50.59304739429119,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1262930.5981316566,
+  "after": 1262930.5981316566,
+  "equal_docs": true,
+  "checked_epoch": 1797405425.5355515
+}

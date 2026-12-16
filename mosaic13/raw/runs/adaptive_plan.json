@@ -1,0 +1,144 @@
+{
+  "jobs": {
+    "ad_replay_17": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 17,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": true,
+      "evolution": {
+        "adaptive": true,
+        "random": true,
+        "replay": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "eval_every": 512
+    },
+    "ad_replay_29": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 29,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": false,
+      "evolution": {
+        "adaptive": true,
+        "random": true,
+        "replay": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      "eval_every": 512
+    },
+    "ad_fixed_43": {
+      "model": {
+        "kind": "shared",
+        "blocks": 7,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": false,
+      "evolution": null,
+      "eval_every": 512
+    },
+    "ad_replay_43": {
+      "model": {
+        "kind": "shared",
+        "blocks": 8,
+        "hidden": 768
+      },
+      "seed": 43,
+      "steps": 4096,
+      "batch": 32,
+      "lr": 0.003,
+      "log_every": 128,
+      "dev_docs": 0,
+      "save": false,
+      "evolution": {
+        "adaptive": true,
+        "random": true,
+        "replay": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "eval_every": 512
+    }
+  },
+  "comparisons": {
+    "ad_17": {
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "final_blocks": 8,
+      "replay": "ad_replay_17",
+      "fixed": "shared_17"
+    },
+    "ad_29": {
+      "mask": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "final_blocks": 8,
+      "replay": "ad_replay_29",
+      "fixed": "shared_29"
+    },
+    "ad_43": {
+      "mask": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "final_blocks": 7,
+      "replay": "ad_replay_43",
+      "fixed": "ad_fixed_43"
+    }
+  },
+  "stop": "2026-12-16T10:27:00+00:00",
+  "reserve_s": 90
+}

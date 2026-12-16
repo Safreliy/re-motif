@@ -1,0 +1,10 @@
+2026-12-16T07:20:51.4471920Z
+1
+13452
+True
+watch13.py'deadline = datetime.datetime.fromisoformat("2026-12-16T10:27:00+00:00").timestamp()
+launch.ps1'if ([datetime]::UtcNow -ge [datetime]::Parse('2026-12-16T10:27:00Z').ToUniversalTime()){throw 'Deadline'}
+mechanisms.json'  "stop": "2026-12-16T10:27:00+00:00",
+longer.json'  "stop": "2026-12-16T10:27:00+00:00",
+scale.json'  "stop": "2026-12-16T10:27:00+00:00",
+{"name": "local_17", "start": 1797405584.3485956, "ok": true, "end": 1797405635.637311, "peak": 1352359936}

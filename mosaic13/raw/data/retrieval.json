@@ -1,0 +1,16 @@
+{
+  "audit": {
+    "excluded": 7884,
+    "candidates": 7003,
+    "skipped": 1,
+    "overlap": 0,
+    "excluded_sha256": "b4d69231cea03d4d46e889a9a942dd8fd91814a3c76a7729763692bd3ae5448f",
+    "candidates_sha256": "97eb9938dcd36ebe9466e5994d4ff1a49e36ed8312a02e2a5e54475f9a6f84d5"
+  },
+  "train": 5851,
+  "dev": 512,
+  "test": 512,
+  "sha256": "0068c19f7562c69b43b142becb8be39b6e8b6c1215f0e8b1deb8f3a9f77324c1",
+  "source": "f7da1626a1468f48f5897932eaa7fd68cb33fd40f5a3222ea3e6ff924dcc57c1",
+  "vocab": 4096
+}

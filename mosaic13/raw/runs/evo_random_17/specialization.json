@@ -1,0 +1,730 @@
+{
+  "baseline": {
+    "nll_sum": 151276.88178672618,
+    "n_tokens": 39687,
+    "ppl": 45.229475197108826,
+    "docs": [
+      {
+        "id": 0,
+        "nll_sum": 10044.119991119398,
+        "n_tokens": 2652
+      },
+      {
+        "id": 1,
+        "nll_sum": 15103.760351488861,
+        "n_tokens": 4126
+      },
+      {
+        "id": 2,
+        "nll_sum": 4586.764639318251,
+        "n_tokens": 1342
+      },
+      {
+        "id": 3,
+        "nll_sum": 10899.529044517883,
+        "n_tokens": 2837
+      },
+      {
+        "id": 4,
+        "nll_sum": 62020.066072403446,
+        "n_tokens": 16734
+      },
+      {
+        "id": 5,
+        "nll_sum": 22805.01177784655,
+        "n_tokens": 5372
+      },
+      {
+        "id": 6,
+        "nll_sum": 11437.716115375966,
+        "n_tokens": 2769
+      },
+      {
+        "id": 7,
+        "nll_sum": 14379.913794655804,
+        "n_tokens": 3855
+      }
+    ]
+  },
+  "surviving_pairs": [
+    {
+      "step": 819,
+      "parent": "b3",
+      "clone": "b7@819",
+      "src": 3,
+      "dst": 7,
+      "median_cos": 0.9653059244155884,
+      "negative_steps": 0,
+      "weight_cos": 0.5083454847335815,
+      "relative_distance": 0.9280680418014526,
+      "parent_only": {
+        "nll_sum": 154525.60552520643,
+        "n_tokens": 39687,
+        "ppl": 49.087656973968706,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10247.392265770715,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15421.136808979034,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4657.652400574385,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 11119.0559543337,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 63519.888594096235,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 23208.658068377816,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11663.162138650485,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14688.65929442404,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 2,
+        "delta_nll": 0.08185863729887011,
+        "delta_ppl_pct": 8.53023777093594
+      },
+      "clone_only": {
+        "nll_sum": 154966.93023215502,
+        "n_tokens": 39687,
+        "ppl": 49.63656454018142,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10296.030732212443,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15565.60062403226,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4724.4082192542555,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 11178.552332860825,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 63627.353611547085,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 23245.102874194054,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11702.025774406007,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14627.856063648083,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 2,
+        "delta_nll": 0.09297877001105759,
+        "delta_ppl_pct": 9.743843641489562
+      },
+      "swap": {
+        "nll_sum": 155735.0037593329,
+        "n_tokens": 39687,
+        "ppl": 50.6065506817409,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10313.80647808504,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15601.105654844636,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4714.919766041654,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 11228.205079898864,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 64094.01065337605,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 23318.524828144466,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11760.847556500055,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14703.583742442133,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 4,
+        "delta_nll": 0.1123320475875409,
+        "delta_ppl_pct": 11.888432181003472
+      },
+      "best_retie_delta_nll": 0.08185863729887011
+    },
+    {
+      "step": 1638,
+      "parent": "b2",
+      "clone": "b4@1638",
+      "src": 2,
+      "dst": 4,
+      "median_cos": 0.6399539113044739,
+      "negative_steps": 0,
+      "weight_cos": 0.7856550216674805,
+      "relative_distance": 0.6323482990264893,
+      "parent_only": {
+        "nll_sum": 156770.18852568237,
+        "n_tokens": 39687,
+        "ppl": 51.943924012364825,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10426.314159611953,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15703.45432573848,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4733.231341502222,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 11322.501360984403,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 64424.77631885577,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 23459.206098966475,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11837.326984857413,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14863.377935165641,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 3,
+        "delta_nll": 0.13841577188893606,
+        "delta_ppl_pct": 14.845294547404347
+      },
+      "clone_only": {
+        "nll_sum": 152649.6840864298,
+        "n_tokens": 39687,
+        "ppl": 46.821369426922345,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10128.479751920924,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15281.143769606628,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4661.326149789078,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 10990.598746819887,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 62527.20512442454,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 22995.566722796735,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11524.385095783626,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14540.978725288383,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 1,
+        "delta_nll": 0.034590729954484534,
+        "delta_ppl_pct": 3.519594739660555
+      },
+      "swap": {
+        "nll_sum": 156301.64855947378,
+        "n_tokens": 39687,
+        "ppl": 51.33428600752747,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10386.513467287063,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15661.401655828173,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4735.229109869222,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 11290.683383597818,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 64175.65036904419,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 23421.00166478775,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11810.858393965027,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14820.310515094534,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 4,
+        "delta_nll": 0.12660989172141024,
+        "delta_ppl_pct": 13.497416858838262
+      },
+      "best_retie_delta_nll": 0.034590729954484534
+    },
+    {
+      "step": 2457,
+      "parent": "b7@819",
+      "clone": "b6@2457",
+      "src": 7,
+      "dst": 6,
+      "median_cos": 0.056256119161844254,
+      "negative_steps": 0,
+      "weight_cos": 0.9419281482696533,
+      "relative_distance": 0.3399510383605957,
+      "parent_only": {
+        "nll_sum": 152119.12680565915,
+        "n_tokens": 39687,
+        "ppl": 46.19960136296211,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10090.85943528403,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15180.701755061775,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4617.851021325245,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 10951.632698343747,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 62415.33944610041,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 22903.318139784024,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11490.687847230365,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14468.73646252956,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 3,
+        "delta_nll": 0.021222189103055733,
+        "delta_ppl_pct": 2.1448981258913657
+      },
+      "clone_only": {
+        "nll_sum": 151938.8464709216,
+        "n_tokens": 39687,
+        "ppl": 45.990213124545875,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10085.88540148153,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15191.737796142581,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4595.080979426959,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 10956.114242963333,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 62303.92126523315,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 22894.828845543743,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11496.444015557223,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14414.833924573075,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 2,
+        "delta_nll": 0.016679635250722136,
+        "delta_ppl_pct": 1.6819517010130463
+      },
+      "swap": {
+        "nll_sum": 152454.94069879327,
+        "n_tokens": 39687,
+        "ppl": 46.59218059078723,
+        "docs": [
+          {
+            "id": 0,
+            "nll_sum": 10110.844818580328,
+            "n_tokens": 2652
+          },
+          {
+            "id": 1,
+            "nll_sum": 15229.863971951912,
+            "n_tokens": 4126
+          },
+          {
+            "id": 2,
+            "nll_sum": 4613.46956674711,
+            "n_tokens": 1342
+          },
+          {
+            "id": 3,
+            "nll_sum": 10987.26845372007,
+            "n_tokens": 2837
+          },
+          {
+            "id": 4,
+            "nll_sum": 62561.774993017505,
+            "n_tokens": 16734
+          },
+          {
+            "id": 5,
+            "nll_sum": 22950.819269708983,
+            "n_tokens": 5372
+          },
+          {
+            "id": 6,
+            "nll_sum": 11528.576604890084,
+            "n_tokens": 2769
+          },
+          {
+            "id": 7,
+            "nll_sum": 14472.323020177282,
+            "n_tokens": 3855
+          }
+        ],
+        "changed_calls": 5,
+        "delta_nll": 0.029683748130801213,
+        "delta_ppl_pct": 3.0128702306179123
+      },
+      "best_retie_delta_nll": 0.016679635250722136
+    }
+  ],
+  "history": {
+    "seed": 17,
+    "random": true,
+    "adaptive": false,
+    "events": [
+      {
+        "step": 409,
+        "op": "split",
+        "src": 5,
+        "dst": 6,
+        "moved": [
+          15,
+          5,
+          20
+        ],
+        "duplicate_calls": 0,
+        "active": 7,
+        "parent_ids": [
+          "b5"
+        ],
+        "child_id": "b6@409",
+        "median_cos": 0.9635528326034546,
+        "negative_steps": 0
+      },
+      {
+        "step": 819,
+        "op": "split",
+        "src": 3,
+        "dst": 7,
+        "moved": [
+          18,
+          3
+        ],
+        "duplicate_calls": 0,
+        "active": 8,
+        "parent_ids": [
+          "b3"
+        ],
+        "child_id": "b7@819",
+        "median_cos": 0.9653059244155884,
+        "negative_steps": 0
+      },
+      {
+        "step": 1228,
+        "op": "merge",
+        "src": 4,
+        "dst": 5,
+        "moved": [
+          4,
+          9,
+          14,
+          19
+        ],
+        "duplicate_calls": 1,
+        "active": 7,
+        "parent_ids": [
+          "b4",
+          "b5"
+        ],
+        "child_id": "b5@1228",
+        "similarity": 0.005311709632223938,
+        "target_id": "b5"
+      },
+      {
+        "step": 1638,
+        "op": "split",
+        "src": 2,
+        "dst": 4,
+        "moved": [
+          23,
+          2,
+          7
+        ],
+        "duplicate_calls": 1,
+        "active": 8,
+        "parent_ids": [
+          "b2"
+        ],
+        "child_id": "b4@1638",
+        "median_cos": 0.6399539113044739,
+        "negative_steps": 0
+      },
+      {
+        "step": 2048,
+        "op": "prune",
+        "src": 6,
+        "dst": 7,
+        "moved": [
+          5,
+          15,
+          20
+        ],
+        "duplicate_calls": 1,
+        "active": 7,
+        "parent_ids": [
+          "b6@409"
+        ],
+        "child_id": null,
+        "similarity": 0.000550511060282588,
+        "target_id": "b7@819",
+        "utility": 0.0217928031925112
+      },
+      {
+        "step": 2457,
+        "op": "split",
+        "src": 7,
+        "dst": 6,
+        "moved": [
+          5,
+          15,
+          20
+        ],
+        "duplicate_calls": 1,
+        "active": 8,
+        "parent_ids": [
+          "b7@819"
+        ],
+        "child_id": "b6@2457",
+        "median_cos": 0.056256119161844254,
+        "negative_steps": 0
+      }
+    ],
+    "final_ids": {
+      "0": "b0",
+      "1": "b1",
+      "2": "b2",
+      "3": "b3",
+      "5": "b5@1228",
+      "7": "b7@819",
+      "4": "b4@1638",
+      "6": "b6@2457"
+    },
+    "counts": [
+      4,
+      4,
+      1,
+      2,
+      3,
+      5,
+      3,
+      2
+    ],
+    "initial_duplicate_calls": 0,
+    "final_duplicate_fraction": 0.041666666666666664,
+    "final_routes": [
+      [
+        0,
+        1,
+        4,
+        7
+      ],
+      [
+        5,
+        6,
+        1,
+        4
+      ],
+      [
+        3,
+        5,
+        5,
+        0
+      ],
+      [
+        2,
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        1,
+        7,
+        5
+      ],
+      [
+        6,
+        0,
+        1,
+        4
+      ]
+    ],
+    "dominant": 0.20833333333333334,
+    "persistent_conflicts": 0,
+    "unanimous_conflicts": 0
+  },
+  "data_sha256": "f7da1626a1468f48f5897932eaa7fd68cb33fd40f5a3222ea3e6ff924dcc57c1",
+  "steps": 4096,
+  "split": "dev",
+  "limit": 8,
+  "bf16": false,
+  "device": "cuda",
+  "torch_version": "2.11.0+cu128"
+}

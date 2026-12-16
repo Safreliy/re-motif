@@ -1,0 +1,13 @@
+{
+  "name": "shared_43",
+  "path": "runs/shared_43/last.pt",
+  "sha256": "e2170720aa9d4b301ab562d23cf4bf90fb7152be064cc281928496d2daa77ffc",
+  "bytes": 45688430,
+  "dev_ppl": 52.2408474775539,
+  "delta_per_token": 0.0,
+  "n_tokens": 321863,
+  "before": 1273246.4823846817,
+  "after": 1273246.4823846817,
+  "equal_docs": true,
+  "checked_epoch": 1797405427.2353559
+}

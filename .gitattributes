@@ -6,3 +6,4 @@ experiments/mosaic5/** -text
 docs/mosaic5/** -text
 mosaic8/** -text whitespace=cr-at-eol
 REPORT-MOSAIC-8-BGE-M3.html whitespace=-blank-at-eol
+mosaic13/** -text whitespace=cr-at-eol
