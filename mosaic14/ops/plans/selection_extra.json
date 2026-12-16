@@ -1,0 +1,48 @@
+{
+  "cells": [
+    {
+      "lr": 0.0015,
+      "metrics_sha256": "d46fb769a3547dde95ff4a49cf3017438fa876d2dd109bb557391d2a83a7af37",
+      "nll": 3.8480042993400327,
+      "ppl": 46.89937266453344,
+      "run": "extra_combo_197_0.0015",
+      "seed": 197,
+      "tokens_s": 599708.7005302847,
+      "train_s": 55.95121760002803
+    },
+    {
+      "lr": 0.003,
+      "metrics_sha256": "d81a4bd03dee73341fa4a9f37e67b55636095eff180e4e6ab1e16833048dde01",
+      "nll": 3.8931440137786235,
+      "ppl": 49.06490501614791,
+      "run": "extra_combo_197_0.003",
+      "seed": 197,
+      "tokens_s": 596656.6257022298,
+      "train_s": 56.2374245999672
+    }
+  ],
+  "config": {
+    "batch": 32,
+    "dev_docs": 0,
+    "eval_every": 1024,
+    "evolution": {
+      "rule": "gradient"
+    },
+    "log_every": 128,
+    "model": {
+      "kind": "evolution",
+      "stage_norm": "layer",
+      "stage_scale": "dense",
+      "stage_skip": true
+    },
+    "save": false,
+    "steps": 4096
+  },
+  "high_vs_low_pct": 4.6174015313686825,
+  "lr": 0.0015,
+  "mean_dev_nll": {
+    "0.0015": 3.8480042993400327,
+    "0.003": 3.8931440137786235
+  },
+  "name": "extra_combo"
+}

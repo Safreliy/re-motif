@@ -1,0 +1,17 @@
+{
+  "model": {
+    "kind": "flat",
+    "blocks": 8,
+    "hidden": 768,
+    "stage_skip": true,
+    "stage_scale": "dense"
+  },
+  "seed": 17,
+  "steps": 4096,
+  "batch": 32,
+  "lr": 0.003,
+  "log_every": 128,
+  "dev_docs": 0,
+  "save": false,
+  "eval_every": 512
+}

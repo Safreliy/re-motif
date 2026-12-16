@@ -1,0 +1,2 @@
+# Preserve raw artifact bytes and report checksums across platforms.
+* -text whitespace=cr-at-eol

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors
+*.parquet
+*.bin
+*.idx
+*.tmp
+.venv/
+cache/
+/data/
+/runs/
+/rebuilt.html

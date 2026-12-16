@@ -1,0 +1,252 @@
+{
+  "torch": "2.15.0+cpu",
+  "device": "cpu",
+  "cases": {
+    "b_mixed": {
+      "kind": "hetero",
+      "config": {
+        "model": {
+          "kind": "hetero",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "hetero_mode": "mixed"
+          },
+          "stage_norm": "layer"
+        },
+        "seed": 197,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.0015,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": false,
+        "eval_every": 1024
+      },
+      "observed": "layer",
+      "checks": [
+        {
+          "layer": 0,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41413503885269165
+        },
+        {
+          "layer": 1,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.4429381489753723
+        },
+        {
+          "layer": 2,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41413503885269165
+        },
+        {
+          "layer": 3,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.4429381489753723
+        },
+        {
+          "layer": 4,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.46801865100860596
+        },
+        {
+          "layer": 5,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.37159836292266846
+        }
+      ]
+    },
+    "evo_loss": {
+      "kind": "evolution",
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "evolution": {
+          "rule": "loss"
+        },
+        "seed": 197,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.0015,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": false
+      },
+      "observed": "layer",
+      "checks": [
+        {
+          "layer": 0,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3754231035709381
+        },
+        {
+          "layer": 1,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41878974437713623
+        },
+        {
+          "layer": 2,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3754231035709381
+        },
+        {
+          "layer": 3,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41878974437713623
+        },
+        {
+          "layer": 4,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.42981207370758057
+        },
+        {
+          "layer": 5,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3922876715660095
+        }
+      ]
+    },
+    "evo_gradient": {
+      "kind": "evolution",
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "evolution": {
+          "rule": "gradient"
+        },
+        "seed": 197,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.0015,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": false
+      },
+      "observed": "layer",
+      "checks": [
+        {
+          "layer": 0,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3754231035709381
+        },
+        {
+          "layer": 1,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41878974437713623
+        },
+        {
+          "layer": 2,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3754231035709381
+        },
+        {
+          "layer": 3,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41878974437713623
+        },
+        {
+          "layer": 4,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.42981207370758057
+        },
+        {
+          "layer": 5,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3922876715660095
+        }
+      ]
+    },
+    "evo_random": {
+      "kind": "evolution",
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "evolution": {
+          "rule": "random"
+        },
+        "seed": 197,
+        "steps": 4096,
+        "batch": 32,
+        "lr": 0.0015,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": false
+      },
+      "observed": "layer",
+      "checks": [
+        {
+          "layer": 0,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3754231035709381
+        },
+        {
+          "layer": 1,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41878974437713623
+        },
+        {
+          "layer": 2,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3754231035709381
+        },
+        {
+          "layer": 3,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.41878974437713623
+        },
+        {
+          "layer": 4,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.42981207370758057
+        },
+        {
+          "layer": 5,
+          "calls": 1,
+          "max_abs_layer": 0.0,
+          "max_abs_rms": 0.3922876715660095
+        }
+      ]
+    }
+  }
+}

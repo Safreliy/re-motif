@@ -1,0 +1,775 @@
+{
+  "aligned": {
+    "extra_b_aligned_101": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "log_every": 128,
+      "lr": 0.0015,
+      "model": {
+        "blocks": 8,
+        "hidden": 768,
+        "kind": "hetero",
+        "options": {
+          "align_channels": true,
+          "hetero_mode": "mixed"
+        },
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 101,
+      "steps": 4096
+    },
+    "extra_b_aligned_113": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "log_every": 128,
+      "lr": 0.0015,
+      "model": {
+        "blocks": 8,
+        "hidden": 768,
+        "kind": "hetero",
+        "options": {
+          "align_channels": true,
+          "hetero_mode": "mixed"
+        },
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 113,
+      "steps": 4096
+    },
+    "extra_b_aligned_127": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "log_every": 128,
+      "lr": 0.0015,
+      "model": {
+        "blocks": 8,
+        "hidden": 768,
+        "kind": "hetero",
+        "options": {
+          "align_channels": true,
+          "hetero_mode": "mixed"
+        },
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 127,
+      "steps": 4096
+    },
+    "extra_b_aligned_139": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "log_every": 128,
+      "lr": 0.0015,
+      "model": {
+        "blocks": 8,
+        "hidden": 768,
+        "kind": "hetero",
+        "options": {
+          "align_channels": true,
+          "hetero_mode": "mixed"
+        },
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 139,
+      "steps": 4096
+    },
+    "extra_b_aligned_151": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "log_every": 128,
+      "lr": 0.0015,
+      "model": {
+        "blocks": 8,
+        "hidden": 768,
+        "kind": "hetero",
+        "options": {
+          "align_channels": true,
+          "hetero_mode": "mixed"
+        },
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 151,
+      "steps": 4096
+    },
+    "extra_b_aligned_163": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "log_every": 128,
+      "lr": 0.0015,
+      "model": {
+        "blocks": 8,
+        "hidden": 768,
+        "kind": "hetero",
+        "options": {
+          "align_channels": true,
+          "hetero_mode": "mixed"
+        },
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 163,
+      "steps": 4096
+    }
+  },
+  "compare_to": [
+    "hier_both",
+    "a_layer_norm",
+    "evo_gradient"
+  ],
+  "grid": {
+    "extra_combo_197_0.0015": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "evolution": {
+        "rule": "gradient"
+      },
+      "log_every": 128,
+      "lr": 0.0015,
+      "model": {
+        "kind": "evolution",
+        "stage_norm": "layer",
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 197,
+      "steps": 4096
+    },
+    "extra_combo_197_0.003": {
+      "batch": 32,
+      "dev_docs": 0,
+      "eval_every": 1024,
+      "evolution": {
+        "rule": "gradient"
+      },
+      "log_every": 128,
+      "lr": 0.003,
+      "model": {
+        "kind": "evolution",
+        "stage_norm": "layer",
+        "stage_scale": "dense",
+        "stage_skip": true
+      },
+      "save": false,
+      "seed": 197,
+      "steps": 4096
+    }
+  },
+  "groups": [
+    [
+      [
+        "extra_combo_101",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "evolution": {
+            "rule": "gradient"
+          },
+          "log_every": 128,
+          "lr": "grid_minimum",
+          "model": {
+            "kind": "evolution",
+            "stage_norm": "layer",
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 101,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_balanced_101",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "balanced",
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 101,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_replay_101",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "fixed",
+              "replay223": true,
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 101,
+          "steps": 4096
+        }
+      ]
+    ],
+    [
+      [
+        "extra_combo_113",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "evolution": {
+            "rule": "gradient"
+          },
+          "log_every": 128,
+          "lr": "grid_minimum",
+          "model": {
+            "kind": "evolution",
+            "stage_norm": "layer",
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 113,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_replay_113",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "fixed",
+              "replay223": true,
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 113,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_balanced_113",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "balanced",
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 113,
+          "steps": 4096
+        }
+      ]
+    ],
+    [
+      [
+        "extra_combo_127",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "evolution": {
+            "rule": "gradient"
+          },
+          "log_every": 128,
+          "lr": "grid_minimum",
+          "model": {
+            "kind": "evolution",
+            "stage_norm": "layer",
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 127,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_balanced_127",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "balanced",
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 127,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_replay_127",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "fixed",
+              "replay223": true,
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 127,
+          "steps": 4096
+        }
+      ]
+    ],
+    [
+      [
+        "extra_combo_139",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "evolution": {
+            "rule": "gradient"
+          },
+          "log_every": 128,
+          "lr": "grid_minimum",
+          "model": {
+            "kind": "evolution",
+            "stage_norm": "layer",
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 139,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_replay_139",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "fixed",
+              "replay223": true,
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 139,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_balanced_139",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "balanced",
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 139,
+          "steps": 4096
+        }
+      ]
+    ],
+    [
+      [
+        "extra_combo_151",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "evolution": {
+            "rule": "gradient"
+          },
+          "log_every": 128,
+          "lr": "grid_minimum",
+          "model": {
+            "kind": "evolution",
+            "stage_norm": "layer",
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 151,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_balanced_151",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "balanced",
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 151,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_replay_151",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "fixed",
+              "replay223": true,
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 151,
+          "steps": 4096
+        }
+      ]
+    ],
+    [
+      [
+        "extra_combo_163",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "evolution": {
+            "rule": "gradient"
+          },
+          "log_every": 128,
+          "lr": "grid_minimum",
+          "model": {
+            "kind": "evolution",
+            "stage_norm": "layer",
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 163,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_replay_163",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "fixed",
+              "replay223": true,
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 163,
+          "steps": 4096
+        }
+      ],
+      [
+        "extra_c_balanced_163",
+        {
+          "batch": 32,
+          "dev_docs": 0,
+          "eval_every": 1024,
+          "log_every": 128,
+          "lr": 0.0015,
+          "model": {
+            "kind": "adaptive",
+            "options": {
+              "freeze": 2048,
+              "interval": 128,
+              "margin": 0.05,
+              "mode": "balanced",
+              "warmup": 64
+            },
+            "stage_scale": "dense",
+            "stage_skip": true
+          },
+          "save": false,
+          "seed": 163,
+          "steps": 4096
+        }
+      ]
+    ]
+  ],
+  "sources": {
+    "b_mixed": {
+      "entries": [
+        {
+          "metrics_sha256": "6ac4c5fd2f42ec6b6a9b17757078762c1e2f82c54c5045e70d6c900bdf69aec5",
+          "nll": 3.853386495388508,
+          "run": "b_mixed_101"
+        },
+        {
+          "metrics_sha256": "5a5a5a63ed7782009a530630df0f72c5875f93ec7eddaefc0ff87b057643db80",
+          "nll": 3.8833459669526262,
+          "run": "b_mixed_113"
+        },
+        {
+          "metrics_sha256": "05a8df8cef72048265c21eb60665babefda8470ad4762577593f4bd96911f8ff",
+          "nll": 3.8879861813627885,
+          "run": "b_mixed_127"
+        },
+        {
+          "metrics_sha256": "856bfebe2455830fb375dc46bd6f9b855571899f9227a9c504d7907fd7cf7e75",
+          "nll": 3.8053665576691054,
+          "run": "b_mixed_139"
+        },
+        {
+          "metrics_sha256": "815acf7f17a832b1fe0e4061f016823358506a8e8d5f97b23f4a536b3af86299",
+          "nll": 3.9343937473283668,
+          "run": "b_mixed_151"
+        },
+        {
+          "metrics_sha256": "b55f9289890825cb58accbcc703e1e9fae159ad6db55386d3ecb96e7725611bb",
+          "nll": 3.8483331334831914,
+          "run": "b_mixed_163"
+        }
+      ],
+      "nll": 3.8688020136974313
+    },
+    "evo_gradient": {
+      "entries": [
+        {
+          "metrics_sha256": "aeeaa69297d58acf1ad3650471588139afde14fbf49fd102d4e909971fd7f480",
+          "nll": 3.845267609141651,
+          "run": "evo_gradient_101"
+        },
+        {
+          "metrics_sha256": "60dc85e64d1804f922da1a47ba9ca84b7983732adbfac1881266077843014949",
+          "nll": 3.832962828330529,
+          "run": "evo_gradient_113"
+        },
+        {
+          "metrics_sha256": "0e70460decf1a3c4c139bf185d84bc75076c714b0ca558be22dd8ae3eb270ac9",
+          "nll": 3.841299461547971,
+          "run": "evo_gradient_127"
+        },
+        {
+          "metrics_sha256": "ad65b88a2917df69aeb88ccb2f1adbf75492e3668ec288c50accdac552c6718e",
+          "nll": 3.8190043500916264,
+          "run": "evo_gradient_139"
+        },
+        {
+          "metrics_sha256": "45e17b1dcabf86375fc9b9cdf55f757ec82e29f8e8a2d01142e74d443d39650a",
+          "nll": 3.8618966041301923,
+          "run": "evo_gradient_151"
+        },
+        {
+          "metrics_sha256": "741e8d20a457c5e180ed61d8db885862d9432761b6e1bde8c5ac498b8fc8a73a",
+          "nll": 3.8616699128091634,
+          "run": "evo_gradient_163"
+        }
+      ],
+      "nll": 3.8436834610085224
+    },
+    "evo_loss": {
+      "entries": [
+        {
+          "metrics_sha256": "afeabc617d3cbba20d8c78bbc4e4c60e7e4217fd698d793f413f90865dfe6e3b",
+          "nll": 3.8466483085651926,
+          "run": "evo_loss_101"
+        },
+        {
+          "metrics_sha256": "dcec1b232c72d3b1e692a9697b91b69f226de0b3e2f618ca2d7a1daeb3f611de",
+          "nll": 3.8420139591885207,
+          "run": "evo_loss_113"
+        },
+        {
+          "metrics_sha256": "b7738a185b1e0d0c0d430031a7c72556ecf94ce51fd426f7bc38e9a6f79699a6",
+          "nll": 3.873912517720361,
+          "run": "evo_loss_127"
+        },
+        {
+          "metrics_sha256": "9c8c1a9fbe9937ac5ce58870ca825ce25aee8f2bbab37a61b5fd7b13200b1ff6",
+          "nll": 3.8298946749423544,
+          "run": "evo_loss_139"
+        },
+        {
+          "metrics_sha256": "3cb14ee48b71d7577d3ae3ff88d1cce19b329f215d571545451a22651739d55e",
+          "nll": 3.8473440912758075,
+          "run": "evo_loss_151"
+        },
+        {
+          "metrics_sha256": "621f27a7b4551a2ffe7dd39e290ddf33fa14de275693d509ea05c62bb2b0dd00",
+          "nll": 3.8708834765910862,
+          "run": "evo_loss_163"
+        }
+      ],
+      "nll": 3.8517828380472205
+    },
+    "evo_random": {
+      "entries": [
+        {
+          "metrics_sha256": "c512913a9ecff69543cbb2d8e84abd1ee266341f6294caa226274d6fce371579",
+          "nll": 3.8756664152880766,
+          "run": "evo_random_101"
+        },
+        {
+          "metrics_sha256": "318a7285083709f65a919897f7e56b83f85e8afe515baa536a5a8c547371c4fa",
+          "nll": 3.838071903966566,
+          "run": "evo_random_113"
+        },
+        {
+          "metrics_sha256": "962d94df82268d1c7bc2d75184551c7a909ed5f0b248f45d635be817bb1f1cf4",
+          "nll": 3.840046301350079,
+          "run": "evo_random_127"
+        },
+        {
+          "metrics_sha256": "4d2a12e81927045fb1cc6445abf4721f3ca45eb50af6c141c28ac5e189ed16aa",
+          "nll": 3.8351370162966356,
+          "run": "evo_random_139"
+        },
+        {
+          "metrics_sha256": "26405d0c934c88fd9bbd981c4333255bd2f73697f0c8139b398cc9247302ce37",
+          "nll": 3.85736464595133,
+          "run": "evo_random_151"
+        },
+        {
+          "metrics_sha256": "b50031a3126b10909997baf83c82d0b15bfa1e2ad13b79cd7931a681b18d2222",
+          "nll": 3.861035922904144,
+          "run": "evo_random_163"
+        }
+      ],
+      "nll": 3.8512203676261385
+    }
+  },
+  "timing": {
+    "minimum_per_run_s": 65,
+    "minimum_triplet_s": 195,
+    "utc": "2026-12-16T14:50:00Z"
+  },
+  "winner": "evo_gradient"
+}

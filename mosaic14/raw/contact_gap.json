@@ -1,0 +1,39 @@
+{
+  "last_synchronized_sample": "2026-12-16T12:42:02.795+00:00",
+  "observed_error": "Connection closed by relay before remote command",
+  "previous_worker": 29232,
+  "previous_watchdog": 2372,
+  "verification": "synchronized",
+  "recovered_utc": "2026-12-16T12:54:33.763+00:00",
+  "since_last_sample_s": 750.9680581092834,
+  "same_worker": true,
+  "same_watchdog": true,
+  "completed": [
+    "two_stage_151",
+    "a_layer_norm_151",
+    "a_layer_norm_163",
+    "two_stage_163",
+    "tied_163",
+    "wide_163",
+    "narrow_163",
+    "flat_both_163",
+    "hier_both_163",
+    "evo_unchanged_163",
+    "evo_random_163",
+    "evo_gradient_163",
+    "evo_loss_163",
+    "c_fixed_163"
+  ],
+  "failures": [],
+  "restarts": 0,
+  "process_gaps_ge_1s": [],
+  "max_device_gap_s": 2.0623440742492676,
+  "gpu": {
+    "covered_s": 750.9680581092834,
+    "busy_s": 664.2622004571541,
+    "energy_Wh": 51.23847234258518,
+    "max_device_MiB": 3889.0,
+    "samples": 367,
+    "median_util": 94.0
+  }
+}

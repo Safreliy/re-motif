@@ -1,0 +1,1 @@
+{"model": {"kind": "evolution", "stage_skip": true, "stage_scale": "dense"}, "evolution": {"rule": "random"}, "steps": 4096, "batch": 32, "log_every": 128, "eval_every": 1024, "dev_docs": 0, "save": true, "seed": 113, "lr": 0.0015}

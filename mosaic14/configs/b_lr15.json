@@ -1,0 +1,20 @@
+{
+  "model": {
+    "kind": "hetero",
+    "blocks": 8,
+    "hidden": 768,
+    "stage_skip": true,
+    "stage_scale": "dense",
+    "options": {
+      "hetero_mode": "mixed"
+    }
+  },
+  "seed": 197,
+  "steps": 4096,
+  "batch": 32,
+  "lr": 0.0015,
+  "log_every": 128,
+  "dev_docs": 0,
+  "save": true,
+  "eval_every": 512
+}

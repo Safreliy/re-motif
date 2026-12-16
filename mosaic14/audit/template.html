@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neural Mosaic XIV · Повторяемые цепочки</title>
+<style>
+:root{--deep:#122f36;--teal:#076762;--light:#d9efe6;--paper:#f7f6f2;--line:#cbd8d4;--muted:#49616a}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,sans-serif;color:var(--deep);background:var(--paper)}
+header,footer{background:var(--deep);color:white}header{padding:58px 0 46px;background-image:radial-gradient(circle at 100% 0%,#225353,transparent 56%)}
+main,.wrap,nav{width:min(1120px,92%);margin:auto}h1,h2,h3,p{margin:0 0 16px}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.1;letter-spacing:-.025em}
+h1{font-size:clamp(42px,7vw,82px)}h2{font-size:clamp(28px,4vw,43px)}h3{font-size:21px}
+header p{color:#def7ed;font-size:clamp(18px,2.3vw,23px)}p{max-width:77ch}
+.eyebrow,small{font-size:13px;font-weight:650;letter-spacing:.08em}.eyebrow{text-transform:uppercase;color:var(--teal);margin-bottom:15px}
+header .eyebrow{color:#ace1cd}nav{display:flex;flex-wrap:wrap;gap:10px 26px;padding:16px 0}a{color:var(--teal);font-weight:600;font-size:15px;text-decoration-thickness:1px;text-underline-offset:4px}
+section{padding:38px 0;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:15px;margin:20px 0}
+article{background:white;border:1px solid var(--line);padding:clamp(14px,3vw,28px);border-radius:14px}article p:last-child{margin:0}
+.graph{display:grid;text-align:center;grid-template-columns:1fr 3fr 1fr 3fr;align-items:center;gap:7px;font-variant-numeric:tabular-nums}
+.graph div{display:flex;gap:5px}.graph i{font-style:normal;color:var(--muted)}button{background:var(--ink);color:white;border:0;padding:8px 0;border-radius:6px;font:bold 16px system-ui;flex:1;cursor:pointer}
+.dim button:not(.lit){opacity:.25}.lit{outline:3px solid #101f25;outline-offset:1px}
+.call{padding:18px 22px;background:var(--light);border-left:4px solid var(--teal);margin:18px 0}
+.scroll{overflow:auto;max-height:65vh;margin:20px 0;border:1px solid var(--line);background:white}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:10px 13px;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--deep);color:white;z-index:1}td:first-child,th:first-child{text-align:left;position:sticky;left:0}td:first-child{background:white}th:first-child{z-index:2}tr:hover td{background:var(--light)}
+footer{padding:28px 0;font-size:14px}.note{font-size:15px;color:var(--muted)}code{overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600;color:var(--teal);padding:9px 0}.trajectory{border-top:1px solid var(--line);padding:5px 0}.trajectory:last-of-type{margin-bottom:20px}.trajectory .grid{margin-top:8px}
+.legend{display:flex;flex-wrap:wrap;gap:3px 10px}.series{flex:none;background:transparent;font-size:15px;padding:3px 2px}.series[aria-pressed=true]{text-decoration:underline;text-underline-offset:4px}.chart-pair .muted{opacity:.13}
+.chart-pair article{container-type:inline-size}
+@container (max-width:420px){.chart-pair svg{font-size:19px}.chart-pair svg>text:first-child{transform:translateY(5px)}}
+@page{size:A4 landscape;margin:10mm}
+@media print{main,.wrap{width:100%}h2,h3,h4,summary{break-after:avoid}tr{break-inside:avoid}.dim button:not(.lit){opacity:1}.chart-pair .muted{opacity:1}nav{display:none}.scroll{max-height:none;overflow:visible}table{white-space:normal;font-size:10pt;line-height:1.25}td,th{padding:3px;position:static!important}td{overflow-wrap:anywhere}th{white-space:normal}table:has(th:nth-child(11)){font-size:9pt}header,footer{background:white;color:#111}header p,header .eyebrow{color:#111}article,.call{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><div class="wrap">
+<div class="eyebrow">16 декабря 2026 · RTX 5070 Ti · @@status@@</div>
+<h1>Neural Mosaic XIV</h1>
+<p>Можно ли сэкономить треть весов декодера, если собирать его слои из одних и тех же нелинейных блоков?</p>
+</div></header>
+<nav><a href="#question">Критерии</a><a href="#map">Граф сборки</a><a href="#branches">Опыты A–D</a><a href="#lr">Подбор LR</a><a href="#main">Сравнения</a><a href="#sealed">Тест</a><a href="#kv">KV</a><a href="#raw">Журналы</a><a href="#audit">Методика</a></nav>
+<main>
+<section id="question">
+<div class="eyebrow">01 · Проверка гипотезы</div>
+<h2>Где возникает экономия</h2>
+<p>У обычного широкого декодера 6 163 712 параметров. Замена независимых FFN на восемь общих примитивов оставляет 3 804 416, то есть экономит 38,28%. Число применений примитивов остаётся прежним. Сокращение числа весов само по себе не гарантирует ускорения.</p>
+<div class="call">Для первого порога при равных токенах нужно сэкономить ≥20% всех параметров и удержать PPL в пределах +3% к настроенному wide. Статус проверки на закрытом наборе указан <a href="#sealed">отдельно</a>.</div>
+<p>Второй порог требует снижения PPL на 3% к равнопараметрическому контролю за те же 48 секунд. Третий требует прироста измеренной скорости хотя бы на 20% при ухудшении PPL максимум на 3%. Каждый порог оценивается отдельно.</p>
+@@main_test@@
+@@main_dev@@
+</section>
+<section id="map">
+<div class="eyebrow">02 · Архитектура</div>
+<h2>Восемь адресов, двадцать четыре вызова</h2>
+<p>Каждый цвет и номер означает один набор весов SwiGLU шириной 192. В каждой паре примитивы работают параллельно. К выходу первой пары прибавляется вход FFN, затем RMSNorm передаёт результат второй паре. Её выход складывается с состоянием декодера.</p>
+<div class="call"><b>y = Pᵦ(RMSNorm(x + Pₐ(x)))</b> · 6 слоёв · d = 256 · FF = 768 · 4 порта · контекст 256</div>
+<div class="grid" id="routes">@@graphs@@</div>
+<p>Для каждого принятого журнала сверены начальные и конечные маршруты. Для двухстадийных графов с грамматикой проверены развёртка цепочек и частоты пар. Эталонные маршруты hier и flat взяты из XIII.</p>
+<p class="note">Нажмите на адрес, чтобы выделить все его вызовы в обеих моделях. Повторное нажатие снимает выделение.</p>
+<p>В левой схеме слои 1 и 3, а также 2 и 4 повторяют целые цепочки. В правой все шесть цепочек различны. Частоты адресов в каждом порту совпадают. Меняется также состав параллельных пар, поэтому для выделения роли цепочек предусмотрен отдельный контроль с сохранением самих пар.</p>
+@@capacity@@
+</section>
+<section id="branches">
+<div class="eyebrow">03 · Пилотные сравнения · seed 223 · LR 0,003</div>
+<h2>Четыре способа изменить сборку</h2>
+<div class="grid">
+<article><h3>A · Остаточный путь</h3><p>Отключение прямого пути и возврат к исходному масштабу ухудшили PPL. Замена внутренней RMSNorm на LayerNorm дала −4,20%. @@cross@@</p></article>
+<article><h3>B · Разные примитивы</h3><p>При тех же 3 804 416 параметрах разнородный банк проиграл базовой иерархии на всех 60 статьях. При сохранении пар каналов gate и value в инициализации разрыв сократился до +0,36%. Интервал по статьям включает ноль. Оба результата получены на одном seed.</p></article>
+<article><h3>C · Выбор адресов</h3><p>С тремя вызовами вместо четырёх обучаемая карта улучшила PPL на 1,14% к фиксированной. За 512 шагов произошло четыре смены. К концу адрес 5 выпал из карты. В дополнительном пилоте balanced частоты всех восьми адресов совпали с фиксированной картой, PPL снизилась на 1,56%. Одновременно восстановились повторы маршрутов на слоях 1 и 3, 2 и 4.</p></article>
+<article><h3>D · Разделение блоков</h3><p>Выбор по потере даёт близкий результат к выбору по конфликту градиентов. Уже до первого разделения на шаге 128 траектории разошлись. Ниже показаны продолжения из общего состояния.</p></article>
+</div>
+<p>У всех пилотов 512 основных шагов по 8 192 токена. Пробы D требуют дополнительных вычислений, время которых включено в измерение. Число побед показывает, на скольких статьях вариант получил меньшую потерю. Интервалы по статьям не учитывают изменчивость обучения.</p>
+@@pilots@@
+@@diagnostics@@
+</section>
+<section id="lr">
+<div class="eyebrow">Подбор на dev · seed 197</div>
+<h2>Две ставки на каждую архитектуру</h2>
+<p>Сравниваем только завершённые пары на 4 096 шагах. Указано изменение PPL при переходе от 0,0015 к 0,003. При равенстве конечной NLL выбирается меньшее значение LR.</p>
+@@tuning@@
+</section>
+<section id="main">
+<div class="eyebrow">Новые seed · dev</div>
+<h2>Одинаковые токены и одинаковое время</h2>
+<p>Сводные показатели модели появляются после завершения всех её запусков в серии. PPL получена из средней потери на токен по всем seed при одинаковом наборе статей. Время, скорость и число токенов показаны медианой. Сводные интервалы для d256 появляются после всех шести пар. Разности по отдельным seed показаны по мере готовности. Для d384 отдельно показаны две пары (101 и 113). Оценка разброса по двум seed ненадёжна. Для скорости приводится геометрическое среднее отношений.</p>
+<p>① При равных токенах требуется ≤80% параметров wide и Δ PPL ≤+3%. ② За 48 с при точном равенстве параметров требуется Δ PPL ≤−3%. ③ Для обучения требуется скорость ≥1,20× при Δ PPL ≤+3% к тому же контролю. «По точке» означает прохождение только по среднему. «Устойчиво» требует также прохождения обеих верхних границ для PPL и для ③ нижней границы скорости. Интервал скорости рассчитан по логарифмам парных отношений методом Стьюдента. Проверки раздельные, без поправки на множественность. Прочерк означает неприменимость.</p>
+<p>В столбце «PPL по обоим интервалам» указано «ниже», если оба интервала изменения PPL лежат строго ниже нуля, и «выше», если оба строго выше. В остальных случаях направление неясно. Расчёт использует неокруглённые границы. Допустимое ухудшение до 3% в целях ① и ③ проверяется отдельно.</p>
+@@groups@@
+</section>
+<section id="sealed">
+<div class="eyebrow">Единственная оценка · sealed2</div>
+<h2>Закрытый тест на 128 статьях</h2>
+@@sealed@@
+</section>
+<section id="rep">
+<div class="eyebrow">Репликация XIII · seed 17 · LR 0,003</div>
+<h2>На одном старом seed кривые почти совпали</h2>
+@@replication@@
+<p class="note">Обе модели обучены с нуля старым тренером. В XIII на этом seed разница составляла −0,58% в пользу hier_both. При повторе траектории изменились. Точки показывают фактическую оценку каждые 512 шагов. Соединяющие линии не используются для расчёта результата на 48 с.</p>
+</section>
+<section id="kv"><div class="eyebrow">Инференс · RTX 5070 Ti</div><h2>Обработка запроса и генерация с KV-кэшем</h2>
+<p>Prefill обрабатывает 128 токенов и сохраняет ключи и значения. Decode добавляет 32 заданных токена по одному. В основной серии после пяти прогревов берём медиану 20 измерений CUDA для каждого обхода. Итоговая скорость — геометрическое среднее двух скоростей. Замеры одного seed не оценивают разброс между обучениями.</p>
+@@kv@@
+</section>
+<section id="raw">
+<div class="eyebrow">04 · Проверенные запуски · @@count@@</div>
+<h2>Каждый seed отдельно</h2>
+<p>В таблице указаны конечная PPL на dev, время обучения и время первого измерения PPL ≤50. Знак «&gt;» перед временем последней оценки означает правое цензурирование. До этого момента включительно ни одна контрольная точка не показала PPL ≤50. Между оценками PPL неизвестна. На каждой записи обучения сверены ставка и скорость по числу целей и приращению времени. Пик памяти показан по аллокатору PyTorch. Байты включают сохранённые тензоры маршрутов.</p>
+@@ledger@@
+@@rebuild@@
+</section>
+<section id="audit">
+<div class="eyebrow">05 · Проверяемость</div>
+<h2>Как отделить эффект от разброса</h2>
+<p>WikiText-103, BPE 4096. В манифесте XIII указаны 7 762 документа train и 60 документов dev. После исключения начальных маркеров на dev остаётся 321 863 целевых токена. По каждому документу складываем NLL и число целей. PPL равна экспоненте отношения этих сумм.</p>
+<h3>Новый закрытый набор</h3>
+<p>Из 14 900 статей исходной части train WikiText-103 выбирались первые пригодные документы после перемешивания с seed 130013. Исключены статьи XIII, включая данные обучения BPE. В первом наборе один заголовок совпал после нормализации. До оценки моделей мы заменили статью на позиции 7 812 (538 целей) следующей пригодной статьёй на позиции 7 937 (5 341 цель). Позиции отсчитываются от нуля. У остальных 127 статей совпали хеши, длины и порядок.</p>
+<p>В версии 2 осталось 128 документов, 670 806 целей, от 14 до 24 074 токенов на статью. Пропущено 7 809 совпадений нормализованного текста и один заголовок. Проверка не выявила дублей по полному тексту, телу, заголовкам и последовательностям BPE. Близкие пересказы могли сохраниться.</p>
+<details><summary>Контрольные суммы манифестов · SHA-256</summary>
+<p>Исключённая версия 1 · <code>b631eed7230ab1f55c9df761a345fcf9dac4f15ee804d1a0820a991c2284f27b</code></p>
+<p>Принятая версия 2 · <code>2df8076453700aeee38d3577cbf6a4d440e2a17c89b947a4295bb9a741d51544</code></p></details>
+<h3>Инициализация и статистика</h3>
+<p>Seed 17 зарезервирован для повтора XIII. На синтетическом входе при этом seed для каждой базы совпали все 59 проверенных тензоров XIII и XIV на CPU, включая логиты и градиенты. Это проверка инициализации и вычислений до обучения.</p>
+<p>Настройка LR 0,0015 и 0,003 по dev на seed 197. Основная серия запланирована на 101, 113, 127, 139, 151 и 163. На каждый запуск приходится 4 096 шагов по 8 192 токена. Отдельная серия ограничена временем.</p>
+<p>Для разности NLL на токен строим парный 95% интервал Стьюдента по seed. Отдельно 10 000 раз выбираем документы с возвращением, сохраняя пары. Обе границы переводим в проценты изменения PPL. Отрицательные значения выгодны кандидату. Интервалы описательные, без поправки на множественные сравнения.</p>
+</section></main>
+<footer><div class="wrap">Neural Mosaic XIV · Протокол 9be9fd9 · Сверка архитектуры 2d3afef · Автономный документ</div></footer>
+<script>
+let closedBeforePrint;
+window.addEventListener('beforeprint',()=>{
+ closedBeforePrint ??= [...document.querySelectorAll('details:not([open])')];
+ closedBeforePrint.forEach(item=>item.open=true);
+});
+window.addEventListener('afterprint',()=>{
+ closedBeforePrint?.forEach(item=>item.open=false);
+ closedBeforePrint=null;
+});
+document.querySelectorAll('.chart-pair').forEach(pair=>{
+ pair.addEventListener('click',event=>{
+  const button=event.target.closest('button.series');
+  if(!button)return;
+  const id=button.getAttribute('aria-pressed')==='true'?null:button.dataset.line;
+  pair.querySelectorAll('[data-line]').forEach(item=>{
+   const chosen=item.dataset.line===id;
+   if(item.tagName==='BUTTON')item.setAttribute('aria-pressed',chosen);
+   else item.classList.toggle('muted',id!==null&&!chosen);
+  });
+ });
+});
+const routes=document.querySelector('#routes');
+let selected=null;
+routes.onclick=e=>{
+ const id=e.target.dataset.id;
+ if(id===undefined)return;
+ selected=selected===id?null:id;
+ routes.classList.toggle('dim',selected!==null);
+ routes.querySelectorAll('button').forEach(b=>{
+ const on=selected===b.dataset.id;
+ b.classList.toggle('lit',on);
+ b.setAttribute('aria-pressed',on);
+ });
+};
+</script>
+</html>

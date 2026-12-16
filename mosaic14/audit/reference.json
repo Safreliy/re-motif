@@ -1,0 +1,109 @@
+{
+  "torch": "2.15.0+cpu",
+  "hashes": {
+    "XIII/model.py": "1a6dcdef71ca8b0907c88ca5972cde46632fe9fe509fd20d8b27b96e8b8d9f51",
+    "XIV/model.py": "b13c06c941a4dc7c35f1dbd508885f58b2222939bc76a4747b466e68c8e48cf2",
+    "XIII/hierarchy.py": "c377ef0ca90001dd3d937ed308716a8a3eba0f7ced9e1a7c1eb4ab89d05c101e",
+    "XIV/hierarchy.py": "75eaedcf902065c274c2c60a3495d9645ce43643cd55a980501db5dfc742568d"
+  },
+  "results": {
+    "hier": {
+      "budget": {
+        "params": 3804416,
+        "ffn_params": 1179648,
+        "bytes": 15217856,
+        "flops_per_token": 13110272
+      },
+      "routes": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          2,
+          3
+        ]
+      ],
+      "checks": 59,
+      "loss": 8.391818046569824,
+      "chains": 4
+    },
+    "flat": {
+      "budget": {
+        "params": 3804416,
+        "ffn_params": 1179648,
+        "bytes": 15217856,
+        "flops_per_token": 13110272
+      },
+      "routes": [
+        [
+          4,
+          1,
+          2,
+          7
+        ],
+        [
+          0,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          5,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          6,
+          3
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ]
+      ],
+      "checks": 59,
+      "loss": 8.387539863586426,
+      "chains": 6
+    }
+  }
+}

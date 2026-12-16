@@ -1,0 +1,23 @@
+{
+  "batch": 32,
+  "dev_docs": 0,
+  "eval_every": 1024,
+  "log_every": 128,
+  "lr": 0.0015,
+  "model": {
+    "kind": "adaptive",
+    "options": {
+      "freeze": 2048,
+      "interval": 128,
+      "margin": 0.05,
+      "mode": "fixed",
+      "replay223": true,
+      "warmup": 64
+    },
+    "stage_scale": "dense",
+    "stage_skip": true
+  },
+  "save": false,
+  "seed": 151,
+  "steps": 4096
+}

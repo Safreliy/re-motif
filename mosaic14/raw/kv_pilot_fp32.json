@@ -1,0 +1,84 @@
+{
+  "batch": 16,
+  "prompt_tokens": 128,
+  "decode_tokens": 32,
+  "warmup": 5,
+  "repeats": 5,
+  "kv_allocated_bytes": 31457280,
+  "clock": "cuda_events",
+  "device": "cuda:0",
+  "prefill": {
+    "samples_ms": [
+      3.3790719509124756,
+      3.5337278842926025,
+      3.3380160331726074,
+      3.274847984313965,
+      3.3011200428009033
+    ],
+    "median_ms": 3.3380160331726074,
+    "baseline_allocated_bytes": 61768704,
+    "peak_allocated_bytes": 96371712,
+    "peak_reserved_bytes": 125829120,
+    "peak_increment_bytes": 34603008,
+    "tokens_per_second": 613538.0955775352
+  },
+  "decode": {
+    "samples_ms": [
+      126.88211059570312,
+      126.51837158203125,
+      126.6654052734375,
+      127.17769622802734,
+      127.57344055175781
+    ],
+    "median_ms": 126.88211059570312,
+    "baseline_allocated_bytes": 61768704,
+    "peak_allocated_bytes": 62161920,
+    "peak_reserved_bytes": 125829120,
+    "peak_increment_bytes": 393216,
+    "ms_per_step": 3.9650659561157227,
+    "tokens_per_second": 4035.241828782591
+  },
+  "schema": 1,
+  "checkpoint": "raw\\c_slow_223\\last.pt",
+  "checkpoint_sha256": "4722efae07b0f3224cca688e659ccc3f948e888793eb53a5d94a16bfcd669223",
+  "config": {
+    "vocab": 4096,
+    "d": 256,
+    "layers": 6,
+    "heads": 4,
+    "seq": 256,
+    "kind": "adaptive",
+    "hidden": 768,
+    "ports": 4,
+    "blocks": 8,
+    "seed": 223,
+    "stage_skip": true,
+    "stage_scale": "dense",
+    "options": {
+      "mode": "slow",
+      "interval": 128,
+      "warmup": 64,
+      "freeze": 2048,
+      "margin": 0.05
+    },
+    "stage_gain": 1.0,
+    "learn_gain": false,
+    "stage_norm": "rms",
+    "motif_routes": null
+  },
+  "token_offset": 0,
+  "tokens_sha256": "d7a8f8acae6a2909762d95f8ff9bbe002f023eb67219213242c2d611d34838f9",
+  "dtype": "float32",
+  "packed": true,
+  "packed_max_abs_error": 0.0,
+  "parity": {
+    "prefill_max_abs_error": 0.0,
+    "decode_max_abs_error": 1.33514404296875e-05,
+    "atol": 5e-05,
+    "rtol": 0.0005
+  },
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "model_tensor_bytes": 21246976
+}

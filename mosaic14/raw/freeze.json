@@ -1,0 +1,3756 @@
+{
+  "manifest_sha256": "2df8076453700aeee38d3577cbf6a4d440e2a17c89b947a4295bb9a741d51544",
+  "data_sha256": "f7da1626a1468f48f5897932eaa7fd68cb33fd40f5a3222ea3e6ff924dcc57c1",
+  "runs": [
+    {
+      "name": "hier_both_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "cbf80306eb9f48fe810177d4fb366552e91ca1356187c0c64a08f721b1872a80",
+      "checkpoint_sha256": "64a6fd3e0fd08ba883076a5f7edf68af0c20eaed3e90c2768ea8e4e4ff56d483",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.061315800092416
+    },
+    {
+      "name": "flat_both_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "0c6472ef66d50ee4fcd80ac22d0a0a957efc5ec17751c64a0bbf439cadd5b40f",
+      "checkpoint_sha256": "01685f69899b7edfdf33a65ae8a6475c785ed650f2d6b49cd4929ba60d6990da",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.09103640008834
+    },
+    {
+      "name": "narrow_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "fc9db00374fba52bdb9ac107781e26bf0edf3492dc34b4635cc138321322752d",
+      "checkpoint_sha256": "bb2437ca3b4f1efd1e9e99e04a2f0fb87f7ecefed118542dde297e5ba6925467",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 38.453682600025786
+    },
+    {
+      "name": "wide_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "388ec067eb094eb565cd449817bfef2d2ec103d4d0949f4404ee5c413cf839bf",
+      "checkpoint_sha256": "58512580c30015b1981367acf77f4a636bf00df5393a877f11312e1810aeba01",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 48.75098610002897
+    },
+    {
+      "name": "tied_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "842f0f309904dba3e8518b38a36d1027068616959e9bbb16956b3889fb067c1d",
+      "checkpoint_sha256": "d86db306f01aaea6b9963f0cb07d9c0289ae6cab6310d191818b37392d06b9e9",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 48.07359119999455
+    },
+    {
+      "name": "two_stage_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "020fa018327b6d658254e224766ddde0217b8965dac05e5a91d498a5f7703ea9",
+      "checkpoint_sha256": "093a0f98948fae41c99bfcc439f2c9408312d0b75193b7e1f0cd821bbc06afca",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 54.41064709989587
+    },
+    {
+      "name": "a_layer_norm_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "f2b0ca0426a3f26e79a0db2f6c57c317b30501ef4858291e2ec17d7e9467baa9",
+      "checkpoint_sha256": "e7742d01b745aef0121c51c4b2ffeeda058844af48e29c5328d0598edc36d077",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.322071599948686
+    },
+    {
+      "name": "b_mixed_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "hetero",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "hetero_mode": "mixed"
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "0b6def142174ed10a0ca11f15e6a3dfb6f919eb26d82d69caec3c4cbd84a46c8",
+      "checkpoint_sha256": "13597c848c248ca77f3dd44d00b2d74f856e924c1985e1faae7507724e2fac4b",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 56.0769209000282
+    },
+    {
+      "name": "c_slow_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "84da784db18e8b0649274b8274681845e08a5e10ea2916c37031c0d08125ec45",
+      "checkpoint_sha256": "5b0739c6ed725518a502eb3f223e04e3e46fb56e4831300d75caf56c177cea58",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 50.41142990006483
+    },
+    {
+      "name": "c_fixed_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "fixed",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "5408a3430ae6533b288261d051cdb0af73d85739c736cf8c00061473b3470cdc",
+      "checkpoint_sha256": "503bb9cfbaa2da47361bfe5a0eecd8dd7059390c9e4e6da7ab15f82b280a000a",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 50.40707000007387
+    },
+    {
+      "name": "evo_loss_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "loss"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "32677fd1089910c912b06195014045db6dda72ea87deab6c0337ce95a368dd20",
+      "checkpoint_sha256": "2b6f90dc8be7e91a7be1f51664822cf23f43634fed86c86bef7e2e9673f40360",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.7123354000214
+    },
+    {
+      "name": "evo_gradient_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "gradient"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "cc6ceee43282c96ad6ded9bdaba7b2b9a76e07dc75daa8033c5ed15997753d22",
+      "checkpoint_sha256": "8412ff37aadf3382a31a64173eca4090803985dc6fca97b844138752112d60c7",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.562749100034125
+    },
+    {
+      "name": "evo_random_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "random"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "aa8ef73f26c5657d6285ffe841a451770a179258a3a3ba7237a4fb4adbb0ee7e",
+      "checkpoint_sha256": "b0b59714fa7f32259d064fff947216cd6658869ba261b5d27a9d361c5fee5836",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.8209728000802
+    },
+    {
+      "name": "evo_unchanged_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "unchanged"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 101,
+        "lr": 0.0015
+      },
+      "config_sha256": "5f470274e583d3a8218ed37421ac5b951c9fdb487293332f9411a14e2c94baa0",
+      "checkpoint_sha256": "f0c3c99f7f8a8c35a7e022f3e16e9edec28d33c071daff61f827104ea5267231",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.51072080008453
+    },
+    {
+      "name": "hier_both_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "194c932230338cc0aaae0234f7bed0f1d68523714fe2575b320f33f72ab882c4",
+      "checkpoint_sha256": "c8488caa2b17ee350e3e615bc9825b2746639069115275e9c3462bbed65a1461",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.921840299939504
+    },
+    {
+      "name": "flat_both_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "0c3677e56fb1147b366e38bfa3cbd0939e1bc64769d0f658bb6f2ddde91cd8d7",
+      "checkpoint_sha256": "59dd573f17351690b09cf73258f822f045d5e23feb553d041b06711d32f143a0",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.98851200006902
+    },
+    {
+      "name": "narrow_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "f36634b94a1c1dee0fff299fbb5be4804ab8a1076bcf0fb5b288220d1d98b307",
+      "checkpoint_sha256": "46b472b1554c0730e3d943ca2ad611aecbfaf34ef970bf6fcd8aaeea47ac2e27",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 38.70621729994309
+    },
+    {
+      "name": "wide_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "1089a9e6eaca6f1352f00bb10a987961204f7e8e23d879f7590ddcfcc05af094",
+      "checkpoint_sha256": "6937432874e89b485b9a18983211e82dd1fd1ae6683afac213c4e0831e8ca828",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 49.06110069990973
+    },
+    {
+      "name": "tied_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "b1bf4740bc8869e82cbb3d24071cc947d800b75128fe9d8ddfc40532e77e432d",
+      "checkpoint_sha256": "129d1b2c7839fe4537f039377618a3d20ddb5d05c1b5a860e2f7f4fa36f3dc42",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 48.107259800017346
+    },
+    {
+      "name": "two_stage_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "45d8bc5b2bc98c4690b713a2be785bb6f6fc4e26ee900bbfb58fb832c27c5aa3",
+      "checkpoint_sha256": "2f890abd6b0ed589647f49b5637a33d1c079dd03f32934a5354206427561e8d9",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 54.68290030001663
+    },
+    {
+      "name": "a_layer_norm_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "c9b36343d560d5b770a2c6da13c2640f459235908ce54d5eff2304c3c7972493",
+      "checkpoint_sha256": "e552cdcce2143f1e5af2457efaef80de601f58f7e8c94c9266fc045da391b43b",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.66406359995017
+    },
+    {
+      "name": "b_mixed_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "hetero",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "hetero_mode": "mixed"
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "179f53fb17b4d2cf40a2359c3eaa9043d08e470a5e59353d6a417e8252c6dfa2",
+      "checkpoint_sha256": "b281f57889de2a8a8ce80602d24e05dfe57d5428fdcf38f9602996fdba01b46c",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 56.34247660008259
+    },
+    {
+      "name": "c_slow_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "503f9ce277cad7e8e059133bc3a5fc6b7d385f14c0b4ed64d9ed1cb0b6705ca0",
+      "checkpoint_sha256": "b3dea4735fd3df91cab424a202acd3a372131a970340a097a34e7c8209dfc8b8",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 50.88652030003141
+    },
+    {
+      "name": "c_fixed_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "fixed",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "62063b23fc8fddf3fc1d6e734a381514e76b153f27059583843efe2615543b9b",
+      "checkpoint_sha256": "36a8b33ff849690ce09736f20f75fdf37f004796d7ba9f49fbc20a34b6b669b9",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 50.55590250011301
+    },
+    {
+      "name": "evo_loss_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "loss"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "f1bd8a3ecbc42b64a06929f1e0e846d016b6e0e13c2ebfd0b22af49c941c702c",
+      "checkpoint_sha256": "aeb320cc53e712f6d9012e6fc00072f364826696aaa446f060b4759ecf54714d",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.57976050005527
+    },
+    {
+      "name": "evo_gradient_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "gradient"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "5fceab2c51056ed7fa2e03611be3ddbb3a5dfaf2990ba0d0a7f3a3760eab1853",
+      "checkpoint_sha256": "909cc4cc7f0c0d23a8fae35f36209c4f8b3258cbc186c3b6f3b434596acdd908",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.77351429994451
+    },
+    {
+      "name": "evo_random_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "random"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "cc5371e741df18949e4a3cf90c38f0533ca09f7c0dc17f9e0dc32e4f3418df82",
+      "checkpoint_sha256": "a0e97c37e9a3ea7c27b879eb2faece4838400dc868dcae22691645bc634c29e0",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.75672670005588
+    },
+    {
+      "name": "evo_unchanged_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "unchanged"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 113,
+        "lr": 0.0015
+      },
+      "config_sha256": "fac7bb4b84d2d2a5339caf4b20d0ed57c90e33732bbe7c2ebd36a412a3bbaccd",
+      "checkpoint_sha256": "d7e48e796b237038705dd3323ff6ab205ff9f80afc28100b72dec48141b2b7b9",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.65042380010709
+    },
+    {
+      "name": "hier_both_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "b13166f645d27285076219224b97172d8be4eaed524e926d1cbce7a26338518d",
+      "checkpoint_sha256": "5040a4875afb9839689e69e4604d9c3e691afcafae8885e1fd5710c3c5101b65",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.33871589988121
+    },
+    {
+      "name": "flat_both_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "46a66fdd4795fb6a414f95fe126d22c26db383ed35ddf09c6c8fb1a2fb91c182",
+      "checkpoint_sha256": "0ce70a5c02eb7fcad05ffaf0c77810e9ffec3d2e671a0266841f7f0a9b591785",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.304512600036105
+    },
+    {
+      "name": "narrow_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "cae4c7d407b15690c15a97b5f9bc511ffa2a8f56feeb97125ae792afbf4070dc",
+      "checkpoint_sha256": "f8a31e85afb6be295df0f78ea9fbf0ef5b447d9904f7ba3ba0c372e483686ce0",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 38.578120299993316
+    },
+    {
+      "name": "wide_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "5077d7f1112c728021808e931a442d577c37fe2607401150ea8885ff71212860",
+      "checkpoint_sha256": "d0be5a052ec8a64e01199d1b81cc5ab49267ee09ff573cd653a63eea4b6f25e0",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 49.01568080010475
+    },
+    {
+      "name": "tied_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "d3fd66422a2a6a1599400d9211e150071de8b03e580aac38c3eaba13aa8732c5",
+      "checkpoint_sha256": "3fef53f638fc3f1b737204d66f91bd5406f69b749ae1db2d413176822cb94004",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 48.31952499994077
+    },
+    {
+      "name": "two_stage_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "050037adac40442c588ce5f9b83cfeba1580da73ec22211da8a15d189a11afe1",
+      "checkpoint_sha256": "b319b5e73b0efe9401c6ec951afbaa59e0a6d0ac2a65b28ca9a3cac48cbc3ff2",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.37857769994298
+    },
+    {
+      "name": "a_layer_norm_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "7135b53e57d46c79aa0ef0ebf54978d0b489ffd1f0906cfc478f96cd7985c720",
+      "checkpoint_sha256": "894450ce3718069bfd80b67d9609dee8d64b236ad0f8a9a2548f47d9b74d3c06",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 54.21227409999119
+    },
+    {
+      "name": "b_mixed_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "hetero",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "hetero_mode": "mixed"
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "8bae5fb4feec3350e68b59f5ab3dd5fa349d801fb38fd161ff27a01a9ec086d2",
+      "checkpoint_sha256": "c90346d32c689bfc1e4fcc419c9237a7593e3816a57fc3d5f6b6b7831dd04a0a",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 56.92090089991689
+    },
+    {
+      "name": "c_slow_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "7f9f435c263954bd38b6da9a31340df74ced0dc1f9c6a97b9a56e19971e1f876",
+      "checkpoint_sha256": "9207e2711052488cac64382e4fb6a0d46c0b611c85c4cc0908f905248b1761e0",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 51.32482289985637
+    },
+    {
+      "name": "c_fixed_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "fixed",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "f1588ccfa48ed84e4abdef88bb50e6d947bf0f08a6b44572c54aacd4ebc55bb8",
+      "checkpoint_sha256": "64551a363f885b340ea0d42b43b7924678e75ca68f587c8670ddffc4590ef6b5",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 51.64995269998326
+    },
+    {
+      "name": "evo_loss_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "loss"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "e973b076b6f5d693f8e38691add673e35d5d6969f7e687c6866ef8376a98d032",
+      "checkpoint_sha256": "9efae860765e7b31ea01fa9e6664b33e6293caf797b46c200bba47da4f26aa9f",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.65514880002593
+    },
+    {
+      "name": "evo_gradient_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "gradient"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "366d0d7822f229f31f5d8ab123e17b06af38a48aa31059fdaf169a11c9a069ca",
+      "checkpoint_sha256": "083a3b1ba68d1d47447e8e26f27572262d5a334522a611af635b1b605c4017e7",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.53403459995752
+    },
+    {
+      "name": "evo_random_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "random"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "ec3f706683ad3da21001be0e62c6f9c6b653b38491795a3cdc42ec7fa8f70f45",
+      "checkpoint_sha256": "317010293253a4b7db94e64b0264b4d8320eb75147b49c03228b8c5fd8c1ed7a",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.72493810002925
+    },
+    {
+      "name": "evo_unchanged_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "unchanged"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 127,
+        "lr": 0.0015
+      },
+      "config_sha256": "9d2bd4b5cf77f742702e4fc380731329eb1e0c2cad586f179051a9c4806b90b8",
+      "checkpoint_sha256": "601886a5e4299ba74064d7ca24cfb2775bbb1a9cc5da785a69432f2a26a5bf5e",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.56940410009702
+    },
+    {
+      "name": "hier_both_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "90de3c131928ba0eef7d61204288198d3ca19bb39d1803f52cc31f07925e930a",
+      "checkpoint_sha256": "0573f73a7d86d45ae33d3758419b7f73198aa094c169c56b87f091e395a0fe2d",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 56.902078899991466
+    },
+    {
+      "name": "flat_both_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "455da1cd3916fa9732deeffae44510911b8677b6810f1fc0e0a50d376ff8a67a",
+      "checkpoint_sha256": "9b7c6bed16612b0c57d689b0af091b6e18ee7fec5d3fcc8c1abee40a2d6438f3",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.50712470000144
+    },
+    {
+      "name": "narrow_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "33a397ba1833c02f1802486bec466d94bd309662817dea762238e4a244ed9b84",
+      "checkpoint_sha256": "02037c02791580563b218cd73f8cf822bccd1fda14ba62a9f9243e23d516332f",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 39.03641180007253
+    },
+    {
+      "name": "wide_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "4401762618de1f8df0924e3dc58b56aa9a9f7fbb5112b5037ea9d3a376ec0785",
+      "checkpoint_sha256": "a3d19b1730ce4e0820ad837f0a8e02336282c5bb57e2e0dcd4a3e628ba0c12de",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 49.12687120010378
+    },
+    {
+      "name": "tied_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "07400a1b8566f7263f1bb488a19efa11ec3e78fe351ea279be19113b3fb55c90",
+      "checkpoint_sha256": "304471610e742bbd9637a2156235099d70d50a956161a41dada5f442c56a0045",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 48.59133499994641
+    },
+    {
+      "name": "two_stage_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "af246750c4d00a444c729894f4e544dbdfdcdd3317a33fb3b97100ecad4a4704",
+      "checkpoint_sha256": "87dc1a313d0d99b09176a370cbf684f3622c971c77da97a057ceb6dca2d1d71e",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 56.02652779998607
+    },
+    {
+      "name": "a_layer_norm_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "6cf2a0b2230aad36d5d1bfc8f8233f913b3a985e531b604834035b174d04fcfc",
+      "checkpoint_sha256": "ec5f067679a85a10f05c457a85f95eb8abbf4701ec258cae34152ce6705e8561",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 56.62129299994558
+    },
+    {
+      "name": "b_mixed_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "hetero",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "hetero_mode": "mixed"
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "2c829790311f9ac48da5c96ec32c5adc434972552941aa5582da379274b5c480",
+      "checkpoint_sha256": "e6a82732dd58addc3341305f6a61c4dcb2d329c4cb1055d02e7c4847a8cb796d",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 59.2624899999646
+    },
+    {
+      "name": "c_slow_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "586a2254788deb9e2b93c43b6207f242645fe6e478c304491942b8f0f74063d5",
+      "checkpoint_sha256": "079f07243b4f08d2cd08200858d86514792bf13169d5a593a44305add172354e",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.47557899993262
+    },
+    {
+      "name": "c_fixed_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "fixed",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "7a1844877996ffd2f8e89299d99148a6acdb605660fbea5796c5f1febd6c20d2",
+      "checkpoint_sha256": "be777b361245bbde9c868a4c7dd9828fb3c9403ab63a05ad5b6206bc457f2a00",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.15349850009079
+    },
+    {
+      "name": "evo_loss_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "loss"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "83e71a9207fa847a77519425444c27875cf95b790f79dc9af712eaebc6f738f7",
+      "checkpoint_sha256": "47074ab14ef9a11a7b911b618a0e0b651856964297861afffc8d283d6dc3283d",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 58.49878329996136
+    },
+    {
+      "name": "evo_gradient_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "gradient"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "2f90c5a1aeee964ae6bf8504e4a4543a1b5a1d7d5398e2bc30c52c7b4ef42477",
+      "checkpoint_sha256": "878d2b4ee53239957a71677ae5d748fa5d91cef4cb0ba5fa124c9ed93d9e948a",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 58.94763129996136
+    },
+    {
+      "name": "evo_random_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "random"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "25464c60a59575e192a8bedc74f24f3d4854cbf7973b916d5dfc6d7921653fba",
+      "checkpoint_sha256": "4625b24356580c9a6d92dcf7cb0df70227776ec5d80b653fc48c4100d30b7102",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 59.06878690011217
+    },
+    {
+      "name": "evo_unchanged_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "unchanged"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 139,
+        "lr": 0.0015
+      },
+      "config_sha256": "2d6034f8a61bc4bec5be75cc231be7a6feb562f7185f3bbf9acad33e596ab281",
+      "checkpoint_sha256": "b2a17f20212972cbc409fab5843bfbf1f1e0381abdc3076e208f6f7505c8e216",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 59.83061830003862
+    },
+    {
+      "name": "hier_both_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "62b80b8a65c1a479d73c2c06668e961deb6d9fd0118c1e790cd3941160fa65a3",
+      "checkpoint_sha256": "131b5b996baa4483b9068ee874f5e71519c8ec9294cff88606af8d7f48b157b6",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.40138170006685
+    },
+    {
+      "name": "flat_both_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "e7d459f5f3f269023b9dad480bc8d27d131082a0b30576057f765ca918f0ebde",
+      "checkpoint_sha256": "c0909bc8e2d24175aba9d234bea066db0ec5b5079f1549d772e0a0d5297e0567",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.39670579999802
+    },
+    {
+      "name": "narrow_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "e3fecfb4a186e26c0068fdd6fd27136be110ff70e8033b784aae94dc6c181448",
+      "checkpoint_sha256": "8ce9a6f131d0f7b9abb88082e126ff7663e55373e348658d65e1d58684356f1e",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 38.76979270001175
+    },
+    {
+      "name": "wide_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "334dd1ca066e35d24c53a384471f5fb72a14a23b29bce1a24882bd8e6abdab68",
+      "checkpoint_sha256": "271c34f3abc51902426a731d50609fa08e88b00993519362e12d6400c6310dcb",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 48.968666800064966
+    },
+    {
+      "name": "tied_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "44fe09ae699d627d9374cdea61f1f67c5c14d67b0f48fc365da6fd7b695e9456",
+      "checkpoint_sha256": "7bd50c1c13eddc486cd8365389e7413dd88a91adab5b7ac5a279cc7047eaec2f",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 48.553581999993185
+    },
+    {
+      "name": "two_stage_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "2a122f52422fb3ca3c9aa8835213e2d20734d9c4bbde8d78342a7c83c90250cb",
+      "checkpoint_sha256": "ffee87a353ed4f8571c66cdbd95850afcb93d7550086a3eee5ac84902648fc91",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 54.899165499868104
+    },
+    {
+      "name": "a_layer_norm_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "78ded57b91badb60e297649cb5687e24b75f9610ef6e627005eb8488fcef7a26",
+      "checkpoint_sha256": "2472fdffa9a77c09b9d2566c40ecbdc8841c5b4c3d8fd5a9922f5dbd73f5c3c5",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 54.20057680003811
+    },
+    {
+      "name": "b_mixed_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "hetero",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "hetero_mode": "mixed"
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "616899ed0ed44bb63379a9f9d9d1fc189fc1bdc6eeb34620a06b1f670d0d81a0",
+      "checkpoint_sha256": "d01eb4f891ad6b30a4766dd0c688854a6de2003b9e914ab38003dcc07b5f547a",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 56.23690920002991
+    },
+    {
+      "name": "c_slow_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "e30952fbab3f969ebbfe336b538e7d441de04881eaf61dfe40221b292fcfd0a4",
+      "checkpoint_sha256": "96347d079652bb56f4330fa1048526969924a8e6e07bf74c79281246ef7fe816",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 50.64962640000158
+    },
+    {
+      "name": "c_fixed_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "fixed",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "3351ab4b36785de7707f7df78b73c245067fd8b94a621c4e8715132b08284c65",
+      "checkpoint_sha256": "df125b65c374f25e989620c529d39667919725a9f327266ec1b9c04141978127",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 50.34281239999109
+    },
+    {
+      "name": "evo_loss_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "loss"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "40b98e68d14af4773133fec75b3f0a643b21581f0599631bd4447c7e31eec371",
+      "checkpoint_sha256": "6e0f00ac37744b491f0639ba7584987fcff51b62f7e5e598ee1f1068ffda0968",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.44951159998891
+    },
+    {
+      "name": "evo_gradient_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "gradient"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "9a88ebce5acb8c25da36b56b9017f3acfbb26d43b4c297845ded87a6773a289d",
+      "checkpoint_sha256": "9826f954bdebbd8dc69ede12919f99e3646395fc81f5027bfa312730753ed561",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.58941230000346
+    },
+    {
+      "name": "evo_random_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "random"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "4d3ca0ecbe24aa3e674c39cc0394084de3642cc8eff168f63747c965d9fe9c12",
+      "checkpoint_sha256": "895532544df5c256372f6287514cab837a1ea67b954d55ddbbcf8cb8f84b5877",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.83061030000681
+    },
+    {
+      "name": "evo_unchanged_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "unchanged"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 151,
+        "lr": 0.0015
+      },
+      "config_sha256": "f80e0cabb54d012f09ecef249f108a404afd1d38a712d8c9938ad61b8e5b62a0",
+      "checkpoint_sha256": "218ff17147d5880a488fa37d5cb4eceb7763a21d00059248356eadd9240e9c10",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.56940560013754
+    },
+    {
+      "name": "hier_both_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "20260782fdeef5d1866af30011eef3dc94fc13dd8bb9fe69b56b3a0f452878d7",
+      "checkpoint_sha256": "bd2113bebb6a1cabda296cb620455b74a89bedd826d3f5165351bee676bc8caf",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.4261919001292
+    },
+    {
+      "name": "flat_both_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "4376e6daa4dba1d0529e1a4522d8c92d55741383b02c569f7ab6bf3fd849954a",
+      "checkpoint_sha256": "d5d48b1bec81dce0a926f0d3a9007bc7705fd1dd551b055b2d4725c2daee3019",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 53.27280069983681
+    },
+    {
+      "name": "narrow_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "33247045d4e10ec4f5c4ac4377d1079049f0a4a2b775e0b5f78c4f6f24dab9c6",
+      "checkpoint_sha256": "5a0fae06f522dc740c324991d7ab04390f8b177cb5acf742eb3507d8c03ad5d5",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 38.67604320004466
+    },
+    {
+      "name": "wide_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "912329c74fd3463d0f68ccaa715037522f41dca50d8addd156f34cec01088b75",
+      "checkpoint_sha256": "043132e97975d246248b506528ae59e7d7d5080968d688e66c1a601ce5248e29",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 49.000709600164555
+    },
+    {
+      "name": "tied_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "0fc8b6b3beb2891b607d1b08a7fbd6eacad4c9698de7a1128276c7e1cb913b0b",
+      "checkpoint_sha256": "bd35e6013cc5d9dcf681a46b2e72dede33a5687ec2ca9c5b15abee8fbbd9c529",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 49.11840940002003
+    },
+    {
+      "name": "two_stage_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "de64402bace3a71f7bb30fefcc082e9976e015d1347476882db069479d7c003b",
+      "checkpoint_sha256": "6a6ef83691b2793556f4f3c340602fba84bd49bebf34de23849219af4e6017a0",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.87473579996731
+    },
+    {
+      "name": "a_layer_norm_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "stage_norm": "layer"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "941eba1088d8fcffac016ae4461b4121e6c0951b0832525998d13b33ff351ce3",
+      "checkpoint_sha256": "23c1eeb43d4e16191e289f07a6b8daf04a8acff40db7154f1a73dfdf8d7e7bbc",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 54.44082060008077
+    },
+    {
+      "name": "b_mixed_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "hetero",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "hetero_mode": "mixed"
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "f6eb8da391b782a4c4a6dc9e6720be8795582a78e024eba1bab4fc37d67e0162",
+      "checkpoint_sha256": "0b3044cfb63cd49611292c5fc8937cde5ebf3f8669e2430c988cfcbee2db721e",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 58.62345860005007
+    },
+    {
+      "name": "c_slow_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "10d4fb9f3de89d61a678991b8a1fa6499225faaa6cc29f4b7d38ef3ab05db23d",
+      "checkpoint_sha256": "79d567e7a7059fbe8dbb992c6dd8e83148bd07f9d67084201599248680bad6e9",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 50.884447899938095
+    },
+    {
+      "name": "c_fixed_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "fixed",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "a419db6d85759e31e02309bd2b7b9ed33024ca958a06d47b5314e7cc37a231dd",
+      "checkpoint_sha256": "63b6fedf49b6758e9059b03eaa78734098c915d589d843847140f636cff190f4",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 51.30370710007264
+    },
+    {
+      "name": "evo_loss_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "loss"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "be5270cc190a162af161cc044e23407f5967169592e912c3c63bbe88a1d71772",
+      "checkpoint_sha256": "989052634e36fd75effc8a4b5faeec4e2d51f288e66fb2606d915de7bb1a168b",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.969420999870636
+    },
+    {
+      "name": "evo_gradient_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "gradient"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "c6299bca59f0f86a5c2def568ee1fb2b953d6a3aa0b7fbd9e58d649e019edc37",
+      "checkpoint_sha256": "d04e8ef64df475c68f60c9c94e2b7a5da56f905b44c18b83e651277040475572",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.65190430008806
+    },
+    {
+      "name": "evo_random_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "random"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "e3614713c8b1df9677762b3ccff1f87449848a433234dfa4fa2e899fa66773a5",
+      "checkpoint_sha256": "0d7d569749fddb42f386a84dbc7d5cc53fe16410b35aea13a2aca5be82deb2b2",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.86866560007911
+    },
+    {
+      "name": "evo_unchanged_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "evolution",
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "evolution": {
+          "rule": "unchanged"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "eval_every": 1024,
+        "dev_docs": 0,
+        "save": true,
+        "seed": 163,
+        "lr": 0.0015
+      },
+      "config_sha256": "76f22f195f3e588d7d060aebcff3adb4a18db55008927fedab9daaea4ad88940",
+      "checkpoint_sha256": "9ffaf2467300042a880bb45520f12e5aaa1afec497de74180c6e7578a3e043c2",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 55.61371890010196
+    },
+    {
+      "name": "wall_hier_both_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "06f4ae462f9e41213d45b751927325d86dde1c7c8c2e250a87992d8f99bb0090",
+      "checkpoint_sha256": "2fb6040e3328c3863bcf1d958ba5bcd820d72e508893f5f5e100674f3932dac0",
+      "step": 3251,
+      "tokens": 26632192,
+      "train_s": 48.00202129999525
+    },
+    {
+      "name": "wall_flat_both_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "82447c14e5f827c422475c9135bf933bd764a5205b29ea874636f20d88e9f680",
+      "checkpoint_sha256": "ddd49577b37ba3bf522e56297829b8170093f158ae86e5a5412591196f8845b9",
+      "step": 3249,
+      "tokens": 26615808,
+      "train_s": 48.0005172000092
+    },
+    {
+      "name": "wall_narrow_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "85abe108d6bbe160e47a763d2e0150aa4fc19bd350c026426f30e8872a702e17",
+      "checkpoint_sha256": "1419f3dfd9dceed86f13abcd94bf93577b4b985af75a7653dcfe766955063e69",
+      "step": 4473,
+      "tokens": 36642816,
+      "train_s": 48.00325249999878
+    },
+    {
+      "name": "wall_wide_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "cff334992f86c9e02c2d75dd234a75d29e8bd79cbd82f13403a82d4054106c2e",
+      "checkpoint_sha256": "cd3725e3ffeed78dce5dfb22d700a8817eaa554c8bf01205115f395e6d61f570",
+      "step": 3648,
+      "tokens": 29884416,
+      "train_s": 48.00464959998499
+    },
+    {
+      "name": "wall_tied_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "ae0e5c96a3d25447129f3a1963e968fbea2ee4a80e48c5978afddfa449b7f97d",
+      "checkpoint_sha256": "3ccaa0463e5d1215c6ecc2ff24bef13944b646f95e78047ec663718476cf0438",
+      "step": 3737,
+      "tokens": 30613504,
+      "train_s": 48.00405769998906
+    },
+    {
+      "name": "wall_two_stage_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "063467f78310c8dcf2c272b978db17984d0eee81d848cb7fa0ad2c4506c07fad",
+      "checkpoint_sha256": "ae54f99a5a9c7b42619feb28628474de4e4c492c867c45fddef5ad62d31df25e",
+      "step": 3196,
+      "tokens": 26181632,
+      "train_s": 48.00255999999354
+    },
+    {
+      "name": "wall_c_slow_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 101,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "2776044c33a752accb4f26cf7f38590b9736207292195990876730dc91f3f660",
+      "checkpoint_sha256": "f6a973f313ba6ea73125fcfe19c6f41acb2ddd80224d8fbe40aba1f7637b7540",
+      "step": 3429,
+      "tokens": 28090368,
+      "train_s": 48.001798599987524
+    },
+    {
+      "name": "wall_hier_both_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "ca32cb7aac640080e9c983583028cac88125cf38184cbca16704e49ee0307107",
+      "checkpoint_sha256": "02949e02057ab1fd7d056169052a1d09fff2f34d634af6b76aa515343cbc9714",
+      "step": 3297,
+      "tokens": 27009024,
+      "train_s": 48.00000469997758
+    },
+    {
+      "name": "wall_flat_both_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "aa094b700bda147c1106f3efdc45080557200c8a6bdc91997d7c99b83d6ab59e",
+      "checkpoint_sha256": "06d601f2c4bd35f76a2d3dac694ccdb243d7c1ca9e561afb9cb8848b238761e5",
+      "step": 3276,
+      "tokens": 26836992,
+      "train_s": 48.001742199994624
+    },
+    {
+      "name": "wall_narrow_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "a1ed5ccce64dbdb1e71eecc5c8b8f852ee8efbcd2c2cbc33209dcfc1d9fd076c",
+      "checkpoint_sha256": "724128ec674641f475dcb1ecee45365c915ecbfbc51d9e8d8dbaf5db6c545a6a",
+      "step": 4571,
+      "tokens": 37445632,
+      "train_s": 48.00561389999348
+    },
+    {
+      "name": "wall_wide_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "ad23b604de91d391d51deb54ceb04afceeaf7e4ea2509fa305469749580e7050",
+      "checkpoint_sha256": "836a80abcbc2ac9a6cffaff3b738be5dcd64e1df9ec4c3ff76ed513494e21d42",
+      "step": 3696,
+      "tokens": 30277632,
+      "train_s": 48.00151990001905
+    },
+    {
+      "name": "wall_tied_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "a490d4c6d9ca8671016a3a7d76bab35a65bc218a86e8e620259c5ffdb2c7c712",
+      "checkpoint_sha256": "3b328828ef3fb988ae66c47424faa3713ef0b659a4df594f1265535672d23b2d",
+      "step": 3709,
+      "tokens": 30384128,
+      "train_s": 48.00592809999944
+    },
+    {
+      "name": "wall_two_stage_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "67f1cf408fb503747f64e225eaee1a4458763da43f81b2aa3df3510b166abc23",
+      "checkpoint_sha256": "7806d5c3f9daa9ed591e1bbbbc4671ad979756022716a6ea5f8cfb81f580dc5c",
+      "step": 3177,
+      "tokens": 26025984,
+      "train_s": 48.00682370000868
+    },
+    {
+      "name": "wall_c_slow_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 113,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "0d2213287127f9c31aaa5e4c0f2c0fef8acaf20aa4e4d6ccc6557e3782d86682",
+      "checkpoint_sha256": "8e3005a3cd5bda93ab3290094d0f470ef210803b922d1b0f38b7f863d9249868",
+      "step": 3355,
+      "tokens": 27484160,
+      "train_s": 48.01277969998773
+    },
+    {
+      "name": "wall_hier_both_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "13eeee864be8a23411c7058ea6188a05057a1e75498dc2175c3a915bee39deb3",
+      "checkpoint_sha256": "57957ce6d0c00b50f88f646c8e2593ba0ab1f78a6b979867ed03b8da4a1d2ff7",
+      "step": 3438,
+      "tokens": 28164096,
+      "train_s": 48.00515299997642
+    },
+    {
+      "name": "wall_flat_both_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "58d5ebdd9b7a624d9dfbc49f438c299a9fc3244fb26ec5d733dbc31d782b816e",
+      "checkpoint_sha256": "55fc22dfd2ff68feb2b758cea8c7ce7e4e16adb00dbda3a7a30f0bfe19ce2892",
+      "step": 3434,
+      "tokens": 28131328,
+      "train_s": 48.00026629999047
+    },
+    {
+      "name": "wall_narrow_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "7eb285aba2054fb897b62f311ef962bbc3c8237f676abb3dfdc6c011560112d2",
+      "checkpoint_sha256": "eddf18c65dee364e236ee3ced2ff42d4c0c485af8014d01050887ef08b73d9fd",
+      "step": 4768,
+      "tokens": 39059456,
+      "train_s": 48.00666119999369
+    },
+    {
+      "name": "wall_wide_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "8e06929cd9c307229c38f04c04abf8540185d6dd82731b159e875bfda43b591c",
+      "checkpoint_sha256": "7ba080475b1742d124abb4f0147c86aeeb609cb06f9c7620779ccb8b27cef67e",
+      "step": 3717,
+      "tokens": 30449664,
+      "train_s": 48.00292850000551
+    },
+    {
+      "name": "wall_tied_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "e9b535aa4ccd15fbe961182112181f4cfc38cfba1219233dcb7b1f77da1d278c",
+      "checkpoint_sha256": "4b0b96a9d8174f27514fb3a75727b17966247a008bc351a9a08d9e51691a8e0f",
+      "step": 3760,
+      "tokens": 30801920,
+      "train_s": 48.00287329999264
+    },
+    {
+      "name": "wall_two_stage_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "16ffa255e7cdc3c3c88ae1164e589a35564b73c0744356f18b4f003a52ae4e4f",
+      "checkpoint_sha256": "ef14021fded1fee79c6e180ea0a48bddb7b3fec57771e17bed00559811ba1010",
+      "step": 3247,
+      "tokens": 26599424,
+      "train_s": 48.00160160000087
+    },
+    {
+      "name": "wall_c_slow_127",
+      "seed": 127,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 127,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "4d039a53222e68b773aec6c9398261a232513baafebcb98280bfc8ff918b0de2",
+      "checkpoint_sha256": "070e145f1b8573d00e5e00fd87aa5b7ea2f924ca18dda6e414effe932e9a67e4",
+      "step": 3564,
+      "tokens": 29196288,
+      "train_s": 48.00280830002157
+    },
+    {
+      "name": "wall_hier_both_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "2757ecc13e789cf15f5093bd53ccfa12a14887d11f34d1c7e15ea141e642afa9",
+      "checkpoint_sha256": "418e81c9ef04a6488870a458cc191e09a006f4b72cd5ebb983ad86c06453dad1",
+      "step": 3453,
+      "tokens": 28286976,
+      "train_s": 48.006910099997185
+    },
+    {
+      "name": "wall_flat_both_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "f36ac919ae0cee3a21b25f5f08e4f13d1a3a3af586da558039e0480aaa9684c3",
+      "checkpoint_sha256": "1b32ca1ff7818f39d24cace6a181f449b0b0cf5ab45921122f002e6192c68962",
+      "step": 3423,
+      "tokens": 28041216,
+      "train_s": 48.00663699998404
+    },
+    {
+      "name": "wall_narrow_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "bba86b1c203bd8f13783fd9b757350b2fe9578861f00ef68753ab42f71cae1e0",
+      "checkpoint_sha256": "5433281b3b114a5c04345158d61e2c3b7a2fde4582231b1449968d281a02075b",
+      "step": 4768,
+      "tokens": 39059456,
+      "train_s": 48.00282699998934
+    },
+    {
+      "name": "wall_wide_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "fed9f882123cac3abf3e680096cd85558342b0a9bf1e6a5111d9047558346380",
+      "checkpoint_sha256": "6031a135d79ee148a7360f69fb85767da8502dbf2aa6ae3766584072cb552c16",
+      "step": 3874,
+      "tokens": 31735808,
+      "train_s": 48.00960459999624
+    },
+    {
+      "name": "wall_tied_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "fed8aca952fcb99fb9b19fe4a4e51cd23b065a9b8362ad8923214aa4aa720eb9",
+      "checkpoint_sha256": "69a9499aa0da1083f779e6b8a64232566031ea09dfa077a349172f035547b224",
+      "step": 3932,
+      "tokens": 32210944,
+      "train_s": 48.005375199980335
+    },
+    {
+      "name": "wall_two_stage_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "f078c9dcf305ac8e9d120cfad2e7ed1b8cf29e0876f98d3cc58041feac84e06c",
+      "checkpoint_sha256": "ef7548bd3ba36be06f51e35c3b53cb99c2e27c094ba3057c50766e7568bb816a",
+      "step": 3360,
+      "tokens": 27525120,
+      "train_s": 48.00266550001106
+    },
+    {
+      "name": "wall_c_slow_139",
+      "seed": 139,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 139,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "bc91e2dfa251160c3d34f645995799cfe599669efced1a5fcd9d4db2ef74d6fb",
+      "checkpoint_sha256": "9ae660c983196cf6f5740c062a5e6f05dab203492e6c958178aaabf57d8f8394",
+      "step": 3574,
+      "tokens": 29278208,
+      "train_s": 48.00958929999615
+    },
+    {
+      "name": "wall_hier_both_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "4bcdbbc35be7f10b77e7d4011b49c55e180f0c025f17f6e82f70bd3260e8f150",
+      "checkpoint_sha256": "2e5a8f5cefc05ae1dfdb2f8babc84bf44fdae886aebb322cd1d1f1e1c5707dd8",
+      "step": 3499,
+      "tokens": 28663808,
+      "train_s": 48.00683729999582
+    },
+    {
+      "name": "wall_flat_both_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "75dc493293c8e65fcdf7b3e08a8cad4727238481e176016d48bdde0193899c00",
+      "checkpoint_sha256": "84e25eb89afb029156a0d4e0043f7376b8420542908939407a7f6cde09c7af63",
+      "step": 3441,
+      "tokens": 28188672,
+      "train_s": 48.00215169999865
+    },
+    {
+      "name": "wall_narrow_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "03d80390a9fa4c92657ddfe256aa087f559176a7ea1a280523c2e82f304868d7",
+      "checkpoint_sha256": "37f3d3d49ea4e613b8868a48d6ab3b6a9f3eef23a66ab23e8be857f0b5782dec",
+      "step": 4764,
+      "tokens": 39026688,
+      "train_s": 48.00191550000454
+    },
+    {
+      "name": "wall_wide_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "7c1efdfa75b4b020d8ad533527f134b168ec49f81f03e3bcf76b7edb5d56513a",
+      "checkpoint_sha256": "72e429ea10a78c3c3837ed7eb09f9c522aa55754b67afc71ad78939a9e28fd26",
+      "step": 3889,
+      "tokens": 31858688,
+      "train_s": 48.00364570002421
+    },
+    {
+      "name": "wall_tied_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "276b453845663f855b6b5cc65d48ccf9d6ee1702d23b877682db6110a458e9c1",
+      "checkpoint_sha256": "78d7a4773aea299dd175defcdc11583b362990ffcaa588c69bc3fb1302dc2f18",
+      "step": 3955,
+      "tokens": 32399360,
+      "train_s": 48.00833300000522
+    },
+    {
+      "name": "wall_two_stage_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "ad11e45a7f3eb73657eb22227c49081d39ab6ec3ec5445b7c10dca13e8c4bfd4",
+      "checkpoint_sha256": "07f3c74dfcacc2952cf84c725d2b17e2bb82950cbb85b64fb3603f0dac19dd36",
+      "step": 3385,
+      "tokens": 27729920,
+      "train_s": 48.00464590001502
+    },
+    {
+      "name": "wall_c_slow_151",
+      "seed": 151,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 151,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "1099e6e900800d371e2cb56321ae0e31f05f83e4d0fa5540669b4ad2431c7a05",
+      "checkpoint_sha256": "e14195b96d7c86b5a10312fcc4bb2e7f1370ea57cae3ce3e394229a9708548eb",
+      "step": 3521,
+      "tokens": 28844032,
+      "train_s": 48.00692080002045
+    },
+    {
+      "name": "wall_hier_both_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "72654d78e5da3b1cec3540c9f3f785f79b1f8f8cc1136c759742ed35def8dd66",
+      "checkpoint_sha256": "6b1e621a1193e58d064793ea455fb7beeeb5b4f8b6cd7e8a3641a37f3ccabd15",
+      "step": 3386,
+      "tokens": 27738112,
+      "train_s": 48.0003629999992
+    },
+    {
+      "name": "wall_flat_both_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "85480a1c9d578ebab2fee11b9598148b9057073f1127f114448a83ae73a545b7",
+      "checkpoint_sha256": "753dda354be32a655e223df0825d7cc3daa203a9a1f5892aa4419418e5cbb100",
+      "step": 3413,
+      "tokens": 27959296,
+      "train_s": 48.00289460000931
+    },
+    {
+      "name": "wall_narrow_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 256
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "4e5d808a292c1edf9823e973e8fd0dfb3022c0019395c2bcf64dc230019bd785",
+      "checkpoint_sha256": "5050132b802ced954a56e0167166f28d713f180ca40af1d58c592b2d9a352e51",
+      "step": 4704,
+      "tokens": 38535168,
+      "train_s": 48.00378689999343
+    },
+    {
+      "name": "wall_wide_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 768
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "cda2e7acf6bbba18689a88b62c68a461b27803b825a10bf5e2da1dd74765be88",
+      "checkpoint_sha256": "070a19342309c480b480ced146dfdda6968f1e1212d0815413ff62e77cf26daa",
+      "step": 3901,
+      "tokens": 31956992,
+      "train_s": 48.00340210000286
+    },
+    {
+      "name": "wall_tied_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "tied",
+          "hidden": 768,
+          "blocks": 8
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "68a451cada27d0972ee68e1ea92ff83790f5652f619d65801040bbe65953ca88",
+      "checkpoint_sha256": "4d7fa9113d554c0e0a7746e2f7431f625da087b7eedde010c06af8fcf8187bc1",
+      "step": 3955,
+      "tokens": 32399360,
+      "train_s": 48.001216000004206
+    },
+    {
+      "name": "wall_two_stage_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 768,
+          "stage_skip": true,
+          "stage_scale": "dense"
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "69761a989d0a95eaa46d9e5e03eeee093470c51a041ac40b7d3e4e48777f5835",
+      "checkpoint_sha256": "1b4b4aaef2e81f2ffd294d2783c16a3e87bf0b44259102e08a2132a2e6313c56",
+      "step": 3338,
+      "tokens": 27344896,
+      "train_s": 48.008772000001045
+    },
+    {
+      "name": "wall_c_slow_163",
+      "seed": 163,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          }
+        },
+        "steps": 4096,
+        "batch": 32,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "seed": 163,
+        "lr": 0.0015,
+        "wall_s": 48,
+        "warmup": 204
+      },
+      "config_sha256": "10ce430f01b4de42dd8511f28fa0e14a475e2d39febe981fda6572b035627f61",
+      "checkpoint_sha256": "5e713ccaac711b936924a07daf0bb08a65ece75d7a69b7dd4bcf3ee6f53acc76",
+      "step": 3559,
+      "tokens": 29155328,
+      "train_s": 48.00612040000851
+    },
+    {
+      "name": "large_hier_both_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 1152,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 101
+      },
+      "config_sha256": "eb37627911f9f5c940e28abb176db1a412e29cc53b820bf92bd4beb78c05a0ef",
+      "checkpoint_sha256": "343066803f793177d488f3e7640061bdd76770719d7c68ee300586ebdbc9a20c",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 88.62218940001912
+    },
+    {
+      "name": "large_flat_both_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 1152,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 101
+      },
+      "config_sha256": "16e46a08da70b8f6f32d726787f59e6bef76869d6b0d275cbe7a92cdb796387d",
+      "checkpoint_sha256": "dafca4b508c2ffba903248f3e14005f47e06a557af8c0943c5624a8d2c6932b5",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 88.60244870002498
+    },
+    {
+      "name": "large_narrow_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 384,
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 101
+      },
+      "config_sha256": "9376fed380795cf59f037f8975d400a44ce5726c6df99e5cefee2e65086b1b77",
+      "checkpoint_sha256": "f90a3078d7381a7feae196b376cdb43eadb312d813d75081e90772ddaa6bade1",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 61.60335149997263
+    },
+    {
+      "name": "large_wide_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 1152,
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 101
+      },
+      "config_sha256": "7f371501a1e07122c03921cf2b1b8cb7bebc2d4c337ba6cf7e2b084f0c01ed8d",
+      "checkpoint_sha256": "60c83a86e3ad00bf60024af2e8029e3d17182507e5cb5a6f27fdb886a43173fb",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 82.86829349989421
+    },
+    {
+      "name": "large_two_stage_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 1152,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 101
+      },
+      "config_sha256": "0a028de1fbbfa0dd50d1ce6e4b1bd900a0a1009417c09060da46dd7df828c949",
+      "checkpoint_sha256": "7ae87ea08b2038f7ee90d4865e830ee6b50529a7ad5c4ff9812e3e578529bdff",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 93.77508710007532
+    },
+    {
+      "name": "large_c_slow_101",
+      "seed": 101,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          },
+          "d": 384,
+          "seq": 512,
+          "heads": 6,
+          "hidden": 1152
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 101
+      },
+      "config_sha256": "3287f5d84ad1dc2287d8df5ae6b76f6ec269e28ae6afd3d834d197abcfe84a71",
+      "checkpoint_sha256": "88ffdfc8bf4d010980b3eadd23ae4bc71bbde0eadfce1b2bb928ec20ee228420",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 82.0213703000336
+    },
+    {
+      "name": "large_hier_both_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "hier",
+          "blocks": 8,
+          "hidden": 1152,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 113
+      },
+      "config_sha256": "0a21935385401fbb995ff44d7114fc2e3a557c9de2c1627c298f3b5b7e97ece8",
+      "checkpoint_sha256": "840d8c5c554f56f887a7bff927b2f61936aa2066047a8eaee18bed28f47822c7",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 88.95196130004479
+    },
+    {
+      "name": "large_flat_both_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "flat",
+          "blocks": 8,
+          "hidden": 1152,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 113
+      },
+      "config_sha256": "6118814805ae63abf3fbc57807403a5fcf12184fb2ce76f396e71cfd5b14c428",
+      "checkpoint_sha256": "9b79c39cee34488c32fd15622cc9a0c19598bd707d3ebadb5ae8bacabbf95dea",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 89.20736780000152
+    },
+    {
+      "name": "large_narrow_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 384,
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 113
+      },
+      "config_sha256": "42c0e7daa4af639ab59002965139afd08632a927df95bc649e48a874f941e90f",
+      "checkpoint_sha256": "7fd1edc1e0a4a689583eebb695dea8cd7421fc30a4f134e2766bb65e46fd1095",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 62.799608700035606
+    },
+    {
+      "name": "large_wide_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "dense",
+          "hidden": 1152,
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 113
+      },
+      "config_sha256": "f3a9f06a6fadbac00eb5c6b397cde122d501caf6beb9dd819367b826b3860aba",
+      "checkpoint_sha256": "2fb939bf0be9bc83bdfe693a3f737a8cd1f58c1c3e136164efa54af823ddfac6",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 83.83739630001946
+    },
+    {
+      "name": "large_two_stage_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "two_stage",
+          "blocks": 8,
+          "hidden": 1152,
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "d": 384,
+          "seq": 512,
+          "heads": 6
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 113
+      },
+      "config_sha256": "90723af7043953e90cafb0deb2a6fac8f548c809e5b569c1c3b087d4f549d21b",
+      "checkpoint_sha256": "6af4e6fc34c2fbf915e7c9956664cb489005b0d8964d4b940852441c1a87e6ea",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 94.43779809999978
+    },
+    {
+      "name": "large_c_slow_113",
+      "seed": 113,
+      "config": {
+        "model": {
+          "kind": "adaptive",
+          "stage_skip": true,
+          "stage_scale": "dense",
+          "options": {
+            "mode": "slow",
+            "interval": 128,
+            "warmup": 64,
+            "freeze": 2048,
+            "margin": 0.05
+          },
+          "d": 384,
+          "seq": 512,
+          "heads": 6,
+          "hidden": 1152
+        },
+        "steps": 4096,
+        "batch": 16,
+        "log_every": 128,
+        "dev_docs": 0,
+        "save": true,
+        "eval_every": 1024,
+        "lr": 0.0015,
+        "seed": 113
+      },
+      "config_sha256": "2707575fb5ba218967becaf2b79bbf88c84de1af313ddfa3d5e4fdf5f37d693c",
+      "checkpoint_sha256": "50214c01eed82a00f25337999644a932ffc3cb98c8d3853352e0e649c37ce329",
+      "step": 4096,
+      "tokens": 33554432,
+      "train_s": 82.03654739999911
+    }
+  ]
+}

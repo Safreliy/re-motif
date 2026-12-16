@@ -1,0 +1,25 @@
+{
+  "budget_s": 1188,
+  "delay_s": 65.0,
+  "ids": [
+    "extra_combo_101",
+    "extra_c_balanced_101",
+    "extra_c_replay_101",
+    "extra_combo_113",
+    "extra_c_replay_113",
+    "extra_c_balanced_113",
+    "extra_combo_127",
+    "extra_c_balanced_127",
+    "extra_c_replay_127",
+    "extra_combo_139",
+    "extra_c_replay_139",
+    "extra_c_balanced_139",
+    "extra_combo_151",
+    "extra_c_balanced_151",
+    "extra_c_replay_151",
+    "extra_combo_163",
+    "extra_c_replay_163",
+    "extra_c_balanced_163"
+  ],
+  "utc_epoch": 1797431346.7915564
+}

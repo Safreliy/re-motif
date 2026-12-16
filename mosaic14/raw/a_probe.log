@@ -1,0 +1,12 @@
+hier_both_101 {'original': 46.16878471667913, 'swap_norm': 46.30541417361865, 'remove_skip': 705.8562974189389}
+a_layer_norm_101 {'original': 48.780443476288234, 'swap_norm': 48.800123958772666, 'remove_skip': 793.4462873181213}
+hier_both_113 {'original': 46.95715582699743, 'swap_norm': 47.02385847774204, 'remove_skip': 508.885173371243}
+a_layer_norm_113 {'original': 47.17899070621291, 'swap_norm': 47.194333726445485, 'remove_skip': 453.85284539542806}
+hier_both_127 {'original': 47.663163228578625, 'swap_norm': 47.75091099323077, 'remove_skip': 614.282901213274}
+a_layer_norm_127 {'original': 48.57142179188509, 'swap_norm': 48.595376336185744, 'remove_skip': 475.9659103985887}
+hier_both_139 {'original': 46.01668566830866, 'swap_norm': 46.13282685846955, 'remove_skip': 552.7989895252898}
+a_layer_norm_139 {'original': 45.60623975671515, 'swap_norm': 45.62677072072569, 'remove_skip': 547.242950872375}
+hier_both_151 {'original': 48.0669733180222, 'swap_norm': 48.13892763466507, 'remove_skip': 650.609057176298}
+a_layer_norm_151 {'original': 46.025096443157295, 'swap_norm': 46.04219965266582, 'remove_skip': 737.0359050181331}
+hier_both_163 {'original': 48.139455389336604, 'swap_norm': 48.24008664073109, 'remove_skip': 656.836152588699}
+a_layer_norm_163 {'original': 48.75125025486262, 'swap_norm': 48.77571262488149, 'remove_skip': 696.609458408094}

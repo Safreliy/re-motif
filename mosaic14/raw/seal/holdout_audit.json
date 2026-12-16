@@ -1,0 +1,36 @@
+{
+  "manifest_sha256": "b631eed7230ab1f55c9df761a345fcf9dac4f15ee804d1a0820a991c2284f27b",
+  "overlap": {
+    "normalized": {
+      "within": 0,
+      "old": 0
+    },
+    "body": {
+      "within": 0,
+      "old": 0
+    },
+    "bpe": {
+      "within": 0,
+      "old": 0
+    },
+    "sha256": {
+      "within": 0,
+      "old": 0
+    },
+    "title": {
+      "within": 0,
+      "old": 1
+    },
+    "bpe_fit": 0
+  },
+  "lengths": {
+    "min": 14,
+    "max": 24074,
+    "sum": 666003
+  },
+  "ranks": [
+    7808,
+    7936
+  ],
+  "docs": 128
+}

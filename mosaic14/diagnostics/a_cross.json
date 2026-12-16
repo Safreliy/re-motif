@@ -1,0 +1,27 @@
+{
+  "conditions": {
+    "seed": 223,
+    "steps": 512,
+    "batch": 32,
+    "lr": 0.003,
+    "dev_docs": 0,
+    "data_sha256": "f7da1626a1468f48f5897932eaa7fd68cb33fd40f5a3222ea3e6ff924dcc57c1",
+    "torch_version": "2.11.0+cu128",
+    "seq": 256
+  },
+  "dev_tokens": 321863,
+  "dev_documents": 60,
+  "ppl": {
+    "a_repeat": 248.8822896630567,
+    "a_unique": 257.8389964632933,
+    "a_repeat_swap": 260.6714561623565,
+    "a_unique_swap": 233.7184008955095
+  },
+  "contrast_nats": 0.03689427852137279,
+  "contrast_pct": 3.7583320196592123,
+  "wins": 1,
+  "doc_ci95_pct": [
+    3.3121553293906625,
+    4.18321522396083
+  ]
+}

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\MosaicXIV\src\bench\__main__.py", line 115, in <module>
+    main()
+  File "D:\MosaicXIV\src\bench\__main__.py", line 93, in main
+    parity = verify_cache(model, prompt, continuation, atol=atol, rtol=rtol)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<site-packages>\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MosaicXIV\src\bench\latency.py", line 28, in verify_cache
+    torch.testing.assert_close(actual, expected, atol=atol, rtol=rtol, msg=(
+  File "<site-packages>\torch\testing\_comparison.py", line 1600, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: KV parity at position 133: Tensor-likes are not close!
+
+Mismatched elements: 1 / 4096 (0.0%)
+Greatest absolute difference: 0.041748046875 at index (0, 0, 376) (up to 0.04 allowed)
+Greatest relative difference: 2.765625 at index (0, 0, 376) (up to 0.05 allowed)

@@ -1,0 +1,85 @@
+{
+  "through": "2026-12-16T14:37:10.990+00:00",
+  "groups": {
+    "startup": {
+      "count": 1,
+      "elapsed_s": 394.5614347457886,
+      "covered_s": 0.0,
+      "busy_s": null,
+      "energy_Wh": null,
+      "max_device_MiB": null,
+      "samples": 0,
+      "median_util": null
+    },
+    "between": {
+      "count": 367,
+      "elapsed_s": 414.311749458313,
+      "covered_s": 288.5013782978058,
+      "busy_s": 2.1341641204652992,
+      "energy_Wh": 1.8917465889589342,
+      "max_device_MiB": 2046.0,
+      "samples": 140,
+      "median_util": 0.0
+    },
+    "success": {
+      "count": 347,
+      "elapsed_s": 12333.257662057877,
+      "covered_s": 12087.112656116486,
+      "busy_s": 10194.647207544154,
+      "energy_Wh": 784.9866344621569,
+      "max_device_MiB": 4520.0,
+      "samples": 5908,
+      "median_util": 94.0
+    },
+    "failure": {
+      "count": 20,
+      "elapsed_s": 32.24746513366699,
+      "covered_s": 31.643550872802734,
+      "busy_s": 0.2588867549110126,
+      "energy_Wh": 0.4774232837918012,
+      "max_device_MiB": 1887.0,
+      "samples": 18,
+      "median_util": 0.0
+    },
+    "ongoing": {
+      "count": 1,
+      "elapsed_s": 14.288074731826782,
+      "covered_s": 14.288074731826782,
+      "busy_s": 10.453593094348907,
+      "energy_Wh": 0.8880838176305048,
+      "max_device_MiB": 3293.0,
+      "samples": 7,
+      "median_util": 93.0
+    },
+    "tail": {
+      "count": 0,
+      "elapsed_s": 0,
+      "covered_s": 0.0,
+      "busy_s": null,
+      "energy_Wh": null,
+      "max_device_MiB": null,
+      "samples": 0,
+      "median_util": null
+    }
+  },
+  "between_ge_1s": [
+    {
+      "start": "2026-12-16T11:03:57.493+00:00",
+      "end": "2026-12-16T11:06:03.233+00:00",
+      "seconds": 125.74029850959778,
+      "next": "hier_rep17"
+    },
+    {
+      "start": "2026-12-16T14:18:37.688+00:00",
+      "end": "2026-12-16T14:19:46.938+00:00",
+      "seconds": 69.24988389015198,
+      "next": "reveal"
+    },
+    {
+      "start": "2026-12-16T14:25:55.376+00:00",
+      "end": "2026-12-16T14:29:32.261+00:00",
+      "seconds": 216.88455843925476,
+      "next": "extra_combo_101"
+    }
+  ]
+}

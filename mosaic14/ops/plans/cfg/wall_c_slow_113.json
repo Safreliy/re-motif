@@ -1,0 +1,1 @@
+{"model": {"kind": "adaptive", "stage_skip": true, "stage_scale": "dense", "options": {"mode": "slow", "interval": 128, "warmup": 64, "freeze": 2048, "margin": 0.05}}, "steps": 4096, "batch": 32, "log_every": 128, "dev_docs": 0, "save": true, "eval_every": 1024, "seed": 113, "lr": 0.0015, "wall_s": 48, "warmup": 204}
