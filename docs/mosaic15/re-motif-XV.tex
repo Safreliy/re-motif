@@ -26,7 +26,7 @@
   {\sffamily\bfseries\fontsize{23}{26}\selectfont #2\par}\vspace{6pt}}
 \newcommand{\bottomline}[1]{\par\vfill\hrule height .4pt\vspace{5pt}%
   {\sffamily\fontsize{9}{11}\selectfont
-  \href{https://github.com/Safreliy/re-motif/tree/main/docs/mosaic15}{\motifblue{github.com/Safreliy/re-motif}}\hfill 17.12.2026\hspace{18pt}#1\,/\,3\par}}
+  \href{https://github.com/Safreliy/re-motif/tree/main/docs/mosaic15}{\motifblue{github.com/Safreliy/re-motif}}\hfill 17.12.2026\hspace{18pt}#1\,/\,5\par}}
 \tikzset{fig/.style={x=1mm,y=1mm,line width=.55pt,>=Latex,inner sep=1pt},
   primitive/.style={draw,minimum width=12mm,minimum height=8mm,fill=white},
   shared/.style={draw=blue,text=blue,minimum width=13mm,minimum height=8mm,fill=white,line width=.75pt},
@@ -44,8 +44,8 @@
 \topline{ПРИНЦИП КОМПОЗИЦИИ}{Как из блоков собрать сеть}
 \lead{Соединим несколько блоков и сохраним схему под одним именем. Теперь вся сборка сама служит блоком. Её можно повторять в сети, разделяя веса между вызовами.}
 
-\heading{1}{Два блока образуют один новый блок}
-Пусть $A$ переводит два числа в три, а $B$ — три в два. Между ними применим нелинейность $\sigma$ к каждой координате. У сборки $M$ снова два входа и два выхода.
+\heading{1}{Из двух матриц собираем один блок}
+Каждая линия между нейронами — один обучаемый вес. Матрица $A$ переводит два числа в три, а $B$ — три в два. Вместе с нелинейностью $\sigma$ они образуют блок $M$.
 \diagram{
   \draw[blue,line width=.7pt] (0,-12) rectangle (67,12);
   \node[fill=white,text=blue,inner xsep=3pt] at (33.5,12) {$M$};
@@ -122,35 +122,134 @@
  \motifblue{P(x)}=M_3\bigl(M_1(x)+M_2(x)\bigr),\qquad
  y=H(x)=\motifblue{P}\bigl(M_2(\motifblue{P}(x))+M_4(x)\bigr).
 \]
-\textbf{Два уровня повторения.} Пунктиром отмечены два вызова сборки $P$. Блок $M_2$ работает внутри каждой сборки и ещё раз между ними. Ветвь $M_4$ передаёт преобразованный вход сразу ко второй сборке. Весь граф $H$ можно снова добавить в банк.
+\textbf{Два уровня повторения.} Пунктиром отмечены два вызова сборки $P$. Блок $M_2$ работает внутри каждой сборки и ещё раз между ними. Ветвь $M_4$ ведёт сразу ко второй сборке. Весь граф $H$ можно снова добавить в банк.
 
 \heading{3}{Почему важен общий адрес}
-В каждом блоке $2\cdot3+3\cdot2=12$ весов. Банк хранит $4\cdot12=48$ весов вместо $8\cdot12=96$ у независимых копий. При обучении вклады всех трёх вызовов $M_2$ складываются:
+В каждом блоке $2\cdot3+3\cdot2=12$ весов. Банк хранит $4\cdot12=48$ весов вместо $8\cdot12=96$ у независимых копий. Градиент для $M_2$ складывается из вкладов трёх вызовов.
 \[
  \nabla_{\theta_2}\mathcal L =
  \left.\sum_{j=1}^{3}\nabla_{\theta_{2,j}}\mathcal L\right|_{\theta_{2,1}=\theta_{2,2}=\theta_{2,3}=\theta_2},
  \qquad \theta_2=(A_2,B_2).
 \]
-\captionline{Это учебный пример. На следующих страницах показаны архитектуры и реальные маршруты эксперимента XV.}
+\captionline{Здесь $M_i$ — учебный блок с двумя матрицами. В реальном декодере ту же роль играет блок $F_i$ с тремя матрицами.}
 \bottomline{1}
 \newpage
-\topline{ПЯТЬ АРХИТЕКТУР}{Что меняется внутри слоя}
-\lead{В каждом малом декодере шесть слоёв. После внимания у токена 256 признаков. Покажем, как сеть прямого распространения (FFN) преобразует этот вектор для одного токена.}
+\topline{АРХИТЕКТУРА ДЕКОДЕРА}{Глубина сети и ширина блока}
+\lead{Декодер предсказывает следующий токен. У всех пяти малых моделей одна глубина — шесть слоёв трансформера. Различается обработка признаков внутри каждого слоя.}
 
-\heading{1}{Как читать схемы}
-Длина блока пропорциональна внутренней ширине $w$ — числу каналов между проекциями. У блоков из общего банка \motifblue{$F_i$} индекс указывает адрес, число в скобках — ширину.
-\par\smallskip
-\captionline{Первый слой. Для состояния $h$ после внимания на вход подаём $u=\operatorname{RMSNorm}(h)$. Состояние слоя обновляем по формуле $h'=h+\Delta h$. Знак $+$ обозначает сумму, $N$ — нормировку RMSNorm.}
+\heading{1}{Глубина — сколько слоёв проходит токен}
+\diagram{
+ \node[anchor=west,key] (tok) at (0,0) {Токены};
+ \node[primitive,font=\sffamily\small] (emb) at (34,0) {Эмбеддинг};
+ \draw[->] (tok)--(emb);
+ \node[primitive,minimum width=13mm] (layer0) at (56,0) {1};
+ \draw[->] (emb)--(layer0);
+ \foreach \i/\j in {1/2,2/3,3/4,4/5,5/6}{
+  \node[primitive,minimum width=13mm] (layer\i) at (56+16*\i,0) {\j};
+  \pgfmathtruncatemacro{\prev}{\i-1}
+  \draw[->] (layer\prev)--(layer\i);
+ }
+ \node[align=center,key] (prob) at (160,0) {Прогноз\\токена};
+ \draw[->] (layer5)--(prob);
+ \draw[note] (49.5,-6)--(49.5,-8)--(142.5,-8)--(142.5,-6);
+ \node[key] at (96,-12) {6 слоёв, на каждом по 256 признаков на токен};
+}
+Сначала внимание собирает контекст из текущего и предыдущих токенов. Затем сеть прямого распространения (FFN) обрабатывает каждый токен отдельно. В XV меняли именно FFN.
+\diagram{
+ \node (in) at (1,0) {$x$};
+ \node[primitive] (n1) at (18,0) {$N$};
+ \node[primitive,font=\sffamily\small] (att) at (46,0) {Внимание};
+ \node[sum] (s1) at (70,0) {$+$};
+ \node[primitive] (n2) at (98,0) {$N$};
+ \node[shared,font=\sffamily\bfseries,minimum width=20mm] (ffn) at (124,0) {FFN};
+ \node[sum] (s2) at (150,0) {$+$};
+ \node (out) at (166,0) {$h'$};
+ \draw[->] (in)--(n1); \draw[->] (n1)--(att); \draw[->] (att)--(s1);
+ \draw[->] (s1)--node[below=2pt,pos=.33] {$h$}(n2);
+ \draw[->] (n2)--node[below=2pt] {$u$}(ffn);
+ \draw[->] (ffn)--node[below=2pt] {$\Delta h$}(s2); \draw[->] (s2)--(out);
+ \foreach \x/\dest in {7/s1,83/s2}{\fill (\x,0) circle (.6);\draw[->] (\x,0)--(\x,10)-|(\dest.north);}
+}
+\captionline{$N$ — RMSNorm. Внимание использует четыре головы по 64 признака и позиционное кодирование RoPE. Контекст — 512 токенов. Матрица эмбеддингов для 4\,096 токенов служит и выходной проекцией.}
+
+\heading{2}{Ширина — сколько значений вычисляется параллельно}
+В Wide и Narrow внутри каждого слоя стоит один блок SwiGLU. Обе матрицы $G$ и $U$ читают один вектор из 256 чисел. После активации SiLU в верхней ветви перемножаем ветви по координатам. Матрица $D$ возвращает результат к 256 признакам.
+\diagram{
+ \node (x) at (6,0) {$u$};
+ \node[key] at (6,-6) {256};
+ \draw (x)--(16,0);\fill (16,0) circle (.6);
+ \node[primitive,minimum width=27mm] (g) at (40,9) {$G:\,256\to w$};
+ \node[primitive,minimum width=27mm] (u) at (40,-9) {$U:\,256\to w$};
+ \node[primitive] (act) at (68,9) {$\operatorname{SiLU}$};
+ \draw[->] (16,0) |- (g); \draw[->] (16,0) |- (u);
+ \draw[->] (g)--(act);
+ \node[sum] (mul) at (84,0) {$\odot$};
+ \draw[->] (act) -| (mul.north); \draw[->] (u) -| (mul.south);
+ \node[shared,minimum height=22mm,minimum width=12mm] (v) at (104,0)
+ {$\begin{matrix}z_1\\ z_2\\ \vdots\\ z_w\end{matrix}$};
+ \node[key,text=blue] at (104,-17) {$w$ каналов};
+ \node[primitive,minimum width=27mm] (d) at (134,0) {$D:\,w\to 256$};
+ \draw[->] (mul)--(v); \draw[->] (v)--(d);
+ \node (y) at (162,0) {$\Delta h$};
+ \draw[->] (d)--(y);
+ \node[key] at (162,-6) {256};
+}
+\[
+ z_j=\operatorname{SiLU}\bigl((Gu)_j\bigr)\,(Uu)_j,\quad j=1,\ldots,w,
+ \qquad \Delta h=Dz .
+\]
+\textbf{Wide} формирует вектор из 768 значений, \textbf{Narrow} — из 256. В коде обе ветви Wide вычисляются вместе. Их $2\times768$ чисел после умножения дают 768 каналов.
+
+\heading{3}{Какие веса разделяются}
+В учебном примере $M_i$ объединяет две матрицы $A_i,B_i$. В XV единица повторного использования — весь блок $F_i$ с тремя матрицами $G_i,U_i,D_i$. Каждый элемент матрицы — отдельный вес.
+\[
+ F_i(u)=D_i\bigl(\operatorname{SiLU}(G_i u)\odot (U_i u)\bigr),
+ \qquad \theta_i=(G_i,U_i,D_i).
+\]
+У $F_1$ и $F_2$ свои независимые наборы весов. В Combined слои 1, 3 и 5 вызывают $F_2$ и обучают \motifblue{одни и те же $G_2,U_2,D_2$}. В Wide и Narrow у каждого слоя своя тройка матриц FFN.
+
 \par\medskip
+\diagram{
+ \node[shared,minimum width=35mm,minimum height=12mm] (a) at (27,0) {$F_1:\ G_1,U_1,D_1$};
+ \node[shared,minimum width=35mm,minimum height=12mm] (b) at (27,-17) {$F_2:\ G_2,U_2,D_2$};
+ \node[anchor=west,key] at (54,0) {Свой набор весов};
+ \foreach \x/\n in {86/1,120/3,154/5}{
+  \node[primitive,font=\sffamily\small,minimum width=22mm] (c\n) at (\x,-7) {Слой \n};
+  \draw[dashed,blue,->] (\x,-17) -- (c\n.south);
+ }
+ \draw[dashed,blue] (b.east)--(154,-17);
+ \node[key] at (110,-22) {Три обращения к одним матрицам};
+}
+\bottomline{2}
+\newpage
+\topline{ПЯТЬ АРХИТЕКТУР}{Один слой, пять вариантов FFN}
+\lead{Сверху показаны две плотные модели с отдельным блоком в каждом слое. Синим выделены три модели, у которых все шесть слоёв работают с одним банком.}
+
+\heading{1}{Что происходит с вектором одного токена}
+Сверху показаны обе ветви SwiGLU. В столбце после умножения один кружок соответствует 128 каналам. Внизу каждый прямоугольник $F_i$ обозначает целый SwiGLU. В скобках указана его ширина.
+\par\smallskip
 \newcommand{\archname}[4]{%
  \node[anchor=west,font=\sffamily\bfseries] at (0,#1+3.1) {#2};
  \node[anchor=west,key] at (0,#1-2.2) {#3};
  \node[anchor=west,key] at (0,#1-6.6) {#4};}
-\newcommand{\densepath}[2]{%
- \node (input) at (49,#1) {$u$};
- \node[primitive,minimum width=#2mm,font=\sffamily\small] (d) at (104,#1) {\widthlabel};
- \draw[->] (input) -- (d);
- \draw[->] (d) -- (158,#1) node[right] {$\Delta h$};}
+\newcommand{\densepath}[3]{%
+ \begin{scope}[shift={(0,#1)}]
+ \node (x) at (49,0) {$u$};
+ \draw (x)--(55,0);\fill (55,0) circle (.55);
+ \node[primitive,minimum height=6mm,minimum width=23mm] (g) at (72,5) {$\operatorname{SiLU}(Gu)$};
+ \node[primitive,minimum height=6mm,minimum width=23mm] (a) at (72,-5) {$Uu$};
+ \node[sum] (m) at (92,0) {$\odot$};
+ \draw[->] (55,0) |- (g); \draw[->] (55,0) |- (a);
+ \draw[->] (g) -| (m.north); \draw[->] (a) -| (m.south);
+ \foreach \r in {1,...,#2}{
+  \pgfmathsetmacro{\cy}{(#2+1-2*\r)*1.65}
+  \draw[line width=.35pt] (m.east) -- (111,\cy) -- (132,0);
+  \draw[fill=white] (111,\cy) circle (1.15);
+ }
+ \node[primitive,minimum width=9mm] (d) at (136.5,0) {$D$};
+ \draw[->] (d)--(158,0) node[right] {$\Delta h$};
+ \node[key] at (123,8) {$w=#3$};
+ \end{scope}}
 \newcommand{\tile}[6]{%
  \node[shared,minimum width=#4mm,minimum height=7.5mm,font=\sffamily\fontsize{9}{10}\selectfont] (#1) at (#2,#3) {$F_{#5}$\,(#6)};}
 \newcommand{\pairedpath}[4]{%
@@ -189,26 +288,26 @@
  \draw[->] (sum) -- (158,0) node[right] {$\Delta h$};
  \end{scope}}
 \diagram{
- \foreach \h in {0,-19,-38,-67,-96,-125}{\draw[note,line width=.28pt] (0,\h)--(170,\h);}
- \archname{-9.5}{Wide}{Широкая плотная}{6 отдельных блоков}
- \def\widthlabel{768}\densepath{-9.5}{88}
- \archname{-28.5}{Narrow}{Узкая плотная}{6 отдельных блоков}
- \def\widthlabel{256}\densepath{-28.5}{29.33}
- \archname{-54}{\motifblue{Иерархия XIV}}{Общий банк}{8 блоков, 24 вызова}
- \pairedpath{-54}{2}{0}{0}
- \archname{-83}{\motifblue{Combined}}{Полная сборка}{9 блоков, 24 вызова}
- \pairedpath{-83}{2}{8}{1}
- \archname{-112}{\motifblue{Compact}}{Сокращённая сборка}{9 блоков, 18 вызовов}
- \pairedpath{-112}{1}{8}{0}
+ \foreach \h in {0,-23,-46,-75,-104,-133}{\draw[note,line width=.28pt] (0,\h)--(170,\h);}
+ \archname{-11.5}{Wide}{Широкая плотная}{6 отдельных блоков}
+ \densepath{-11.5}{6}{768}
+ \archname{-34.5}{Narrow}{Узкая плотная}{6 отдельных блоков}
+ \densepath{-34.5}{2}{256}
+ \archname{-62}{\motifblue{Иерархия XIV}}{Общий банк}{8 блоков, 24 вызова}
+ \pairedpath{-62}{2}{0}{0}
+ \archname{-91}{\motifblue{Combined}}{Полная сборка}{9 блоков, 24 вызова}
+ \pairedpath{-91}{2}{8}{1}
+ \archname{-120}{\motifblue{Compact}}{Сокращённая сборка}{9 блоков, 18 вызовов}
+ \pairedpath{-120}{1}{8}{0}
 }
-\captionline{Инициализация 150701, после адаптации. Слева указаны итоги по шести слоям. Синим выделены наши сборки.}
+\captionline{Первый слой после адаптации, инициализация 150701. Слева указаны итоги по шести слоям. Знак $\odot$ означает поэлементное умножение, $+$ — сложение, $N$ — RMSNorm.}
 
 \heading{2}{Какой вопрос проверяет каждый вариант}
-\textbf{Wide и Narrow.} У каждого слоя собственные веса. Wide задаёт ориентир по качеству при ширине 768. У Narrow столько же весов, сколько у каждой из трёх сборок.\\[4pt]
+\textbf{Wide и Narrow.} У каждого слоя собственные веса. Wide задаёт ориентир по качеству. У Narrow столько же параметров, сколько у каждой сборки.\\[4pt]
 \textbf{Иерархия XIV.} Две стадии по два вызова. Общий банк из восьми блоков хранит столько же каналов, сколько шесть независимых блоков Narrow ($8\cdot192=6\cdot256$).\\[4pt]
 \textbf{Combined.} Переставляем пары, чтобы чаще повторять цепочки. Для одного вызова $F_0$ выделяем потомка $F_8$ за счёт перераспределения ширины в банке.\\[4pt]
 \textbf{Compact.} Оставляем один блок на первой стадии и два на второй. Экономим шесть вызовов на токен при том же числе хранимых весов.
-\bottomline{2}
+\bottomline{3}
 \newpage
 \topline{ЭКСПЕРИМЕНТ XV}{Одна сборка в трёх слоях декодера}
 \lead{В Combined слои 2, 4 и 6 вызывают одну и ту же цепочку $C$ из четырёх блоков общего банка. У каждого слоя свой вход. Все три слоя обучают одни веса $F_4,F_5,F_6,F_7$.}
@@ -283,5 +382,52 @@ Narrow & 3,804 & 50,15 & 50,58\\
 \medskip
 \textbf{У Combined на 38,28\% меньше весов, чем у Wide.} Разница PPL составила $+0{,}15\%$ (95\%-й интервал от $-4{,}64\%$ до $+4{,}57\%$). За 48 с Compact уступила Narrow во всех шести парах.\\[4pt]
 \textbf{Открытый вопрос.} При 73,43 млн параметров PPL у Compact и Narrow равна 25,43 и 37,12 соответственно. Нужен повтор. Использовали одну инициализацию, разные скорости обучения (0,00075 и 0,0015) и время на GPU (1\,164 и 743 с).
-\bottomline{3}
+\bottomline{4}
+\newpage
+
+\topline{РЕЗУЛЬТАТЫ ПО СЕРИЯМ}{Где пригодились общие блоки}
+\lead{Есть два пути к библиотеке. Можно выделить блоки в готовой сети и менять их вклад под задачу. Можно сразу обучать сеть, в которой разные слои используют одни веса.}
+\newcommand{\source}[2]{\href{https://github.com/Safreliy/re-motif/tree/main/#1}{\motifblue{\labeltext{#2}}}}
+\heading{1}{Разобрать готовую сеть на блоки \hfill \source{mosaic8}{VIII / BGE-M3}}
+В векторизаторе BGE-M3 разбили скрытые каналы FFN каждого из 24 слоёв на группы $S$. Для каждой группы взяли соответствующие строки входной матрицы и столбцы выходной. Активация GELU действует покоординатно, поэтому сумма фрагментов даёт исходную функцию.
+\[
+ f_S(x)=W_{\rm out}[:,S]\,\operatorname{GELU}(W_{\rm in}[S,:]\,x+b_{\rm in}[S]),
+ \qquad \mathrm{FFN}(x)=b_{\rm out}+\sum_S f_S(x).
+\]
+\textbf{500 из 500.} При четырёх способах группировки первый документ выдачи совпал с исходным для всех 500 запросов FiQA на валидации в FP32. Это проверка точности разбиения.
+
+\heading{2}{Адаптировать поиск к домену \hfill \href{https://github.com/Safreliy/re-motif/blob/main/mosaic8/CHECK-VIII.md}{\motifblue{\labeltext{VIII / ПОИСК}}}}
+\diagram{
+ \node[key] (in) at (8,0) {Запрос};
+ \node[primitive,minimum width=36mm] (enc) at (51,0) {BGE-M3};
+ \node[shared,minimum width=36mm,font=\sffamily\small] (map) at (51,15) {Карта блоков};
+ \node[primitive,minimum width=44mm,font=\sffamily\small] (idx) at (108,0) {Прежний индекс};
+ \node[key] (out) at (154,0) {Топ-10};
+ \draw[->] (in)--(enc); \draw[->,blue] (map)--(enc);
+ \draw[->] (enc)--(idx); \draw[->] (idx)--(out);
+ \node[key,anchor=west] at (75,15) {Меняем вклад блоков только для запроса};
+}
+Веса BGE-M3 заморозили. Для каждого домена обучили карту выбора блоков и коэффициентов. Метрика nDCG@10 оценивает порядок релевантных документов в первой десятке. Выше — лучше.
+\par\smallskip
+{\sffamily\fontsize{9.5}{12}\selectfont\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Набор & BGE-M3 & LoRA & С картой & Размер карты\\
+\midrule
+PostgreSQL & 0,60623 & 0,60780 & \motifblue{0,61305} & 20\,074 байта\\
+FiQA & 0,39277 & 0,41380 & \motifblue{0,41072} & 364\,007 байт\\
+\bottomrule
+\end{tabular*}\par}
+\smallskip
+\captionline{Средние по трём инициализациям адаптеров. В PostgreSQL прирост к BGE-M3 составил $+0{,}00682$ (95\%-й интервал от $+0{,}00059$ до $+0{,}01473$), в основном на английских запросах. Вклад выбора адресов сверх настройки коэффициентов пока не установлен. На FiQA лидирует LoRA.}
+
+\heading{3}{Собрать сеть под задачу \hfill \href{https://github.com/Safreliy/re-motif/blob/main/docs/COMPOSITIONS.md}{\motifblue{\labeltext{V / ИЗОБРАЖЕНИЯ}}}}
+При одном и том же банке блоков добавили связи между соседними участками изображения. При 100 примерах на класс точность выросла с \textbf{55,27 до 59,33\%} на восьми задачах CIFAR-100 и с \textbf{50,15 до 52,52\%} на CIFAR-10. Так удалось измерить пользу связей при неизменном банке. При таком бюджете CNN с аугментацией была точнее. В другом опыте на 20 примерах на класс Mosaic с предобучением достигла 49,41\% на CIFAR-100 против 47,39\% у CNN без аугментации, обученной с нуля.
+
+\heading{4}{Обучить компактный декодер с нуля \hfill \source{mosaic14}{XIV / ТЕКСТ}}
+На 128 отложенных статьях WikiText-103 иерархия с 3,80 млн параметров получила PPL \textbf{48,53} против \textbf{49,10} у Wide с 6,16 млн. При равных токенах на шести инициализациях получили экономию \textbf{38,28\%} весов. Верхняя граница 95\%-го интервала изменения PPL составила $+2{,}37\%$ при допуске $+3\%$.
+
+\heading{5}{Ускорить кодирование \hfill \source{mosaic8/inference}{VIII / BGE-M3}}
+Удалили 43,75\% каналов FFN в первых 20 слоях и применили дистилляцию. На RTX 5070 Ti энкодер обработал \textbf{на 27,8\% больше запросов в секунду} при пакете из 32 текстов по 48 токенов. Энергия GPU на 1\,000 запросов снизилась на 21,7\%. Эффект относится к сокращению каналов с дистилляцией.
+\bottomline{5}
 \end{document}
