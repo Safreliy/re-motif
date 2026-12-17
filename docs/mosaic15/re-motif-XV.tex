@@ -70,42 +70,68 @@
   \motifblue{M(x)}=B\,\sigma(Ax),\qquad A\in\RR^{3\times 2},\quad B\in\RR^{2\times 3},
   \qquad M:\RR^2\longrightarrow\RR^2 .
 \]
-\captionline{Слева каждая линия между соседними группами нейронов соответствует одному весу. Справа тот же граф показан одним символом. Обе записи задают одни и те же 12 весов без смещений.}
-
-\heading{2}{Одна сборка используется по ширине и в глубину}
-Применим $M$ параллельно к векторам $x_1$ и $x_2$. Сложим два результата и снова применим $M$. Полученную функцию $H$ тоже можно поместить в библиотеку.
+\heading{2}{Четыре блока в банке, восемь вызовов в сети}
+Возьмём четыре блока такой формы. У каждого свои матрицы $A_i,B_i$. Один и тот же индекс в разных местах схемы означает обращение к одним весам.
+\par\smallskip
+\newcommand{\banknode}[4]{%
+  \ifnum#4=2
+   \node[shared,fill=blue,text=white,minimum width=12mm] (#1) at (#2,#3) {$M_{#4}$};
+  \else
+   \node[shared,minimum width=12mm] (#1) at (#2,#3) {$M_{#4}$};
+  \fi}
+\newcommand{\motifgraph}[1]{%
+ \begin{scope}[shift={(#1,0)}]
+  \draw[blue,dashed,line width=.6pt] (0,-15) rectangle (53,15);
+  \node[text=blue,fill=white,inner xsep=3pt] at (26.5,15) {$P$};
+  \banknode{a}{15}{7}{1}
+  \banknode{b}{15}{-7}{2}
+  \banknode{c}{43}{0}{3}
+  \node[sum] (s) at (28,0) {$+$};
+  \draw (0,0)--(4,0);\fill (4,0) circle (.6);
+  \draw[->] (4,0) |- (a);
+  \draw[->] (4,0) |- (b);
+  \draw[->] (a) -| (s.north);
+  \draw[->] (b) -| (s.south);
+  \draw[->] (s)--(c);
+  \draw (c)--(53,0);
+ \end{scope}}
 \diagram{
-  \draw[dashed,line width=.5pt] (0,-18) rectangle (104,18);
-  \node[fill=white,inner xsep=4pt] at (52,18) {$H$};
-  \foreach \y/\k in {9/1,-9/2}{
-    \node (x\k) at (-8,\y) {$x_{\k}$};
-    \node[shared] (m\k) at (20,\y) {$M$};
-    \draw[->] (x\k) -- (m\k);
-  }
-  \node[sum] (s) at (51,0) {$+$};
-  \draw[->] (m1) -| (s.north); \draw[->] (m2) -| (s.south);
-  \node[shared] (m3) at (82,0) {$M$};
-  \draw[->] (s) -- (m3);
-  \draw[->] (m3) -- (113,0) node[right] {$y$};
-  \node[key] at (20,-23) {по ширине};
-  \node[key] at (82,-23) {в глубину};
-  \node[primitive,minimum height=17mm,minimum width=14mm] at (139,0) {$H$};
-  \foreach \y in {-4,4}{\draw[->] (122,\y) -- (132,\y);}
-  \draw[->] (146,0) -- (156,0);
+ \node[anchor=west,font=\sffamily\bfseries\small] at (0,30) {Общий банк};
+ \foreach \xx/\k/\n in {45/1/2,78/2/3,111/3/2,144/4/1}{
+  \banknode{m\k}{\xx}{30}{\k}
+  \node[key,anchor=west] at (\xx+7,30) {$\times\,\n$};
+ }
+ \draw[note,line width=.35pt] (0,22)--(168,22);
+ \motifgraph{12}
+ \motifgraph{103}
+ \node (x) at (2,0) {$x$};
+ \draw (x) -- (12,0);
+ \fill (7,0) circle (.6);
+ \banknode{mid}{77}{0}{2}
+ \draw[->] (65,0)--(mid);
+ \node[sum] (join) at (93,0) {$+$};
+ \draw[->] (mid) -- (join);
+ \draw (join)--(103,0);
+ \banknode{skip}{49}{-23}{4}
+ \draw[->] (7,0) |- (skip);
+ \draw[->] (skip) -| (join.south);
+ \draw[->] (156,0)--(162,0) node[right] {$y$};
+ \node[key,anchor=west] at (102,-23) {обходная ветвь через $M_4$};
 }
 \[
- H(x_1,x_2)=\motifblue{M}\bigl(\motifblue{M}(x_1)+\motifblue{M}(x_2)\bigr),
- \qquad H:\RR^2\times\RR^2\longrightarrow\RR^2 .
+ \motifblue{P(x)}=M_3\bigl(M_1(x)+M_2(x)\bigr),\qquad
+ y=H(x)=\motifblue{P}\bigl(M_2(\motifblue{P}(x))+M_4(x)\bigr).
 \]
-\textbf{Три вызова, один набор параметров.} Все три позиции ссылаются на одни матрицы $A,B$. Храним $6+6=12$ весов вместо $3\cdot12=36$ у трёх независимых копий. Вычисляем $M$ трижды, поскольку входы различаются.
+\textbf{Два уровня повторения.} Пунктиром отмечены два вызова сборки $P$. Блок $M_2$ работает внутри каждой сборки и ещё раз между ними. Ветвь $M_4$ передаёт преобразованный вход сразу ко второй сборке. Весь граф $H$ можно снова добавить в банк.
 
-\heading{3}{Все позиции обучают общие веса}
-Если развернуть три вызова во временные копии с одинаковыми параметрами $\theta=(A,B)$, то при обратном распространении ошибки их вклады складываются.
+\heading{3}{Почему важен общий адрес}
+В каждом блоке $2\cdot3+3\cdot2=12$ весов. Банк хранит $4\cdot12=48$ весов вместо $8\cdot12=96$ у независимых копий. При обучении вклады всех трёх вызовов $M_2$ складываются:
 \[
- \nabla_{\theta}\mathcal L =
- \left.\sum_{j=1}^{3}\nabla_{\theta_j}\mathcal L\right|_{\theta_1=\theta_2=\theta_3=\theta}.
+ \nabla_{\theta_2}\mathcal L =
+ \left.\sum_{j=1}^{3}\nabla_{\theta_{2,j}}\mathcal L\right|_{\theta_{2,1}=\theta_{2,2}=\theta_{2,3}=\theta_2},
+ \qquad \theta_2=(A_2,B_2).
 \]
-При конфликте градиентов можно отделить один вызов, скопировать нужные веса и дальше обучать эту ветвь независимо. Именно такую специализацию проверяли в XV.
+\captionline{Это учебный пример. На следующих страницах показаны архитектуры и реальные маршруты эксперимента XV.}
 \bottomline{1}
 \newpage
 \topline{ПЯТЬ АРХИТЕКТУР}{Что меняется внутри слоя}
@@ -184,56 +210,60 @@
 \textbf{Compact.} Оставляем один блок на первой стадии и два на второй. Экономим шесть вызовов на токен при том же числе хранимых весов.
 \bottomline{2}
 \newpage
-\topline{ЭКСПЕРИМЕНТ XV}{Где повторяется целая цепочка}
-\lead{В Compact слои 2 и 6 обращаются к одной сборке $C_4$. Оба начинают с блока $F_4$ и заканчивают парой $F_6, F_7$. На входах цепочки разные векторы, а веса общие.}
+\topline{ЭКСПЕРИМЕНТ XV}{Одна сборка в трёх слоях декодера}
+\lead{В Combined слои 2, 4 и 6 вызывают одну и ту же цепочку $C$ из четырёх блоков общего банка. У каждого слоя свой вход. Все три слоя обучают одни веса $F_4,F_5,F_6,F_7$.}
 
-\heading{1}{Один граф для двух слоёв}
-Блок $F_i$ содержит три матрицы. Проекции $G_i$ и $U_i$ переводят $d=256$ признаков в $w_i$ каналов, а $D_i$ возвращает размерность $d$. Пара $P_{67}$ складывает выходы двух блоков.
+\heading{1}{Две параллельные пары соединяются последовательно}
+В каждом блоке проекции $G_i$ и $U_i$ переводят $d=256$ признаков в $w_i$ каналов, а $D_i$ возвращает размерность $d$. Сумму двух блоков обозначим $P_{ij}$.
 \[
   F_i(u)=D_i\bigl(\operatorname{SiLU}(G_i u)\odot (U_i u)\bigr),
-  \qquad P_{67}(v)=F_6(v)+F_7(v).
+  \qquad P_{ij}(v)=F_i(v)+F_j(v).
 \]
 \diagram{
-  \draw[blue,line width=.7pt] (0,-17) rectangle (106,17);
-  \node[text=blue,fill=white,inner xsep=3pt] at (22,17) {$C_4$};
-  \node (u) at (-7,0) {$u$};
-  \node[primitive] (f) at (16,0) {$F_4$};
-  \node[sum] (s) at (33,0) {$+$};
-  \draw[->] (u) -- (f); \draw[->] (f) -- (s);
-  \fill (5,0) circle (.65);
-  \draw[->] (5,0) -- (5,10) -| (s.north);
-  \node[primitive] (n) at (49,0) {$N$};
+  \draw[blue,line width=.7pt] (0,-17) rectangle (109,19);
+  \node[text=blue,fill=white,inner xsep=3pt] at (55,19) {$C$};
+  \node (u) at (-6,0) {$u$};
+  \draw (u)--(4,0); \fill (4,0) circle (.65);
+  \node[sum] (s) at (39,0) {$+$};
+  \draw[->] (4,0) -- (4,15) -| (s.north);
+  \node[primitive,minimum width=9mm] (n) at (54,0) {$N$};
   \draw[->] (s) -- (n);
-  \draw[densely dashed] (65,-13) rectangle (101,13);
-  \node[fill=white,inner xsep=2pt] at (84,13) {$P_{67}$};
-  \node[sum] (o) at (94,0) {$+$};
-  \draw (n) -- (60,0); \fill (60,0) circle (.65);
-  \foreach \y/\k in {7/6,-7/7}{
-    \node[primitive] (p\k) at (76,\y) {$F_{\k}$};
-    \draw[->] (60,0) |- (p\k);
+  \foreach \xx/\pair in {9/45,69/67}{
+    \draw[densely dashed] (\xx,-13) rectangle (\xx+20,12);
+    \node[fill=white,inner xsep=2pt] at (\xx+10,-13) {$P_{\pair}$};
   }
+  \node[sum] (o) at (98,0) {$+$};
+  \draw (n) -- (64,0); \fill (64,0) circle (.65);
+  \foreach \y/\i/\j in {6/4/6,-6/5/7}{
+    \node[shared] (p\i) at (19,\y) {$F_{\i}$};
+    \node[shared] (p\j) at (79,\y) {$F_{\j}$};
+    \draw[->] (4,0) |- (p\i);
+    \draw[->] (64,0) |- (p\j);
+  }
+  \draw[->] (p4)--(30,6)--(s.145);
+  \draw[->] (p5)--(30,-6)--(s.215);
   \draw[->] (p6) -| (o.north); \draw[->] (p7) -| (o.south);
-  \draw[->] (o) -- (111,0);
-  \foreach \y/\k in {9/2,-9/6}{
-    \node (i\k) at (118,\y) {$u_{\k}$};
-    \node[shared] (c\k) at (135,\y) {$C_4$};
-    \node (y\k) at (154,\y) {$\Delta h_{\k}$};
+  \draw[->] (o) -- (113,0);
+  \foreach \y/\k in {13/2,1/4,-11/6}{
+    \node (i\k) at (121,\y) {$u_{\k}$};
+    \node[shared] (c\k) at (138,\y) {$C$};
+    \node (y\k) at (157,\y) {$\Delta h_{\k}$};
     \draw[->] (i\k)--(c\k); \draw[->] (c\k)--(y\k);
   }
 }
 \[
- \motifblue{C_4(u)}=P_{67}\bigl(N(u+F_4(u))\bigr),\qquad
- \Delta h_\ell=\motifblue{C_4}(u_\ell),\quad \ell\in\{2,6\}.
+ \motifblue{C(u)}=P_{67}\bigl(N(u+P_{45}(u))\bigr),\qquad
+ \Delta h_\ell=\motifblue{C}(u_\ell),\quad \ell\in\{2,4,6\}.
 \]
-\captionline{Compact, инициализация 150701, после шага 512. $N$ обозначает RMSNorm. Слой прибавляет $\Delta h_\ell$ к своему состоянию после внимания. У слоёв 1, 3 и 5 общая вторая группа $P_{23}$.}
+\captionline{Combined, инициализация 150701, после шага 512. Каждый из четырёх блоков вызывается трижды. Слои 1, 3 и 5 используют пару $P_{23}$ после $P_{81}$, $P_{01}$ и $P_{01}$ соответственно.}
 
 \heading{2}{Сколько весов и вычислений требует банк}
-В слое 1 потомок $F_8$ заменил $F_0$, который сохранился в слое 5. Для 144 каналов потомка блоки $F_5$ и $F_1$ освободили 96 и 48 каналов. У девяти блоков $\sum_i w_i=1536$, а с учётом повторов $\sum_i n_i w_i=3264$.
+В слое 1 потомок $F_8$ заменил $F_0$, который остался в слоях 3 и 5. Для потомка блоки $F_4$ и $F_3$ освободили 96 и 48 каналов. Сумма ширин девяти блоков равна 1536, а с учётом повторов — 4128.
 \[
  \underbrace{3d\sum_i w_i}_{\text{веса банка}}=1\,179\,648,\qquad
- \underbrace{6d\sum_i n_i w_i}_{\text{FLOP на токен в матрицах FFN}}=5\,013\,504 .
+ \underbrace{6d\sum_i n_i w_i}_{\text{FLOP на токен в матрицах FFN}}=6\,340\,608 .
 \]
-Здесь $n_i$ — число вызовов блока, умножение со сложением даёт две операции. На токен у всей Compact в среднем в $1{,}29$ раза больше матричных операций, чем у Narrow.
+Здесь $n_i$ — число вызовов блока. Умножение со сложением даёт две операции. Повторное использование весов экономит память, но каждый вызов требует вычислений.
 
 \heading{3}{Что показало обучение}
 \captionline{WikiText-103, валидация на 60 статьях. PPL — перплексия, мера ошибки предсказания токена. Меньше — лучше. В таблице геометрическое среднее шести запусков. Бюджеты по токенам и по времени проверялись отдельно на RTX 5070 Ti.}
