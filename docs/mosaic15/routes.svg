@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="532" viewBox="36 0 528 266"><title>Общий банк и 18 вызовов Compact. Цифры под адресами обозначают ширину.</title>
+<rect x="36" y="0" width="528" height="266" rx="8" fill="#EDF3F7"/>
+<text x="51" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="700" text-anchor="start">Блок</text>
+<text x="51" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="start">Ширина</text>
+<rect x="110.5" y="16" width="39" height="20" rx="4" fill="#244DA1"/>
+<text x="130" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<text x="130" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">192</text>
+<rect x="161.5" y="16" width="39" height="20" rx="4" fill="#3E6784"/>
+<text x="181" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<text x="181" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">144</text>
+<rect x="212.5" y="16" width="39" height="20" rx="4" fill="#007361"/>
+<text x="232" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="232" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">192</text>
+<rect x="263.5" y="16" width="39" height="20" rx="4" fill="#7444AD"/>
+<text x="283" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="283" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">192</text>
+<rect x="314.5" y="16" width="39" height="20" rx="4" fill="#BD4B20"/>
+<text x="334" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<text x="334" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">192</text>
+<rect x="365.5" y="16" width="39" height="20" rx="4" fill="#A23367"/>
+<text x="385" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">5</text>
+<text x="385" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">96</text>
+<rect x="416.5" y="16" width="39" height="20" rx="4" fill="#006488"/>
+<text x="436" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<text x="436" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">192</text>
+<rect x="467.5" y="16" width="39" height="20" rx="4" fill="#596527"/>
+<text x="487" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">7</text>
+<text x="487" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">192</text>
+<rect x="518.5" y="16" width="39" height="20" rx="4" fill="#A02C36"/>
+<text x="538" y="30" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">8</text>
+<text x="538" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="400" text-anchor="middle">144</text>
+<text x="67" y="77" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="700" text-anchor="middle">Слой</text>
+<text x="141" y="77" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="700" text-anchor="middle">Этап 1</text>
+<text x="245" y="77" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="700" text-anchor="middle">Связь</text>
+<text x="354" y="77" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="700" text-anchor="middle">Этап 2</text>
+<text x="481" y="77" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="700" text-anchor="middle">Та же цепочка</text>
+<rect x="45" y="83" width="510" height="26" rx="4" fill="#FFFFFF"/>
+<text x="67" y="100" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="700" text-anchor="middle">1</text>
+<rect x="125.0" y="86" width="32" height="20" rx="4" fill="#A02C36"/>
+<text x="141" y="100" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">8</text>
+<text x="244" y="99" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" fill="#415A70" font-weight="400" text-anchor="middle">+ u    →    RMSNorm</text>
+<rect x="311.0" y="86" width="32" height="20" rx="4" fill="#007361"/>
+<text x="327" y="100" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="354" y="100" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#142843" font-weight="700" text-anchor="middle">+</text>
+<rect x="365.0" y="86" width="32" height="20" rx="4" fill="#7444AD"/>
+<text x="381" y="100" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="481" y="100" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="400" text-anchor="middle">—</text>
+<rect x="45" y="112" width="510" height="26" rx="4" fill="#D5EDE6"/>
+<text x="67" y="129" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="700" text-anchor="middle">2</text>
+<rect x="125.0" y="115" width="32" height="20" rx="4" fill="#BD4B20"/>
+<text x="141" y="129" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<text x="244" y="128" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" fill="#415A70" font-weight="400" text-anchor="middle">+ u    →    RMSNorm</text>
+<rect x="311.0" y="115" width="32" height="20" rx="4" fill="#006488"/>
+<text x="327" y="129" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<text x="354" y="129" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#142843" font-weight="700" text-anchor="middle">+</text>
+<rect x="365.0" y="115" width="32" height="20" rx="4" fill="#596527"/>
+<text x="381" y="129" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">7</text>
+<text x="481" y="129" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#007061" font-weight="700" text-anchor="middle">слои 2 и 6</text>
+<rect x="45" y="141" width="510" height="26" rx="4" fill="#FFFFFF"/>
+<text x="67" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="700" text-anchor="middle">3</text>
+<rect x="125.0" y="144" width="32" height="20" rx="4" fill="#3E6784"/>
+<text x="141" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<text x="244" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" fill="#415A70" font-weight="400" text-anchor="middle">+ u    →    RMSNorm</text>
+<rect x="311.0" y="144" width="32" height="20" rx="4" fill="#007361"/>
+<text x="327" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="354" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#142843" font-weight="700" text-anchor="middle">+</text>
+<rect x="365.0" y="144" width="32" height="20" rx="4" fill="#7444AD"/>
+<text x="381" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="481" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="400" text-anchor="middle">—</text>
+<rect x="45" y="170" width="510" height="26" rx="4" fill="#FFFFFF"/>
+<text x="67" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="700" text-anchor="middle">4</text>
+<rect x="125.0" y="173" width="32" height="20" rx="4" fill="#A23367"/>
+<text x="141" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">5</text>
+<text x="244" y="186" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" fill="#415A70" font-weight="400" text-anchor="middle">+ u    →    RMSNorm</text>
+<rect x="311.0" y="173" width="32" height="20" rx="4" fill="#006488"/>
+<text x="327" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<text x="354" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#142843" font-weight="700" text-anchor="middle">+</text>
+<rect x="365.0" y="173" width="32" height="20" rx="4" fill="#596527"/>
+<text x="381" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">7</text>
+<text x="481" y="187" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="400" text-anchor="middle">—</text>
+<rect x="45" y="199" width="510" height="26" rx="4" fill="#FFFFFF"/>
+<text x="67" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="700" text-anchor="middle">5</text>
+<rect x="125.0" y="202" width="32" height="20" rx="4" fill="#244DA1"/>
+<text x="141" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">0</text>
+<text x="244" y="215" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" fill="#415A70" font-weight="400" text-anchor="middle">+ u    →    RMSNorm</text>
+<rect x="311.0" y="202" width="32" height="20" rx="4" fill="#007361"/>
+<text x="327" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="354" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#142843" font-weight="700" text-anchor="middle">+</text>
+<rect x="365.0" y="202" width="32" height="20" rx="4" fill="#7444AD"/>
+<text x="381" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="481" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#415A70" font-weight="400" text-anchor="middle">—</text>
+<rect x="45" y="228" width="510" height="26" rx="4" fill="#D5EDE6"/>
+<text x="67" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#142843" font-weight="700" text-anchor="middle">6</text>
+<rect x="125.0" y="231" width="32" height="20" rx="4" fill="#BD4B20"/>
+<text x="141" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<text x="244" y="244" font-family="DejaVu Sans,Arial,sans-serif" font-size="9" fill="#415A70" font-weight="400" text-anchor="middle">+ u    →    RMSNorm</text>
+<rect x="311.0" y="231" width="32" height="20" rx="4" fill="#006488"/>
+<text x="327" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<text x="354" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#142843" font-weight="700" text-anchor="middle">+</text>
+<rect x="365.0" y="231" width="32" height="20" rx="4" fill="#596527"/>
+<text x="381" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle">7</text>
+<text x="481" y="245" font-family="Segoe UI,Arial,sans-serif" font-size="10" fill="#007061" font-weight="700" text-anchor="middle">слои 2 и 6</text>
+</svg>
