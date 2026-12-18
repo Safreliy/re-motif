@@ -1,0 +1,11 @@
+[
+  {
+    "baseline": "narrow",
+    "candidate": "matrix+gate",
+    "pairs": {
+      "170701": ["n1a", "m1"],
+      "170702": ["n2a", "m2"],
+      "170703": ["n3a", "m3"]
+    }
+  }
+]

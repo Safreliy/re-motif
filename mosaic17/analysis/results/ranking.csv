@@ -1,0 +1,13 @@
+arm,rank,run,variant,nll,joint
+B,1,p_b_group,modulation:b_group,4.6192909963874,tying:c_gud_group
+B,2,p_b_layer,modulation:b_layer,4.633268918423915,tying:c_gud_group
+B,3,p_b_pre,modulation:b_pre,4.715325098314788,tying:c_gud_group
+B,4,p_b_const,modulation:b_const,4.717683418079246,tying:c_gud_group
+B,5,p_b_post,modulation:b_post,4.719348962023648,tying:c_gud_group
+C,1,p_c_gud,tying:c_gud,4.693994716310797,tying:c_gud_group
+C,2,p_c_gu,tying:c_gu,4.694349382032883,tying:c_gud_group
+C,3,p_c_ud,tying:c_ud,4.70046624258716,tying:c_gud_group
+C,4,p_c_d,tying:c_d,4.713754413881704,tying:c_gud_group
+C,5,p_c_g,tying:c_g,4.7147707466389335,tying:c_gud_group
+C,6,p_c_u,tying:c_u,4.7201745706421105,tying:c_gud_group
+C,7,p_c_gd,tying:c_gd,4.7246037785704695,tying:c_gud_group

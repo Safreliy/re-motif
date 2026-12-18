@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\MosaicXVII\mosaic17\train.py", line 169, in <module>
+    run(p.parse_args())
+  File "C:\MosaicXVII\mosaic17\train.py", line 89, in run
+    model = build_model(a.variant, a.seed, **{k:getattr(a,k) for k in ('d','layers','heads','hidden','context')})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\MosaicXVII\mosaic17\train.py", line 143, in build_model
+    model=Decoder(None,d=d,layers=layers,heads=heads,hidden=hidden,context=context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\MosaicXVII\mosaic17\core\model.py", line 65, in __init__
+    x, kv = layer(x, self.cos[start:stop], self.sin[start:stop],
+                  ^
+UnboundLocalError: cannot access local variable 'x' where it is not associated with a value

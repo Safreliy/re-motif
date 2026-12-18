@@ -1,0 +1,15 @@
+{
+    "observedUtc":  "2026-12-18T03:07:13.4028906Z",
+    "stopUtc":  "2026-12-18T03:07:10.2401023Z",
+    "worker":  27100,
+    "latest":  {
+                   "t":  1797563226.896459,
+                   "owner":  27100,
+                   "free":  12.8836669921875,
+                   "idle":  true
+               },
+    "liveExperimentPids":  [
+
+                           ],
+    "freeBytes":  13833809920
+}

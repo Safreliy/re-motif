@@ -1,0 +1,45 @@
+{
+  "seed": 170701,
+  "steps": 8192,
+  "dev_ppl": 24.64932944083802,
+  "seconds": 925.7794795000227,
+  "saturation": 0.10506312052408855,
+  "contrasts": [
+    {
+      "reference": "narrow",
+      "candidate": "modulation:b_tilecall",
+      "extra_params": 98304,
+      "dev_delta_nll": -0.004744949705726377,
+      "dev_delta_ppl_pct": -0.4733710215836521,
+      "ci95_pct": [
+        -0.8590464764803433,
+        -0.0711078050686923
+      ],
+      "train_seconds_pct": 24.82021195140236
+    },
+    {
+      "reference": "bank:matrix_gate",
+      "candidate": "modulation:b_tilecall",
+      "extra_params": 86016,
+      "dev_delta_nll": 0.006291767970002379,
+      "dev_delta_ppl_pct": 0.6311602718822483,
+      "ci95_pct": [
+        0.309770569154116,
+        0.9436125251257189
+      ],
+      "train_seconds_pct": 0.605128910622299
+    },
+    {
+      "reference": "bank:matrix",
+      "candidate": "modulation:b_tilecall",
+      "extra_params": 98304,
+      "dev_delta_nll": 0.020096575324238322,
+      "dev_delta_ppl_pct": 2.029987105971391,
+      "ci95_pct": [
+        1.6509786573284735,
+        2.45446597683979
+      ],
+      "train_seconds_pct": 5.333546785245136
+    }
+  ]
+}

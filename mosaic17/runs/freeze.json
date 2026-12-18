@@ -1,0 +1,196 @@
+{
+  "models": {
+    "n1a": {
+      "args": {
+        "variant": "narrow",
+        "data": "D:\\MosaicXV\\extended",
+        "out": "runs\\n1a",
+        "save": true,
+        "device": "cuda",
+        "lr": 0.00075,
+        "seed": 170701,
+        "steps": 8192,
+        "batch": 16,
+        "context": 512,
+        "d": 1024,
+        "layers": 12,
+        "heads": 16,
+        "hidden": 3072,
+        "log_every": 32,
+        "eval_every": 1024,
+        "stop_at": 0,
+        "dev_docs": 0
+      },
+      "step": 8192,
+      "params": 73425920,
+      "sha256": "75ba3bf9fb9cf19a4a83e3bd9b1338c9d2456a4bf1042efa01c1f738065b04a9",
+      "dev_ppl": 24.766567192970584,
+      "result_sha256": "d69825fea0ff199eed6d59d3377cfb3d870ea84c0b81496dcd005d6717353889"
+    },
+    "m1": {
+      "args": {
+        "variant": "bank:matrix_gate",
+        "data": "D:\\MosaicXV\\extended",
+        "out": "runs\\m1",
+        "save": true,
+        "seconds": 0.0,
+        "probe": false,
+        "device": "cuda",
+        "lr": 0.00075,
+        "seed": 170701,
+        "steps": 8192,
+        "batch": 16,
+        "context": 512,
+        "d": 1024,
+        "layers": 12,
+        "heads": 16,
+        "hidden": 3072,
+        "log_every": 32,
+        "eval_every": 1024,
+        "stop_at": 0,
+        "dev_docs": 0
+      },
+      "step": 8192,
+      "params": 73438208,
+      "sha256": "fd2045e7a672e569ae2e91545915de7a5b5cf4cac80ef977124f81d891365928",
+      "dev_ppl": 24.494728446180282,
+      "result_sha256": "8cf8d9cb958de575530eadb1d6777073166b4008669e313700a08d7a0f5bd32b"
+    },
+    "n2a": {
+      "args": {
+        "variant": "narrow",
+        "data": "D:\\MosaicXV\\extended",
+        "out": "runs\\n2a",
+        "save": true,
+        "seconds": 0.0,
+        "probe": false,
+        "device": "cuda",
+        "lr": 0.00075,
+        "seed": 170702,
+        "steps": 8192,
+        "batch": 16,
+        "context": 512,
+        "d": 1024,
+        "layers": 12,
+        "heads": 16,
+        "hidden": 3072,
+        "log_every": 32,
+        "eval_every": 1024,
+        "stop_at": 0,
+        "dev_docs": 0
+      },
+      "step": 8192,
+      "params": 73425920,
+      "sha256": "9558abd1725300eadcd0d8460613fd7b1dc6e78d49a787436e296e03f559d833",
+      "dev_ppl": 24.397712652738168,
+      "result_sha256": "e8da8043538d254de5ea04d96bfa91d0fc05ba2cc743c057761dd809be5a2d4c"
+    },
+    "m2": {
+      "args": {
+        "variant": "bank:matrix_gate",
+        "data": "D:\\MosaicXV\\extended",
+        "out": "runs\\m2",
+        "save": true,
+        "seconds": 0.0,
+        "probe": false,
+        "device": "cuda",
+        "lr": 0.00075,
+        "seed": 170702,
+        "steps": 8192,
+        "batch": 16,
+        "context": 512,
+        "d": 1024,
+        "layers": 12,
+        "heads": 16,
+        "hidden": 3072,
+        "log_every": 32,
+        "eval_every": 1024,
+        "stop_at": 0,
+        "dev_docs": 0
+      },
+      "step": 8192,
+      "params": 73438208,
+      "sha256": "f42cd5c428aeedbbce7a10fc211f4a51b7553a19870e305eff9229a8177342dc",
+      "dev_ppl": 24.038067042397678,
+      "result_sha256": "44e1d86a45c3c5f9f04999fe211c2ef5173bf423a1eb324b72c7b59511ee763d"
+    },
+    "n3a": {
+      "args": {
+        "variant": "narrow",
+        "data": "D:\\MosaicXV\\extended",
+        "out": "runs\\n3a",
+        "save": true,
+        "seconds": 0.0,
+        "probe": false,
+        "device": "cuda",
+        "lr": 0.00075,
+        "seed": 170703,
+        "steps": 8192,
+        "batch": 16,
+        "context": 512,
+        "d": 1024,
+        "layers": 12,
+        "heads": 16,
+        "hidden": 3072,
+        "log_every": 32,
+        "eval_every": 1024,
+        "stop_at": 0,
+        "dev_docs": 0
+      },
+      "step": 8192,
+      "params": 73425920,
+      "sha256": "75a3bb7b412beacad0ab87ba37bed1528afc3bf075d75b443c2f47f91b2262e9",
+      "dev_ppl": 24.882103570092788,
+      "result_sha256": "7db288158d0f6dab1fec9711e10d4fcd6f9ac15cb56cc7568a36a1996d328fa3"
+    },
+    "m3": {
+      "args": {
+        "variant": "bank:matrix_gate",
+        "data": "D:\\MosaicXV\\extended",
+        "out": "runs\\m3",
+        "save": true,
+        "seconds": 0.0,
+        "probe": false,
+        "device": "cuda",
+        "lr": 0.00075,
+        "seed": 170703,
+        "steps": 8192,
+        "batch": 16,
+        "context": 512,
+        "d": 1024,
+        "layers": 12,
+        "heads": 16,
+        "hidden": 3072,
+        "log_every": 32,
+        "eval_every": 1024,
+        "stop_at": 0,
+        "dev_docs": 0
+      },
+      "step": 8192,
+      "params": 73438208,
+      "sha256": "c2916184042f1511a3eff2bb6baa4c5bdd239b3bce5d2d0de31e90b57f5d56b6",
+      "dev_ppl": 24.602214756811463,
+      "result_sha256": "502ecf479327659c71820359cfd236c1c98b5777862e22a15ac79635bf4ee6f1"
+    }
+  },
+  "contrasts": [
+    {
+      "baseline": "narrow",
+      "candidate": "matrix+gate",
+      "pairs": {
+        "170701": [
+          "n1a",
+          "m1"
+        ],
+        "170702": [
+          "n2a",
+          "m2"
+        ],
+        "170703": [
+          "n3a",
+          "m3"
+        ]
+      }
+    }
+  ]
+}

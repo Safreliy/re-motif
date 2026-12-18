@@ -8,3 +8,5 @@ mosaic8/** -text whitespace=cr-at-eol
 REPORT-MOSAIC-8-BGE-M3.html whitespace=-blank-at-eol
 mosaic13/** -text whitespace=cr-at-eol
 mosaic14/** -text whitespace=cr-at-eol
+
+mosaic17/** -text whitespace=cr-at-eol
