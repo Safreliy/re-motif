@@ -1,0 +1,52 @@
+{
+  "freeze_sha256": "ca30e8ec3e9a64eaeeab89f4dd9a87a06a3fb5448866d731d2859b10db30ab46",
+  "selection_sha256": "7b9dda1fa09d66c8c97096b7f6b59bc2443387d939a144d94b715869a69ff149",
+  "method": "dev NLL interpolation at 420 s, 8192-step schedule",
+  "checked_ids": [
+    "long640",
+    "long640gate",
+    "longmp025",
+    "longmr05f025",
+    "longnp025",
+    "longnr05f025",
+    "m05",
+    "m075",
+    "mg05",
+    "n05",
+    "n075"
+  ],
+  "narrow_source": "n05",
+  "bank_source": "long640",
+  "winners": [
+    {
+      "run": "n05",
+      "params": 73425920,
+      "low": 370.59468259999994,
+      "high": 463.1957716999459,
+      "nll": 3.377729214059923,
+      "ppl": 29.304152046642695,
+      "args_sha256": "d5e5c5a61cf8abe9b339fa943ea194730ec265e880fb0857ff390acddb237856",
+      "recipe": {
+        "variant": "narrow",
+        "lr": 0.0005,
+        "ffn_lr": null,
+        "local_lr": null
+      }
+    },
+    {
+      "run": "long640",
+      "params": 73425920,
+      "low": 409.7792218000395,
+      "high": 512.1829469000804,
+      "nll": 3.4558945454321157,
+      "ppl": 31.686621130245804,
+      "args_sha256": "62ac3344774bae839fba4abe6d479648917d8987a7b0ee46d354add662c1baf2",
+      "recipe": {
+        "variant": "width_bank:w640",
+        "lr": 0.0005,
+        "ffn_lr": null,
+        "local_lr": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"variant": "narrow", "data": "D:\\MosaicXV\\extended", "out": "runs\\n075", "save": false, "seconds": 0.0, "probe": false, "device": "cuda", "lr": 0.00075, "seed": 180701, "steps": 8192, "batch": 16, "context": 512, "d": 1024, "layers": 12, "heads": 16, "hidden": 3072, "log_every": 32, "eval_every": 1024, "stop_at": 0, "dev_docs": 0}

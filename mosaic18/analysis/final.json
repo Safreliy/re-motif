@@ -1,0 +1,77 @@
+{
+  "contrast": {
+    "baseline": "narrow",
+    "candidate": "width_bank:w640",
+    "pairs": {
+      "180711": [
+        "d180711",
+        "b180711"
+      ],
+      "180712": [
+        "d180712",
+        "b180712"
+      ],
+      "180713": [
+        "d180713",
+        "b180713"
+      ]
+    }
+  },
+  "manifest_sha256": "726148de307b4bb40a42e08d53f843c40b67fa990777ce1b7b01b493bd471aa7",
+  "split": "sealed",
+  "docs": 128,
+  "tokens_per_fit": 690241,
+  "rows": [
+    {
+      "seed": 180711,
+      "ppl_base": 32.76294391652079,
+      "ppl_candidate": 36.1967802262424,
+      "delta_pct": 10.480853974755556,
+      "lo_pct": 9.95801591506433,
+      "hi_pct": 11.02177936797899
+    },
+    {
+      "seed": 180712,
+      "ppl_base": 34.18602014597592,
+      "ppl_candidate": 36.351277611726424,
+      "delta_pct": 6.333751213229126,
+      "lo_pct": 5.89715220578892,
+      "hi_pct": 6.771054629089348
+    },
+    {
+      "seed": 180713,
+      "ppl_base": 32.736560504513925,
+      "ppl_candidate": 35.76620545451942,
+      "delta_pct": 9.25462205960139,
+      "lo_pct": 8.785867741648554,
+      "hi_pct": 9.714086530346377
+    },
+    {
+      "seed": "all",
+      "ppl_base": 33.221673333055186,
+      "ppl_candidate": 36.10390372277172,
+      "delta_pct": 8.675753207315882,
+      "lo_pct": 8.295317509429042,
+      "hi_pct": 9.067910072157801
+    }
+  ],
+  "seed_sd_pct": 2.1304769624660036,
+  "thresholds": {
+    "5": {
+      "point_met": false,
+      "ci_includes": false,
+      "upper_bound_met": false
+    },
+    "10": {
+      "point_met": false,
+      "ci_includes": false,
+      "upper_bound_met": false
+    }
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "rng": "PCG64",
+    "seed": 180718,
+    "unit": "document"
+  }
+}

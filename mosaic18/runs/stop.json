@@ -1,0 +1,10 @@
+{
+  "owner": 14584,
+  "utc": "2026-12-18T11:24:57.7337829Z",
+  "stop": true,
+  "owner_or_children": 0,
+  "project_python": 0,
+  "free_c_bytes": 11297611776,
+  "worker_sha256": "43a80539889f87c8403eca1eae4e7fd20c13153348a17ec001b052e3fa0d631c",
+  "sealed_sha256": "4b73351c0f6bff1d9ff8509ef5feda535ee42a5f78a79c6d1192e2fc404ea3b8"
+}

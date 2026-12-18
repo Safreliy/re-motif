@@ -1,0 +1,37 @@
+{
+  "sha256": {
+    "freeze.json": "ca30e8ec3e9a64eaeeab89f4dd9a87a06a3fb5448866d731d2859b10db30ab46",
+    "weights-manifest.json": "726148de307b4bb40a42e08d53f843c40b67fa990777ce1b7b01b493bd471aa7",
+    "dev-result.json": "617aa438a86f6636cf9af6d928714ebfb662ef1757bfe0278e9f513f5e5b1c01",
+    "sealed-started.json": "5adf6e979e5c5c1a8b858e87403d22ba44f74be9e507f7321807ad2ee19d5478",
+    "sealed-result.json": "4b73351c0f6bff1d9ff8509ef5feda535ee42a5f78a79c6d1192e2fc404ea3b8"
+  },
+  "exact_dev_documents": 360,
+  "sealed_worker_pid": 11808,
+  "targets_per_model": 690241,
+  "ids": [
+    "d180711",
+    "b180711",
+    "d180712",
+    "b180712",
+    "d180713",
+    "b180713"
+  ],
+  "ppl_dense_bank": [
+    33.221673333055186,
+    36.10390372277172
+  ],
+  "per_pair_pct": [
+    10.480853974755574,
+    6.333751213229144,
+    9.254622059601369
+  ],
+  "effect_pct": 8.675753207315887,
+  "seed_sd_pp": 2.1304769624659983,
+  "bootstrap_seed": 180718,
+  "draws": 10000,
+  "document_ci95_pct": [
+    8.295317509429017,
+    9.067910072157806
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "variant": "narrow",
+    "lr": 0.0005
+  },
+  {
+    "variant": "width_bank:w640",
+    "lr": 0.0005
+  }
+]

@@ -1,0 +1,13 @@
+received 0 50331648
+received 1 50331648
+received 2 50331648
+received 3 50331648
+received 4 50331648
+received 5 42065921
+verified 293724161 35b653f745a61b2319493c76123227d4df058a8901b044d77764a2c778fb0edf
+dev d180711 verified
+dev b180711 verified
+dev d180712 verified
+dev b180712 verified
+dev d180713 verified
+dev b180713 verified
