@@ -1,0 +1,11 @@
+{
+  "job": "274",
+  "job_pid": 13104,
+  "inference_pid": 34796,
+  "plan_sha256": "86d2c0ad378f2a28bc9dfb4760211d1448bc50d5b6f401008ca6c5bb57f546a2",
+  "verified_layers": 40,
+  "expert_bytes": 10693023870,
+  "other_cuda_bytes": 4380415768,
+  "registered_cuda": 15073439638,
+  "ratio": 3.0131906027438804
+}

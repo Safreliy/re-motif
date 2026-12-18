@@ -1,0 +1,188 @@
+{
+  "status": "TEMPLATE_ONLY_TEST_CLOSED",
+  "freeze_utc": null,
+  "approval_ref": null,
+  "primary_for_joint_claim": null,
+  "teacher": {
+    "repo": "Qwen/Qwen4-35B-A3B-FP8",
+    "revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+    "mode": "text-only FP8 to BF16",
+    "tokenizer_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+    "ops_source_sha256": "4a03ea02ed0c390958ecccd53c1fc92a83a72a714516bbe3dcf85bdc20d3ed2f",
+    "verify_all_shards": 33,
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "modeling_sha256": "6e0bac4c340c90ece8ecfceb5e7ce461266c76c5ea762546377bbf83dee0d9ce",
+    "config_sha256": "fd8c8182b75563f52bec557fabaa54b451dbb2a34ae80e2d641cf1c3ea51e70f"
+  },
+  "freeze_before_open": {
+    "git_commits": null,
+    "installed_code_sha256": null,
+    "python_cuda_driver_tokenizers": null,
+    "commands_by_variant": null,
+    "seeds": null,
+    "precision_and_reductions": null,
+    "dev_check_sha256": "4f581bb2e0b2c82b8337184d230a02db45425a72ebf10f2d37402193a92773e8",
+    "adapter": "none"
+  },
+  "selection": {
+    "pin": 5295,
+    "primary_bank": "K176 q4x131 S2 R0",
+    "bank_index_sha256": "889cba17c17c8fb23d2cb3989381d3fa925683205102cd9a52eb722f86aa5930",
+    "verify_bank_files": 40,
+    "bank_bytes": 10726102400,
+    "dp_rule": "routed ratio >=3, minimize max(dev tech17 PPL/T, dev prose4 PPL/T) with exact PLE, tie m8",
+    "dp_plan_sha256": {
+      "m8": "b3555401b6b01f61c1b826e1a761cda4ddf457d667ed4e2b83cf55e4a2ab622e",
+      "m12": "24dca25b246a161f1dbf0588177cae49815d747c6a914af57c88a6fe91045165"
+    },
+    "dp_chosen": "m8",
+    "dp_bytes": 10693859575,
+    "dev_evidence_sha256": {
+      "network_domain.json": "b8e57027314c8c0eaa69014f4dd8e46042efe04ce7dfc1137378557c7e31add4",
+      "network_m12.json": "65f576d231e3d3b5d08fe4591a97f080c1e4850d06e86a76345471d8fbb3b1cb"
+    },
+    "ple_rule": "#5295 / #11350 dev only. Choose compact+hot iff #328 has strictly lower PPL than #313 on both tech and prose and finishes 64/2048/8192 without explicit offload, else compact. Report WDDM separately.",
+    "dp_metadata_sha256": "ce25b0a139b35e24dc3cce4e3b0a4ec96c04e4f4b9b19bcd434315ff174eed1b"
+  },
+  "routed": {
+    "variants": [
+      "teacher",
+      "bank40",
+      "b7",
+      "t4",
+      "m8"
+    ],
+    "layers": 40,
+    "ple": "exact CPU",
+    "dense": "original",
+    "cap": 0,
+    "kl": "KL(teacher || variant) full vocabulary at each language target in joint run, sum / targets",
+    "command": null,
+    "aliases": {
+      "bank40": "K176/131",
+      "b7": "B7 t4",
+      "t4": "DP6 t4",
+      "m8": "DP6 m8"
+    },
+    "pairs_candidate_reference": [
+      [
+        "bank40",
+        "teacher"
+      ],
+      [
+        "b7",
+        "teacher"
+      ],
+      [
+        "t4",
+        "teacher"
+      ],
+      [
+        "m8",
+        "teacher"
+      ],
+      [
+        "b7",
+        "t4"
+      ],
+      [
+        "m8",
+        "t4"
+      ],
+      [
+        "m8",
+        "bank40"
+      ]
+    ],
+    "bank40_and_b7_index": "network_dp176.json field sha256 (80 files)",
+    "bank40_and_b7_index_file_sha256": "119311f07d75f8a277afa1c82fc9a2fba5b027200a115f3917c92980f284c0e4",
+    "t4": {
+      "plan_sha256": "86d2c0ad378f2a28bc9dfb4760211d1448bc50d5b6f401008ca6c5bb57f546a2",
+      "metadata_sha256": "3650e25c1eed75dd9157f35b1365c622d21b11e8cb953ffaf5790806023de09b",
+      "docs": [
+        "200000",
+        "200001",
+        "200002",
+        "200003"
+      ],
+      "payload": 10693023870
+    }
+  },
+  "gpu": {
+    "variants": [
+      "K176/131",
+      "DP6 m8"
+    ],
+    "layers": 40,
+    "dense_bits": 4,
+    "cap": 0,
+    "sliced": true,
+    "chunk": 256,
+    "bank_order": "fixed",
+    "ple_common": "compact+hot",
+    "ple_artifacts_sha256": {
+      "train_sha256": "70c34069c9616413689c2547fc3e583070dbdeacf885061c88ecc5174daf1623",
+      "ids_sha256": "0ffd5b3f75741c1a08cb66d1b0ba782de2c833878511599947306c5d6b68dea5",
+      "rows_sha256": "993fcd1ffb75d2b9fd87049425a7475375c36e295759c8257cb889905aa061fe"
+    },
+    "offload": false,
+    "kl": null,
+    "kl_reason": "Separate GPU summaries lack aligned full distributions. NLL and top1 cannot recover KL.",
+    "commands": null,
+    "telemetry": "batch 1, actual contexts and repeats, warmup, TTFT, prefill, decode, KV, workspace, CUDA peaks/free, NVML time windows, WDDM shared vs loaded",
+    "ple_pin": 5301,
+    "hot_origin": "pilot.json technical train 82 documents. Reference hashes from #318. Verify hot_rows in both final runs.",
+    "hot_evidence": {
+      "ple_compact_hot.json": "ecac0ff0d4f29af44b5562b56fdcc4763f8bd4d512219bd0f1c38b81c595fdea",
+      "infer_ordered176compacthot.jsonl": "1aab74c151dba4eaa70b9799631305da48f5156c70207078acfe8829ad00fa8c",
+      "infer_ordered176compact.jsonl": "5ed06ce5d5dfd26e204c7e0c39d90a16c41ce9034ac1296609eb8aafd8dd18d7"
+    }
+  },
+  "language": {
+    "tech": {
+      "ids_inclusive": [
+        400000,
+        400015
+      ],
+      "docs": 5,
+      "python": 11,
+      "max_targets": 4080,
+      "sha256": "32a9abd4b4c4e874c2b930bcaf77135ca293bd7947eb1f43f90ce80da0a2f5c0"
+    },
+    "prose": {
+      "ids_inclusive": [
+        450000,
+        450003
+      ],
+      "books": 4,
+      "max_targets": 1020,
+      "sha256": "8ecafdcf175a4b8a918dae11da1d0588f26a4d2ac2a5c48668a086b724f4c735"
+    },
+    "mask": "independent context per document, first 256 tokens without chat or special tokens, targets 1..L-1, no padding",
+    "metric": "exp(sum NLL / sum targets), relative growth vs teacher per domain",
+    "ci": "paired 95%, stratify docs/python, 5000 seed 1919, books also exact 4^4 and leave-one-out",
+    "bootstrap_sha256": "bef584eb2224bb8dd5ae6048ab99240f14280370e01121d88ed917697c8c9e63"
+  },
+  "sql": {
+    "source_sha256": "867b5a18264bee984b530903e99c5e7d1fb0bb17ebfe81324efb21d66869bfb0",
+    "rows": 1533,
+    "dbs": 35,
+    "max_tasks": 24,
+    "script_sha256": "006ccdc0c3a0cd31f4780adf8c4ac16ce7ee853409216e814b0cc22a9e34dff6",
+    "after_approval_only": "python -m mosaic19.protocol.final_sql --split test",
+    "manifest": "summaries/sql_test.json",
+    "selection": "1901 hash order DB round robin, one unquoted AVG/MAX/MIN/SUM, unique questions, <=256 tokens, balanced labels",
+    "choices": [
+      357,
+      417,
+      351,
+      414
+    ],
+    "mask": "last prompt logits restricted to choices, argmax, one label per task",
+    "metric": "accuracy, teacher minus variant pp, exact paired bootstrap by database 95%, four-choice NLL",
+    "kl": null
+  },
+  "after_open": "Verify hashes, no overlap of documents, tokenized prefixes or DBs across splits. Match IDs, lengths, token hashes, masks and SQL labels. Evaluate once, archive manifest and result hashes, no reselection.",
+  "joint_goal": "Same build >=3x all routed bytes including metadata, <=3% PPL growth separately, <=2 pp SQL drop, 16 GB without offload. Report uncertainty and physical residency separately."
+}

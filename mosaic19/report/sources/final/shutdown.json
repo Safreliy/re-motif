@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-18T16:46:28.6063938Z",
+  "stop": true,
+  "active": 0,
+  "pids": [],
+  "pending": 0,
+  "lock": "byte0 available and released",
+  "heartbeat_unchanged": true,
+  "free": 30978818048,
+  "job": 336,
+  "registry_rows": 1461,
+  "mirror_bytes": 10038785,
+  "summaries": 358,
+  "controller_pid": 33876,
+  "sha256": {
+    "registry.jsonl": "487be13651ec791d23b5e3a01a6b833c47877518cee9f3c1c45b3dc1c8d5f727",
+    "jobs.jsonl": "1f1da8199a5e593fdfea4dd96249f68a47d8bbac6238ce7ea6fb2bffabd06c50"
+  }
+}

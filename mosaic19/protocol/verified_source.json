@@ -1,0 +1,15 @@
+{
+  "revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+  "keys": 64361,
+  "shards": 33,
+  "registry_matched": 33,
+  "payload": 60156564986,
+  "by_dtype": {
+    "BF16": 6650483938,
+    "F8_E4M3": 53498019840,
+    "F32": 8060928,
+    "I64": 280
+  },
+  "files": 60165780266,
+  "headers_including_lengths": 9215280
+}

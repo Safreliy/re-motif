@@ -1,0 +1,1 @@
+{"layer":0,"bank":"a43e0010b15c67b7c84ce88f7610051ee90cda09fe441ea301e22ed0b998fcb9","domain":"python","proposals":["3456","3567","4567","3467","1367","1567","2367","2567"],"strategy":"Retain group 6 with highest gain. Cover top train candidates and explore 1 or 2 in combination with high-frequency 7 and 3 or 5, avoiding strong 4/6 overlap."}

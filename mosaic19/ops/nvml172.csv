@@ -1,0 +1,2 @@
+job,tag,pid,code,source,start,end,before_utc,before_used_B,first_after_ms,n,max_gap_ms,peak_utc,total_B,min_free_B,max_used_B,max_dedicated_B,max_shared_B,max_allocated_B,max_reserved_B
+172,q214,20424,0,ops_nvml_217_14216.csv,2026-12-18T14:29:44.724+00:00,2026-12-18T14:32:43.841+00:00,,,44,358,501,2026-12-18T14:31:39.900+00:00,17094934528,1402159104,15692775424,13689815040,85983232,13325012480,13419675648

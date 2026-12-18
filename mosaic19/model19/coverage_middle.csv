@@ -1,0 +1,4 @@
+source,layer,split,docs,tokens,routes,active,median,maximum,lt8,dev_unseen,dev_lt8,dev_total,rms,identity_max_abs,sha256
+teacher_middle.json,20,train,8,2048,16384,209,8.0,1322,126,18,399,8192,0.12182938307523727,0,73168175e70b1eb99e40d649b3951d5ba4a6c784bd572c49d1bab2490c5ebbba
+teacher_middle.json,20,calibration,4,1024,8192,188,3.0,672,160,77,581,8192,0.12124372273683548,0,ebcfeed512ddd287715ed3b2b7c888b8a17c7db1fe521f4d3bed93adf3b938cf
+teacher_middle.json,20,dev,4,1024,8192,170,3.0,540,164,0,233,8192,0.12104255706071854,0,efb545a32f30ba54f8a568ae039c514adfbacedfbccdca73016f254757ad67fe

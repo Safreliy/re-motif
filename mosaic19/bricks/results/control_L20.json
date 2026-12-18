@@ -1,0 +1,26 @@
+[
+  {
+    "controls_sha256": "f1b42f23b4e5f36f5c3c1ed7f39ec2364839789b5bde7172327aaea3299986a2",
+    "brick_summary_sha256": "23faff95b9e844d11e5805a15e00205fb677c0e2a36432fcbb6fde0ad0192186",
+    "control_bytes": 268173568,
+    "source_bytes": 805502976,
+    "control_moe_nmse": 0.09032411128282547,
+    "brick_moe_nmse": 0.8452395325596541,
+    "paired_shared_minus_quant_moe_ci95": [
+      0.7377000386518342,
+      0.7711654533668384
+    ]
+  },
+  {
+    "controls_sha256": "f1b42f23b4e5f36f5c3c1ed7f39ec2364839789b5bde7172327aaea3299986a2",
+    "brick_summary_sha256": "c0bcebde232d2737b6333ab8abe9bba42a43f9849de8f6b8efc210142817e2b6",
+    "control_bytes": 268173568,
+    "source_bytes": 805502976,
+    "control_moe_nmse": 0.09032411128282547,
+    "brick_moe_nmse": 0.7463937543059881,
+    "paired_shared_minus_quant_moe_ci95": [
+      0.6397688095578142,
+      0.6730474477350503
+    ]
+  }
+]

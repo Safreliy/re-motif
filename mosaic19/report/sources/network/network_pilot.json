@@ -1,0 +1,46 @@
+{
+  "data": "47a1a4d3fba794b49bfed6e67718e6cf5963d3853f6bde1a6d14d3d091e0c6f1",
+  "tokenizer": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+  "configs": {},
+  "sha256": {},
+  "rows": [
+    {
+      "id": 300000,
+      "domain": "docs",
+      "metrics": {
+        "teacher": {
+          "targets": 255,
+          "nll": 194.7644236087799,
+          "kl_sum": 0.0,
+          "correct": 206
+        }
+      },
+      "token_sha256": "82bc2a48692a1bcd962fea7a7aac9702512b80c28bc874076f97606a4df91581"
+    },
+    {
+      "id": 300001,
+      "domain": "python",
+      "metrics": {
+        "teacher": {
+          "targets": 255,
+          "nll": 277.62673568725586,
+          "kl_sum": 0.0,
+          "correct": 194
+        }
+      },
+      "token_sha256": "736217a08082bc02283b8af6cf2c51bbf62f3afc93500fb4055683e28acd9aaf"
+    }
+  ],
+  "summary": {
+    "teacher": {
+      "targets": 510,
+      "ppl": 2.525040684044188,
+      "kl": 0.0,
+      "accuracy": 0.7843137254901961
+    }
+  },
+  "paired": {},
+  "seconds": 25.67199999996228,
+  "peak_allocated": 4304537088,
+  "peak_reserved": 4863295488
+}

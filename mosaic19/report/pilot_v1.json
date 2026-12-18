@@ -1,0 +1,24 @@
+{
+  "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+  "seed": 1901,
+  "files": {
+    "train": {
+      "n": 82,
+      "sha256": "70c34069c9616413689c2547fc3e583070dbdeacf885061c88ecc5174daf1623"
+    },
+    "calibration": {
+      "n": 17,
+      "sha256": "511c2b7c3cb64d433a0bd67f3509763debad5361ef682a7dc6c8ac65fdc0c66f"
+    },
+    "dev": {
+      "n": 17,
+      "sha256": "47a1a4d3fba794b49bfed6e67718e6cf5963d3853f6bde1a6d14d3d091e0c6f1"
+    },
+    "test": {
+      "n": 16,
+      "sha256": "32a9abd4b4c4e874c2b930bcaf77135ca293bd7947eb1f43f90ce80da0a2f5c0"
+    }
+  },
+  "unique_docs": 132,
+  "manifest_sha256": "f7eb4aed9ba4a45b3c5c38630c68500299270bf05da16492cea01eddafd3439f"
+}

@@ -1,0 +1,13 @@
+{
+  "two_links": 9356,
+  "ids": 163840,
+  "coef": 81920,
+  "gain": 14417920,
+  "codes": 10365173760,
+  "scales": 346030080,
+  "payload": 10725867520,
+  "files": 10726102400,
+  "overhead": 234880,
+  "routed_ratio_files": 3.0038981391786823,
+  "expected_cuda_dense4_ple1": 15106283288
+}

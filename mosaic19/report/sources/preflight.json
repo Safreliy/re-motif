@@ -1,0 +1,12 @@
+{
+  "torch": "2.11.0+cu128",
+  "transformers": "5.27.1",
+  "modeling_sha256": "6e0bac4c340c90ece8ecfceb5e7ce461266c76c5ea762546377bbf83dee0d9ce",
+  "config_sha256": "fd8c8182b75563f52bec557fabaa54b451dbb2a34ae80e2d641cf1c3ea51e70f",
+  "topk": 8,
+  "norm": true,
+  "expected": 62463,
+  "actual": 62463,
+  "missing": [],
+  "extra": []
+}

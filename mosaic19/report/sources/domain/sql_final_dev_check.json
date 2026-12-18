@@ -1,0 +1,15 @@
+{
+  "n": 24,
+  "db": 20,
+  "tokens": 3681,
+  "identical": true,
+  "mask": [
+    357,
+    417,
+    351,
+    414
+  ],
+  "manifest": "05125e58c665c0341bf45a43aafd228e780324be52d2718d268e5a333d329b80",
+  "legacy": "5878c7c20cc3bf340198846f1bb64363b8f8ff68bfbc7f5f1d1e1696167b8d1c",
+  "script": "006ccdc0c3a0cd31f4780adf8c4ac16ce7ee853409216e814b0cc22a9e34dff6"
+}

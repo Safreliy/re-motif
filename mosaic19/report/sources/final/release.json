@@ -1,0 +1,82 @@
+{
+  "approval_ref": "5317",
+  "manifest_sha256": "f831023571d96128bad2413b4a3dbde37f777858ca4a48588755a0a22bd05646",
+  "runs": [
+    {
+      "job": "332",
+      "args": [
+        "mosaic19.protocol.final_sql",
+        "--split",
+        "test"
+      ],
+      "pid": 26168,
+      "code": 0,
+      "seconds": 0.4055619239807129,
+      "utc_start": 1797611733.8101463,
+      "file": "sql_test.json",
+      "sha256": "b04aa43eaf0f23db425b22c1c0d2cf115a300912d67a31655050559f362744c9",
+      "started": "2026-12-18T16:35:33.810146+00:00"
+    },
+    {
+      "job": "333",
+      "args": [
+        "mosaic19.model19.frozen",
+        "bank40",
+        "b7",
+        "t4",
+        "m8",
+        "--evaluate",
+        "test",
+        "--expected",
+        "023a4d2cf0c5faf6992cf497e7da5f42e2e1d940464aa6e9a121d74e284ea19e"
+      ],
+      "pid": 19508,
+      "code": 0,
+      "seconds": 301.2300183773041,
+      "utc_start": 1797611761.5694475,
+      "file": "network_frozen_test.json",
+      "sha256": "22292c6b26613f7adeedb7170759c6b1aa36294da071f87e6c7139832c0a6d7c",
+      "started": "2026-12-18T16:36:01.569448+00:00"
+    },
+    {
+      "job": "334",
+      "args": [
+        "mosaic19.inference.frozen",
+        "k176",
+        "--hot",
+        "--split",
+        "test",
+        "--release",
+        "5317"
+      ],
+      "pid": 12452,
+      "code": 0,
+      "seconds": 94.41264867782593,
+      "utc_start": 1797612085.5445895,
+      "file": "frozen_test_k176_compacthot.jsonl",
+      "sha256": "4e1f64acc25c95b8a0486ac9667d7a8659f831dc750c8fda67d68ddf2a4df02b",
+      "started": "2026-12-18T16:41:25.544590+00:00",
+      "python_pid": 16420
+    },
+    {
+      "job": "335",
+      "args": [
+        "mosaic19.inference.frozen",
+        "m8",
+        "--hot",
+        "--split",
+        "test",
+        "--release",
+        "5317"
+      ],
+      "pid": 16980,
+      "code": 0,
+      "seconds": 84.16601943969727,
+      "utc_start": 1797612197.3057895,
+      "file": "frozen_test_m8_compacthot.jsonl",
+      "sha256": "1105282d47b5be0fd31f19ed4c66222b1f0325b388c463b33656ed187032d31c",
+      "started": "2026-12-18T16:43:17.305789+00:00",
+      "python_pid": 16500
+    }
+  ]
+}

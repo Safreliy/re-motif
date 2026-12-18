@@ -1,0 +1,39 @@
+{
+  "plan": "b3555401b6b01f61c1b826e1a761cda4ddf457d667ed4e2b83cf55e4a2ab622e",
+  "m8": {
+    "technical": {
+      "routes": 1392640,
+      "excluded": 112255,
+      "mass": 174079.61318969727,
+      "excluded_mass": 11579.07748413086,
+      "covered_routes": 0.9193941004136029,
+      "covered_mass": 0.9334840118727001
+    },
+    "prose": {
+      "routes": 327680,
+      "excluded": 14202,
+      "mass": 40959.95147705078,
+      "excluded_mass": 1323.0520629882812,
+      "covered_routes": 0.956658935546875,
+      "covered_mass": 0.9676988859781837
+    }
+  },
+  "teacher": {
+    "technical": {
+      "routes": 1392640,
+      "excluded": 111933,
+      "mass": 174079.50323486328,
+      "excluded_mass": 11467.01123046875,
+      "covered_routes": 0.9196253159466912,
+      "covered_mass": 0.9341277346420401
+    },
+    "prose": {
+      "routes": 327680,
+      "excluded": 14607,
+      "mass": 40959.88818359375,
+      "excluded_mass": 1371.7568359375,
+      "covered_routes": 0.9554229736328125,
+      "covered_mass": 0.9665097514478336
+    }
+  }
+}

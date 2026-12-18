@@ -1,0 +1,12 @@
+{
+  "series": "banks_all_K176_q4x131_0_40",
+  "layers": 40,
+  "source": 32220119040,
+  "payload": 10725867520,
+  "serialized": 10726102400,
+  "compression": 3.0038981391786823,
+  "train_seconds": 61.41088979993947,
+  "improved_layers": 28,
+  "improved_vs_masked": 34,
+  "experts_two_nonzero": 9356
+}

@@ -1,0 +1,13 @@
+layer,split,size,docs,full_dev_routes,unseen,lt8,fixed_dp6_dropped,pilot_dp6_dropped,pilot_routes
+0,train,pilot,8,34816,49,401,4936,847,8192
+0,train,full,82,34816,0,38,4936,847,8192
+0,calibration,pilot,4,34816,136,1030,4936,847,8192
+0,calibration,full,17,34816,84,197,4936,847,8192
+3,train,pilot,8,34816,300,865,1553,198,8192
+3,train,full,82,34816,1,23,1553,198,8192
+3,calibration,pilot,4,34816,388,2215,1553,198,8192
+3,calibration,full,17,34816,16,318,1553,198,8192
+20,train,pilot,8,34816,495,2156,1613,209,8192
+20,train,full,82,34816,0,23,1613,209,8192
+20,calibration,pilot,4,34816,786,3776,1613,209,8192
+20,calibration,full,17,34816,75,740,1613,209,8192

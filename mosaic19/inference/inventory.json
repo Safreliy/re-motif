@@ -1,0 +1,9 @@
+{
+  "registry_shards": 33,
+  "matching_headers": 33,
+  "source_mapping_sha256": "876244537e28be3946ca2e55e1237f9223ae9c6a5d3a2a77d87da0b7ba91e6ce",
+  "file_bytes": 60165780266,
+  "tensor_bytes": 60156564986,
+  "text_bytes": 58351282714,
+  "budget_rows_equal": null
+}

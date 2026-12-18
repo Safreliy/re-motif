@@ -1,0 +1,7 @@
+{
+  "B2_first": {"0":"runs/bank/L00_K032_S2_R8_n64_s1901.pt"},
+  "B3_first": {"0":"runs/bank/L00_K192_S2_R0_q4x80.pt"},
+  "Q_first": {"0":{"bits":2,"upgrade":138}},
+  "B3_both": {"0":"runs/bank/L00_K192_S2_R0_q4x80.pt","20":"runs/bank/L20_K192_S2_R0_q4x80.pt"},
+  "Q_both": {"0":{"bits":2,"upgrade":138},"20":{"bits":2,"upgrade":138}}
+}

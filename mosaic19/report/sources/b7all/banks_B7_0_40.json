@@ -1,0 +1,282 @@
+{
+  "0": {
+    "path": "runs/bank/L00_B7.pt",
+    "sha256": "cceb74d9629f5bc40e9f7bf945feafbfd3dcaae7c766090e1d7dcb5d9a9275a6",
+    "bytes": 267694105,
+    "payload": 267685888,
+    "dev": 0.008692354895174503
+  },
+  "1": {
+    "path": "runs/bank/L01_B7.pt",
+    "sha256": "baa0313e1cce09c53e27d3138c5520eb971ed6da295b9d54a80894a98c9ee755",
+    "bytes": 267608089,
+    "payload": 267599872,
+    "dev": 0.011649241670966148
+  },
+  "2": {
+    "path": "runs/bank/L02_B7.pt",
+    "sha256": "c8d447981e14edadb431fe8f58bfde3224dc718e37186b91b34be1f6d1036f9a",
+    "bytes": 267505689,
+    "payload": 267497472,
+    "dev": 0.02089507319033146
+  },
+  "3": {
+    "path": "runs/bank/L03_B7.pt",
+    "sha256": "d7db89dff8675bdd81ad28f866769bd9f0045b5e567db9c1151603796a8f1a8c",
+    "bytes": 267626521,
+    "payload": 267618304,
+    "dev": 0.006308688782155514
+  },
+  "4": {
+    "path": "runs/bank/L04_B7.pt",
+    "sha256": "2563a9731503c537ce1dbe0022e3750fba0296f5827121a7d6882d6d0b0a2b9b",
+    "bytes": 267728921,
+    "payload": 267720704,
+    "dev": 0.011363634839653969
+  },
+  "5": {
+    "path": "runs/bank/L05_B7.pt",
+    "sha256": "5580a2b244c7d6cb71d0484a9ab6b2eed2f176a904d20f5195a91f62a4e4ae0b",
+    "bytes": 267728921,
+    "payload": 267720704,
+    "dev": 0.00974862277507782
+  },
+  "6": {
+    "path": "runs/bank/L06_B7.pt",
+    "sha256": "94af61db3c8c8ca4fe26f4a0155a3c50f48a0a8b1a7861be0ceacfebca90fb1a",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.020472699776291847
+  },
+  "7": {
+    "path": "runs/bank/L07_B7.pt",
+    "sha256": "61e07c97ea2fbd9bf6b428ac420ba3cf4bc20acccd3b69d43c0a4a1b853a24ac",
+    "bytes": 267575321,
+    "payload": 267567104,
+    "dev": 0.010763942264020443
+  },
+  "8": {
+    "path": "runs/bank/L08_B7.pt",
+    "sha256": "1140a6c0bfb760c4849fb283eb199c0f15a1ed40f039ee0bd107826d28ae8bf1",
+    "bytes": 267728921,
+    "payload": 267720704,
+    "dev": 0.01533123292028904
+  },
+  "9": {
+    "path": "runs/bank/L09_B7.pt",
+    "sha256": "50033f511a9fb0261a201f0717a48498c42b7552218b838f46d8efb5d7a39433",
+    "bytes": 267728921,
+    "payload": 267720704,
+    "dev": 0.02031943015754223
+  },
+  "10": {
+    "path": "runs/bank/L10_B7.pt",
+    "sha256": "7a205adb7e1674c984c8fd05f915d2f8154862c5cd94f1c2cc5999ca69920218",
+    "bytes": 267677721,
+    "payload": 267669504,
+    "dev": 0.012779248878359795
+  },
+  "11": {
+    "path": "runs/bank/L11_B7.pt",
+    "sha256": "9a9fe7805b1067cde2d67240a04fcbc637f9f41e922fae728a93f5e7d3e2e537",
+    "bytes": 267728921,
+    "payload": 267720704,
+    "dev": 0.010929753072559834
+  },
+  "12": {
+    "path": "runs/bank/L12_B7.pt",
+    "sha256": "116ef3972a9d2ea1c8ea3172e87a156c618599905421a008c1d6a99c350657cb",
+    "bytes": 267591705,
+    "payload": 267583488,
+    "dev": 0.019406354054808617
+  },
+  "13": {
+    "path": "runs/bank/L13_B7.pt",
+    "sha256": "1b8311f1e963850b6dd57ca3d9e8619e5d3e389bb9a0994304e0316b2d0d9bbb",
+    "bytes": 267745305,
+    "payload": 267737088,
+    "dev": 0.01828659325838089
+  },
+  "14": {
+    "path": "runs/bank/L14_B7.pt",
+    "sha256": "e51cd823c9ee1453c7f2c76470bcdf9b330fae4c816b7a97b5c9940eb2af6318",
+    "bytes": 267761689,
+    "payload": 267753472,
+    "dev": 0.03614729642868042
+  },
+  "15": {
+    "path": "runs/bank/L15_B7.pt",
+    "sha256": "b4e5a5f398e1e7f644a434f2774da624d380ed04858931287030b406bdd8b5b9",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.016491753980517387
+  },
+  "16": {
+    "path": "runs/bank/L16_B7.pt",
+    "sha256": "6f7e0fcfb2ef6f4495640bbdf30a6cca2efd9f984fcbd0ad03182696a502a7a9",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.01273752935230732
+  },
+  "17": {
+    "path": "runs/bank/L17_B7.pt",
+    "sha256": "391920fb7de712f249ab951e3f4b42792b9bf33b6c4588a7b0718037d8e28fdd",
+    "bytes": 267677721,
+    "payload": 267669504,
+    "dev": 0.02268453873693943
+  },
+  "18": {
+    "path": "runs/bank/L18_B7.pt",
+    "sha256": "4a0f88e7fbad283cf2ec4c5b9fc8d6fd75d17dd937b357e83dbacafef49be99a",
+    "bytes": 267556889,
+    "payload": 267548672,
+    "dev": 0.03209865093231201
+  },
+  "19": {
+    "path": "runs/bank/L19_B7.pt",
+    "sha256": "d5e4421874b7dcaa2c39f0fd68f443c01ab8321d771ea17c39c581cdca919a0f",
+    "bytes": 267661337,
+    "payload": 267653120,
+    "dev": 0.0066640619188547134
+  },
+  "20": {
+    "path": "runs/bank/L20_B7.pt",
+    "sha256": "b6a4d04b6b2dcc5dad9c0b61c362021df51df44907eccb25575b44e52bf4915d",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.013138127513229847
+  },
+  "21": {
+    "path": "runs/bank/L21_B7.pt",
+    "sha256": "2f769a0e6f649190ae9c288cee3590f3e7360adb9232ea5118cb7911bf188fa8",
+    "bytes": 267626521,
+    "payload": 267618304,
+    "dev": 0.021030018106102943
+  },
+  "22": {
+    "path": "runs/bank/L22_B7.pt",
+    "sha256": "e66d80c3e6ac7ebf9bd928c9dd3f7ad7ab890de5a57de4375a25701c1e39d25b",
+    "bytes": 267677721,
+    "payload": 267669504,
+    "dev": 0.04196549579501152
+  },
+  "23": {
+    "path": "runs/bank/L23_B7.pt",
+    "sha256": "ab1d8a4c491f6ccbe5dbe03c1b0ca0107cf0151039466e880c0d18c0c5ccbc9a",
+    "bytes": 267626521,
+    "payload": 267618304,
+    "dev": 0.01936943642795086
+  },
+  "24": {
+    "path": "runs/bank/L24_B7.pt",
+    "sha256": "44645138fca438ced6534d187bc7247d863efdab1e7159c61ff5d0e5c6dadc1e",
+    "bytes": 267661337,
+    "payload": 267653120,
+    "dev": 0.004513850435614586
+  },
+  "25": {
+    "path": "runs/bank/L25_B7.pt",
+    "sha256": "12ae76a0bef295e122591628fac687f66498406e9bb232f3ec8661c24ca57c86",
+    "bytes": 267610137,
+    "payload": 267601920,
+    "dev": 0.01727273501455784
+  },
+  "26": {
+    "path": "runs/bank/L26_B7.pt",
+    "sha256": "c354d317602aca68023c08f8d786f4f6cef993c0b994b40158afe0b694b101f0",
+    "bytes": 267575321,
+    "payload": 267567104,
+    "dev": 0.018903646618127823
+  },
+  "27": {
+    "path": "runs/bank/L27_B7.pt",
+    "sha256": "97ede810c555fd3c307607fd4d9440919408f77c90d7122c9060ecf43e5325e2",
+    "bytes": 267575321,
+    "payload": 267567104,
+    "dev": 0.006575613748282194
+  },
+  "28": {
+    "path": "runs/bank/L28_B7.pt",
+    "sha256": "25f46ff195d40a58d6b259cc41d27bda69d732046b4016352d03f6b080e06b1f",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.012767376378178596
+  },
+  "29": {
+    "path": "runs/bank/L29_B7.pt",
+    "sha256": "30a721196ca00405c3b32f0ca9aefafb385b937a89246450fe50a680a12402ff",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.01595020480453968
+  },
+  "30": {
+    "path": "runs/bank/L30_B7.pt",
+    "sha256": "80e54cf42adb0b9153989d1ead6d712ee012704b1c94724d46acfa5369c9505e",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.007135866675525904
+  },
+  "31": {
+    "path": "runs/bank/L31_B7.pt",
+    "sha256": "9ab6bcc1e3de6525f5cb13a7a5c260ed55f5fa78c198f5f5db1bc4ddbb020dae",
+    "bytes": 267626521,
+    "payload": 267618304,
+    "dev": 0.008860851638019085
+  },
+  "32": {
+    "path": "runs/bank/L32_B7.pt",
+    "sha256": "13a31532e0654e69e357a14944e676871c45894b8dafaa0a8198c5a2ad814f5b",
+    "bytes": 267677721,
+    "payload": 267669504,
+    "dev": 0.015031427145004272
+  },
+  "33": {
+    "path": "runs/bank/L33_B7.pt",
+    "sha256": "db55f65fa4ef9a40cb1efbfc51383d00d3d6679f82b886f901e00f256eafc31d",
+    "bytes": 267610137,
+    "payload": 267601920,
+    "dev": 0.019681233912706375
+  },
+  "34": {
+    "path": "runs/bank/L34_B7.pt",
+    "sha256": "ce281f2c82a6656f77569bb6ff6cc2c0dff7ec2cdec59d9f14ba39da79827b39",
+    "bytes": 267696153,
+    "payload": 267687936,
+    "dev": 0.013313639909029007
+  },
+  "35": {
+    "path": "runs/bank/L35_B7.pt",
+    "sha256": "aa745a9f7ec2586151104a15b8bb141e8004704b23b8ca5caa9fc3c44cd5a472",
+    "bytes": 267712537,
+    "payload": 267704320,
+    "dev": 0.015428595244884491
+  },
+  "36": {
+    "path": "runs/bank/L36_B7.pt",
+    "sha256": "b97c1a12ef2aad4a3783c255e6f7128872e561544a1b9474cafeb5c4946b1c1d",
+    "bytes": 267696153,
+    "payload": 267687936,
+    "dev": 0.010207856073975563
+  },
+  "37": {
+    "path": "runs/bank/L37_B7.pt",
+    "sha256": "24b04cedc6e878bba4b8536af27f5585a3d03f88c6c1a7bda7ffb4a99bd40cb9",
+    "bytes": 267491353,
+    "payload": 267483136,
+    "dev": 0.010865503922104836
+  },
+  "38": {
+    "path": "runs/bank/L38_B7.pt",
+    "sha256": "c6244153495a76c0fe1b4c504b814a673881a758f1258a6568ce33d762f1f1dc",
+    "bytes": 267696153,
+    "payload": 267687936,
+    "dev": 0.016876043751835823
+  },
+  "39": {
+    "path": "runs/bank/L39_B7.pt",
+    "sha256": "585d649d55b030dfa4313b3f0e31083271b33c0495c9c11aec61787b7a181341",
+    "bytes": 267558937,
+    "payload": 267550720,
+    "dev": 0.014498213306069374
+  }
+}

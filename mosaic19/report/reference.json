@@ -1,0 +1,17 @@
+{
+  "repo": "Qwen/Qwen4-35B-A3B-FP8",
+  "revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+  "tensor_count": 64361,
+  "tensor_bytes": 60156564986,
+  "shard_file_bytes": 60165780266,
+  "storage_group_bytes": {
+    "text_ple": 20522516762,
+    "text_routed_experts": 32220119040,
+    "text_other": 3574409472,
+    "vision": 893142496,
+    "mtp_routed_experts": 805502976,
+    "mtp_other": 106636800,
+    "text_lm_head": 1017118720,
+    "text_embeddings": 1017118720
+  }
+}

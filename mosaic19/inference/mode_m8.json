@@ -1,0 +1,44 @@
+{
+  "args": [
+    "--ordered-bank",
+    "--dense",
+    "4",
+    "--ple",
+    "1",
+    "--compact-ple",
+    "--allocator-guard",
+    "--sliced-attn",
+    "--chunk",
+    "256",
+    "--tag",
+    "frozen_dev_m8_compacthot",
+    "--sql",
+    "--prose",
+    "--contexts",
+    "--hot",
+    "--dp",
+    "--dp-plan",
+    "m8"
+  ],
+  "files": {
+    "attention.py": "2607335a7e64e0352f88afb42f385ffeafb4b8ef0f6155b6a87900e93da17cb5",
+    "compact.py": "3227974d8b2c1c65f0a98339e68fb089cd61082a5796f46bf7dae39de52dc676",
+    "compact_hot.py": "4829839e83b5db1a97ec9900f357d54c006259f08bb77a0aaf2e99d330e5a58e",
+    "controls/packed.py": "a019e5c0d733022fc93197edf2539336d8a29d371c7bc7f14e3d95c6d98fac6c",
+    "controls/packed_dp.py": "5e766dbf17f3d82bac4f2493d7ff51f11de14d21c632d5fd5879d35d78f25a1a",
+    "frozen.py": "49b3e611c003de1f4b6d56a70b05f1851b213c4b85bd46e1726cc79537d737fa",
+    "packed.py": "811e3d65a3796e9f3197acc91189fb67a0801a46cf4cb03b51b23f02b9f907d3",
+    "run.py": "b937dde70589b43e9f2bea5cdeaf5f56902d2f81dc0efbe518ef4869c3247269",
+    "scoring.py": "ed7b2fce938e0accecf62336e31ef9edaedb4cd922f1b7daa3a7b6d38145a239",
+    "selected_dp.py": "f751bac7f97608f7ab29bc2323313ab5341be0af0eedcffaefd7e8218e40693c",
+    "stream.py": "44761c27eca5749066a6f1f49499fa4bb3318a52d431cbd77f9cad4d601fd6a8"
+  },
+  "hot": {
+    "ids_sha256": "0ffd5b3f75741c1a08cb66d1b0ba782de2c833878511599947306c5d6b68dea5",
+    "rows_sha256": "993fcd1ffb75d2b9fd87049425a7475375c36e295759c8257cb889905aa061fe",
+    "train_sha256": "70c34069c9616413689c2547fc3e583070dbdeacf885061c88ecc5174daf1623"
+  },
+  "plan_sha256": "b3555401b6b01f61c1b826e1a761cda4ddf457d667ed4e2b83cf55e4a2ab622e",
+  "revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+  "variant": "m8"
+}

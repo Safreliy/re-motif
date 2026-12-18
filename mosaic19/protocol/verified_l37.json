@@ -1,0 +1,311 @@
+{
+  "layer": 37,
+  "sha": {
+    "train": "0b33c9d34dabd47eeefb5b1c7d6504946f28322d1d2d21f384aff69ef11d64e3",
+    "calibration": "b1e169223f98e7525c11b71e81405912f45273155f2d6061d0b41bd1ba88454a",
+    "dev": "5437291498140a37ea1eefea4e29fc188160aeb88bbda0d9f43c101af6e2d0c2"
+  },
+  "active": {
+    "train": 217,
+    "calibration": 217,
+    "dev": 205
+  },
+  "max_expert_rel": 0.006124868988990784,
+  "max_moe_rel": 0.005919768009334803,
+  "sample_count": 9,
+  "unique_experts": 51,
+  "ranges": 307,
+  "router": {
+    "train": {
+      "sha256": "0b33c9d34dabd47eeefb5b1c7d6504946f28322d1d2d21f384aff69ef11d64e3",
+      "cpu": {
+        "slots": 16384,
+        "missing": 350,
+        "tokens": 2048,
+        "mismatch": 340,
+        "exact_cutoff_ties": 340,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0002877519582398236
+      },
+      "cuda": {
+        "slots": 16384,
+        "missing": 0,
+        "tokens": 2048,
+        "mismatch": 0,
+        "exact_cutoff_ties": 0,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.00035544633283279836
+      },
+      "cuda_by_doc": {
+        "slots": 16384,
+        "missing": 0,
+        "tokens": 2048,
+        "mismatch": 0,
+        "exact_cutoff_ties": 0,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0
+      },
+      "cuda_full_acc": {
+        "slots": 16384,
+        "missing": 0,
+        "tokens": 2048,
+        "mismatch": 0,
+        "exact_cutoff_ties": 0,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.00035544633283279836
+      }
+    },
+    "calibration": {
+      "sha256": "b1e169223f98e7525c11b71e81405912f45273155f2d6061d0b41bd1ba88454a",
+      "cpu": {
+        "slots": 8192,
+        "missing": 230,
+        "tokens": 1024,
+        "mismatch": 224,
+        "exact_cutoff_ties": 224,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0004042554064653814
+      },
+      "cuda": {
+        "slots": 8192,
+        "missing": 111,
+        "tokens": 1024,
+        "mismatch": 109,
+        "exact_cutoff_ties": 55,
+        "strict_inversions": 54,
+        "max_inversion": 0.0005252715200185776,
+        "probability_rel": 0.008684306405484676
+      },
+      "cuda_by_doc": {
+        "slots": 8192,
+        "missing": 0,
+        "tokens": 1024,
+        "mismatch": 0,
+        "exact_cutoff_ties": 0,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0
+      },
+      "cuda_full_acc": {
+        "slots": 8192,
+        "missing": 0,
+        "tokens": 1024,
+        "mismatch": 0,
+        "exact_cutoff_ties": 0,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0
+      }
+    },
+    "dev": {
+      "sha256": "5437291498140a37ea1eefea4e29fc188160aeb88bbda0d9f43c101af6e2d0c2",
+      "cpu": {
+        "slots": 8192,
+        "missing": 176,
+        "tokens": 1024,
+        "mismatch": 173,
+        "exact_cutoff_ties": 173,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0002455046633258462
+      },
+      "cuda": {
+        "slots": 8192,
+        "missing": 71,
+        "tokens": 1024,
+        "mismatch": 71,
+        "exact_cutoff_ties": 36,
+        "strict_inversions": 35,
+        "max_inversion": 0.00047246692702174187,
+        "probability_rel": 0.007420223206281662
+      },
+      "cuda_by_doc": {
+        "slots": 8192,
+        "missing": 0,
+        "tokens": 1024,
+        "mismatch": 0,
+        "exact_cutoff_ties": 0,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0
+      },
+      "cuda_full_acc": {
+        "slots": 8192,
+        "missing": 0,
+        "tokens": 1024,
+        "mismatch": 0,
+        "exact_cutoff_ties": 0,
+        "strict_inversions": 0,
+        "max_inversion": 0.0,
+        "probability_rel": 0.0
+      }
+    }
+  },
+  "banks": {
+    "176": {
+      "sha": "d32dd76f66855cb599561d4522a6768489bb5c1fe524be5d00795cb6a0246d0b",
+      "nmse": 0.043529232130582005,
+      "ratio": 3.0038981391786823,
+      "grouped_union_nmse": 0.0435355359204863,
+      "rel_naive": 0.00177291329382255,
+      "fit": {
+        "delta": -0.0014581746058209,
+        "ci95": [
+          -0.002239548299382957,
+          -0.0006007129745993836
+        ],
+        "by_doc": [
+          -0.00025405466429436613,
+          -0.0015395569285474794,
+          -0.0020743617577947612,
+          -0.0025181933667123915
+        ],
+        "strata": {
+          "unseen": {
+            "slots": 4,
+            "delta_expert_sse": -0.170440673828125
+          },
+          "rare": {
+            "slots": 543,
+            "delta_expert_sse": -34.25390625
+          },
+          "frequent": {
+            "slots": 7645,
+            "delta_expert_sse": -2694.59375
+          }
+        }
+      },
+      "cpu": {
+        "expert_nmse": 0.061535058790695984,
+        "moe_nmse": 0.043529316573840626,
+        "union_rel": 1.1901096286237589e-07,
+        "mean_unique": 14.498046875,
+        "mean_unique_128": 14.2578125,
+        "n": 1024,
+        "expert_nmse_abs_delta": 1.4913952099959715e-05,
+        "moe_nmse_abs_delta": 9.29231467328151e-08,
+        "sha256": "d32dd76f66855cb599561d4522a6768489bb5c1fe524be5d00795cb6a0246d0b",
+        "payload_bytes": 268146688,
+        "trainable": 90624,
+        "steps_logged": 128,
+        "compression": 3.00396391992729,
+        "gain_l2_vs_ones": 20.13345045176053,
+        "gain_l2_vs_init_logged": 20.133451461791992
+      }
+    },
+    "192": {
+      "sha": "2afebd85cef21ad9b144905239e2fd0f798e8c11f7bdacb871836adfbf5a4d3a",
+      "nmse": 0.0453610564505686,
+      "ratio": 3.0079416199039275,
+      "grouped_union_nmse": 0.04536777186283483,
+      "rel_naive": 0.0017709950579588955,
+      "fit": {
+        "delta": -0.0016716142260772213,
+        "ci95": [
+          -0.002511282198221547,
+          -0.0008015675315988444
+        ],
+        "by_doc": [
+          -0.00044279350837516523,
+          -0.0016780935884676898,
+          -0.002348385978395151,
+          -0.002786062760025798
+        ],
+        "strata": {
+          "unseen": {
+            "slots": 4,
+            "delta_expert_sse": -0.160186767578125
+          },
+          "rare": {
+            "slots": 543,
+            "delta_expert_sse": -370.6455078125
+          },
+          "frequent": {
+            "slots": 7645,
+            "delta_expert_sse": -3379.6796875
+          }
+        }
+      }
+    }
+  },
+  "controls": {
+    "energy_80_112_0": {
+      "nmse": 0.0470383075932866,
+      "bytes": 267387136,
+      "k176_minus_control": -0.0035090754627045972,
+      "ci95": [
+        -0.004169150511452627,
+        -0.003036088512212598
+      ]
+    },
+    "energy_55_145_0": {
+      "nmse": 0.05597946831094776,
+      "bytes": 267387136,
+      "k176_minus_control": -0.012450236180365754,
+      "ci95": [
+        -0.016785767016521874,
+        -0.009828002214643639
+      ]
+    },
+    "energy_84_74_48": {
+      "nmse": 0.047234464583070346,
+      "bytes": 267288832,
+      "k176_minus_control": -0.003705232452488341,
+      "ci95": [
+        -0.004020636323623983,
+        -0.003306394840023215
+      ]
+    },
+    "energy_0_138_118": {
+      "nmse": 0.1591235332763282,
+      "bytes": 268173568,
+      "k176_minus_control": -0.11559430114574619,
+      "ci95": [
+        -0.1191111413415857,
+        -0.11275398619917301
+      ]
+    },
+    "dp4": {
+      "nmse": 0.044652518425959235,
+      "bytes": 267239680,
+      "k176_minus_control": -0.0011232862953772307,
+      "ci95": [
+        -0.0020559074631404106,
+        -0.00012172838538004188
+      ]
+    },
+    "pooled4": {
+      "nmse": 0.04483374697447795,
+      "bytes": 267337984,
+      "k176_minus_control": -0.0013045148438959459,
+      "ci95": [
+        -0.0021891629936834148,
+        -0.00025516691506943107
+      ]
+    },
+    "dp6": {
+      "nmse": 0.01083199645804956,
+      "bytes": 267190528,
+      "k176_minus_control": 0.032697235672532445,
+      "ci95": [
+        0.032222957384627715,
+        0.03319349506576946
+      ]
+    },
+    "pooled6": {
+      "nmse": 0.01097013596109828,
+      "bytes": 267387136,
+      "k176_minus_control": 0.03255909616948373,
+      "ci95": [
+        0.03200376275649589,
+        0.03305729708880617
+      ]
+    }
+  },
+  "bricks": {}
+}
