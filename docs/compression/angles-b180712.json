@@ -1,0 +1,77 @@
+{
+  "sha256": "35b653f745a61b2319493c76123227d4df058a8901b044d77764a2c778fb0edf",
+  "roles": {
+    "G": {
+      "raw_pairs": {
+        "count": 1128,
+        "max_cos": 0.052094,
+        "min_angle_deg": 87.014,
+        "within_15_deg": 0
+      },
+      "permuted_pairs": {
+        "count": 1128,
+        "max_cos": 0.167342,
+        "min_angle_deg": 80.367,
+        "within_15_deg": 0
+      },
+      "best_permuted_pair": [
+        44,
+        46
+      ],
+      "nearest_channels": {
+        "count": 6144,
+        "max_cos": 0.381199,
+        "min_angle_deg": 67.592,
+        "within_15_deg": 0
+      }
+    },
+    "U": {
+      "raw_pairs": {
+        "count": 1128,
+        "max_cos": 0.016608,
+        "min_angle_deg": 89.048,
+        "within_15_deg": 0
+      },
+      "permuted_pairs": {
+        "count": 1128,
+        "max_cos": 0.171523,
+        "min_angle_deg": 80.124,
+        "within_15_deg": 0
+      },
+      "best_permuted_pair": [
+        41,
+        42
+      ],
+      "nearest_channels": {
+        "count": 6144,
+        "max_cos": 0.423424,
+        "min_angle_deg": 64.949,
+        "within_15_deg": 0
+      }
+    },
+    "D": {
+      "raw_pairs": {
+        "count": 1128,
+        "max_cos": 0.019492,
+        "min_angle_deg": 88.883,
+        "within_15_deg": 0
+      },
+      "permuted_pairs": {
+        "count": 1128,
+        "max_cos": 0.252808,
+        "min_angle_deg": 75.356,
+        "within_15_deg": 0
+      },
+      "best_permuted_pair": [
+        0,
+        2
+      ],
+      "nearest_channels": {
+        "count": 6144,
+        "max_cos": 0.800032,
+        "min_angle_deg": 36.867,
+        "within_15_deg": 0
+      }
+    }
+  }
+}
