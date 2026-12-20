@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-20 17:44:56",
+  "host": 12612,
+  "alive": true,
+  "age": 0.2,
+  "free_GiB": 15.07,
+  "active": "r42_cpu_shared2002",
+  "worker": 14136,
+  "started": 1797788643.6911376,
+  "pending": [
+    "r42_cpu_shared2003"
+  ],
+  "stop": false
+}

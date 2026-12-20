@@ -1,0 +1,30 @@
+{
+  "shared": {
+    "recipe_sha": "7607ceeaff443747a7274427bc6b9f6a1ea469b616800ff7f9f5caf721ca4141",
+    "bytes": 9906634338,
+    "mac": 2000859818.6666667,
+    "bank_mac": 24576000.0,
+    "smoke": 7
+  },
+  "frozen": {
+    "recipe_sha": "8fe0b8a907cd74fe8a42ecb1ca941eeef283d4d53e1493c3bc7edf1d626b4cf8",
+    "bytes": 9906634338,
+    "mac": 1995212800.0,
+    "bank_mac": 24576000.0,
+    "smoke": 5
+  },
+  "owner": {
+    "recipe_sha": "dae651c5be858d893fdd055a726681bada6f780edeabda5d7d11a8a2681833b8",
+    "bytes": 9906634338,
+    "mac": 1999776426.6666667,
+    "bank_mac": 24576000.0,
+    "smoke": 7
+  },
+  "private": {
+    "recipe_sha": "928380c80feedbe39344ed93fcfd33d19a177180f6e8e34dfb5771b43b307b5a",
+    "bytes": 9906634338,
+    "mac": 1997153621.3333333,
+    "bank_mac": 24576000.0,
+    "smoke": 6
+  }
+}

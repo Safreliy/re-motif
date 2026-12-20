@@ -1,0 +1,2 @@
+# Preserve exact evidence bytes for the SHA-256 manifest.
+* -text whitespace=cr-at-eol

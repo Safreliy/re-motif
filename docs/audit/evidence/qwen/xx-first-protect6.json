@@ -1,0 +1,59 @@
+{
+  "control": {
+    "path": "d_dp6_uniform_dev.jsonl",
+    "sha": "03e939b50455de4143c341929ace5f2b2fbec0f17b50caf1966baf008b636328",
+    "weights": 14215832856,
+    "storage": 14215832856,
+    "cpu": 0,
+    "routed": 10064271654,
+    "ratio": 3.2014357469369634,
+    "rank_sha": "f679ec8a5fce45c9cb031bc48ccc0ee60fcc99ea19e702f257a670dd76522aea",
+    "bench": [],
+    "shared_loaded": 85983232,
+    "load_seconds": 37.84399999998277,
+    "elapsed": 53.56299999996554,
+    "ppl": 6.237783761570768
+  },
+  "candidate": {
+    "path": "d_protect6_dense.jsonl",
+    "sha": "aca1ae5f6acc96bbcb41f6423d3d371b9b5834b52293d2a4149ff8874f58b9e6",
+    "weights": 14215570644,
+    "storage": 14215570644,
+    "cpu": 0,
+    "routed": 9906788578,
+    "ratio": 3.2523273093312195,
+    "rank_sha": "f679ec8a5fce45c9cb031bc48ccc0ee60fcc99ea19e702f257a670dd76522aea",
+    "bench": [],
+    "shared_loaded": 85983232,
+    "load_seconds": 41.84399999998277,
+    "elapsed": 60.90599999995902,
+    "ppl": 6.004654326034597
+  },
+  "dev": {
+    "domains": {
+      "python": [
+        4.4442256484626155,
+        4.2553552834602115
+      ],
+      "sql": [
+        2.94392011129766,
+        2.873901887757877
+      ],
+      "prose": [
+        18.551064034879754,
+        17.70338320669015
+      ]
+    },
+    "bootstrap_seed": 20261218,
+    "draws": 20000,
+    "total": [
+      6.237783761570767,
+      6.004654326034597
+    ],
+    "pct": -3.737376036861299,
+    "ci": [
+      -5.482852824336739,
+      -2.0130119199570013
+    ]
+  }
+}
