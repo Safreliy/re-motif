@@ -1,0 +1,67 @@
+{
+  "candidate_tasks": 300,
+  "candidate_sources": {
+    "sql": 25,
+    "python": 25,
+    "documents": 25
+  },
+  "candidate_fixtures": 50,
+  "pilot_tasks": 36,
+  "pilot_sources": {
+    "sql": 3,
+    "python": 3,
+    "documents": 3
+  },
+  "pilot_fixtures": 6,
+  "candidate_sources_sha256": "2e6fcdbbaab55ae705a57bf43efbeb4c6c0dfc3ce12faefcc67db5caec8eb6cf",
+  "pilot_sources_sha256": "ed42fb9894dd9dee443c41eea297aa224f9439fba6a0004cfafae78bedffd860",
+  "comparisons": [
+    {
+      "catalog": "XIX Python/SQL-text calibration documents",
+      "name": "pilot.json",
+      "sha256": "a87db521b89ff1fe4c785a9531c58a9f5fb3b15f00ce113c9864e15438525422",
+      "rows": 132,
+      "exact_matches": []
+    },
+    {
+      "catalog": "XIX full prose catalog",
+      "name": "prose.json",
+      "sha256": "26e77bb9d10f12caea1072cdaef2a6383f030c0649feb1f07172579ce4a2f2b7",
+      "rows": 32,
+      "exact_matches": []
+    },
+    {
+      "catalog": "XIX all Spider database identifiers",
+      "name": "spider.json",
+      "sha256": "e5e91e35f0411a537237611444d35a35321962778f8e655da8f7606f7dfce4b7",
+      "rows": 140,
+      "exact_matches": []
+    },
+    {
+      "catalog": "XX open train/dev document manifest",
+      "name": "manifest.json",
+      "sha256": "ed2b2107200d2419d6cfa6efb9632df3eff319d8a78b15d0bb7b5889b406bbe1",
+      "rows": 66,
+      "exact_matches": []
+    },
+    {
+      "catalog": "XX public Spider validation metadata",
+      "name": "sql_audit.json",
+      "sha256": "ff94a19731dc9b9612677a8b29d4bc878067856f26f12f3611971b31a1116b58",
+      "rows": 20,
+      "exact_matches": []
+    }
+  ],
+  "pilot_exact_matches": [],
+  "pilot_schema_matches": [],
+  "xx_procedural_schema_match": false,
+  "pretraining_claim": false,
+  "provenance": "New hand-authored task sources, databases, instances and references. No task copied from XIX/XX.",
+  "limitations": [
+    "Published metadata enables source and database identity comparison, not full-text near-duplicate exclusion.",
+    "XX closed reserve was excluded by Conductor and was not opened.",
+    "Complete historical calibration/train4 and procedural task inputs are not present in the archive; independent provenance review must establish remaining coverage.",
+    "Matching common Python operations, SQL syntax or task format alone is not a same-source match. The synthetic sources do not sample all real work."
+  ],
+  "status": "no_matches_in_checked_catalogs"
+}

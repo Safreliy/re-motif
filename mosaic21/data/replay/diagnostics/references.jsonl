@@ -1,0 +1,150 @@
+{"domain": "python", "family": "python/ppl-iterator-sentinels", "id": "python/ppl-iterator-sentinels-nll", "kind": "NLL", "source": "python/ppl-iterator-sentinels"}
+{"domain": "python", "family": "python/ppl-path-flavours", "id": "python/ppl-path-flavours-nll", "kind": "NLL", "source": "python/ppl-path-flavours"}
+{"domain": "python", "family": "python/ppl-exception-notes", "id": "python/ppl-exception-notes-nll", "kind": "NLL", "source": "python/ppl-exception-notes"}
+{"domain": "python", "family": "python/ppl-context-manager", "id": "python/ppl-context-manager-nll", "kind": "NLL", "source": "python/ppl-context-manager"}
+{"domain": "python", "family": "python/ppl-weak-cache", "id": "python/ppl-weak-cache-nll", "kind": "NLL", "source": "python/ppl-weak-cache"}
+{"domain": "python", "family": "python/ppl-stream-decoding", "id": "python/ppl-stream-decoding-nll", "kind": "NLL", "source": "python/ppl-stream-decoding"}
+{"domain": "python", "family": "python/ppl-dataclass-defaults", "id": "python/ppl-dataclass-defaults-nll", "kind": "NLL", "source": "python/ppl-dataclass-defaults"}
+{"domain": "python", "family": "python/ppl-decimal-context", "id": "python/ppl-decimal-context-nll", "kind": "NLL", "source": "python/ppl-decimal-context"}
+{"domain": "python", "family": "python/ppl-thread-queue", "id": "python/ppl-thread-queue-nll", "kind": "NLL", "source": "python/ppl-thread-queue"}
+{"domain": "python", "family": "python/ppl-async-cleanup", "id": "python/ppl-async-cleanup-nll", "kind": "NLL", "source": "python/ppl-async-cleanup"}
+{"domain": "python", "family": "python/ppl-heap-sequence", "id": "python/ppl-heap-sequence-nll", "kind": "NLL", "source": "python/ppl-heap-sequence"}
+{"domain": "python", "family": "python/ppl-csv-newlines", "id": "python/ppl-csv-newlines-nll", "kind": "NLL", "source": "python/ppl-csv-newlines"}
+{"domain": "python", "family": "python/ppl-byte-buffer", "id": "python/ppl-byte-buffer-nll", "kind": "NLL", "source": "python/ppl-byte-buffer"}
+{"domain": "python", "family": "python/ppl-test-temporary", "id": "python/ppl-test-temporary-nll", "kind": "NLL", "source": "python/ppl-test-temporary"}
+{"domain": "python", "family": "python/ppl-collection-lookup", "id": "python/ppl-collection-lookup-nll", "kind": "NLL", "source": "python/ppl-collection-lookup"}
+{"domain": "python", "family": "python/ppl-reflection-signature", "id": "python/ppl-reflection-signature-nll", "kind": "NLL", "source": "python/ppl-reflection-signature"}
+{"domain": "python", "family": "python/ppl-logging-adapter", "id": "python/ppl-logging-adapter-nll", "kind": "NLL", "source": "python/ppl-logging-adapter"}
+{"domain": "python", "family": "python/ppl-stream-compression", "id": "python/ppl-stream-compression-nll", "kind": "NLL", "source": "python/ppl-stream-compression"}
+{"domain": "python", "family": "python/ppl-unicode-width", "id": "python/ppl-unicode-width-nll", "kind": "NLL", "source": "python/ppl-unicode-width"}
+{"domain": "python", "family": "python/ppl-random-instance", "id": "python/ppl-random-instance-nll", "kind": "NLL", "source": "python/ppl-random-instance"}
+{"domain": "python", "family": "python/ppl-binary-header", "id": "python/ppl-binary-header-nll", "kind": "NLL", "source": "python/ppl-binary-header"}
+{"domain": "python", "family": "python/ppl-function-partial", "id": "python/ppl-function-partial-nll", "kind": "NLL", "source": "python/ppl-function-partial"}
+{"domain": "python", "family": "python/ppl-recursive-properties", "id": "python/ppl-recursive-properties-nll", "kind": "NLL", "source": "python/ppl-recursive-properties"}
+{"domain": "python", "family": "python/ppl-timer-clock", "id": "python/ppl-timer-clock-nll", "kind": "NLL", "source": "python/ppl-timer-clock"}
+{"domain": "python", "family": "python/ppl-enum-wire", "id": "python/ppl-enum-wire-nll", "kind": "NLL", "source": "python/ppl-enum-wire"}
+{"domain": "sql", "family": "sql/ppl-group-null", "id": "sql/ppl-group-null-nll", "kind": "NLL", "source": "sql/ppl-group-null"}
+{"domain": "sql", "family": "sql/ppl-transaction-boundaries", "id": "sql/ppl-transaction-boundaries-nll", "kind": "NLL", "source": "sql/ppl-transaction-boundaries"}
+{"domain": "sql", "family": "sql/ppl-composite-key", "id": "sql/ppl-composite-key-nll", "kind": "NLL", "source": "sql/ppl-composite-key"}
+{"domain": "sql", "family": "sql/ppl-partial-index", "id": "sql/ppl-partial-index-nll", "kind": "NLL", "source": "sql/ppl-partial-index"}
+{"domain": "sql", "family": "sql/ppl-referential-action", "id": "sql/ppl-referential-action-nll", "kind": "NLL", "source": "sql/ppl-referential-action"}
+{"domain": "sql", "family": "sql/ppl-check-three-values", "id": "sql/ppl-check-three-values-nll", "kind": "NLL", "source": "sql/ppl-check-three-values"}
+{"domain": "sql", "family": "sql/ppl-distinct-order", "id": "sql/ppl-distinct-order-nll", "kind": "NLL", "source": "sql/ppl-distinct-order"}
+{"domain": "sql", "family": "sql/ppl-deferred-constraints", "id": "sql/ppl-deferred-constraints-nll", "kind": "NLL", "source": "sql/ppl-deferred-constraints"}
+{"domain": "sql", "family": "sql/ppl-leave-empty-groups", "id": "sql/ppl-leave-empty-groups-nll", "kind": "NLL", "source": "sql/ppl-leave-empty-groups"}
+{"domain": "sql", "family": "sql/ppl-partition-window", "id": "sql/ppl-partition-window-nll", "kind": "NLL", "source": "sql/ppl-partition-window"}
+{"domain": "sql", "family": "sql/ppl-time-zones", "id": "sql/ppl-time-zones-nll", "kind": "NLL", "source": "sql/ppl-time-zones"}
+{"domain": "sql", "family": "sql/ppl-snapshot-consistency", "id": "sql/ppl-snapshot-consistency-nll", "kind": "NLL", "source": "sql/ppl-snapshot-consistency"}
+{"domain": "sql", "family": "sql/ppl-plan-review", "id": "sql/ppl-plan-review-nll", "kind": "NLL", "source": "sql/ppl-plan-review"}
+{"domain": "sql", "family": "sql/ppl-null-safe-compare", "id": "sql/ppl-null-safe-compare-nll", "kind": "NLL", "source": "sql/ppl-null-safe-compare"}
+{"domain": "sql", "family": "sql/ppl-collation-order", "id": "sql/ppl-collation-order-nll", "kind": "NLL", "source": "sql/ppl-collation-order"}
+{"domain": "sql", "family": "sql/ppl-upsert-key", "id": "sql/ppl-upsert-key-nll", "kind": "NLL", "source": "sql/ppl-upsert-key"}
+{"domain": "sql", "family": "sql/ppl-correlated-snapshot", "id": "sql/ppl-correlated-snapshot-nll", "kind": "NLL", "source": "sql/ppl-correlated-snapshot"}
+{"domain": "sql", "family": "sql/ppl-scalar-subquery", "id": "sql/ppl-scalar-subquery-nll", "kind": "NLL", "source": "sql/ppl-scalar-subquery"}
+{"domain": "sql", "family": "sql/ppl-set-duplicates", "id": "sql/ppl-set-duplicates-nll", "kind": "NLL", "source": "sql/ppl-set-duplicates"}
+{"domain": "sql", "family": "sql/ppl-integer-arithmetic", "id": "sql/ppl-integer-arithmetic-nll", "kind": "NLL", "source": "sql/ppl-integer-arithmetic"}
+{"domain": "sql", "family": "sql/ppl-cte-materialization", "id": "sql/ppl-cte-materialization-nll", "kind": "NLL", "source": "sql/ppl-cte-materialization"}
+{"domain": "sql", "family": "sql/ppl-views-dependencies", "id": "sql/ppl-views-dependencies-nll", "kind": "NLL", "source": "sql/ppl-views-dependencies"}
+{"domain": "sql", "family": "sql/ppl-left-pagination", "id": "sql/ppl-left-pagination-nll", "kind": "NLL", "source": "sql/ppl-left-pagination"}
+{"domain": "sql", "family": "sql/ppl-update-result", "id": "sql/ppl-update-result-nll", "kind": "NLL", "source": "sql/ppl-update-result"}
+{"domain": "sql", "family": "sql/ppl-statistical-skew", "id": "sql/ppl-statistical-skew-nll", "kind": "NLL", "source": "sql/ppl-statistical-skew"}
+{"domain": "documents", "family": "documents/ppl-wireless-club-letter", "id": "documents/ppl-wireless-club-letter-nll", "kind": "NLL", "source": "documents/ppl-wireless-club-letter"}
+{"domain": "documents", "family": "documents/ppl-meadow-trip-log", "id": "documents/ppl-meadow-trip-log-nll", "kind": "NLL", "source": "documents/ppl-meadow-trip-log"}
+{"domain": "documents", "family": "documents/ppl-canal-history", "id": "documents/ppl-canal-history-nll", "kind": "NLL", "source": "documents/ppl-canal-history"}
+{"domain": "documents", "family": "documents/ppl-bell-restoration", "id": "documents/ppl-bell-restoration-nll", "kind": "NLL", "source": "documents/ppl-bell-restoration"}
+{"domain": "documents", "family": "documents/ppl-town-map-change", "id": "documents/ppl-town-map-change-nll", "kind": "NLL", "source": "documents/ppl-town-map-change"}
+{"domain": "documents", "family": "documents/ppl-winter-roof", "id": "documents/ppl-winter-roof-nll", "kind": "NLL", "source": "documents/ppl-winter-roof"}
+{"domain": "documents", "family": "documents/ppl-luthier-apprentice", "id": "documents/ppl-luthier-apprentice-nll", "kind": "NLL", "source": "documents/ppl-luthier-apprentice"}
+{"domain": "documents", "family": "documents/ppl-linen-archive", "id": "documents/ppl-linen-archive-nll", "kind": "NLL", "source": "documents/ppl-linen-archive"}
+{"domain": "documents", "family": "documents/ppl-comet-sketch", "id": "documents/ppl-comet-sketch-nll", "kind": "NLL", "source": "documents/ppl-comet-sketch"}
+{"domain": "documents", "family": "documents/ppl-rail-cutting", "id": "documents/ppl-rail-cutting-nll", "kind": "NLL", "source": "documents/ppl-rail-cutting"}
+{"domain": "documents", "family": "documents/ppl-garden-letters", "id": "documents/ppl-garden-letters-nll", "kind": "NLL", "source": "documents/ppl-garden-letters"}
+{"domain": "documents", "family": "documents/ppl-lantern-craft", "id": "documents/ppl-lantern-craft-nll", "kind": "NLL", "source": "documents/ppl-lantern-craft"}
+{"domain": "documents", "family": "documents/ppl-traveller-sheets", "id": "documents/ppl-traveller-sheets-nll", "kind": "NLL", "source": "documents/ppl-traveller-sheets"}
+{"domain": "documents", "family": "documents/ppl-tide-notebook", "id": "documents/ppl-tide-notebook-nll", "kind": "NLL", "source": "documents/ppl-tide-notebook"}
+{"domain": "documents", "family": "documents/ppl-paint-fragments", "id": "documents/ppl-paint-fragments-nll", "kind": "NLL", "source": "documents/ppl-paint-fragments"}
+{"domain": "documents", "family": "documents/ppl-writing-slope", "id": "documents/ppl-writing-slope-nll", "kind": "NLL", "source": "documents/ppl-writing-slope"}
+{"domain": "documents", "family": "documents/ppl-glasswork", "id": "documents/ppl-glasswork-nll", "kind": "NLL", "source": "documents/ppl-glasswork"}
+{"domain": "documents", "family": "documents/ppl-cedar-study", "id": "documents/ppl-cedar-study-nll", "kind": "NLL", "source": "documents/ppl-cedar-study"}
+{"domain": "documents", "family": "documents/ppl-choir-visit", "id": "documents/ppl-choir-visit-nll", "kind": "NLL", "source": "documents/ppl-choir-visit"}
+{"domain": "documents", "family": "documents/ppl-drawbridge-record", "id": "documents/ppl-drawbridge-record-nll", "kind": "NLL", "source": "documents/ppl-drawbridge-record"}
+{"domain": "documents", "family": "documents/ppl-vernacular-glossary", "id": "documents/ppl-vernacular-glossary-nll", "kind": "NLL", "source": "documents/ppl-vernacular-glossary"}
+{"domain": "documents", "family": "documents/ppl-seam-repair", "id": "documents/ppl-seam-repair-nll", "kind": "NLL", "source": "documents/ppl-seam-repair"}
+{"domain": "documents", "family": "documents/ppl-hillside-school", "id": "documents/ppl-hillside-school-nll", "kind": "NLL", "source": "documents/ppl-hillside-school"}
+{"domain": "documents", "family": "documents/ppl-bicycle-postcard", "id": "documents/ppl-bicycle-postcard-nll", "kind": "NLL", "source": "documents/ppl-bicycle-postcard"}
+{"domain": "documents", "family": "documents/ppl-folding-stage", "id": "documents/ppl-folding-stage-nll", "kind": "NLL", "source": "documents/ppl-folding-stage"}
+{"choice_index": 2, "domain": "sql", "family": "chess_adjacent_games", "id": "xxi-sql-chess_adjacent_games-1-b1", "kind": "B1", "source": "sql/chess_adjacent_games"}
+{"choice_index": 0, "domain": "python", "family": "set_xor_ordered", "id": "xxi-python-set_xor_ordered-1-b1", "kind": "B1", "source": "python/set_xor_ordered"}
+{"choice_index": 2, "domain": "documents", "family": "ferry-timetable-revision", "id": "xxi-documents-ferry-timetable-revision-1-b1", "kind": "B1", "source": "documents/ferry-timetable-revision"}
+{"choice_index": 3, "domain": "sql", "family": "park_timestamp_expand", "id": "xxi-sql-park_timestamp_expand-1-b1", "kind": "B1", "source": "sql/park_timestamp_expand"}
+{"choice_index": 2, "domain": "python", "family": "split_limits", "id": "xxi-python-split_limits-1-b1", "kind": "B1", "source": "python/split_limits"}
+{"choice_index": 3, "domain": "documents", "family": "courthouse-reading-room", "id": "xxi-documents-courthouse-reading-room-1-b1", "kind": "B1", "source": "documents/courthouse-reading-room"}
+{"choice_index": 1, "domain": "sql", "family": "parcel_late_events", "id": "xxi-sql-parcel_late_events-1-b1", "kind": "B1", "source": "sql/parcel_late_events"}
+{"choice_index": 2, "domain": "python", "family": "rhs_tuple_swap", "id": "xxi-python-rhs_tuple_swap-1-b1", "kind": "B1", "source": "python/rhs_tuple_swap"}
+{"choice_index": 1, "domain": "documents", "family": "aquarium-care-card", "id": "xxi-documents-aquarium-care-card-1-b1", "kind": "B1", "source": "documents/aquarium-care-card"}
+{"choice_index": 3, "domain": "sql", "family": "harbor_peak_ties", "id": "xxi-sql-harbor_peak_ties-1-b1", "kind": "B1", "source": "sql/harbor_peak_ties"}
+{"choice_index": 0, "domain": "python", "family": "chain_comparison", "id": "xxi-python-chain_comparison-1-b1", "kind": "B1", "source": "python/chain_comparison"}
+{"choice_index": 2, "domain": "documents", "family": "catering-allergy-labels", "id": "xxi-documents-catering-allergy-labels-1-b1", "kind": "B1", "source": "documents/catering-allergy-labels"}
+{"choice_index": 0, "domain": "sql", "family": "orchard_intersection", "id": "xxi-sql-orchard_intersection-1-b1", "kind": "B1", "source": "sql/orchard_intersection"}
+{"choice_index": 3, "domain": "python", "family": "fstring_precision", "id": "xxi-python-fstring_precision-1-b1", "kind": "B1", "source": "python/fstring_precision"}
+{"choice_index": 2, "domain": "documents", "family": "exhibit-translation-brief", "id": "xxi-documents-exhibit-translation-brief-1-b1", "kind": "B1", "source": "documents/exhibit-translation-brief"}
+{"choice_index": 0, "domain": "sql", "family": "wind_union", "id": "xxi-sql-wind_union-1-b1", "kind": "B1", "source": "sql/wind_union"}
+{"choice_index": 3, "domain": "python", "family": "bool_operand_selection", "id": "xxi-python-bool_operand_selection-1-b1", "kind": "B1", "source": "python/bool_operand_selection"}
+{"choice_index": 2, "domain": "documents", "family": "library-exhibit-note", "id": "xxi-documents-library-exhibit-note-1-b1", "kind": "B1", "source": "documents/library-exhibit-note"}
+{"choice_index": 1, "domain": "sql", "family": "utility_above_mean", "id": "xxi-sql-utility_above_mean-1-b1", "kind": "B1", "source": "sql/utility_above_mean"}
+{"choice_index": 0, "domain": "python", "family": "enumerate_with_filter", "id": "xxi-python-enumerate_with_filter-1-b1", "kind": "B1", "source": "python/enumerate_with_filter"}
+{"choice_index": 0, "domain": "documents", "family": "garden-plot-handover", "id": "xxi-documents-garden-plot-handover-1-b1", "kind": "B1", "source": "documents/garden-plot-handover"}
+{"choice_index": 2, "domain": "sql", "family": "pool_running_sum", "id": "xxi-sql-pool_running_sum-1-b1", "kind": "B1", "source": "sql/pool_running_sum"}
+{"choice_index": 0, "domain": "python", "family": "range_reverse", "id": "xxi-python-range_reverse-1-b1", "kind": "B1", "source": "python/range_reverse"}
+{"choice_index": 1, "domain": "documents", "family": "busker-pitch-rotation", "id": "xxi-documents-busker-pitch-rotation-1-b1", "kind": "B1", "source": "documents/busker-pitch-rotation"}
+{"choice_index": 2, "domain": "sql", "family": "ferry_timeframe", "id": "xxi-sql-ferry_timeframe-1-b1", "kind": "B1", "source": "sql/ferry_timeframe"}
+{"choice_index": 0, "domain": "python", "family": "bytes_selected", "id": "xxi-python-bytes_selected-1-b1", "kind": "B1", "source": "python/bytes_selected"}
+{"choice_index": 0, "domain": "documents", "family": "school-kit-inventory", "id": "xxi-documents-school-kit-inventory-1-b1", "kind": "B1", "source": "documents/school-kit-inventory"}
+{"choice_index": 2, "domain": "sql", "family": "access_weighted_counts", "id": "xxi-sql-access_weighted_counts-1-b1", "kind": "B1", "source": "sql/access_weighted_counts"}
+{"choice_index": 2, "domain": "python", "family": "bisect_left_right", "id": "xxi-python-bisect_left_right-1-b1", "kind": "B1", "source": "python/bisect_left_right"}
+{"choice_index": 0, "domain": "documents", "family": "radio-studio-reservation", "id": "xxi-documents-radio-studio-reservation-1-b1", "kind": "B1", "source": "documents/radio-studio-reservation"}
+{"choice_index": 3, "domain": "sql", "family": "ice_bid_bands", "id": "xxi-sql-ice_bid_bands-1-b1", "kind": "B1", "source": "sql/ice_bid_bands"}
+{"choice_index": 3, "domain": "python", "family": "dict_union_overwrite", "id": "xxi-python-dict_union_overwrite-1-b1", "kind": "B1", "source": "python/dict_union_overwrite"}
+{"choice_index": 2, "domain": "documents", "family": "event-lost-property", "id": "xxi-documents-event-lost-property-1-b1", "kind": "B1", "source": "documents/event-lost-property"}
+{"choice_index": 0, "domain": "sql", "family": "book_invoice_join", "id": "xxi-sql-book_invoice_join-1-b1", "kind": "B1", "source": "sql/book_invoice_join"}
+{"choice_index": 2, "domain": "python", "family": "floor_and_mod_negative", "id": "xxi-python-floor_and_mod_negative-1-b1", "kind": "B1", "source": "python/floor_and_mod_negative"}
+{"choice_index": 3, "domain": "documents", "family": "kiln-shift-note", "id": "xxi-documents-kiln-shift-note-1-b1", "kind": "B1", "source": "documents/kiln-shift-note"}
+{"choice_index": 1, "domain": "sql", "family": "shipping_dense_rank", "id": "xxi-sql-shipping_dense_rank-1-b1", "kind": "B1", "source": "sql/shipping_dense_rank"}
+{"choice_index": 3, "domain": "python", "family": "counter_tie", "id": "xxi-python-counter_tie-1-b1", "kind": "B1", "source": "python/counter_tie"}
+{"choice_index": 0, "domain": "documents", "family": "maintenance-restart-sheet", "id": "xxi-documents-maintenance-restart-sheet-1-b1", "kind": "B1", "source": "documents/maintenance-restart-sheet"}
+{"choice_index": 1, "domain": "sql", "family": "market_deep_discount", "id": "xxi-sql-market_deep_discount-1-b1", "kind": "B1", "source": "sql/market_deep_discount"}
+{"choice_index": 3, "domain": "python", "family": "stable_sort_records", "id": "xxi-python-stable_sort_records-1-b1", "kind": "B1", "source": "python/stable_sort_records"}
+{"choice_index": 3, "domain": "documents", "family": "dispatch-weather-note", "id": "xxi-documents-dispatch-weather-note-1-b1", "kind": "B1", "source": "documents/dispatch-weather-note"}
+{"choice_index": 3, "domain": "sql", "family": "music_smallest_pair", "id": "xxi-sql-music_smallest_pair-1-b1", "kind": "B1", "source": "sql/music_smallest_pair"}
+{"choice_index": 1, "domain": "python", "family": "loop_else_break", "id": "xxi-python-loop_else_break-1-b1", "kind": "B1", "source": "python/loop_else_break"}
+{"choice_index": 1, "domain": "documents", "family": "storage-pallet-map", "id": "xxi-documents-storage-pallet-map-1-b1", "kind": "B1", "source": "documents/storage-pallet-map"}
+{"choice_index": 3, "domain": "sql", "family": "meal_payable_floor", "id": "xxi-sql-meal_payable_floor-1-b1", "kind": "B1", "source": "sql/meal_payable_floor"}
+{"choice_index": 3, "domain": "python", "family": "partition_separator", "id": "xxi-python-partition_separator-1-b1", "kind": "B1", "source": "python/partition_separator"}
+{"choice_index": 1, "domain": "documents", "family": "local-race-route", "id": "xxi-documents-local-race-route-1-b1", "kind": "B1", "source": "documents/local-race-route"}
+{"choice_index": 1, "domain": "sql", "family": "theatre_booking_ratio", "id": "xxi-sql-theatre_booking_ratio-1-b1", "kind": "B1", "source": "sql/theatre_booking_ratio"}
+{"choice_index": 2, "domain": "python", "family": "list_slice_assignment", "id": "xxi-python-list_slice_assignment-1-b1", "kind": "B1", "source": "python/list_slice_assignment"}
+{"choice_index": 0, "domain": "documents", "family": "parcel-forwarding-memo", "id": "xxi-documents-parcel-forwarding-memo-1-b1", "kind": "B1", "source": "documents/parcel-forwarding-memo"}
+{"choice_index": 0, "domain": "sql", "family": "field_station_window", "id": "xxi-sql-field_station_window-1-b1", "kind": "B1", "source": "sql/field_station_window"}
+{"choice_index": 1, "domain": "python", "family": "rest_unpacking", "id": "xxi-python-rest_unpacking-1-b1", "kind": "B1", "source": "python/rest_unpacking"}
+{"choice_index": 3, "domain": "documents", "family": "market-permit-register", "id": "xxi-documents-market-permit-register-1-b1", "kind": "B1", "source": "documents/market-permit-register"}
+{"choice_index": 3, "domain": "sql", "family": "badge_text_match", "id": "xxi-sql-badge_text_match-1-b1", "kind": "B1", "source": "sql/badge_text_match"}
+{"choice_index": 2, "domain": "python", "family": "zip_shortest", "id": "xxi-python-zip_shortest-1-b1", "kind": "B1", "source": "python/zip_shortest"}
+{"choice_index": 0, "domain": "documents", "family": "tool-checkout-ledger", "id": "xxi-documents-tool-checkout-ledger-1-b1", "kind": "B1", "source": "documents/tool-checkout-ledger"}
+{"choice_index": 3, "domain": "sql", "family": "rental_absence", "id": "xxi-sql-rental_absence-1-b1", "kind": "B1", "source": "sql/rental_absence"}
+{"choice_index": 1, "domain": "python", "family": "negative_find", "id": "xxi-python-negative_find-1-b1", "kind": "B1", "source": "python/negative_find"}
+{"choice_index": 3, "domain": "documents", "family": "rehearsal-call-sheet", "id": "xxi-documents-rehearsal-call-sheet-1-b1", "kind": "B1", "source": "documents/rehearsal-call-sheet"}
+{"choice_index": 1, "domain": "sql", "family": "clinic_result_catalog", "id": "xxi-sql-clinic_result_catalog-1-b1", "kind": "B1", "source": "sql/clinic_result_catalog"}
+{"choice_index": 1, "domain": "python", "family": "dict_last_value", "id": "xxi-python-dict_last_value-1-b1", "kind": "B1", "source": "python/dict_last_value"}
+{"choice_index": 1, "domain": "documents", "family": "festival-ticket-swap", "id": "xxi-documents-festival-ticket-swap-1-b1", "kind": "B1", "source": "documents/festival-ticket-swap"}
+{"choice_index": 2, "domain": "sql", "family": "supply_duplicate_sku", "id": "xxi-sql-supply_duplicate_sku-1-b1", "kind": "B1", "source": "sql/supply_duplicate_sku"}
+{"choice_index": 1, "domain": "python", "family": "stride_tail", "id": "xxi-python-stride_tail-1-b1", "kind": "B1", "source": "python/stride_tail"}
+{"choice_index": 1, "domain": "documents", "family": "printing-room-revision", "id": "xxi-documents-printing-room-revision-1-b1", "kind": "B1", "source": "documents/printing-room-revision"}
+{"choice_index": 0, "domain": "sql", "family": "parts_snapshot", "id": "xxi-sql-parts_snapshot-1-b1", "kind": "B1", "source": "sql/parts_snapshot"}
+{"choice_index": 3, "domain": "python", "family": "aliased_nested_list", "id": "xxi-python-aliased_nested_list-1-b1", "kind": "B1", "source": "python/aliased_nested_list"}
+{"choice_index": 2, "domain": "documents", "family": "repair-parts-delivery", "id": "xxi-documents-repair-parts-delivery-1-b1", "kind": "B1", "source": "documents/repair-parts-delivery"}
+{"choice_index": 2, "domain": "sql", "family": "trail_status_null", "id": "xxi-sql-trail_status_null-1-b1", "kind": "B1", "source": "sql/trail_status_null"}
+{"choice_index": 1, "domain": "python", "family": "defaultdict_grouping", "id": "xxi-python-defaultdict_grouping-1-b1", "kind": "B1", "source": "python/defaultdict_grouping"}
+{"choice_index": 3, "domain": "documents", "family": "appliance-return-policy", "id": "xxi-documents-appliance-return-policy-1-b1", "kind": "B1", "source": "documents/appliance-return-policy"}
+{"choice_index": 0, "domain": "sql", "family": "museum_range_group", "id": "xxi-sql-museum_range_group-1-b1", "kind": "B1", "source": "sql/museum_range_group"}
+{"choice_index": 0, "domain": "python", "family": "dict_pop_default", "id": "xxi-python-dict_pop_default-1-b1", "kind": "B1", "source": "python/dict_pop_default"}
+{"choice_index": 3, "domain": "documents", "family": "coop-sorting-instructions", "id": "xxi-documents-coop-sorting-instructions-1-b1", "kind": "B1", "source": "documents/coop-sorting-instructions"}

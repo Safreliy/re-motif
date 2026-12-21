@@ -1,0 +1,96 @@
+{
+  "comparison": "descriptive median by arm; use whole-prefix paired estimates for inference",
+  "contexts": {
+    "dp6": {
+      "256": {
+        "median_decode_tps": 2.646002049674957,
+        "median_p50_step_ms": 334.00089263916016,
+        "median_p95_step_ms": 564.1137771606445,
+        "median_prefill_s": 0.7525091499992413,
+        "median_ttft_s": 0.763168149998819,
+        "real_eos_count": 0,
+        "real_token_limit_count": 6,
+        "samples": 6
+      },
+      "2048": {
+        "median_decode_tps": 2.754588745887562,
+        "median_p50_step_ms": 329.27392578125,
+        "median_p95_step_ms": 554.6501235961914,
+        "median_prefill_s": 5.923319500001526,
+        "median_ttft_s": 5.9338177499994345,
+        "real_eos_count": 0,
+        "real_token_limit_count": 6,
+        "samples": 6
+      },
+      "8192": {
+        "median_decode_tps": 2.7058845222024273,
+        "median_p50_step_ms": 334.0229034423828,
+        "median_p95_step_ms": 559.0397644042969,
+        "median_prefill_s": 24.28894500000024,
+        "median_ttft_s": 24.299369849995855,
+        "real_eos_count": 0,
+        "real_token_limit_count": 6,
+        "samples": 6
+      }
+    },
+    "shared2001": {
+      "256": {
+        "median_decode_tps": 2.5839584213706304,
+        "median_p50_step_ms": 340.6095275878906,
+        "median_p95_step_ms": 582.6996154785156,
+        "median_prefill_s": 0.7681730000003881,
+        "median_ttft_s": 0.7786706999977469,
+        "real_eos_count": 0,
+        "real_token_limit_count": 6,
+        "samples": 6
+      },
+      "2048": {
+        "median_decode_tps": 2.6027894982785655,
+        "median_p50_step_ms": 333.05342864990234,
+        "median_p95_step_ms": 577.692024230957,
+        "median_prefill_s": 6.205480550001084,
+        "median_ttft_s": 6.215998149997176,
+        "real_eos_count": 0,
+        "real_token_limit_count": 6,
+        "samples": 6
+      },
+      "8192": {
+        "median_decode_tps": 2.746219662297457,
+        "median_p50_step_ms": 336.39456939697266,
+        "median_p95_step_ms": 564.6165161132812,
+        "median_prefill_s": 24.05499740000232,
+        "median_ttft_s": 24.06541294999988,
+        "real_eos_count": 0,
+        "real_token_limit_count": 6,
+        "samples": 6
+      }
+    }
+  },
+  "job_seconds": 8754.889999999992,
+  "payload_sha256": {
+    "events": "d33121e8590fae1bfd11344f1d5c286d218c5a279dc13d64d47cd030dd58b15d",
+    "integrity": "b1b14a6b998884eb9f7ca56de1bd63db534f7e764af4bc193a085e66e8f03024",
+    "prefixes": "23bf87f3bb4c6505469d615677877819ba35300da386ec7d9cbac8b442d80cbe",
+    "receipts": "b559e24dfaf0fddf434a277c8e242e5693e507fb023fe33ade0e2fe715eca3da",
+    "telemetry": "99c338259605b25bebcf50b22118bc8cccbe5e55d474a6f602e9456afa4cab11"
+  },
+  "slot_count": 12,
+  "snapshot": {
+    "bytes": 487270,
+    "path": "E:/MosaicXXI/tmp/run03-speed-20261220T214040.597388Z.zip",
+    "payload_bytes": 4771959,
+    "sha256": "3989fba02b43c6dbc21e9e7bbe42a99829e589ad9b99cd18ac4f59156fb97a22",
+    "skipped_logs": []
+  },
+  "telemetry": {
+    "compressed_bytes": 129088,
+    "compressed_sha256": "1b595370d8fa1aabf751d83e1188f02ec9921a9c4886bdbc8e1dd9f24c7b1d14",
+    "sources": [
+      {
+        "bytes": 2989105,
+        "name": "telemetry-20261220T1913338479281Z.jsonl",
+        "sha256": "5a9a7773ddbd492e9677be20ed760a174605042896d12146d72b10a1d2f12d9c"
+      }
+    ]
+  }
+}

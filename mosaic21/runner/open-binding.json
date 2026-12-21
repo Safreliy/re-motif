@@ -1,0 +1,51 @@
+{
+  "xx_inputs": {
+    "mosaic20/a/bank.py": "a88594bfacc1d8f9769c6f809e4f7af3b90a8f9e64905890e8ea47a7c9e9df0b",
+    "mosaic20/a/hybrid.py": "9d4f59cf8080b3738793e09e5bc4de3958ff7255edba888d78f48651ddaafead",
+    "mosaic20/controls/local.py": "9ab42495c4f63c91d17372c31eec7461b32a4c865f0fdf4f38f2676248a7d51b",
+    "mosaic20/controls/stream.py": "28c88c0166ed64626b48cc9ce4aaf674859c9de8ca5abcaeabd97c1640355a92",
+    "mosaic20/d/bench.py": "893d80ca553dbbcafb4dfba1cdff5c3dbe629eff5d184c70371b1905391d2c25",
+    "mosaic20/d/dp6_protected.json": "d417d27bf086a48e384d6bb2aa339b062bed1c42ca797832f31fc595ca3ec706",
+    "mosaic20/d/final_a_v2.py": "aec857034d4870c8b18c4b14fab2aaee8a410cd19eb2e97d97ae194e59f4ab32",
+    "mosaic20/d/heldout.py": "dc936702984aba939672c07d18e688ca31459bd39db7912d2b6bb70bcf7509e8",
+    "mosaic20/d/hot.py": "6b4a1f91c8fa8b5e4c393f1cc64b72d7da995d041efcaa74dcb7450a739f7e44",
+    "mosaic20/d/jointdev.py": "bcf1451479856a91a6f31944864ff28960d84e5d5c3c756750475441d3dadb06",
+    "mosaic20/d/plan.py": "947ba9c1ce219f0a18709d572ff4f5890af662bf26fbb336d8bd69af1c6e26c8",
+    "mosaic20/d/profile_a.py": "d929747cea508e2546425aa759483c33d2ea9d3f8e9e3d4ebf81a6d1b2ee0741",
+    "mosaic20/d/sensitivity.py": "8aa9d9aaa7fc14a054869e2e4bf6221b23599b54ff31696985a927a9d466f86b",
+    "mosaic20/teacher/branches.py": "20bb59a82a28459f1a81583ea3579e571a97277c724ea89bec1b17a3c0c31555",
+    "mosaic20/teacher/evaluate.py": "a6d65bed63ecaef6305a49437d1ea3d01517eca34e6396bec61d4693ed38a9ce",
+    "summaries/d_local.jsonl": "2365e690294c5af3188c3b621c04bc6ac78b4918f245c1dd694c294ca4a31a72",
+    "summaries/d_rank.json": "f679ec8a5fce45c9cb031bc48ccc0ee60fcc99ea19e702f257a670dd76522aea",
+    "data/train.jsonl": "a2dcbebb9823d4ad7cb4b2d6c2a836ee3b9415847034a4f5ab9d295f2d443620"
+  },
+  "tokenizer_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+  "dev_sha256": "3d67e110237436f921a39f135633c7bef7f2103ba4e55f165d3de3cfcc6c77ff",
+  "tasks_dev_sha256": "c7011988d37b2540a8f770de04d345aad5b1f9348ceebdf47773898a1b695cce",
+  "profiles": {
+    "dp6": {
+      "recipe": "mosaic20/d/profiles/dp6_dd5.json",
+      "sha256": "dc94f8151531b76a0deae7ae37ebe6995b63b9b5f07c20bcdea652accf57b173",
+      "dev": {
+        "file": "r34_dp6dd5.dev.jsonl",
+        "sha256": "1d17e88239c49c4dd7aea956de0a653bdf6e8be8b3e58bf55d459fe14d8bff0c"
+      },
+      "tasks_dev": {
+        "file": "r34_dp6dd5.tasks_dev.jsonl",
+        "sha256": "55232060416565884e0e223e62e4aef45b15f5e6f1d0fc5b37f91b3e13c26504"
+      }
+    },
+    "shared2001": {
+      "recipe": "mosaic20/d/profiles/dd5j16_shared_2001.json",
+      "sha256": "7607ceeaff443747a7274427bc6b9f6a1ea469b616800ff7f9f5caf721ca4141",
+      "dev": {
+        "file": "r38_dd5shared2001.dev.jsonl",
+        "sha256": "e960cb2f2508964640d2ceba3996a8aaede606f81c7a7949c9b5bb92789402f3"
+      },
+      "tasks_dev": {
+        "file": "r38_dd5shared2001.tasks_dev.jsonl",
+        "sha256": "0505bb21c8f27699070838b665797c5a44b899cac455ea9c026713e0ffb42154"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "descriptive diagnostic frozen before held-out opening, only run after H1 results are sealed",
+  "rule_source": "replay_pilot.py after RUN-02, Conductor #5769 with #5770 scope clarification",
+  "script_sha256": "84f70a43fe1678fa68dbe44afa93dcfa70e0e831ca18faa6c94da94c54f4f366",
+  "primary_scorer_sha256": "251dd1a09da86ef5543ec2f6922a0aa0785aff68d317b5099e13a6d8c3058510",
+  "protocol_sha256": "22d1a6facd25158fdd7d985dc58f4430220d9a020a512c32aa124466401686c3",
+  "heldout_references_sha256": "29a5d177477aacaf9e5865946095a023357ae2efb7c781793ebede6c6ee8c2c3",
+  "rule": [
+    "Apply to every aligned task and both fixed raw arms after sealing H1. Preserve each corresponding full-answer score.",
+    "On timeout or error both scores are zero. With status ok and EOS/token_limit, split into lines, discard blank lines, strip surrounding whitespace.",
+    "Score exactly the first nonempty line even if it is the only line or the full answer is already correct. No nonempty line scores zero; do not inspect later lines for correctness.",
+    "SQL and Python candidates are passed unchanged to the original scorer.",
+    "Documents only: remove the literal case-sensitive Page prefix and whitespace when followed only by uppercase ASCII A-Z and digits with optional final period. Then remove at most one final period.",
+    "Report full and first-line outcomes separately for every aligned task plus both directions of disagreement. Do not select the better outcome or regenerate. H1 uses the full-answer score only."
+  ]
+}

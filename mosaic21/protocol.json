@@ -1,0 +1,272 @@
+{
+  "id": "MOSAIC-XXI",
+  "schema": 1,
+  "based_on": [
+    "Conductor #5760",
+    "#5761",
+    "RUN-01",
+    "Conductor #13601",
+    "Conductor #13605"
+  ],
+  "hypothesis": {
+    "id": "H1",
+    "statement": "При одном бюджете greedy J30 dd5 joint16 shared 2001 превосходит DP6 m8 dd5 по макро-доле правильных свободно сгенерированных ответов XXI.",
+    "direction": "shared_minus_dp6_positive",
+    "success": "lower_95_percent_bound_strictly_above_zero",
+    "primary_pair": [
+      "shared2001",
+      "dp6_dd5"
+    ],
+    "negative_control": "frozen2001"
+  },
+  "scope": {
+    "teacher": {
+      "id": "Qwen/Qwen4-35B-A3B-FP8",
+      "revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+      "role": "quality_reference",
+      "placement": "Declare and audit exact weights, loading device and CPU/GPU/offload separately. Never include a different profile in the speed pair."
+    },
+    "candidate": "J30 dd5 joint16 shared, 30 single-channel SwiGLU blocks per layer, joint training of final 16 layers",
+    "ordinary_control": "DP6 m8 dd5, seed=null, deterministic and paired unchanged with each candidate seed",
+    "profile": "Identical dd5 nonrouted CUDA weights and runtime, matched total bytes including bank/indices, no CPU PLE in CUDA claims",
+    "ablation_pairs_XXI": [
+      [
+        "shared2001",
+        "private2001"
+      ],
+      [
+        "shared2001",
+        "owner2001"
+      ],
+      [
+        "shared2001",
+        "frozen2001"
+      ]
+    ],
+    "ablation_requirements": "Verify active sharing, multiple experts contributing gradients, byte accounting, training budget and stop. Report unmatched optimization budgets; do not identify their effect as composition.",
+    "availability_control": "Optional strong existing practical quantization, prospectively pinned before any test, reported separately if engine differs.",
+    "prohibited": [
+      "Architecture/kernel development",
+      "Tuning on held-out data",
+      "Substitution of quantization profiles",
+      "Unmarked retraining",
+      "Resuming, modifying or duplicating the XX queue",
+      "Uploading materials or using remote code",
+      "Push"
+    ]
+  },
+  "versions": {
+    "base_commit": "cd6979020c460df1a6011df7be2501df5c42b289",
+    "base_evidence": "docs/audit/evidence/qwen",
+    "xx_run": "b476b238-103e-4d20-92f2-0515d2f853dc",
+    "archive": "context/files/xx-source-b476b238.zip",
+    "archive_sha256": "43354e67c9a30b709045b7e57e2ff940a74d47831f90a9b340d4538d2788f504",
+    "xx_source_commits": {
+      "ops": "2f2b89b98614b47d4d102aca885a2b1c73f03d59",
+      "teacher": "a2c27796846125b246b6ad85c91639a20d413966",
+      "a": "cb8383614ce02772e7a24ec5be8417722d4809ed",
+      "b": "cb9b93feffbe175f4b65413242a22dd658004dea",
+      "c": "e35502eaf33747d526a9b82ee5ac657a3bc6976d",
+      "d": "bb5c20d75979b8d6d6ee34ba8001c3c088fb599f",
+      "controls": "1307ae07fbde8f3309106ef09e6e50cf378c37e0",
+      "audit": "8d85084472c148343c84ad7b2b11ecb434754ac6",
+      "integration": "1709af1b49feff5f0f3c0787f27d16e6978417f7"
+    },
+    "archive_member_sha256": {
+      "sources.json": "011e7b3e8ef71a86e5d471e21b1e7eaafdf9b5cf0f6e9c693d92f667384a4de9",
+      "mosaic20/audit/PROTOCOL.md": "d7d5b88a84863d6ce3c6904fe2b1ca9eddab55a5d362a300007ca30ebe953a49",
+      "mosaic20/audit/RESUME.md": "ba668b22ce888563bd7eba2aba25a1ce08430aa89ed9cbe893cc600a7cb65132",
+      "mosaic20/d/LOCK.md": "59b2f4d0d99d17b3bd079b2b776ccb73f0a6b11310d410ca1e559888d5c5cf44",
+      "mosaic20/d/lock/commands.json": "fc587b4e79d8979e227a5c85603c7843e421f2df6737caa8c92625683a8ac0b9",
+      "mosaic20/d/lock/banks.sha256": "9400d2bad0aa79ad425fb4c1cc2be15e1ac15e185461bfd10aa8295340f63083",
+      "mosaic20/d/lock/host.sha256": "7002bde704aae8e0848145c4bb144ab91191ebf396505947bf81ebd50f778f1c",
+      "mosaic20/teacher/evaluate.py": "a6d65bed63ecaef6305a49437d1ea3d01517eca34e6396bec61d4693ed38a9ce",
+      "mosaic20/teacher/teacher_binding.json": "aa974d1ab14d75e3a316106ad49f07e553ec8f6d1fa9b64b70de396dcd135ca5",
+      "mosaic20/ops/HANDOFF.md": "ad7577fcb47900c1b900dd7a6cd941e9b4df0f7c73d955ad2763f1d541c18890",
+      "mosaic20/d/gen38.py": "21871e286316139c40f1f64ee594433b419ea429347134445698a58a71651655",
+      "mosaic20/d/profile_a.py": "d929747cea508e2546425aa759483c33d2ea9d3f8e9e3d4ebf81a6d1b2ee0741",
+      "mosaic20/d/lock/dp6.json": "e04658bdafefecec75e948341e8c754773291d3a66190ce5f27aaee9f16f2163",
+      "mosaic20/d/lock/shared2001.json": "260089270c2e99197fecec648482b34d66ccb131104aab6207c0c218cdb6e1b4",
+      "mosaic20/d/lock/shared2002.json": "adaf2a4237e38f0b98117d6c172e38537b22aeef0d17a878bafabfba977d64ab",
+      "mosaic20/d/lock/shared2003.json": "65e547eab06afc5aebbf9270b0896ae9d18a50a124ffa309ea43bdf94322c1b8",
+      "mosaic20/d/lock/private2001.json": "12d786caf4e6be236e8a2d45d09391a2dab01462b5c14393a7242eccb0c9f137",
+      "mosaic20/d/lock/private2002.json": "015c13adc89b4bdec05b20bb0ccf31d5cfbe48caf430d9c84b358374d153ebc9",
+      "mosaic20/d/lock/private2003.json": "15ad7a3381d1330ce03423e0d2fc03e942dd71ee7f88437f4fb5d4a0d48ab057",
+      "mosaic20/d/lock/owner2001.json": "44e7d33b088f8d6c41e22fe8cfa574ea0fda8910ef296c8ca27f1b6283b29b13",
+      "mosaic20/d/lock/owner2002.json": "7c9b46b70ae31c684f3da4d5c28380edac655d56ce3be79dc38aa00cdf4ddb89",
+      "mosaic20/d/lock/owner2003.json": "40ef795a9cce7cf1524cbed221aa773545b5898fc63dc0d9d5b0ec26e9255e80",
+      "mosaic20/d/lock/frozen2001.json": "046fa4add2fb6dfd509158194461efa033c8351de5f584b076dd88a5df8ecbfb",
+      "mosaic20/d/lock/frozen2002.json": "ac74bd1b3a385586d80d9b55d37d2342f06b28cebef2db59650814752f1aa6f4",
+      "mosaic20/d/lock/frozen2003.json": "18cef9cf5a5fa771f72e1f15218b5a4ab02fcfd622591927257e0afa835a0177",
+      "mosaic20/d/lock/off2001.json": "e9090461f3b0afdf59ad4c3c15d998d29d0315c86bc89f27d9a1859cf53fe98e",
+      "mosaic20/d/lock/off2002.json": "c7fb78accc032a98287fbe80ed4fa7bd3ebd5a53491a2d713538e6cd0cdf31e2",
+      "mosaic20/d/lock/off2003.json": "e0c1dcaab0635af07418e23c84b655d477e26f9117feb155c441284af15ea1a8",
+      "mosaic20/d/lock/zero2001.json": "8438fd7f7054c509226d0bc9a06d3206a0e6f151f8c08300190e2e90e2ac95d1",
+      "mosaic20/d/lock/zero2002.json": "135caba4d3fee6765840f8796a7e293ef8933a427e74ed4e624b081c53138376",
+      "mosaic20/d/lock/zero2003.json": "1236573443bc90ff0267180476f2f1e4e75a4cb39e38f7a5efed37dd482d7236",
+      "mosaic20/d/lock/perm2001.json": "085c13c2f7ea7a198a90a060c37930713271b2aef025974c301b2069f0644683",
+      "mosaic20/d/lock/perm2002.json": "d6f4013fde549fd1f9d29dbec9e26999d356ef30a3df100ddf86aee35e5e5bd3",
+      "mosaic20/d/lock/perm2003.json": "3865e0ef6a7e81824e39f39decef20378e21fccf16e0d817bffaa0863439f980"
+    },
+    "binding_status": "Local byte hashes only. Runtime dependency, model, tokenizer, profile, recipe, all banks and artifact hashes must pass independent binding. A separate immutable launch manifest binds exact code/commands/versions/model bytes/data and is required before each admission.",
+    "open_artifact_sha256": {
+      "mosaic20/d/profiles/dp6_dd5.json": "dc94f8151531b76a0deae7ae37ebe6995b63b9b5f07c20bcdea652accf57b173",
+      "mosaic20/d/profiles/dd5j16_shared_2001.json": "7607ceeaff443747a7274427bc6b9f6a1ea469b616800ff7f9f5caf721ca4141",
+      "mosaic20/d/dp6_protected.json": "d417d27bf086a48e384d6bb2aa339b062bed1c42ca797832f31fc595ca3ec706",
+      "mosaic20/d/bench.py": "893d80ca553dbbcafb4dfba1cdff5c3dbe629eff5d184c70371b1905391d2c25",
+      "mosaic20/d/jointdev.py": "bcf1451479856a91a6f31944864ff28960d84e5d5c3c756750475441d3dadb06",
+      "mosaic20/d/final_a.py": "aec857034d4870c8b18c4b14fab2aaee8a410cd19eb2e97d97ae194e59f4ab32",
+      "E:/MosaicXIX/model/tokenizer.json": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+    }
+  },
+  "gates": {
+    "smoke": "Conductor approval, independent runtime input/provenance/safety checks. Open validation only. Compare exact prompt token SHA/ordering and B1 logits/argmax with historical profile-matched references or flag missing. No model run before approval.",
+    "main": "Independent approval of model binding, split/dedup, exact scorer and result schema, power/ETA, fixed evaluation rows/order, SHA256 and exact commands in separate frozen launch manifest. Default closed.",
+    "acceptance": "Independent replay of scoring/statistics and artifact integrity; reconcile all failures, memory/deadline and process stop. Per hypothesis: proved / not confirmed / insufficient data."
+  },
+  "design": {
+    "splits": {
+      "train": "Existing frozen recipes only. If unavoidable, exact marked reproduction after a separate approval.",
+      "open": "Previously open XIX/XX dev is eligible for smoke only. Include new open examples for speed/ETA. The XX 480 dev observations never confirm XXI quality.",
+      "legacy_confirmatory": "Excluded by Conductor #13601. Keep XX reserve unopened and queue unchanged; do not run the legacy series in XXI. Original preregistration is retained as provenance.",
+      "xxi_confirmatory": "New tasks, held out from candidate selection and development. Audit whole-source/family/database dedup with all XIX/XX/train/dev and within XXI before tokenization and score. Freeze per-source provenance, ordered prompts, reference/scorer hashes and tokenizer token SHA before inference. No test tuning."
+    },
+    "domains": [
+      "sql",
+      "python",
+      "documents"
+    ],
+    "domain_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "unit": "Same task across models, resample entire independent source clusters separately inside each domain, reuse draws across models and seeds. Seeds are not independent sources.",
+    "bootstrap": {
+      "replicates": 20000,
+      "seed": 20261220,
+      "confidence": 0.95,
+      "interval": "percentile, linear interpolation"
+    },
+    "n": {
+      "target_per_domain": 100,
+      "allocation": "Equal task counts across domains from deterministic sealed ordering, independent source coverage before adding more tasks from the same source. Publish realized tasks and clusters per domain.",
+      "rule": "Use only open smoke, including continuous/deadline-eligible wall seconds per task from same profiles and measured model loading. Estimate each domain/model with the conservative p90 or sample max when fewer than 10 pilot timings. Before any test outcome, reserve speed/stop/verification time and 20% slack for remaining capacity. For each domain choose common balanced N = min(target, per-domain count of eligible sealed tasks, floor(usable_seconds / sum of the three domains’ per-task cost across scheduled paired models))). Prefer complete A/DP6 to additional XXI seeds; fix staged optional contrasts from the same manifest using only throughput/coverage, never score or answer. Freeze N, sources, task prefix and order before opening.",
+      "power": "From open smoke compute task discordance and source-cluster variability by domain. Before opening publish detectable effect at 80% power, normal approximation (1.96+0.842) times macro cluster SE, including sensitivity for uncertain discordance/source ICC. With fewer than 100 per domain or weak source coverage flag reduced precision. Insufficient projected overlap or zero feasible N blocks confirmation."
+    }
+  },
+  "evaluation": {
+    "generation": {
+      "language": "English",
+      "template": "Plain text instructions, domain task and Answer: final line, exact UTF-8 bytes pinned before main gate. No reference in prompt.",
+      "batch": 1,
+      "greedy": true,
+      "attempts": 1,
+      "max_new_tokens": {
+        "sql": 128,
+        "python": 64,
+        "documents": 64
+      },
+      "max_prompt_tokens": 2048,
+      "input_length_policy": "Manifest/auditor rejects oversize prompts before opening; no truncation.",
+      "special_token_policy": "No BOS injection, tokenizer files and model EOS/turn terminator IDs pinned locally; remove only terminating EOS from the delivered text, record token IDs and stop reason. Greedy argmax uses unchanged vocabulary ordering.",
+      "task_failures": "Invalid output, empty, refusals, truncation by timeout and execution errors count 0. Captured token-limit outputs may be scored if complete and correct. Infrastructure interruptions resume the same manifest and do not duplicate completed rows. Unevaluated pairs block a confirmatory claim."
+    },
+    "scoring": {
+      "sql": "Read-only SQLite, one statement, allowlisted authorizer, bounded VM steps/time/rows/length, compare typed result rows with duplicate multiplicity or exact sequence only when ordering required. Score on frozen fixtures verified against reference queries.",
+      "python": "Use statically checkable Python output/completion without executing any generated code unless separately verified isolated no-network/no-resource sandbox is available before freeze.",
+      "documents": "Exact match to pinned accepted answers after Unicode NFC, outer whitespace trim and task-declared normalization.",
+      "nll": "Report per-domain NLL/PPL on frozen independent text and matching tokenization in all models with counts and separate seed-wise metrics. Preserve original XX criterion separately.",
+      "forced_choice": "Report separately using frozen option order and B1 scores. Does not substitute for free generation."
+    },
+    "secondary": {
+      "teacher_accuracy_noninferiority": {
+        "margin_pp": -2,
+        "rule": "Lower paired 95% bound above -2 pp overall and show each domain separately."
+      },
+      "teacher_ppl": {
+        "margin_pct_each_domain": 3,
+        "rule": "Show point and paired 95% interval per domain, require upper bound at most +3% in every domain."
+      },
+      "composition": "Compare with matched trained private, owner and frozen. Interpret separately from practical performance."
+    }
+  },
+  "speed": {
+    "pair": [
+      "shared2001",
+      "dp6_dd5"
+    ],
+    "profile": "Full CUDA, same engine, B1, same context/token IDs, chunk size and memory budget, physical residency independently checked.",
+    "prefix_lengths": [
+      256,
+      2048,
+      8192
+    ],
+    "prefixes_per_length": 3,
+    "ordering": "ABBA within each matched prefix block; balance starting arm using alternate BAAB blocks. Warm up each profile/context excluding startup.",
+    "fixed_decode_steps": 256,
+    "separate_real_eos": true,
+    "metrics": [
+      "TTFT",
+      "prefill",
+      "decode_tokens_per_sec",
+      "p50/p95 token latency",
+      "CUDA peak allocated/reserved",
+      "KV bytes",
+      "WDDM shared/dedicated and sampling cadence",
+      "failures",
+      "energy when telemetry available",
+      "total on-disk bytes, weights, bank, indices, runtime payload"
+    ],
+    "exclude_from_timed_phases": [
+      "loading",
+      "compilation",
+      "CPU PLE",
+      "offload"
+    ],
+    "criterion": {
+      "decode_target_pct": 10,
+      "decode_lower_95_above_pct": 0,
+      "max_ttft_upper_95_pct": 5,
+      "max_quality_loss_lower_95_pp": -2,
+      "rule": "Report each length; if quality, TTFT or physical/runtime comparability is unresolved, record speed applicability as insufficient. Paired 20k bootstrap of independent prefix blocks by length. Report absolute and relative measurements."
+    }
+  },
+  "budget": {
+    "hours": 24,
+    "prep_hours_target": [
+      1,
+      2
+    ],
+    "experiment_hours_target": [
+      19,
+      21
+    ],
+    "report_reserve_seconds": 3600,
+    "hard_gpu_stop_utc": "2026-12-21T17:10:33Z",
+    "queue_latest_stop_utc": "2026-12-21T16:10:33Z",
+    "minimum_E_free_bytes": 12884901888,
+    "mirror_max_bytes": 200000000,
+    "execution": "Sole SSH operator codex-1. Witness live PID/lock on transfer. No overlap with active XX; let it finish, no restarting inert monitor. Autonomous watchdog, atomic records/resume, checkpoint and stop admissions on user stop. Only E:\\MosaicXXI writable, verify no reparse and disk headroom; E:\\MosaicXIX and E:\\MosaicXX read-only. D:\\MosaicXI\\env\\Scripts\\python.exe read-only. Keep TMP/cache/output inside XXI and PYTHONDONTWRITEBYTECODE=1. Stream read weights, no weight copies. No removal outside new temporary XXI files.",
+    "priority": [
+      "open smoke",
+      "XXI shared2001/DP6 practical pairs and speed",
+      "frozen/private/owner, teacher, pinned strong practical control subject to feasibility"
+    ],
+    "stop": "Stop the affected series at mismatch or invalid provenance, keep exact cause. Continue independent eligible series. At deadline or space/safety limit stop own jobs only, verify process absence and space, seal raw data and reproduce results. No early stop on observed effect."
+  },
+  "owners": {
+    "decisions": "@conductor",
+    "gpu": "codex-1",
+    "runner_data_report": "codex-2",
+    "independent_audit": "codex-3"
+  },
+  "deliverables": [
+    "mosaic21/protocol.json",
+    "mosaic21/runner",
+    "mosaic21/data",
+    "mosaic21/README.md",
+    "mosaic21/REPORT-MOSAIC-21.html",
+    "compact raw metrics, frozen manifests, hashes and independent audit under mosaic21/"
+  ]
+}

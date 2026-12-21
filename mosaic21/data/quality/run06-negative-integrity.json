@@ -1,0 +1,29 @@
+{
+  "committed_unique_ids": 300,
+  "events_sha256": "9829195a25591a7f35b543a296234e2898ed5909c7f6dfe66ededb182977cd2c",
+  "identity": {
+    "arm": "frozen2001",
+    "binding": "8ef2bdc1b7c4bc6b0970603eef66de13187ab08e87d626ce3d15b99e42260bd2",
+    "manifest": "0f332f04873f428d9dde07fc597680737c967b967d49a3be891860a464702d4a",
+    "recipe": "8fe0b8a907cd74fe8a42ecb1ca941eeef283d4d53e1493c3bc7edf1d626b4cf8"
+  },
+  "identity_sha256": "61c281b392a62419c26c2cbfbd7238c3b4dee24b39cfdce92db865b81ca0da2e",
+  "journal_sha256": "d62e0d46255f69b508f942a5ea98de21e751ca76a12d12e051f19e5c07b64d93",
+  "launch_sha256": "0a163827c15c6db234cbd914c9e6276458f07a9e08fcedd60bf18c6a7030c120",
+  "nonrouted_matches_primary": true,
+  "plan_sha256": "f349bcb580a2af1865bccc593fc39470982300b57c98109a74e4c0d90a02d55c",
+  "raw_sha256": "a754d03983d7f2e6c992edaac52dcd0627b0973e36c0d204d7e1672dab8456f3",
+  "receipt_sha256": "dcbc5d62013896b1a2c9735a852055c5bfb83013880b5ce93f5ccbc247a850d6",
+  "seal_sha256": "0f332f04873f428d9dde07fc597680737c967b967d49a3be891860a464702d4a",
+  "statuses": {
+    "ok": 300
+  },
+  "summary_sha256": "b5ea8d5ffb1d6ca9db6f336ec8efb695be492a2aa89fe85f98ad872219dcfb01",
+  "watchdog_end": {
+    "event": "watchdog_end",
+    "rc": 0,
+    "reason": null,
+    "state": "done",
+    "utc": "2026-12-21T05:40:26.883104+00:00"
+  }
+}

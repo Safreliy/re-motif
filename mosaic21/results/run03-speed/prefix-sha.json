@@ -1,0 +1,56 @@
+{
+  "per_prefix": [
+    {
+      "arms": [
+        "shared2001",
+        "dp6",
+        "dp6",
+        "shared2001"
+      ],
+      "document_sha256": "7b858736b665eeb7ca2a26c09db308b558c1895a3c83a74bcfeb62a8e46d6ca7",
+      "group": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+      "id": "150000",
+      "length_token_sha256": {
+        "2048": "3dd6ac4e6d45ea9cad581927fe1d35722484e8ddff2cab48f42277fa3b8151cb",
+        "256": "1699c71fe3815a788902db1599acac821235f2ff989aad50963cf520ede7e68c",
+        "8192": "9705d5daf4fae51bcdc560f2e64ee97a8c10749456b412b2c639b10a55eca3a3"
+      },
+      "source_sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "arms": [
+        "dp6",
+        "shared2001",
+        "shared2001",
+        "dp6"
+      ],
+      "document_sha256": "e9def72d85bf327e2baeb17ea769462456ff6a8159bc4842fe72628e06298895",
+      "group": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+      "id": "150001",
+      "length_token_sha256": {
+        "2048": "ac97f4295cc93b9013afcd20095c73af8e50a6c5d2021b90143eb4efc67bb026",
+        "256": "7d7c9ceefe4eaed5f15d7d7ca21605a54edfb1db30031abfd6a1d7d3b6d95804",
+        "8192": "fe812c2035f60b3ebdff0b48405d413cd021647e826fb09a66ba35534e76504d"
+      },
+      "source_sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0"
+    },
+    {
+      "arms": [
+        "shared2001",
+        "dp6",
+        "dp6",
+        "shared2001"
+      ],
+      "document_sha256": "cf8535bb3e1e7cbebffff7365e474227d85712fc51c81b7bb4871c2a420e4163",
+      "group": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+      "id": "150002",
+      "length_token_sha256": {
+        "2048": "d868bf62eb1dfcff4f9788f1f5a6f6007edb467e6386c45f7c67ce8e5a0fc188",
+        "256": "ca860c4a17f9ef3a26807ed8680c341a28bbf1169792630de3e26718b68defe5",
+        "8192": "076fb5622776e3e4ff333efeb3b49a4287f41ab430824560c9fa2aa4b86e2cf8"
+      },
+      "source_sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784"
+    }
+  ],
+  "plan_sha256": "ae16735c912ac306d6a9cf269f14c458249f85e0adb2ea40a6ecc3337dfa9b23"
+}

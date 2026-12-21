@@ -1,0 +1,231 @@
+{
+  "aggregate": {
+    "checked_files": 13,
+    "flagged_historical_pairs": 0,
+    "rows": 6309
+  },
+  "candidate_index_sha256": "e202e48e4fe1cbf7434d00807c69ff8509463712253020b8c771d5640059fa05",
+  "candidate_internal_flags": {},
+  "catalog": [
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 82,
+      "domains": {
+        "docs": 26,
+        "python": 56
+      },
+      "expected": 82,
+      "flags": [],
+      "path": "data/train.jsonl",
+      "rows": 82,
+      "sha256": "70c34069c9616413689c2547fc3e583070dbdeacf885061c88ecc5174daf1623",
+      "soft_structural_matches": {},
+      "split": "train",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 17,
+      "domains": {
+        "docs": 6,
+        "python": 11
+      },
+      "expected": 17,
+      "flags": [],
+      "path": "data/calibration.jsonl",
+      "rows": 17,
+      "sha256": "511c2b7c3cb64d433a0bd67f3509763debad5361ef682a7dc6c8ac65fdc0c66f",
+      "soft_structural_matches": {},
+      "split": "calibration",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 17,
+      "domains": {
+        "docs": 6,
+        "python": 11
+      },
+      "expected": 17,
+      "flags": [],
+      "path": "data/dev.jsonl",
+      "rows": 17,
+      "sha256": "47a1a4d3fba794b49bfed6e67718e6cf5963d3853f6bde1a6d14d3d091e0c6f1",
+      "soft_structural_matches": {},
+      "split": "dev",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 20,
+      "domains": {
+        "prose": 20
+      },
+      "expected": 20,
+      "flags": [],
+      "path": "prose/data/train.jsonl",
+      "rows": 20,
+      "sha256": "9befedf508c6638e9e2f72998f6c730cc11c1066e43cd92bc1b205fc881f074c",
+      "soft_structural_matches": {},
+      "split": "train",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 4,
+      "domains": {
+        "prose": 4
+      },
+      "expected": 4,
+      "flags": [],
+      "path": "prose/data/calibration.jsonl",
+      "rows": 4,
+      "sha256": "8626f16d217f7a3c63d7006cbaf01a67ffc25631eecbd0afaf1a3cd9e780d2f3",
+      "soft_structural_matches": {},
+      "split": "calibration",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 4,
+      "domains": {
+        "prose": 4
+      },
+      "expected": 4,
+      "flags": [],
+      "path": "prose/data/dev.jsonl",
+      "rows": 4,
+      "sha256": "f08c07db7be36438238f3c6cced7b2df62dacb66cc51201d45b309f9f3d28901",
+      "soft_structural_matches": {},
+      "split": "dev",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 52,
+      "domains": {
+        "sql": 2679
+      },
+      "expected": 2679,
+      "flags": [],
+      "path": "data/spider/train.jsonl",
+      "rows": 2679,
+      "sha256": "79614875712577543bffd264eeae2f5abaa37577f443b2e4908facecb515302a",
+      "soft_structural_matches": {},
+      "split": "train",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 18,
+      "domains": {
+        "sql": 862
+      },
+      "expected": 862,
+      "flags": [],
+      "path": "data/spider/calibration.jsonl",
+      "rows": 862,
+      "sha256": "bb241972090534293f37e005b7d8fe8d621844643599f26f25369f3b6024253a",
+      "soft_structural_matches": {},
+      "split": "calibration",
+      "status": "checked"
+    },
+    {
+      "corpus": "XIX",
+      "distinct_source_keys": 35,
+      "domains": {
+        "sql": 1886
+      },
+      "expected": 1886,
+      "flags": [],
+      "path": "data/spider/dev.jsonl",
+      "rows": 1886,
+      "sha256": "47e038e780f50c8f82928326f2c355cc97ce5f86c3b2ac99994eefaeb99be2fe",
+      "soft_structural_matches": {},
+      "split": "dev",
+      "status": "checked"
+    },
+    {
+      "corpus": "XX",
+      "distinct_source_keys": 48,
+      "domains": {
+        "prose": 16,
+        "python": 16,
+        "sql": 16
+      },
+      "expected": 48,
+      "flags": [],
+      "path": "data/train.jsonl",
+      "rows": 48,
+      "sha256": "a2dcbebb9823d4ad7cb4b2d6c2a836ee3b9415847034a4f5ab9d295f2d443620",
+      "soft_structural_matches": {
+        "schema_shape": 33
+      },
+      "split": "train",
+      "status": "checked"
+    },
+    {
+      "corpus": "XX",
+      "distinct_source_keys": 192,
+      "domains": {
+        "prose": 64,
+        "python": 64,
+        "sql": 64
+      },
+      "expected": 192,
+      "flags": [],
+      "path": "data/train4.jsonl",
+      "rows": 192,
+      "sha256": "c8264eb18880ae66e01070d477da6f9eee1b672ebd7b410b8787865b56eeda5e",
+      "soft_structural_matches": {
+        "schema_shape": 65
+      },
+      "split": "train",
+      "status": "checked"
+    },
+    {
+      "corpus": "XX",
+      "distinct_source_keys": 18,
+      "domains": {
+        "prose": 6,
+        "python": 6,
+        "sql": 6
+      },
+      "expected": 18,
+      "flags": [],
+      "path": "data/dev.jsonl",
+      "rows": 18,
+      "sha256": "3d67e110237436f921a39f135633c7bef7f2103ba4e55f165d3de3cfcc6c77ff",
+      "soft_structural_matches": {
+        "schema_shape": 2
+      },
+      "split": "dev",
+      "status": "checked"
+    },
+    {
+      "corpus": "XX",
+      "distinct_source_keys": 480,
+      "domains": {
+        "prose": 160,
+        "python": 160,
+        "sql": 160
+      },
+      "expected": 480,
+      "flags": [],
+      "path": "data/tasks_dev.jsonl",
+      "rows": 480,
+      "sha256": "c7011988d37b2540a8f770de04d345aad5b1f9348ceebdf47773898a1b695cce",
+      "soft_structural_matches": {},
+      "split": "dev",
+      "status": "checked"
+    }
+  ],
+  "caveats": [
+    "A 5-gram alert and a structure match require review; common syntax can yield a false match.",
+    "No complete historical DB schema dump entitlement is assumed for Spider. Compare database IDs and available SQL/catalog schemas.",
+    "Closed XX is excluded. Read only the pinned open train/calibration/dev allowlist."
+  ],
+  "min_shared_shingles": 3,
+  "near_threshold": 0.3,
+  "shingle_words": 5
+}
