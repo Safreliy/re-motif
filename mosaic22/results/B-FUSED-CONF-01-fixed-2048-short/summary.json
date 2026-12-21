@@ -1,0 +1,80 @@
+{
+  "package_id": "B-FUSED-CONF-01-fixed-2048-short",
+  "status": "complete",
+  "reason": null,
+  "terminal_sha256": "ee1d6118e829d1230e121b5727d7c90e12d6c9cd4844475bb53da7021e4fce51",
+  "planned_cases": 1,
+  "missing": [],
+  "timeout_s": 560,
+  "arm_timeout_s": 120,
+  "stage": "short",
+  "cases": [
+    {
+      "case_id": "B-FUSED-CONF-01-fixed-2048-short/P01",
+      "input_sha256": "78813b4e33912bb58af16facb47884df327dee5384be8344c7667800b1d5dcc6",
+      "case_sha256": "d43b3ee3f5fdc791971c1cb82cd7a0b332dd055816e6c7e99d6859bfa546bf82",
+      "status": "pilot_cap",
+      "stop_detail": null,
+      "output_ids_exact": true,
+      "wall_s": 69.28099999998813,
+      "observed_real_eos": false,
+      "arms": [
+        {
+          "arm": "target",
+          "ttft_s": 8.050531799992314,
+          "decode_s": 5.801825000002282,
+          "wall_s": 13.853246200000285,
+          "tokens": 17,
+          "stop": "fixed",
+          "terminal_eos_id": null,
+          "gpu_energy_j": null,
+          "output_token_sha256": "4dff74a6453291b15659c8d52e672e71f499d333b63cf81e0f89646e8dc77ed5",
+          "peak_allocated_bytes": null,
+          "peak_reserved_bytes": null
+        },
+        {
+          "arm": "fused",
+          "ttft_s": 6.918956300010905,
+          "decode_s": 5.1212706999940565,
+          "wall_s": 12.042127699998673,
+          "tokens": 17,
+          "stop": "fixed",
+          "terminal_eos_id": null,
+          "gpu_energy_j": null,
+          "output_token_sha256": "4dff74a6453291b15659c8d52e672e71f499d333b63cf81e0f89646e8dc77ed5",
+          "peak_allocated_bytes": null,
+          "peak_reserved_bytes": null
+        },
+        {
+          "arm": "fused",
+          "ttft_s": 6.900030799995875,
+          "decode_s": 5.417513699998381,
+          "wall_s": 12.319236700001056,
+          "tokens": 17,
+          "stop": "fixed",
+          "terminal_eos_id": null,
+          "gpu_energy_j": null,
+          "output_token_sha256": "4dff74a6453291b15659c8d52e672e71f499d333b63cf81e0f89646e8dc77ed5",
+          "peak_allocated_bytes": null,
+          "peak_reserved_bytes": null
+        },
+        {
+          "arm": "target",
+          "ttft_s": 6.989396500008297,
+          "decode_s": 7.1026181999914115,
+          "wall_s": 14.09257800001069,
+          "tokens": 17,
+          "stop": "fixed",
+          "terminal_eos_id": null,
+          "gpu_energy_j": null,
+          "output_token_sha256": "4dff74a6453291b15659c8d52e672e71f499d333b63cf81e0f89646e8dc77ed5",
+          "peak_allocated_bytes": null,
+          "peak_reserved_bytes": null
+        }
+      ],
+      "geometric_paired_decode_delta": 0.2187164471090104,
+      "ttft_median_ratio": 0.9188200119282629
+    }
+  ],
+  "startup_wall_s": 57.953000000008615
+}

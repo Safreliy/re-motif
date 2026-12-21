@@ -1,0 +1,18 @@
+{
+  "context": 2048,
+  "files": {
+    "fixture.json": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042",
+    "mosaic22/model/runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "mosaic22/model/smoke.py": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f",
+    "mosaic22/model/worker.py": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e",
+    "mosaic22/ops/guard.py": "1f450927aa906a6f6670b052a77486e70175cf832ffcabbb76acf924b6a0f95b",
+    "mosaic22/ops/process_job.py": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667",
+    "mosaic22/ops/queue_runner.py": "245feef29d8614b3da6dced32dc019d07986bf216581c6c84b9f28eb6419b398",
+    "mosaic22/profile/context_probe.py": "845c7519986d56732ba9ffd60a02cc7f90a190c4eaa9f4aae80697e45a6e0076",
+    "mosaic22/profile/worker.py": "266a513c66baa1a49a8e9c671dbffdf8bd09fe7b626d8b5077338f8a8f2d87ec",
+    "mosaic22/protocol.json": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+    "proof.json": "eb50ebb60be526506ec335017a5f78d59812d753183a097e535921f8ca5c257c"
+  },
+  "fixture_sha256": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042",
+  "setup": "B1, one timing after 256-context warmup, fresh KV"
+}

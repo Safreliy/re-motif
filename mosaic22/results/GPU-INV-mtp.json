@@ -1,0 +1,41 @@
+{
+  "indexSHA": "2b2c439ee21216b63d9fb49fe214c37f527077f4b40454a34c6e87ced12c0d28",
+  "tensor_count": 64361,
+  "mtp_count": 1565,
+  "mtp_keys": [
+    "mtp.fc_embedding.weight",
+    "mtp.fc_hidden.weight",
+    "mtp.hyper_connection_mixer.hc_norm.weight",
+    "mtp.hyper_connection_mixer.input_mix_weight_down.weight",
+    "mtp.hyper_connection_mixer.input_mix_weight_up.weight",
+    "mtp.layers.0.attn_hyper_connection.block_inject_weight.weight",
+    "mtp.layers.0.attn_hyper_connection.hc_norm.weight",
+    "mtp.layers.0.attn_hyper_connection.input_mix_weight_down.weight",
+    "mtp.layers.0.attn_hyper_connection.input_mix_weight_up.weight",
+    "mtp.layers.0.mlp.experts.0.down_proj.weight",
+    "mtp.layers.0.mlp.experts.0.down_proj.weight_scale_inv",
+    "mtp.layers.0.mlp.experts.0.gate_proj.weight"
+  ],
+  "config_fields": [
+    {
+      "key": "mtp",
+      "value": {
+        "hybrid": true,
+        "layer_types": [
+          "full_attention"
+        ],
+        "mtp_use_hidden_state_from_layer": null,
+        "num_hidden_layers": 1,
+        "rope_theta": 10000000
+      }
+    },
+    {
+      "key": "mtp_num_hidden_layers",
+      "value": 1
+    },
+    {
+      "key": "mtp_use_dedicated_embeddings",
+      "value": false
+    }
+  ]
+}

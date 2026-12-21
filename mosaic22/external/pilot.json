@@ -1,0 +1,59 @@
+{
+  "id": "XXII-E-LOCAL-01",
+  "split": "open only",
+  "scope": "Real weights of four experts in each of layers 0, 20 and 39; all remaining weights are DP6 protect+dd5. Native GGUF system benchmark separate.",
+  "wheel": {
+    "name": "gguf-0.19.0-py3-none-any.whl",
+    "sha256": "70bcd10edfe697fb2dad6e40af2234b9d8ece9a41a99761405121ebda1c3c1cd",
+    "source": "https://pypi.org/project/gguf/0.19.0/"
+  },
+  "dataset": {
+    "train_source": "mosaic22.draft.dev_inputs",
+    "train_families": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation_source": "historical XX open dev",
+    "validation_sha256": "3d67e110237436f921a39f135633c7bef7f2103ba4e55f165d3de3cfcc6c77ff",
+    "validation_selection": "first document in file order for each of python, sql and prose",
+    "evaluation_sources": [
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "context_tokens": 64,
+    "train_source_sha256": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f",
+    "evaluation_token_sha256": {
+      "P04": "11eef07ded26a59de81d74ddef9decc7316a04a8e7c7fa9a91806b0a4322199f",
+      "P05": "32ae5b4cc7c026e1bc7a07d061e782c9849e0a070c95caa81c204728225123c7",
+      "P06": "aab29726bdedbe726a0bd4d1ef26e4dbdf1e86007bade5a171d5ca77828eed56"
+    }
+  },
+  "train": {
+    "seed": 2201,
+    "updates": [
+      16,
+      32,
+      64
+    ],
+    "rule": "lowest development routed-probability-weighted NMSE, earliest checkpoint on ties",
+    "initialization": "same 30 1-channel SwiGLU blocks per layer, down matrix zero",
+    "expert_selection": "top four observed route frequencies in open train, tie lower expert ID",
+    "optimizer": "AdamW 0.0003"
+  },
+  "arms": [
+    "aligned external Q4_0 unrepaired",
+    "Q4_0 + learned shared correction",
+    "Q4_0 + learned private correction",
+    "reference selected source FP8 expanded to BF16",
+    "Q4_0 with weakest selected frequency expert zeroed",
+    "unrepaired mixed Q4_0/Q5_0 at Q4_0+repair bytes",
+    "unaltered DP6"
+  ],
+  "metadata_accounting": "The expanded Torch path is used to measure approximation error and through-network NLL. Byte equality is codec payload plus persistent repair slots/weights/masks and the same implicit deterministic Q5_0 block partition, with common tensor descriptors. Full packed system bytes and native latency are outside this metric.",
+  "case_timeout_seconds": 600
+}

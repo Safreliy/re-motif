@@ -1,0 +1,75 @@
+{
+  "id": "E-LOCAL-01",
+  "status": "complete",
+  "case_sha256": "a9c9d1059b68c6fdaa55f328a9e4911b5df0d7d867e346ba81a98e844589a5c2",
+  "sources": 3,
+  "target_tokens": 189,
+  "scope": "four routed experts per selected layer; Q4_0 decoded weights with Torch FP32 compute",
+  "wall_s": 33.04700000000594,
+  "network_nll": {
+    "dp6_network": {
+      "nll_per_token": 3.3001851076802247,
+      "paired_delta_vs_q4_0": -0.010608007037450398,
+      "bootstrap_95_percentile": [
+        -0.05650184268043155,
+        0.0352446540953621
+      ],
+      "using_all_27_bootstrap_resamples": true
+    },
+    "fp8_selected": {
+      "nll_per_token": 3.3171399636243386,
+      "paired_delta_vs_q4_0": 0.006346848906663362,
+      "bootstrap_95_percentile": [
+        -0.08184548029823908,
+        0.08851018027653772
+      ],
+      "using_all_27_bootstrap_resamples": true
+    },
+    "q4_0_selected": {
+      "nll_per_token": 3.3107931147176752,
+      "paired_delta_vs_q4_0": 0.0,
+      "bootstrap_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "using_all_27_bootstrap_resamples": true
+    },
+    "q4_0_shared": {
+      "nll_per_token": 3.2898469147858798,
+      "paired_delta_vs_q4_0": -0.020946199931795636,
+      "bootstrap_95_percentile": [
+        -0.054901849655877986,
+        0.004266890268477183
+      ],
+      "using_all_27_bootstrap_resamples": true
+    },
+    "q4_0_private": {
+      "nll_per_token": 3.3006659613715277,
+      "paired_delta_vs_q4_0": -0.010127153346147486,
+      "bootstrap_95_percentile": [
+        -0.04485744900173611,
+        0.058618939112103176
+      ],
+      "using_all_27_bootstrap_resamples": true
+    },
+    "q4_0_pruning_control": {
+      "nll_per_token": 3.3045792352585566,
+      "paired_delta_vs_q4_0": -0.006213879459118717,
+      "bootstrap_95_percentile": [
+        -0.029613434322296628,
+        0.014950222439236112
+      ],
+      "using_all_27_bootstrap_resamples": true
+    },
+    "mixed_q4_q5_equal_bytes": {
+      "nll_per_token": 3.2716156490265376,
+      "paired_delta_vs_q4_0": -0.039177465691137565,
+      "bootstrap_95_percentile": [
+        -0.10081748356894842,
+        0.04292152041480655
+      ],
+      "using_all_27_bootstrap_resamples": true
+    }
+  },
+  "limitations": "Three open sources. Native latency and all-layer GGUF excluded. Small exploratory intervals."
+}

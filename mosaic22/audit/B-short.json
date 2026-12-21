@@ -1,0 +1,111 @@
+{
+  "fixed-256": {
+    "case_sha256": "9b5f01590fafde5142cc553f4d41929b7d93c4ba0dd02962a539f1130d745758",
+    "terminal_sha256": "6407ac5349347cc27b7993104c2cf90472a48e6daafce6bfbdec2ea7123e9367",
+    "terminal_status": "complete",
+    "reason": null,
+    "observed_runs": 4,
+    "missing_runs": 0,
+    "tokens_per_run": 17,
+    "parity": true,
+    "first_divergence": null,
+    "real_eos": false,
+    "observed_tps": [
+      2.706684042905886,
+      2.970783109377907,
+      3.11002788839494,
+      2.7494784840794684
+    ],
+    "ttft_s": [
+      0.8491131999908248,
+      0.8052548999985447,
+      0.794696799988742,
+      0.8331083000084618
+    ],
+    "short_decode_relative": 0.11422698107109608,
+    "ci95": null
+  },
+  "fixed-2048": {
+    "case_sha256": "d43b3ee3f5fdc791971c1cb82cd7a0b332dd055816e6c7e99d6859bfa546bf82",
+    "terminal_sha256": "ee1d6118e829d1230e121b5727d7c90e12d6c9cd4844475bb53da7021e4fce51",
+    "terminal_status": "complete",
+    "reason": null,
+    "observed_runs": 4,
+    "missing_runs": 0,
+    "tokens_per_run": 17,
+    "parity": true,
+    "first_divergence": null,
+    "real_eos": false,
+    "observed_tps": [
+      2.7577529484246264,
+      3.124224618710073,
+      2.9533843172385117,
+      2.2526904233736436
+    ],
+    "ttft_s": [
+      8.050531799992314,
+      6.918956300010905,
+      6.900030799995875,
+      6.989396500008297
+    ],
+    "short_decode_relative": 0.21871644710901061,
+    "ci95": null
+  },
+  "fixed-8192": {
+    "case_sha256": "ab8bea3b262c00eaffcf5752975cb214ae506510da24682f4650d413cd197284",
+    "terminal_sha256": "76488dceec655b05b0ba3e828b1fc209b8441423821d25793cfec8af0cd1daab",
+    "terminal_status": "stopped",
+    "reason": "Unexpected stop 'mismatch'",
+    "observed_runs": 2,
+    "missing_runs": 2,
+    "tokens_per_run": 17,
+    "parity": false,
+    "first_divergence": {
+      "index_zero_based": 14,
+      "expected": [
+        4221
+      ],
+      "observed": [
+        2483
+      ],
+      "run": 2
+    },
+    "real_eos": false,
+    "observed_tps": [
+      2.3517057700983033,
+      3.139405887449884
+    ],
+    "ttft_s": [
+      29.857155399993644,
+      30.226209300002665
+    ],
+    "short_decode_relative": null,
+    "ci95": null
+  },
+  "eos": {
+    "case_sha256": "c4612dab1426d02c4e14673cc3d4fe08546b11ffc45c6d653e7b3bf78943ef46",
+    "terminal_sha256": "9b293b7e2fe995927cb4469e1b124031e8f1202d625f549ae7a11581163f1a0a",
+    "terminal_status": "complete",
+    "reason": null,
+    "observed_runs": 4,
+    "missing_runs": 0,
+    "tokens_per_run": 2,
+    "parity": true,
+    "first_divergence": null,
+    "real_eos": true,
+    "observed_tps": [
+      2.665105270329646,
+      3.0849049123244017,
+      3.085479824485014,
+      2.7446393076857465
+    ],
+    "ttft_s": [
+      0.7225925999955507,
+      0.6739914999925531,
+      0.6627090999973007,
+      0.7061321999935899
+    ],
+    "short_decode_relative": null,
+    "ci95": null
+  }
+}

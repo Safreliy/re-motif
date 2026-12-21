@@ -1,0 +1,90 @@
+{
+  "cases.json": {
+    "bytes": 442,
+    "sha256": "382b3fcd8f5413d6d2255d923a095f72fc2799c4967f2769aeb8eb5aae192ef3"
+  },
+  "manifest-short.json": {
+    "bytes": 2020,
+    "sha256": "740756d83cf0464056a2a02515e55bb595eb60e102273d5a2ce4639c086a793c"
+  },
+  "mosaic22/draft/dev.json": {
+    "bytes": 2751,
+    "sha256": "94c70a8bc08b2f896ef319e1189ed7d9db9301ae7c25f850758fe76556ed38ad"
+  },
+  "mosaic22/draft/dev_inputs.py": {
+    "bytes": 1353,
+    "sha256": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f"
+  },
+  "mosaic22/draft/graph.py": {
+    "bytes": 4359,
+    "sha256": "34ce61b83eed211d976fba3711b705c0f31301658e41fc4dd1d49fc151fc8627"
+  },
+  "mosaic22/draft/make_plan.py": {
+    "bytes": 5748,
+    "sha256": "118352b6e0e469fbb40654d2f6fc812f0b0be418601580f8727a0700c5aaf93f"
+  },
+  "mosaic22/draft/phase_budget.py": {
+    "bytes": 1051,
+    "sha256": "56edbd55c818df94dee77b98a0eb07ae6a24ea321e9e33d9469df24a99d28d7f"
+  },
+  "mosaic22/draft/train.py": {
+    "bytes": 2566,
+    "sha256": "41eeb8a01a20d99346a41c47155de82e6c9f90ddaada694b531df1f93eedb0bb"
+  },
+  "mosaic22/draft/verify.py": {
+    "bytes": 5169,
+    "sha256": "2f1d97a7507f456bd66b58297b6503d635376e62c63e6f0be0d7f4abf7666ed5"
+  },
+  "mosaic22/draft/worker.py": {
+    "bytes": 12641,
+    "sha256": "5829c005026085ccf63165782c41d4442456c7b00234400314f0a96890be79be"
+  },
+  "mosaic22/model/fast_route.py": {
+    "bytes": 3311,
+    "sha256": "d226e76347c5c1f63e6cd4dcb7b200d957bce33bcecfc97458f7a2079c6bf2d3"
+  },
+  "mosaic22/model/runtime.py": {
+    "bytes": 3797,
+    "sha256": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d"
+  },
+  "mosaic22/model/smoke.py": {
+    "bytes": 3639,
+    "sha256": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f"
+  },
+  "mosaic22/model/target.py": {
+    "bytes": 1844,
+    "sha256": "81b13d8c63ec4673d600a30ba2363ed43e76f57b9b41098d018dbb900601ec98"
+  },
+  "mosaic22/model/worker.py": {
+    "bytes": 2980,
+    "sha256": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e"
+  },
+  "mosaic22/ops/guard.py": {
+    "bytes": 5980,
+    "sha256": "1f450927aa906a6f6670b052a77486e70175cf832ffcabbb76acf924b6a0f95b"
+  },
+  "mosaic22/ops/process_job.py": {
+    "bytes": 3993,
+    "sha256": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667"
+  },
+  "mosaic22/ops/queue_runner.py": {
+    "bytes": 17758,
+    "sha256": "245feef29d8614b3da6dced32dc019d07986bf216581c6c84b9f28eb6419b398"
+  },
+  "mosaic22/protocol.json": {
+    "bytes": 17795,
+    "sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d"
+  },
+  "pilot/P01.json": {
+    "bytes": 44767,
+    "sha256": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042"
+  },
+  "profile.json": {
+    "bytes": 1461,
+    "sha256": "40e40e88e96f3ea34e8a6a3eb1750d3343add53735219de17f747298cf3e7000"
+  },
+  "proof.json": {
+    "bytes": 268,
+    "sha256": "6e64979158e053c97171afd8b9697ca91bd5ab9a0726a85347e1b76fc55cb624"
+  }
+}

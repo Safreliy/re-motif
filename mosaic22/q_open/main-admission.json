@@ -1,0 +1,80 @@
+{
+  "id": "M-Q-MATCHED-01",
+  "base_protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+  "q_open_protocol_sha256": "94686110253c57dabc474d9c380b36747ee5229512c41eba9c206ec95cc2581e",
+  "open_worker_sha256": "4494d605ff4bad64060578625956488656f07baf202f36d0adc64c6c4a180290",
+  "independent_quality_lock_sha256": "6802e39e7bea2c3bf9edb643cf572d64f3c620d85587f69309be47aca546d60a",
+  "scorer_sha256": "baa0ab27c46cbb3df78ae6caf6f3b715fce795abfd4caab3c1a7ca2ecd34a681",
+  "sealed_requests_commitment_sha256": "f4f6c6d55f3004d298f4a2404220425144d3f6504b7579727ddda5ae9292edad",
+  "sealed_labels_commitment_sha256": "a3da21b469968cd6906a609c6fc98f9d07d839f0149d29f717b845dfd8119232",
+  "open_prompt_token_sha256": {
+    "open-sql-01": "93b9b72ae529c338cde899c931f9cf23feb8ee60029bfb03aa876c631fc3e379",
+    "open-python-01": "046724b98b81a8936bcf178cc191ed103e6e6f3406d4dc0fcc60b80117c9b15f",
+    "open-documents-01": "42074baec9f3c2d686093919eee424df44d939609b98770340ae56ffffe1493d",
+    "open-sql-02": "16185368fe9a14018e9bc12dfb61da5d0b7e4039b2318ccce051f1a153912513",
+    "open-python-02": "4903f127aa478fcf9fb770fb9150ea326bc7a3c86b938124a245cfb94e355ab7",
+    "open-documents-02": "c5fac4b1c21a59920e9558d7d4a0544f363ebab05a97f9c8b2310de60673fe98",
+    "open-sql-03": "d8f3841b8cbabc9c7ac09c4f57cc480453dc85a5620387d172da61430e4ded94",
+    "open-python-03": "6d3c1bf5ae897f951f02eb7e608cc7b05aa77ab2947cc2e3ce71e32c618b7300",
+    "open-documents-03": "9c09d183b6fdc79560f90f102c40b1976d63d836c024f812356f4bb2d29caa59"
+  },
+  "domain_ordered_caps": {
+    "sql": 128,
+    "python": 64,
+    "documents": 64
+  },
+  "domain_arm_order": {
+    "sql": [
+      "shared2001",
+      "dp6"
+    ],
+    "python": [
+      "dp6",
+      "shared2001"
+    ],
+    "documents": [
+      "shared2001",
+      "dp6"
+    ]
+  },
+  "eos_ids": [
+    248046,
+    248044
+  ],
+  "matched_schedule": "Run each domain in the listed order with one resident worker for each arm. The two arms use identical order, SHA, and presealed ordinal prefix within the domain. Use the same n for all three domains. One independently bound task per source family. Lock estimated residual time and n before model inputs are released. No substitutions.",
+  "budget": {
+    "watchdog_cutoff_utc": "2026-12-22T09:44:19Z",
+    "per_generation_startup_cap_s": 120,
+    "per_case_cap_s": 180,
+    "time_margin": 1.25,
+    "family_cap_per_domain": 30,
+    "pilot_per_arm_domain": 3,
+    "forecast": "Require three complete full open cases in every arm-domain, exclude all short. Use 1.25 times max of controller wall and worker elapsed per profile. Account for six model startups and final case watchdog per profile. Also report separate full-token-cap projection from observed TTFT and decode/step with positive observed steps; only open full requests are evidence of completions. An arm without enough open full cases, with startup or worst-case margin over cap, or failed binding means no balanced M sizing.",
+    "recovery": "Reserve one additional startup up to the sealed cap. On runtime failure keep stopped cases and apply the existing guard. A failed restart, OOM or lost binding stops that profile. No outcome-based retries. The operator supplies a separate post-generation NLL reserve in seconds from its allocation."
+  },
+  "data_release": [
+    "Planner reads only redacted open pilot data, fixed digests and limits.",
+    "After approved M, release frozen selected request IDs to the isolated generator. No labels or reference tokens at generation or in its package.",
+    "After both arms have immutable terminal generation receipts for the planned panel, release labels and SQL fixtures to the independent auditor. Fixed answer target tokens are separately hashed by the auditor and released for a distinct teacher-forced NLL run only after generation. No prompt-tail substitution for confirmatory NLL."
+  ],
+  "quality_primary": {
+    "metric": "Domain-specific strict content and format with prespecified reference checks. Matched within-domain estimate on families completed by both models. Also report strict operational success per planned source, EOS, cap, timeout, empty output, missing and completed-only coverage separately.",
+    "direction": "J30 minus DP6, higher strict accuracy is better.",
+    "interval": "Paired bootstrap over source families within domain, and equal-weight macro over domains with common draws within each arm pair, 10000 samples, seed 220225, linear 95% quantiles. Fewer than three completed pairs in a domain: descriptive only. No replacement of primary outcome.",
+    "secondary": "Registered extraction, content, format, step/token/EOS timing and fixed reference-token NLL. Evaluate SQL by result on both sandboxes, Python answers without executing generated code, documents by canonical answer and predefined aliases."
+  },
+  "power": {
+    "method": "Normal approximation of paired binary difference in strict success for planning, not the bootstrap decision. Variance per family is discordance p minus delta squared. Use equal n per domain and independence by source, with per-domain and balanced macro estimates. Show true absolute differences 0.10 and 0.20, separately using 0.25, 0.5 and 0.75 total discordance, plus pilot pooled discordance when estimable. Pilot three pairs per domain is descriptive, inability to estimate within-domain variability reliably does not set power to 100%. Power does not choose n.",
+    "direction": "Two-sided detection outside the 95% interval.",
+    "alternatives": [
+      0.1,
+      0.2
+    ],
+    "discordance": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  "stop": "Admission and check_live after every case and on resume. Stop affected profile at two timeouts among the last ten or sooner on OOM, watchdog fatal failure, identity mismatch, systematic error, failed restart or violated safety/deadline. Report missing pairs. Never relabel a timeout as a wrong content answer. Keep other independent work eligible."
+}

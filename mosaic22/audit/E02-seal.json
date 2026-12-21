@@ -1,0 +1,18 @@
+{
+  "decision": "PASS",
+  "scope": "M-E-02 only, board 5804, sole operator codex-1",
+  "build_sha256": "67fe8fe72eb5f8412eee08af5128a7f854b140375be0a68859ff6035e50e4de8",
+  "chain_build_sha256": "070b364f84a50ba0198f4d46d2afd8d601ead3a7f784f07a6923c2cfbfbe2993",
+  "manifest_chain_sha256": "1614cee8681f28912f1a21c9e7b3a01407b96a18e567b55319f8a3e7c69ac44c",
+  "proof_sha256": "d52c75df2107f633d7cf9dd489c01276fa7eedb9e3f0eb1d4572c1778b0d753b",
+  "manifest_sha256": [
+    "713eb80808cba642e2d33c1715229231937174610bc7265dd757d87a7a01275b",
+    "fd94a0c02ac06a42888d715b9dc360c6a2d83ce3002fac28e376eb06f7a9458f",
+    "15e4eaec4fdd87e60cce403fcc38a7318ff435f2947bd31879bdaa82b70c96f7"
+  ],
+  "checked": "57 files + 5 chain files by size and SHA, local isolated imports, all 54 ordered jobs, exact prior preparation and resource floors, validated against 5a8bd8a and fc33aac.",
+  "budget_s": 7200,
+  "layers": [0,20,39],
+  "preflight_sha256": "4e62c73bc16d3889ee7e8b7ee51a07fbe915296f59111a9fe0aed0b82c10e21d",
+  "runner_audit_sha256": "599aee1b6b373843815e88d1e4b2f5f8032e268ebd579c5572438acde15eac23"
+}

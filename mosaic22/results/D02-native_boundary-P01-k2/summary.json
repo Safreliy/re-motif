@@ -1,0 +1,180 @@
+{
+  "status": "diagnostic with state deltas; dependent EOS timing held",
+  "token_match": true,
+  "boundary_checks": [
+    {
+      "cache_fields": {
+        "compressed_states": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 2.65625,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        },
+        "compression_tails": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.46875,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        },
+        "conv_states": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 2.33203125,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 30
+        },
+        "cumulative_length_linear": {
+          "exact_tensor_count": 30,
+          "max_abs_float_delta": 0.0,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 30
+        },
+        "keys": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 1.0625,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        },
+        "ple_conv": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.140625,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 1
+        },
+        "ple_tokens": {
+          "exact_tensor_count": 1,
+          "max_abs_float_delta": 0.0,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 1
+        },
+        "recurrent_states": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.07954627275466919,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 30
+        },
+        "values": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.65234375,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        }
+      },
+      "candidate_rejected_id": 24,
+      "clean_continuation": [
+        198,
+        256,
+        220
+      ],
+      "forced_rejection_after": 0,
+      "logit_linf": [
+        1.1640625,
+        1.0625,
+        0.984375
+      ],
+      "matching_continuation": [
+        198,
+        256,
+        220
+      ],
+      "native_boundary_predictions": [
+        23
+      ],
+      "native_eos_id": null,
+      "ple_token_cache_observed": true,
+      "reference_boundary_predictions": [
+        23
+      ],
+      "reference_eos_id": null,
+      "token_match": true
+    },
+    {
+      "cache_fields": {
+        "compressed_states": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 2.234375,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        },
+        "compression_tails": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.421875,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        },
+        "conv_states": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 2.265625,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 30
+        },
+        "cumulative_length_linear": {
+          "exact_tensor_count": 30,
+          "max_abs_float_delta": 0.0,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 30
+        },
+        "keys": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.96875,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        },
+        "ple_conv": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.140625,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 1
+        },
+        "ple_tokens": {
+          "exact_tensor_count": 1,
+          "max_abs_float_delta": 0.0,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 1
+        },
+        "recurrent_states": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.06992074847221375,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 30
+        },
+        "values": {
+          "exact_tensor_count": 0,
+          "max_abs_float_delta": 0.59765625,
+          "nonfloat_mismatches": 0,
+          "tensor_count": 10
+        }
+      },
+      "candidate_rejected_id": 199,
+      "clean_continuation": [
+        256,
+        220,
+        16
+      ],
+      "forced_rejection_after": 1,
+      "logit_linf": [
+        1.03125,
+        1.046875,
+        1.0078125
+      ],
+      "matching_continuation": [
+        256,
+        220,
+        16
+      ],
+      "native_boundary_predictions": [
+        23,
+        198
+      ],
+      "native_eos_id": null,
+      "ple_token_cache_observed": true,
+      "reference_boundary_predictions": [
+        23,
+        198
+      ],
+      "reference_eos_id": null,
+      "token_match": true
+    }
+  ],
+  "real_eos_verified": false,
+  "scope": "Both reject positions matched short continuations while checkpoint tensors and logits differed."
+}

@@ -1,0 +1,19 @@
+{
+  "commit": "e605a0f",
+  "frozen_smoke_sha256": "88039a0fed22468bac9f11fe1590a91ccd3c223cefe2be4ab8a68ef1a43d6d52",
+  "model_and_worker": {
+    "mosaic22/draft/dev.json": "94c70a8bc08b2f896ef319e1189ed7d9db9301ae7c25f850758fe76556ed38ad",
+    "mosaic22/draft/dev_inputs.py": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f",
+    "mosaic22/draft/graph.py": "34ce61b83eed211d976fba3711b705c0f31301658e41fc4dd1d49fc151fc8627",
+    "mosaic22/draft/make_plan.py": "118352b6e0e469fbb40654d2f6fc812f0b0be418601580f8727a0700c5aaf93f",
+    "mosaic22/draft/phase_budget.py": "56edbd55c818df94dee77b98a0eb07ae6a24ea321e9e33d9469df24a99d28d7f",
+    "mosaic22/draft/train.py": "41eeb8a01a20d99346a41c47155de82e6c9f90ddaada694b531df1f93eedb0bb",
+    "mosaic22/draft/verify.py": "2f1d97a7507f456bd66b58297b6503d635376e62c63e6f0be0d7f4abf7666ed5",
+    "mosaic22/draft/worker.py": "5829c005026085ccf63165782c41d4442456c7b00234400314f0a96890be79be",
+    "mosaic22/model/fast_route.py": "d226e76347c5c1f63e6cd4dcb7b200d957bce33bcecfc97458f7a2079c6bf2d3",
+    "mosaic22/model/runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "mosaic22/model/smoke.py": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f",
+    "mosaic22/model/target.py": "81b13d8c63ec4673d600a30ba2363ed43e76f57b9b41098d018dbb900601ec98",
+    "mosaic22/model/worker.py": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e"
+  }
+}

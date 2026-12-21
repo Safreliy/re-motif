@@ -1,0 +1,17 @@
+{
+  "resource": "gpu-5070-ti",
+  "status": "ssh_unavailable",
+  "last_confirmed_launch": "2026-12-21T13:27:28.2017130Z",
+  "launcher_pid": 31700,
+  "chain": "Open-CHAIN-04",
+  "plan_sha256": "0912bf2209dbeb14755119c5fe6c8510cc09a53cd8de72af1bef17d91b1d3d17",
+  "access_error": {
+    "exit_code": 255,
+    "message": "Connection closed by SSH relay"
+  },
+  "registry_status": "ok",
+  "last_state_observable": "launch accepted",
+  "quarantined_action": "No new remote jobs until existing lock, chain checkpoint and PID ownership are verified; no ownership handoff",
+  "operator_cutoff_utc": "2026-12-22T09:44:19Z",
+  "hard_deadline_utc": "2026-12-22T10:44:19Z"
+}

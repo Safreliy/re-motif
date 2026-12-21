@@ -1,0 +1,242 @@
+{
+  "id": "D02-B1-exactness-and-cost",
+  "sha256": {
+    "draft": "389932207890318b6e97c224932ed098bbf71f57bc19287a3c7657cf8ef42ef4",
+    "crop": "e56b2f44b98e0ac06b7b3c4f138b81f5a60a814fd733dc1d4298576c0e738ac5",
+    "drift": "51ca57b499df3683b7b998865dba1e4f12c149efe0c762e1643c1eeeee7fd320"
+  },
+  "diagnosis": {
+    "output_position_zero_based": 8,
+    "drift": [
+      {
+        "arm": "clean_repetition_1",
+        "next_id": 49265,
+        "top_two": [
+          49265,
+          353
+        ],
+        "margin": 0.125,
+        "max_logit_delta": 0.0,
+        "first_hidden": null,
+        "first_route": null
+      },
+      {
+        "arm": "clean_repetition_2",
+        "next_id": 49265,
+        "top_two": [
+          49265,
+          353
+        ],
+        "margin": 0.125,
+        "max_logit_delta": 0.0,
+        "first_hidden": null,
+        "first_route": null
+      },
+      {
+        "arm": "fast_route_last_single_step",
+        "next_id": 49265,
+        "top_two": [
+          49265,
+          353
+        ],
+        "margin": 0.25,
+        "max_logit_delta": 0.390625,
+        "first_hidden": {
+          "layer": 0,
+          "linf": 0.0009765625
+        },
+        "first_route": {
+          "candidate": [
+            228,
+            176,
+            63,
+            143,
+            119,
+            12,
+            165,
+            186
+          ],
+          "layer": 12,
+          "reference": [
+            228,
+            176,
+            63,
+            143,
+            119,
+            12,
+            165,
+            140
+          ]
+        }
+      },
+      {
+        "arm": "fast_route_through_prefix",
+        "next_id": 353,
+        "top_two": [
+          49265,
+          353
+        ],
+        "margin": 0.0,
+        "max_logit_delta": 0.771484375,
+        "first_hidden": {
+          "layer": 0,
+          "linf": 0.0009765625
+        },
+        "first_route": {
+          "candidate": [
+            82,
+            29,
+            241,
+            116,
+            74,
+            233,
+            146,
+            85
+          ],
+          "layer": 11,
+          "reference": [
+            82,
+            29,
+            241,
+            116,
+            74,
+            146,
+            233,
+            85
+          ]
+        }
+      },
+      {
+        "arm": "unchanged_block_2",
+        "next_id": 353,
+        "top_two": [
+          49265,
+          353
+        ],
+        "margin": 0.0,
+        "max_logit_delta": 0.57666015625,
+        "first_hidden": {
+          "layer": 0,
+          "linf": 0.0029296875
+        },
+        "first_route": {
+          "candidate": [
+            82,
+            29,
+            241,
+            116,
+            74,
+            85,
+            146,
+            233
+          ],
+          "layer": 11,
+          "reference": [
+            82,
+            29,
+            241,
+            116,
+            74,
+            146,
+            233,
+            85
+          ]
+        }
+      },
+      {
+        "arm": "unchanged_block_3",
+        "next_id": 353,
+        "top_two": [
+          49265,
+          353
+        ],
+        "margin": 0.0,
+        "max_logit_delta": 0.6328125,
+        "first_hidden": {
+          "layer": 0,
+          "linf": 0.0029296875
+        },
+        "first_route": {
+          "candidate": [
+            197,
+            120,
+            11,
+            191,
+            166,
+            56,
+            106,
+            102
+          ],
+          "layer": 16,
+          "reference": [
+            197,
+            120,
+            11,
+            191,
+            166,
+            56,
+            106,
+            73
+          ]
+        }
+      }
+    ],
+    "crop_bounded_scenarios": [
+      {
+        "retained": 1,
+        "same_block_crop_exact": true,
+        "suffix_invariance": true,
+        "before_crop_versus_b1_visible_exact": [
+          false,
+          false
+        ]
+      },
+      {
+        "retained": 2,
+        "same_block_crop_exact": true,
+        "suffix_invariance": true,
+        "before_crop_versus_b1_visible_exact": [
+          false,
+          false
+        ]
+      }
+    ],
+    "diagnostic_forward_calls": 31,
+    "diagnostic_ID_count": 20
+  },
+  "cost": {
+    "verified_steps": 8,
+    "verified_proposals": 13,
+    "accepted": 0,
+    "time_s_for_10_percent": 2.6551840909153475,
+    "scenarios": {
+      "B1": {
+        "decode_s": 2.9207025000068825,
+        "tokens_per_s": 2.7390670566348843,
+        "change_vs_b1": 0.0
+      },
+      "D_01_measured_block_and_replay": {
+        "decode_s": 5.851658400002634,
+        "tokens_per_s": 1.367133802615067,
+        "change_vs_b1": -0.5008761106072823
+      },
+      "best_sequential_only_plus_draft_estimate": {
+        "decode_s": 2.932441099997959,
+        "tokens_per_s": 2.7281025354628836,
+        "change_vs_b1": -0.004003013049805104
+      },
+      "block_then_sequential_recheck_plus_draft_and_copy_estimate": {
+        "decode_s": 6.093292099991231,
+        "tokens_per_s": 1.3129191689352153,
+        "change_vs_b1": -0.5206692126229948
+      },
+      "zero_cost_native_crop_counterfactual_without_other_overhead": {
+        "decode_s": 3.1725895999843488,
+        "tokens_per_s": 2.521599389987115,
+        "change_vs_b1": -0.07939479470610034
+      }
+    }
+  },
+  "decision": "No current block verifier can be admitted for B1-exact latency on these tested fixtures. Clean sequential check preserves the B1 trajectory but already spends its full decode budget. The D02 crop reproduced its own block trajectory. The B1 and block trajectories differ even before crop.",
+  "scope": "Cost recombines measured phases of one P01 k=2 pair with 0/13 acceptance. Estimates exclude additional scheduling costs. The independent P02 oracle assumes perfect proposals and does not resolve trajectory equality on P01. No general impossibility result."
+}

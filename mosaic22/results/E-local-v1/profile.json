@@ -1,0 +1,28 @@
+{
+  "commit": "8f1a453",
+  "files": {
+    "audit.json": "ac5ac676a751ae7ec92906b2491c3a8fea79fd6f73ece8499a394c226e5ca8e3",
+    "mosaic22/draft/dev.json": "94c70a8bc08b2f896ef319e1189ed7d9db9301ae7c25f850758fe76556ed38ad",
+    "mosaic22/draft/dev_inputs.py": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f",
+    "mosaic22/draft/verify.py": "2f1d97a7507f456bd66b58297b6503d635376e62c63e6f0be0d7f4abf7666ed5",
+    "mosaic22/external/codec.py": "1cf613f706e192759c7b287bedf45fb917a280ca1be23522f32928fefa628543",
+    "mosaic22/external/partial.py": "60d883c35f964df6e9d24863a317b1c42402b61f3f5ca27363ce31e78ddf9d44",
+    "mosaic22/external/pilot.json": "8d72ec1ffaa7c091341a918363cbd9694a088c716f778cebbb47116c02f18792",
+    "mosaic22/external/worker.py": "b0f2c1dcd069d7f515164aace9a5ad966cfbb0dd8615cd91cc0c817825112600",
+    "mosaic22/model/runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "mosaic22/model/smoke.py": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f",
+    "mosaic22/model/target.py": "81b13d8c63ec4673d600a30ba2363ed43e76f57b9b41098d018dbb900601ec98",
+    "mosaic22/model/worker.py": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e",
+    "mosaic22/ops/guard.py": "358c80f6e5f8b704e1ba2cbfeeb9ac861785d51ff3f0a8f22f36f34fe60d0554",
+    "mosaic22/ops/process_job.py": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667",
+    "mosaic22/ops/queue_runner.py": "3109bcb245e1eea521f271476e1bbc24eb9b4afa3d4ff0508b26d207f206087b",
+    "mosaic22/protocol.json": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+    "sources/P04.json": "6edb34e2a3503c99f03f81f7afa1304203b9798c80ecd00cbf75e698689daee4",
+    "sources/P05.json": "59cdbc78f60dff5dd93d467dfbc4b43cd04c7b5ec6f5f3e688ddadbf9dbf1cb8",
+    "sources/P06.json": "1f86b5933d6b81440718e319c3f9ed68becdddd75fd7a7c3015070e7ae174616",
+    "wheel/gguf-0.19.0-py3-none-any.whl": "70bcd10edfe697fb2dad6e40af2234b9d8ece9a41a99761405121ebda1c3c1cd"
+  },
+  "pilot_sha256": "8d72ec1ffaa7c091341a918363cbd9694a088c716f778cebbb47116c02f18792",
+  "smoke_evidence_sha256": "88039a0fed22468bac9f11fe1590a91ccd3c223cefe2be4ab8a68ef1a43d6d52",
+  "wheel_sha256": "70bcd10edfe697fb2dad6e40af2234b9d8ece9a41a99761405121ebda1c3c1cd"
+}

@@ -1,0 +1,52 @@
+{
+  "package_id": "B-FUSED-CONF-01-fixed-8192-short",
+  "status": "stopped",
+  "reason": "Unexpected stop 'mismatch'",
+  "terminal_sha256": "76488dceec655b05b0ba3e828b1fc209b8441423821d25793cfec8af0cd1daab",
+  "planned_cases": 1,
+  "missing": [],
+  "timeout_s": 720,
+  "arm_timeout_s": 150,
+  "stage": "short",
+  "cases": [
+    {
+      "case_id": "B-FUSED-CONF-01-fixed-8192-short/P01",
+      "input_sha256": "0555ec9423e112649e842cb075e61905555aede192a04c15aa8ff095f926435c",
+      "case_sha256": "ab8bea3b262c00eaffcf5752975cb214ae506510da24682f4650d413cd197284",
+      "status": "mismatch",
+      "stop_detail": "fused",
+      "output_ids_exact": false,
+      "wall_s": 136.53200000000652,
+      "observed_real_eos": false,
+      "arms": [
+        {
+          "arm": "target",
+          "ttft_s": 29.857155399993644,
+          "decode_s": 6.803572199991322,
+          "wall_s": 36.66168889999972,
+          "tokens": 17,
+          "stop": "fixed",
+          "terminal_eos_id": null,
+          "gpu_energy_j": null,
+          "output_token_sha256": "389a4f7841018127435166888f0a10d9736713818ce60b8860998b1bb324f77f",
+          "peak_allocated_bytes": null,
+          "peak_reserved_bytes": null
+        },
+        {
+          "arm": "fused",
+          "ttft_s": 30.226209300002665,
+          "decode_s": 5.096505699999398,
+          "wall_s": 35.32462669999222,
+          "tokens": 17,
+          "stop": "fixed",
+          "terminal_eos_id": null,
+          "gpu_energy_j": null,
+          "output_token_sha256": "b3345a8c25a7789af69f41af1dbb7f41cc424c7714fa4fb8168b665ab5e421fd",
+          "peak_allocated_bytes": null,
+          "peak_reserved_bytes": null
+        }
+      ]
+    }
+  ],
+  "startup_wall_s": 56.280999999988126
+}

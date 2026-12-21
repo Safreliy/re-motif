@@ -1,0 +1,6 @@
+{
+  "decision": "GO-open-L0-tile-after-current-packs-and-seal-audit",
+  "conductor_notice": 14064,
+  "independent_notice": 14061,
+  "scope": "V01/64, 16 experts, one bounded input, no NLL and no full-layer run"
+}

@@ -1,0 +1,9 @@
+{
+  "decision": "GO only after exact package review",
+  "conductor_notices": [
+    14208,
+    14217
+  ],
+  "independent_notice": 14238,
+  "scope": "Only L0 and P01\u201304\u00d764, no other owned model resident, memory before load and fixed limits"
+}

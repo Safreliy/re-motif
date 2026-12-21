@@ -1,0 +1,134 @@
+{
+  "utc": "2026-12-21T14:29:03.7007939Z",
+  "manifest_sha256": "8069ea210665044d96601cb320089fc59f66d68030c398e57160033689099592",
+  "chain": {
+    "chain_sha256": "8069ea210665044d96601cb320089fc59f66d68030c398e57160033689099592",
+    "current": null,
+    "deadline": 1797870306.4442487,
+    "finished_utc": "2026-12-21T14:28:18.421682+00:00",
+    "pid": 2776,
+    "results": [
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T14:27:03.803082+00:00",
+        "package_id": "P01-IDX8-DRIFT-02",
+        "reason": null,
+        "started_utc": "2026-12-21T14:25:06.446245+00:00",
+        "status": "complete",
+        "terminal_sha256": "15a1500002f3567ae2a8f24b9dbd62ea0df6c2c4b3649baa8d8eea0383ed8a74"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T14:28:18.421682+00:00",
+        "package_id": "D02-CROP-ISOLATION-01",
+        "reason": null,
+        "started_utc": "2026-12-21T14:27:03.805193+00:00",
+        "status": "complete",
+        "terminal_sha256": "856218dc878a1253b2b74fe85fe8c910406b67859f5a3e699f7feb5ee99d5a24"
+      }
+    ],
+    "started_utc": "2026-12-21T14:25:06.444248+00:00",
+    "status": "finished"
+  },
+  "launcher": {
+    "pid": 5620,
+    "created_utc": "2026-12-21T14:25:06.2269069Z",
+    "deployment": "Open-CHAIN-10",
+    "review_sha256": "922294738ff2452a2732fde38ab202c48f30daccbdbd537de7d2152afce49b43"
+  },
+  "lock": "readable_exclusive_at_probe",
+  "live": [],
+  "packages": [
+    {
+      "package_id": "P01-IDX8-DRIFT-02",
+      "manifest_sha256": "2539a6e71bdb998441c19cfddd30f695f16d3158468fe1234da3de3f77d0b4ac",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "P01-IDX8-DRIFT-02",
+          "phase_bind": null,
+          "plan_sha256": "2539a6e71bdb998441c19cfddd30f695f16d3158468fe1234da3de3f77d0b4ac",
+          "profile_sha256": "275b65a11fe1b87d81976569bc43761d26777d2021d50493ec1aefd0fb1aa8b7",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "51ca57b499df3683b7b998865dba1e4f12c149efe0c762e1643c1eeeee7fd320"
+          ],
+          "require_match": false,
+          "required_tokens": 9,
+          "stage": "bounded",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T14:27:03.790574+00:00"
+        },
+        "owner": {
+          "deadline": 1797863706.5078447,
+          "pid": 26584,
+          "plan_sha256": "2539a6e71bdb998441c19cfddd30f695f16d3158468fe1234da3de3f77d0b4ac",
+          "utc": "2026-12-21T14:25:06.507844+00:00"
+        },
+        "worker": {
+          "pid": 21796,
+          "startup_wall_s": 57.875,
+          "utc": "2026-12-21T14:26:04.382825+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "51ca57b499df3683b7b998865dba1e4f12c149efe0c762e1643c1eeeee7fd320",
+          "case_id": "P01-IDX8-DRIFT-02/diagnostic",
+          "stop": "fixed",
+          "tokens": 9
+        }
+      ]
+    },
+    {
+      "package_id": "D02-CROP-ISOLATION-01",
+      "manifest_sha256": "a681964dbab8271633a03a691ebe68222e0e404c377cb21c02f3ccf5fa3e232b",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "D02-CROP-ISOLATION-01",
+          "phase_bind": null,
+          "plan_sha256": "a681964dbab8271633a03a691ebe68222e0e404c377cb21c02f3ccf5fa3e232b",
+          "profile_sha256": "61b4315f84d6b59d18ad8b1309a00baea9a50c85fae40e3c9f4fe0b72f240a03",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "e56b2f44b98e0ac06b7b3c4f138b81f5a60a814fd733dc1d4298576c0e738ac5"
+          ],
+          "require_match": false,
+          "required_tokens": 20,
+          "stage": "bounded",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T14:28:18.407680+00:00"
+        },
+        "owner": {
+          "deadline": 1797863553.8689601,
+          "pid": 7040,
+          "plan_sha256": "a681964dbab8271633a03a691ebe68222e0e404c377cb21c02f3ccf5fa3e232b",
+          "utc": "2026-12-21T14:27:03.868960+00:00"
+        },
+        "worker": {
+          "pid": 2856,
+          "startup_wall_s": 56.35899999999674,
+          "utc": "2026-12-21T14:28:00.238003+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "e56b2f44b98e0ac06b7b3c4f138b81f5a60a814fd733dc1d4298576c0e738ac5",
+          "case_id": "D02-CROP-ISOLATION-01/P01",
+          "stop": "fixed",
+          "tokens": 20
+        }
+      ]
+    }
+  ],
+  "gpu_sample": "1639, 14357, 0, 26.48"
+}

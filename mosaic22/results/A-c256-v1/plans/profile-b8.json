@@ -1,0 +1,17 @@
+{
+  "batch": 8,
+  "code": {
+    "mosaic22/model/runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "mosaic22/model/smoke.py": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f",
+    "mosaic22/model/worker.py": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e",
+    "mosaic22/ops/guard.py": "1f450927aa906a6f6670b052a77486e70175cf832ffcabbb76acf924b6a0f95b",
+    "mosaic22/ops/process_job.py": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667",
+    "mosaic22/ops/queue_runner.py": "245feef29d8614b3da6dced32dc019d07986bf216581c6c84b9f28eb6419b398",
+    "mosaic22/profile/worker.py": "266a513c66baa1a49a8e9c671dbffdf8bd09fe7b626d8b5077338f8a8f2d87ec"
+  },
+  "context": 256,
+  "fixtures_sha256": "a97f44edf77bf8a496abfb9e93dad95b557fb102d00f80fcc01dc889be023ffa",
+  "model_binding": "88039a0fed22468bac9f11fe1590a91ccd3c223cefe2be4ab8a68ef1a43d6d52",
+  "planned_steps": 16,
+  "profile": "fixed-decode-batch"
+}

@@ -1,0 +1,191 @@
+{
+  "command": [
+    "D:/MosaicXI/env/Scripts/python.exe",
+    "-IB",
+    "E:/MosaicXXII/E-02-L20-open-pilot/mosaic22/external/e02_worker.py",
+    "--root",
+    "E:/MosaicXXII",
+    "--binding",
+    "E:/MosaicXXII/E-02-L20-open-pilot/profile.json",
+    "--binding-sha256",
+    "1cdb06c3be7c5c6c089c723e8b314bb008f69a3b4af60cb8a72ddca913182ed9",
+    "--inputs",
+    "E:/MosaicXXII/S-open-v3/open",
+    "--wheel",
+    "E:/MosaicXXII/E-local-v1/wheel/gguf-0.19.0-py3-none-any.whl",
+    "--open-lock",
+    "E:/MosaicXXII/E-02-L20-open-pilot/mosaic22/external/e02-open.json",
+    "--open-lock-sha256",
+    "ee86235ac9cf8ea4d4b147b17c21c4f418faf8b413dc8e60c4308928064f02a8",
+    "--source-dir",
+    "E:/MosaicXXII/E-02-L20-open-pilot/source",
+    "--cases",
+    "E:/MosaicXXII/E-02-L20-open-pilot/cases.json",
+    "--cases-sha256",
+    "b032667ce389e05c42d5ba6e2c9d39aa634409d57e247b70d2718bc11a00eda4",
+    "--layer",
+    "20",
+    "--tile",
+    "0"
+  ],
+  "minimum_free_vram_bytes": 14799601664,
+  "mode": "fixed",
+  "package_id": "E-02-L20-pilot",
+  "planned_tasks": 3,
+  "preparation_sha256": "9bdaa40a3f389881acc7a4e588274db1dd3cbdbc6d28a59289ac147876fb842d",
+  "prior": {
+    "sha256": "261e53a2a3f12f258eaa9377877c5fe56c98dffa8bc729d836db0186facaa821",
+    "terminal": "queue/E-02-L20-short/terminal.json"
+  },
+  "profile_sha256": "1cdb06c3be7c5c6c089c723e8b314bb008f69a3b4af60cb8a72ddca913182ed9",
+  "proof": "E-02-L20-open-pilot/proof.json",
+  "proof_sha256": "28a1b8539ab31103db8b44f79b55999f0ad7c78a3dca92a278f71b6cf3c0aa66",
+  "protocol": "E-02-L20-open-pilot/mosaic22/external/e02-protocol.json",
+  "protocol_sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+  "require_match": true,
+  "required_tokens": 63,
+  "series_s": 900,
+  "stage": "pilot",
+  "startup_s": 300,
+  "tasks": [
+    {
+      "case_id": "E-02-L20-pilot/V01",
+      "context": 64,
+      "family": "V01",
+      "input_sha256": "e896bc768a57e3d198cd6f81646ce93789ead64798b33739bad675e32eb0d006",
+      "open": true,
+      "ordinal": 0,
+      "pilot_cap": false,
+      "repair_tensor_hashes": {
+        "private": {
+          "coef": "8bac4c5ed4420144744071e2fcc0cb9a357f9d9b98f724db3c462b8935d6e2aa",
+          "down": "ff66ab9c02f8a90012cae05045d6471874a6585c89201a8778c55ba4aabdec64",
+          "gate": "540bd73848b18f85d8c4e4a27eef412e9ffb3a8c797a1c037d77c06f89df6d1d",
+          "links": "8847dd46b76463a50eed1cf23d6cfddfb16640382a609c6a1d41a06401f707f6",
+          "mask": "e5a3c1e330904f90467a0b2d20fdc5bb90d154f944e48fa47bf95d5774d411a9",
+          "up": "08c699fabf0d806c4d01995fdade543d6826cb5922198ac1071b803cf2ae61cf"
+        },
+        "shared": {
+          "coef": "79afaedc8e7b32cca9ed5ba128349de9882206e8c6661217fbb940943462c01c",
+          "down": "7b1583e359f4e103cc3be7fa9fa2ed536cc2f39bd637592ecf5e3a1456cc1cbf",
+          "gate": "2a6d7150d12935a5b0ee615fc19c5804a85b6fa92d21af58f0b38e5a4030537e",
+          "links": "b3250a538ebd88065aa97b8def110647af8ef402bb2acff9aaf7859e40f5b44a",
+          "mask": "7161e11b1936d6465a1f2ffd6fb4e00ae5b4dfcc887de13bae9c10af7af36e6b",
+          "up": "46f720cf927005059daabb1d1d07e90a8e8ab96f7e58fbaaca371938bfb81efc"
+        }
+      },
+      "train_token_sha256": [
+        "bfdaf291f837f3e4924a44873f702f83b4a4cae5f85c1df316bc320d11706e34",
+        "b5199bc1c1fade6163782a60eabe143e39822a60d8d387e786e89f2822892127",
+        "4175a99174360f512f7412e4b36584f5bb91001041ef7e929bcb1bbef3a53ef6",
+        "9fc6f4e821b209adde55137915232c9aa8ce3881fc78b46ddd21100ba5e97499",
+        "7dcb3a7e69ffb2f2bfe6d2a238a17851d726789271e4b4669025f267144e4a5f",
+        "84cb0cdf4d54047be5f30b258f77fd24189199bd25f71392b205072bac645d27",
+        "b9427a0eda6495ac8ba2a7538012a357e65dd35cc6d89f23eeb6c1c862c262fa",
+        "71202fb45198bea48cb3ba829efaeb124170ca498688e305fc22681f3fd76747",
+        "124e29ca768137e23a404ec994364192400466579482b461d6cb2c14a8d0de63",
+        "b9b1cbbb2e4134b4d97352f2364d63f7b5d1b92fab19771938e98cd8375e65c9",
+        "3c3ba8b219b2797cc720d06bf3b6bf10c3d5686c3d3e96e7d93b1d7edcd024f7",
+        "48848cefac1c26bf3c57a5f7bb0a3ed8c5b3c9a5095f8f1d07772b8c7c38bc6a"
+      ],
+      "validation_token_sha256": [
+        "85f362f29b23e7c1cdbba1d5897653b62044887db182bd848035ffd4da376a86",
+        "980e7bf05b3af37c54e11a72f30b544826969e8b4d948ccabf47f755b4ebfad2",
+        "0ea749d098ef58b84da53c5949d71a330acac11a31bdaca6e8b1ba496bb008f3"
+      ]
+    },
+    {
+      "case_id": "E-02-L20-pilot/V02",
+      "context": 64,
+      "family": "V02",
+      "input_sha256": "874416c079c5b23ac792e9631098ea429cfac11e7d37b3f8ee4627082cb24cd4",
+      "open": true,
+      "ordinal": 1,
+      "pilot_cap": false,
+      "repair_tensor_hashes": {
+        "private": {
+          "coef": "8bac4c5ed4420144744071e2fcc0cb9a357f9d9b98f724db3c462b8935d6e2aa",
+          "down": "ff66ab9c02f8a90012cae05045d6471874a6585c89201a8778c55ba4aabdec64",
+          "gate": "540bd73848b18f85d8c4e4a27eef412e9ffb3a8c797a1c037d77c06f89df6d1d",
+          "links": "8847dd46b76463a50eed1cf23d6cfddfb16640382a609c6a1d41a06401f707f6",
+          "mask": "e5a3c1e330904f90467a0b2d20fdc5bb90d154f944e48fa47bf95d5774d411a9",
+          "up": "08c699fabf0d806c4d01995fdade543d6826cb5922198ac1071b803cf2ae61cf"
+        },
+        "shared": {
+          "coef": "79afaedc8e7b32cca9ed5ba128349de9882206e8c6661217fbb940943462c01c",
+          "down": "7b1583e359f4e103cc3be7fa9fa2ed536cc2f39bd637592ecf5e3a1456cc1cbf",
+          "gate": "2a6d7150d12935a5b0ee615fc19c5804a85b6fa92d21af58f0b38e5a4030537e",
+          "links": "b3250a538ebd88065aa97b8def110647af8ef402bb2acff9aaf7859e40f5b44a",
+          "mask": "7161e11b1936d6465a1f2ffd6fb4e00ae5b4dfcc887de13bae9c10af7af36e6b",
+          "up": "46f720cf927005059daabb1d1d07e90a8e8ab96f7e58fbaaca371938bfb81efc"
+        }
+      },
+      "train_token_sha256": [
+        "bfdaf291f837f3e4924a44873f702f83b4a4cae5f85c1df316bc320d11706e34",
+        "b5199bc1c1fade6163782a60eabe143e39822a60d8d387e786e89f2822892127",
+        "4175a99174360f512f7412e4b36584f5bb91001041ef7e929bcb1bbef3a53ef6",
+        "9fc6f4e821b209adde55137915232c9aa8ce3881fc78b46ddd21100ba5e97499",
+        "7dcb3a7e69ffb2f2bfe6d2a238a17851d726789271e4b4669025f267144e4a5f",
+        "84cb0cdf4d54047be5f30b258f77fd24189199bd25f71392b205072bac645d27",
+        "b9427a0eda6495ac8ba2a7538012a357e65dd35cc6d89f23eeb6c1c862c262fa",
+        "71202fb45198bea48cb3ba829efaeb124170ca498688e305fc22681f3fd76747",
+        "124e29ca768137e23a404ec994364192400466579482b461d6cb2c14a8d0de63",
+        "b9b1cbbb2e4134b4d97352f2364d63f7b5d1b92fab19771938e98cd8375e65c9",
+        "3c3ba8b219b2797cc720d06bf3b6bf10c3d5686c3d3e96e7d93b1d7edcd024f7",
+        "48848cefac1c26bf3c57a5f7bb0a3ed8c5b3c9a5095f8f1d07772b8c7c38bc6a"
+      ],
+      "validation_token_sha256": [
+        "85f362f29b23e7c1cdbba1d5897653b62044887db182bd848035ffd4da376a86",
+        "980e7bf05b3af37c54e11a72f30b544826969e8b4d948ccabf47f755b4ebfad2",
+        "0ea749d098ef58b84da53c5949d71a330acac11a31bdaca6e8b1ba496bb008f3"
+      ]
+    },
+    {
+      "case_id": "E-02-L20-pilot/V03",
+      "context": 64,
+      "family": "V03",
+      "input_sha256": "755ef5f0d2367c5152c3b97e05d11b2d43280448502cb893d29d941f4517493e",
+      "open": true,
+      "ordinal": 2,
+      "pilot_cap": false,
+      "repair_tensor_hashes": {
+        "private": {
+          "coef": "8bac4c5ed4420144744071e2fcc0cb9a357f9d9b98f724db3c462b8935d6e2aa",
+          "down": "ff66ab9c02f8a90012cae05045d6471874a6585c89201a8778c55ba4aabdec64",
+          "gate": "540bd73848b18f85d8c4e4a27eef412e9ffb3a8c797a1c037d77c06f89df6d1d",
+          "links": "8847dd46b76463a50eed1cf23d6cfddfb16640382a609c6a1d41a06401f707f6",
+          "mask": "e5a3c1e330904f90467a0b2d20fdc5bb90d154f944e48fa47bf95d5774d411a9",
+          "up": "08c699fabf0d806c4d01995fdade543d6826cb5922198ac1071b803cf2ae61cf"
+        },
+        "shared": {
+          "coef": "79afaedc8e7b32cca9ed5ba128349de9882206e8c6661217fbb940943462c01c",
+          "down": "7b1583e359f4e103cc3be7fa9fa2ed536cc2f39bd637592ecf5e3a1456cc1cbf",
+          "gate": "2a6d7150d12935a5b0ee615fc19c5804a85b6fa92d21af58f0b38e5a4030537e",
+          "links": "b3250a538ebd88065aa97b8def110647af8ef402bb2acff9aaf7859e40f5b44a",
+          "mask": "7161e11b1936d6465a1f2ffd6fb4e00ae5b4dfcc887de13bae9c10af7af36e6b",
+          "up": "46f720cf927005059daabb1d1d07e90a8e8ab96f7e58fbaaca371938bfb81efc"
+        }
+      },
+      "train_token_sha256": [
+        "bfdaf291f837f3e4924a44873f702f83b4a4cae5f85c1df316bc320d11706e34",
+        "b5199bc1c1fade6163782a60eabe143e39822a60d8d387e786e89f2822892127",
+        "4175a99174360f512f7412e4b36584f5bb91001041ef7e929bcb1bbef3a53ef6",
+        "9fc6f4e821b209adde55137915232c9aa8ce3881fc78b46ddd21100ba5e97499",
+        "7dcb3a7e69ffb2f2bfe6d2a238a17851d726789271e4b4669025f267144e4a5f",
+        "84cb0cdf4d54047be5f30b258f77fd24189199bd25f71392b205072bac645d27",
+        "b9427a0eda6495ac8ba2a7538012a357e65dd35cc6d89f23eeb6c1c862c262fa",
+        "71202fb45198bea48cb3ba829efaeb124170ca498688e305fc22681f3fd76747",
+        "124e29ca768137e23a404ec994364192400466579482b461d6cb2c14a8d0de63",
+        "b9b1cbbb2e4134b4d97352f2364d63f7b5d1b92fab19771938e98cd8375e65c9",
+        "3c3ba8b219b2797cc720d06bf3b6bf10c3d5686c3d3e96e7d93b1d7edcd024f7",
+        "48848cefac1c26bf3c57a5f7bb0a3ed8c5b3c9a5095f8f1d07772b8c7c38bc6a"
+      ],
+      "validation_token_sha256": [
+        "85f362f29b23e7c1cdbba1d5897653b62044887db182bd848035ffd4da376a86",
+        "980e7bf05b3af37c54e11a72f30b544826969e8b4d948ccabf47f755b4ebfad2",
+        "0ea749d098ef58b84da53c5949d71a330acac11a31bdaca6e8b1ba496bb008f3"
+      ]
+    }
+  ],
+  "timeout_s": 180
+}

@@ -1,0 +1,48 @@
+{
+  "id": "E-02",
+  "status": "prospective plan, awaiting independent source binding and operator admission",
+  "relationship": "New exploratory series following E-LOCAL-01. H1, D and sealed S/Q are independent.",
+  "question": "On the same full routed layer, does a fresh J30 residual bank improve paired held-out NLL over true Q4_0 and over unrepaired Q4_0/Q5_0 with identical serialized bytes?",
+  "coverage": {
+    "frozen_network": "DP6 protect+dd5 from S v3 with its original PLE and remaining layers",
+    "layers_in_order": [0, 20, 39],
+    "matrix_scope": "256 experts per layer, all gate/up/down matrices, including positions pruned by DP6",
+    "minimum_claim": "Launch separately by individual layer. A successful layer includes a complete codec census of 768 real matrices even when only a subset is routed by admitted inputs. Report all missing layers. A joint multi-layer run requires regenerating downstream activations separately for every arm.",
+    "source": "Qwen/Qwen4-35B-A3B-FP8 at 96ea0a8503cae69ab63ba4710bce595e50d2998e",
+    "codec": "Pinned upstream gguf 0.19.0 Q4_0; Q5_0 reserved for mixed-byte alternative; record all input shapes, actual codec type counts and aggregate digests."
+  },
+  "split": {
+    "train": "At least 12 approved open calibration families, at least four per domain when feasible. Previously sanctioned train families are eligible. No E-02 held-out sources, S/Q or reserve XX.",
+    "validation": "Disjoint open validation families for checkpoint selection; minimum three, spanning code, technical and prose.",
+    "evaluation": "Preferred 18 newly bound public-source families, six each in technical, code and prose. Independent auditor seals IDs and hashes, and screens source families and overlapping 12-token shingles against XIX–XXII open history and all active splits. Explicitly exclude P01–P06, previous E evaluation and S/Q. Do not access documents from S/Q.",
+    "pilot": "Separate public open families, 3–6 per profile at the evaluation length, with disjoint calibration/evaluation family IDs. Once bytes, time and memory are observed, fix an evaluation prefix balanced by domain of 9, 12, 15 or 18. Below 9 report an open pilot.",
+    "binding": "Auditor owns the ordered family list and token hashes, but keeps evaluation examples closed through training and tuning. Earliest committed evidence includes numeric SHA, the exact selector and dataset horizon."
+  },
+  "execution": {
+    "profiles": {"pilot_context_tokens": 64, "evaluation_context_tokens": 64, "teacher_forced_targets_per_example": 63, "batch": 1, "eos_policy": "No generated continuation. Score all supplied target tokens with the frozen tokenizer."},
+    "activation_capture": "For a single-layer experiment capture baseline normalized expert input, routing IDs and probabilities and identities on the same tokens. Upstream layers are invariant for a single substitution. When applying the outputs in the full model check per-sample token IDs, activation values and routing IDs before accepting a receipt.",
+    "weight_streaming": "Read exact FP8 weights/scales through the existing read-only mapped store in expert tiles. Pack all 256 experts per layer on CPU, record payload digest, release source temporary buffers. Run Q4 and Q5 validation only on active routes, decoding at most one small tile to GPU at a time. Reuse a tile across gathered token rows and all arms. The rest of the model stays resident and frozen. Retain at most one layer of packed payloads in bounded CPU memory before advancing. Temporary disk storage is unnecessary for the default plan.",
+    "through_network": "Install full-layer routed-output intervention for one layer and rerun matched downstream whole-network NLL. Use teacher FP8-expanded outputs on those same routed entries as the partial teacher control. No all-model FP8 autoregressive generation.",
+    "arm_order": "Each case measures every admitted arm. Rotate a fixed arm order by source ordinal and reverse every second source. No source or layer substitution after access.",
+    "training": "Shared uses 30 SwiGLU blocks and up to 8 train-derived links per expert; allocate private copies of the 30 channels to train-ranked expert IDs, then distribute any remaining capacity deterministically. This tests access to a fixed budget. Report coverage disparity; train both with the same samples, seed 2202, optimizer AdamW 0.0003, 64 updates and checks at 16/32/64; select lowest validation weighted NMSE then earliest tie. Both train on Q4_0 residuals. Record correction cost and separate loading and training time.",
+    "pruning": "Apply the original protected DP6 zero-expert mask to an otherwise unchanged Q4_0 layer. Compare full no-pruning Q4_0 on the same routes. Count skipped expert positions, routed probability mass and token count. A missing route is not an expert measurement."
+  },
+  "comparisons": {
+    "primary": "Paired family macro average of full-model NLL per token (candidate minus full-layer Q4_0). Negative favors the candidate. Keep each layer separate, plus a fixed equal-layer average only if all three use the exact same bound families.",
+    "required_arms": ["native DP6 baseline", "FP8-expanded full-layer routed reference", "Q4_0 no repair/no pruning", "Q4_0 plus new shared J30", "Q4_0 plus equal-byte private", "Q4_0 with protected DP6 pruning mask", "unrepaired mixed Q4_0/Q5_0 at the full serialized bytes of Q4_0 plus J30"],
+    "secondary": ["shared versus private", "shared versus stronger mixed precision at equal full bytes", "lift in local weighted NMSE and fraction recovered", "NLL changes from pruning", "routing coverage per family and arm", "allocation peak and training and eval timing"],
+    "paired_interval": "Seed 220224, 10000 paired bootstrap resamples over source families, stratified by domain. Keep all per-family arms together and per-layer repeats together for any equal-layer aggregate. Linear interpolation at zero-based index (n−1)*p for .025 and .975, as independently locked in audit/quantiles.md at 4a402d3.",
+    "classification": "CI excluding zero in the specified direction supports only the named measured contrast and tested scope. Exploratory intervals do not establish a general repair or native-speed claim."
+  },
+  "byte_accounting": {
+    "unit": "Full serialized experiment layer plus identical frozen remainder. Describe it as an intervention storage representation with a byte census, distinct from a native GGUF container.",
+    "include": ["Q4_0/Q5_0 quantized codes and block scales", "all signed layer header bytes", "768 tensor descriptors with dims, qtypes, offsets and promotions", "routing/correction metadata including indices, masks, coefficient maps, shape/dtype and payload offsets", "repair parameter payload", "explicit per-record alignment bytes and final padding"],
+    "method": "Freeze a canonical fixed-width header/descriptor format before encoding. Serialize the exact header/descriptor byte buffers in memory, compute aligned slot ends from actual codec array bytes, and preserve the full layout SHA and byte census without committing weights. Use identical metadata format for arms. For stronger mixed precision increase Q5_0 blocks (four bytes more per 32 weights) to fit both metadata and repair savings. Permit only common alignment padding; if exact equality is unattainable under this schema, report the gap and do not call it strict equality.",
+    "payload_only": "Separately publish quantized matrix payload, repair payload, metadata and padding totals. Report actual expanded runtime RAM/VRAM separately."
+  },
+  "budget": {
+    "pilot_reference": {"id": "E-LOCAL-01", "case_sha256": "a9c9d1059b68c6fdaa55f328a9e4911b5df0d7d867e346ba81a98e844589a5c2", "activation_load_and_fit_s": 14.988318, "all_case_wall_s": 33.047, "experts": 12, "sources": 3},
+    "unmeasured_eta": "64x scaling of the complete E-LOCAL-01 preparation time is a conservative envelope of 960 s for three full layers before open pilot, about 320 s per layer. Add per-arm 64-token through-network time and process startup separately. Captures/optimizer need separate observed scaling after the pilot.",
+    "admission": "Preflight storage and RAM/VRAM, 1 short tile to reject already infeasible configurations, then 3–6 full-length open profiles after implementation audit. Estimate through-network full-case p95 conservatively as pilot maximum plus 25%, separately bound encoding/training/assembly. User guard checks after each case including on resume; stop at two recent timeouts, OOM, unequal bytes or loss of activation/token binding. Use per-layer watch limits, reserve reporting time and stop by operator cutoff 09:44:19Z."
+  }
+}

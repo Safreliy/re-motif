@@ -1,0 +1,243 @@
+{
+  "receipt_sha256": "a9c9d1059b68c6fdaa55f328a9e4911b5df0d7d867e346ba81a98e844589a5c2",
+  "accounting": {
+    "per_layer": {
+      "codec_payload_q4_0": 7077888,
+      "repair_values": 737280,
+      "coef_indices_masks": 224,
+      "repair_total": 737504,
+      "equal_q5_0_blocks": 184376,
+      "mixed_payload": 7815392,
+      "repaired_payload": 7815392,
+      "one_expanded_basis_fp32": 50331648,
+      "three_expanded_bases_and_both_repairs_fp32_in_worker": 152469952,
+      "bytes_in_complete_model_file": null,
+      "added_projection_mac_per_four_distinct_routes": {
+        "shared_nonzero": 196608,
+        "private_nonzero": 184320,
+        "shared_executed": 196608,
+        "private_executed": 196608
+      }
+    },
+    "notes": [
+      "Payload includes the Q4_0 and Q5_0 scales. Equality excludes common descriptors and file packaging.",
+      "Expanded tensor bytes are derived. Worker also retains DP6, activations, optimizer temporaries and allocator buffers.",
+      "MAC counts matrix projections only. Private computes eight channels on every route, then masks one on each of the last two experts."
+    ]
+  },
+  "local": [
+    {
+      "layer": 0,
+      "evaluation_hits": [
+        25,
+        8,
+        11,
+        8
+      ],
+      "recovered": {
+        "shared": 0.1704065978393492,
+        "private": 0.17083340328594254,
+        "equal_bytes": 0.35097235639258706,
+        "q4_0_pruned": -11.478013932744764
+      }
+    },
+    {
+      "layer": 20,
+      "evaluation_hits": [
+        43,
+        1,
+        37,
+        0
+      ],
+      "recovered": {
+        "shared": 0.0005988409908431747,
+        "private": 0.007374287476511032,
+        "equal_bytes": 0.37276128834016353,
+        "q4_0_pruned": 0.0
+      }
+    },
+    {
+      "layer": 39,
+      "evaluation_hits": [
+        17,
+        18,
+        24,
+        13
+      ],
+      "recovered": {
+        "shared": 0.08469915121717941,
+        "private": 0.086790561959042,
+        "equal_bytes": 0.36011165788780564,
+        "q4_0_pruned": -3.3842956364900143
+      }
+    }
+  ],
+  "paired_vs_q4_0": {
+    "dp6_network": {
+      "delta_nats_per_token": -0.010608007037450398,
+      "source_deltas": [
+        -0.05650184268043155,
+        0.0352446540953621,
+        -0.010566832527281746
+      ],
+      "descriptive_exact_percentile95_linear": [
+        -0.04654925714724909,
+        0.025318831993789266
+      ],
+      "descriptive_exact_percentile95_nearest_rank": [
+        -0.05650184268043155,
+        0.0352446540953621
+      ]
+    },
+    "fp8_selected": {
+      "delta_nats_per_token": 0.006346848906663362,
+      "source_deltas": [
+        -0.08184548029823908,
+        0.012375846741691468,
+        0.0885101802765377
+      ],
+      "descriptive_exact_percentile95_linear": [
+        -0.06143085943958747,
+        0.07201440801065435
+      ],
+      "descriptive_exact_percentile95_nearest_rank": [
+        -0.08184548029823908,
+        0.0885101802765377
+      ]
+    },
+    "mixed_q4_q5_equal_bytes": {
+      "delta_nats_per_token": -0.039177465691137565,
+      "source_deltas": [
+        -0.059636433919270836,
+        0.04292152041480655,
+        -0.10081748356894842
+      ],
+      "descriptive_exact_percentile95_linear": [
+        -0.09189492281151827,
+        0.020700630309089783
+      ],
+      "descriptive_exact_percentile95_nearest_rank": [
+        -0.10081748356894842,
+        0.04292152041480655
+      ]
+    },
+    "q4_0_private": {
+      "delta_nats_per_token": -0.010127153346147486,
+      "source_deltas": [
+        -0.04414295014880952,
+        0.058618939112103176,
+        -0.04485744900173611
+      ],
+      "descriptive_exact_percentile95_linear": [
+        -0.04470264091693535,
+        0.03635386310557209
+      ],
+      "descriptive_exact_percentile95_nearest_rank": [
+        -0.04485744900173611,
+        0.058618939112103176
+      ]
+    },
+    "q4_0_pruning_control": {
+      "delta_nats_per_token": -0.006213879459118717,
+      "source_deltas": [
+        -0.029613434322296628,
+        0.014950222439236112,
+        -0.003978426494295635
+      ],
+      "descriptive_exact_percentile95_linear": [
+        -0.024059182626229747,
+        0.010849015170304233
+      ],
+      "descriptive_exact_percentile95_nearest_rank": [
+        -0.029613434322296628,
+        0.014950222439236112
+      ]
+    },
+    "q4_0_selected": {
+      "delta_nats_per_token": 0.0,
+      "source_deltas": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "descriptive_exact_percentile95_linear": [
+        0.0,
+        0.0
+      ],
+      "descriptive_exact_percentile95_nearest_rank": [
+        0.0,
+        0.0
+      ]
+    },
+    "q4_0_shared": {
+      "delta_nats_per_token": -0.020946199931795636,
+      "source_deltas": [
+        -0.05490184965587798,
+        0.004266890268477183,
+        -0.012203640407986112
+      ],
+      "descriptive_exact_percentile95_linear": [
+        -0.045650570985501404,
+        0.0006982752885768023
+      ],
+      "descriptive_exact_percentile95_nearest_rank": [
+        -0.05490184965587798,
+        0.004266890268477183
+      ]
+    }
+  },
+  "shared_vs_equal_bytes": {
+    "delta_nats_per_token": 0.01823126575934193,
+    "source_deltas": [
+      0.004734584263392857,
+      -0.03865463014632937,
+      0.0886138431609623
+    ],
+    "descriptive_exact_percentile95_linear": [
+      -0.029253633690889555,
+      0.07044000373315558
+    ],
+    "descriptive_exact_percentile95_nearest_rank": [
+      -0.03865463014632937,
+      0.0886138431609623
+    ]
+  },
+  "shared_vs_private": {
+    "delta_nats_per_token": -0.010819046585648149,
+    "source_deltas": [
+      -0.010758899507068452,
+      -0.054352048843625995,
+      0.03265380859375
+    ],
+    "descriptive_exact_percentile95_linear": [
+      -0.04490686648737186,
+      0.02324772183857267
+    ],
+    "descriptive_exact_percentile95_nearest_rank": [
+      -0.054352048843625995,
+      0.03265380859375
+    ]
+  },
+  "repair_mac_across_eval": {
+    "shared": {
+      "selected_hits": 206,
+      "executed": 10125312,
+      "active": 10125312
+    },
+    "private": {
+      "selected_hits": 206,
+      "executed": 10125312,
+      "active": 9541632
+    }
+  },
+  "limitation": "Open n=3. Exact 27 bootstrap resamples are descriptive only. No raw activations to recompute NMSE.",
+  "mean_nll_nats_per_token": {
+    "dp6_network": 3.3001851076802247,
+    "fp8_selected": 3.3171399636243386,
+    "mixed_q4_q5_equal_bytes": 3.2716156490265376,
+    "q4_0_private": 3.3006659613715277,
+    "q4_0_pruning_control": 3.3045792352585566,
+    "q4_0_selected": 3.3107931147176752,
+    "q4_0_shared": 3.2898469147858798
+  }
+}

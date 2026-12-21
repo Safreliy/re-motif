@@ -1,0 +1,122 @@
+{
+  "cases.json": {
+    "bytes": 7533,
+    "sha256": "ae1f94c75cb3f5bdad240ee838a9ec647331fec518131fe5448bfc8b30febd78"
+  },
+  "manifest-pilot.json": {
+    "bytes": 9594,
+    "sha256": "74238bf4336b06a22b2b5949e2077bba464760993d5a39b9d359606e31afbcb1"
+  },
+  "mosaic22/draft/dev_inputs.py": {
+    "bytes": 1353,
+    "sha256": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f"
+  },
+  "mosaic22/draft/verify.py": {
+    "bytes": 5519,
+    "sha256": "53807b0433b7371d36e4f400296894651a024f1dee92d2f3554da77dc6e2f459"
+  },
+  "mosaic22/external/codec.py": {
+    "bytes": 1529,
+    "sha256": "1cf613f706e192759c7b287bedf45fb917a280ca1be23522f32928fefa628543"
+  },
+  "mosaic22/external/e02-open.json": {
+    "bytes": 3494,
+    "sha256": "ee86235ac9cf8ea4d4b147b17c21c4f418faf8b413dc8e60c4308928064f02a8"
+  },
+  "mosaic22/external/e02-protocol.json": {
+    "bytes": 8699,
+    "sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb"
+  },
+  "mosaic22/external/e02_plan.py": {
+    "bytes": 4514,
+    "sha256": "23c4f41f5a4411650bb0ee18681720f3eb6a11cfe078806c225b0650571b3383"
+  },
+  "mosaic22/external/e02_worker.py": {
+    "bytes": 9550,
+    "sha256": "d08cb4df43786b07c3033ab85a9bcf2f05d82c029bda449cdcc9c47bb431f7d7"
+  },
+  "mosaic22/external/full_layer.py": {
+    "bytes": 15265,
+    "sha256": "350b78b35f3c3c85e1204dd4a91ee3711f3baf7f3754eb5f510a7f3e307b2ad0"
+  },
+  "mosaic22/external/layout.py": {
+    "bytes": 4362,
+    "sha256": "ee914fe5f7d6f7a18f2df005a6d1916b97743ed7e6d6e5b92a194e01ad3a1ff1"
+  },
+  "mosaic22/external/partial.py": {
+    "bytes": 15194,
+    "sha256": "60d883c35f964df6e9d24863a317b1c42402b61f3f5ca27363ce31e78ddf9d44"
+  },
+  "mosaic22/model/runtime.py": {
+    "bytes": 3797,
+    "sha256": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d"
+  },
+  "mosaic22/model/smoke.py": {
+    "bytes": 3639,
+    "sha256": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f"
+  },
+  "mosaic22/model/target.py": {
+    "bytes": 1844,
+    "sha256": "81b13d8c63ec4673d600a30ba2363ed43e76f57b9b41098d018dbb900601ec98"
+  },
+  "mosaic22/model/worker.py": {
+    "bytes": 2980,
+    "sha256": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e"
+  },
+  "mosaic22/ops/guard.py": {
+    "bytes": 5980,
+    "sha256": "1f450927aa906a6f6670b052a77486e70175cf832ffcabbb76acf924b6a0f95b"
+  },
+  "mosaic22/ops/process_job.py": {
+    "bytes": 3993,
+    "sha256": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667"
+  },
+  "mosaic22/ops/queue_runner.py": {
+    "bytes": 19866,
+    "sha256": "fc38644d20e8274351f2c8e72beb5f9157fbc6deca59abade5d1d3a52cb821b4"
+  },
+  "profile.json": {
+    "bytes": 2864,
+    "sha256": "d5b99a42b6fe3320f2104929f7436454509aa4e3877ab17ebf45ac424dfea0c6"
+  },
+  "proof.json": {
+    "bytes": 623,
+    "sha256": "c2eaf934aeb6abd2f083a8b61d040c6e5830ddd9d4e7dfeb2880605b910ad6c7"
+  },
+  "source/pilot/V01.json": {
+    "bytes": 651,
+    "sha256": "44efa434e859d6b259d21519068cc1a0f46c90933329adc6c92a19649aed35ff"
+  },
+  "source/pilot/V02.json": {
+    "bytes": 654,
+    "sha256": "1ba2f75130db03f1e2581c4d1abfb885379431884273393c9436a2a09e6b4e89"
+  },
+  "source/pilot/V03.json": {
+    "bytes": 663,
+    "sha256": "3b22ac6c3e335af0fb5be6a8588bff11a34063d2a31aa57c0f57f00e5474332c"
+  },
+  "source/train/T01.json": {
+    "bytes": 652,
+    "sha256": "be00e17a0ffb08bb0b5152a92fbe577f530500b45999d8e4c8f73df68c5505eb"
+  },
+  "source/train/T02.json": {
+    "bytes": 643,
+    "sha256": "f5f9e751b68c56bb16c325f2c89d88f2a7ab1875bbaa01860af9bc9563ae8fba"
+  },
+  "source/train/T03.json": {
+    "bytes": 651,
+    "sha256": "140ce48e161a56cddd4390277d3ba801f60c17c6151960626777f25830bb394b"
+  },
+  "source/train/T04.json": {
+    "bytes": 641,
+    "sha256": "42debe2906e198bea9b833cf4e966279c09bc91a12602ac4b90d95c5cd8634e1"
+  },
+  "source/train/T05.json": {
+    "bytes": 671,
+    "sha256": "40c0ce6d24961c0d8d89bffce2a10d3f62fcf72416f6cbe4f95ddcaa8f8a8aad"
+  },
+  "source/train/T06.json": {
+    "bytes": 658,
+    "sha256": "a65b89baec4ad2e83fdfafe5fb21752890941f4d665d69a7eb582645eedee1e0"
+  }
+}

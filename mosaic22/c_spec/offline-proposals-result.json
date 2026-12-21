@@ -1,0 +1,426 @@
+{
+  "id": "C-D-OFFLINE-PROPOSALS-01",
+  "lock_sha256": "2193a73a35a24d83bd04d3fc353c10ba4f5e4b6259fea7b6b1e600f23df68c04",
+  "matched_independent_sources": 1,
+  "p01_common_decision_points": 6,
+  "p01": {
+    "shared": {
+      "full_k2": {
+        "decision_count": 6,
+        "offered_decisions": 6,
+        "first_token_matches": 0,
+        "no_proposal_decisions": 0,
+        "first_token_rate_over_decisions": 0.0,
+        "first_token_rate_when_offered": 0.0,
+        "mean_match_length_per_decision": 0,
+        "prefix_match_length_histogram": {
+          "0": 6
+        },
+        "per_step": [
+          {
+            "next_output_index": 1,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 2,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 3,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 4,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 5,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 6,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          }
+        ]
+      },
+      "clipped_k1": {
+        "decision_count": 1,
+        "offered_decisions": 1,
+        "first_token_matches": 0,
+        "no_proposal_decisions": 0,
+        "first_token_rate_over_decisions": 0.0,
+        "first_token_rate_when_offered": 0.0,
+        "mean_match_length_per_decision": 0,
+        "prefix_match_length_histogram": {
+          "0": 1
+        },
+        "per_step": [
+          {
+            "next_output_index": 7,
+            "offered": 1,
+            "max_k": 1,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          }
+        ]
+      }
+    },
+    "no_bank": {
+      "full_k2": {
+        "decision_count": 6,
+        "offered_decisions": 6,
+        "first_token_matches": 0,
+        "no_proposal_decisions": 0,
+        "first_token_rate_over_decisions": 0.0,
+        "first_token_rate_when_offered": 0.0,
+        "mean_match_length_per_decision": 0,
+        "prefix_match_length_histogram": {
+          "0": 6
+        },
+        "per_step": [
+          {
+            "next_output_index": 1,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 2,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 3,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 4,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 5,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          },
+          {
+            "next_output_index": 6,
+            "offered": 2,
+            "max_k": 2,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          }
+        ]
+      },
+      "clipped_k1": {
+        "decision_count": 1,
+        "offered_decisions": 1,
+        "first_token_matches": 0,
+        "no_proposal_decisions": 0,
+        "first_token_rate_over_decisions": 0.0,
+        "first_token_rate_when_offered": 0.0,
+        "mean_match_length_per_decision": 0,
+        "prefix_match_length_histogram": {
+          "0": 1
+        },
+        "per_step": [
+          {
+            "next_output_index": 7,
+            "offered": 1,
+            "max_k": 1,
+            "match_length": 0,
+            "evidence": "inferred_from_zero_acceptance_and_exact_B1_emitted_id"
+          }
+        ]
+      }
+    },
+    "suffix": {
+      "full_k2": {
+        "decision_count": 6,
+        "offered_decisions": 6,
+        "first_token_matches": 2,
+        "no_proposal_decisions": 0,
+        "first_token_rate_over_decisions": 0.3333333333333333,
+        "first_token_rate_when_offered": 0.3333333333333333,
+        "mean_match_length_per_decision": 0.5,
+        "prefix_match_length_histogram": {
+          "0": 4,
+          "1": 1,
+          "2": 1
+        },
+        "per_step": [
+          {
+            "next_output_index": 1,
+            "max_k": 2,
+            "offered": 2,
+            "match_length": 0,
+            "evidence": "direct_offline_prefix_only_replay"
+          },
+          {
+            "next_output_index": 2,
+            "max_k": 2,
+            "offered": 2,
+            "match_length": 0,
+            "evidence": "direct_offline_prefix_only_replay"
+          },
+          {
+            "next_output_index": 3,
+            "max_k": 2,
+            "offered": 2,
+            "match_length": 2,
+            "evidence": "direct_offline_prefix_only_replay"
+          },
+          {
+            "next_output_index": 4,
+            "max_k": 2,
+            "offered": 2,
+            "match_length": 1,
+            "evidence": "direct_offline_prefix_only_replay"
+          },
+          {
+            "next_output_index": 5,
+            "max_k": 2,
+            "offered": 2,
+            "match_length": 0,
+            "evidence": "direct_offline_prefix_only_replay"
+          },
+          {
+            "next_output_index": 6,
+            "max_k": 2,
+            "offered": 2,
+            "match_length": 0,
+            "evidence": "direct_offline_prefix_only_replay"
+          }
+        ]
+      },
+      "clipped_k1": {
+        "decision_count": 1,
+        "offered_decisions": 1,
+        "first_token_matches": 0,
+        "no_proposal_decisions": 0,
+        "first_token_rate_over_decisions": 0.0,
+        "first_token_rate_when_offered": 0.0,
+        "mean_match_length_per_decision": 0,
+        "prefix_match_length_histogram": {
+          "0": 1
+        },
+        "per_step": [
+          {
+            "next_output_index": 7,
+            "max_k": 1,
+            "offered": 1,
+            "match_length": 0,
+            "evidence": "direct_offline_prefix_only_replay"
+          }
+        ]
+      }
+    }
+  },
+  "suffix_only_additional_sources": 1,
+  "learned_evidence": {
+    "profile_sha256": "40e40e88e96f3ea34e8a6a3eb1750d3343add53735219de17f747298cf3e7000",
+    "verifier_sha256": "2f1d97a7507f456bd66b58297b6503d635376e62c63e6f0be0d7f4abf7666ed5",
+    "inference": "Zero accepted implies the first proposal differs from the block prediction. That first block prediction was emitted and was identical to the exact B1 token in each mapped decision. Any failed replay check, mismatched sequence or incomplete decision map prevents this inference.",
+    "other_positions_or_sources": "unknown"
+  },
+  "p02_suffix": {
+    "full_k2": {
+      "decision_count": 14,
+      "offered_decisions": 13,
+      "first_token_matches": 12,
+      "no_proposal_decisions": 1,
+      "first_token_rate_over_decisions": 0.8571428571428571,
+      "first_token_rate_when_offered": 0.9230769230769231,
+      "mean_match_length_per_decision": 1.5714285714285714,
+      "prefix_match_length_histogram": {
+        "0": 2,
+        "1": 2,
+        "2": 10
+      },
+      "per_step": [
+        {
+          "next_output_index": 1,
+          "max_k": 2,
+          "offered": 0,
+          "match_length": 0,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 2,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 3,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 4,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 5,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 6,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 7,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 8,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 9,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 10,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 11,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 1,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 12,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 0,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 13,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 2,
+          "evidence": "direct_offline_prefix_only_replay"
+        },
+        {
+          "next_output_index": 14,
+          "max_k": 2,
+          "offered": 2,
+          "match_length": 1,
+          "evidence": "direct_offline_prefix_only_replay"
+        }
+      ]
+    },
+    "clipped_k1": {
+      "decision_count": 1,
+      "offered_decisions": 1,
+      "first_token_matches": 0,
+      "no_proposal_decisions": 0,
+      "first_token_rate_over_decisions": 0.0,
+      "first_token_rate_when_offered": 0.0,
+      "mean_match_length_per_decision": 0,
+      "prefix_match_length_histogram": {
+        "0": 1
+      },
+      "per_step": [
+        {
+          "next_output_index": 15,
+          "max_k": 1,
+          "offered": 1,
+          "match_length": 0,
+          "evidence": "direct_offline_prefix_only_replay"
+        }
+      ]
+    }
+  },
+  "cost": {
+    "shared": {
+      "iteration_s": 0.7314573000003293,
+      "reference_tokens_per_s": 2.7390670566348843,
+      "needed_emissions_per_iteration_for_10_percent": 2.203861653142602,
+      "needed_accepted_per_iteration_for_10_percent": 1.203861653142602,
+      "status": "derived_from_measured_open_pair"
+    },
+    "no_bank": {
+      "iteration_s": 0.8115602500001842,
+      "reference_tokens_per_s": 2.6130243257866677,
+      "needed_emissions_per_iteration_for_10_percent": 2.3326893426011903,
+      "needed_accepted_per_iteration_for_10_percent": 1.3326893426011903,
+      "status": "derived_from_measured_open_pair"
+    },
+    "suffix_timing": {
+      "iteration_s": 0.764856883334384,
+      "reference_tokens_per_s": 2.6366210514674466,
+      "needed_emissions_per_iteration_for_10_percent": 2.2183015359551397,
+      "needed_accepted_per_iteration_for_10_percent": 1.2183015359551397,
+      "status": "derived_from_measured_open_pair"
+    }
+  },
+  "shared_cost_without_rollback": {
+    "iteration_s": 0.3965736999980436,
+    "reference_tokens_per_s": 2.7390670566348843,
+    "needed_emissions_per_iteration_for_10_percent": 1.1948661529116917,
+    "needed_accepted_per_iteration_for_10_percent": 0.19486615291169174,
+    "status": "counterfactual_excluding_rollback_and_unattributed_cost"
+  },
+  "limitations": [
+    "One matched independent source. Overlapping prefixes do not increase the source count.",
+    "Learned proposal IDs and hidden states are unavailable, so other learned prefixes or k cannot be scored.",
+    "Suffix cost comes from the actual earlier trajectory that diverged from B1. The offline prefix score does not demonstrate exact generation or wall speed."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Q-OPEN-BASELINES-01",
+  "status": "prospective open transit through guard; independently scored",
+  "base_protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+  "requests_sha256": "389dfc7eba0e3321e07f81bae84c9f2a3bc90927e6513ed833e0d9c164b8e86c",
+  "sources": "Auditor's nine existing open requests. Three independent families per domain. Only the canonical pre-rendered IDs and their audited SHA are read. No labels or closed Q inputs.",
+  "arms": ["Frozen J30 dd5 joint16 shared seed 2001 CUDA", "Frozen DP6 protect+dd5 CUDA"],
+  "generation": {"sampling": false, "beam": 1, "thinking": false, "eos_ids": [248046, 248044], "other_stops": [], "caps_including_first_and_eos": {"sql": 128, "python": 64, "documents": 64}, "timeout_seconds": 180, "prefill_chunk": 256, "batch": 1},
+  "admission": "One bounded case of the actual profile per arm and domain with at most eight output tokens, then three full open cases only after a same-profile passing predecessor and ETA. The controller checks again after each row. Split stage by actual generation cap and model/placement. Do not change limits retrospectively.",
+  "timing": "Fixed unscored warmup at worker startup. Record worker assembly/warmup separately, model TTFT/step/eos or cap, full elapsed, queue elapsed, memory and telemetry. Arm order alternates by domain when scheduling.",
+  "outputs": "Emit exact ID and SHA of the prompt and all output tokens, actual stop including EOS and EOS ID, and decoded text with only the final EOS stripped. Keep raw text and output IDs in operator scratch for independent scorer. Publish time, completions, quality scores, counts and hashes. The detector uses checked input binding; output differences between baseline models are expected and do not enter accelerator token parity.",
+  "nll": "Separate bounded teacher-forced panel on auditor-bound canonical reference answer tokens appended to existing prompts, no EOS, no labels in generation. If an independently bound reference fixture is unavailable, the final 16 canonical prompt tokens can be scored as a separately labeled secondary prompt-tail outcome. Pair by family, report NLL separately from generation and scoring.",
+  "scoring": "Auditor scores content, format, strict and prespecified extraction separately. Report operational completion/timeout separate from correctness among finished rows. The nine open cases are descriptive only. Do not treat timeouts as model quality or open any closed evaluation."
+}

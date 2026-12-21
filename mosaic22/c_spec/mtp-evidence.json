@@ -1,0 +1,53 @@
+{
+  "config_sha256": "fd8c8182b75563f52bec557fabaa54b451dbb2a34ae80e2d641cf1c3ea51e70f",
+  "dedicated_embeddings": false,
+  "hidden": 2048,
+  "index_sha256": "2b2c439ee21216b63d9fb49fe214c37f527077f4b40454a34c6e87ced12c0d28",
+  "keys": 1565,
+  "minimum_expanded_bf16_bytes_with_existing_non_fp8_dtype": 1717249536,
+  "mtp_config": {
+    "hybrid": true,
+    "layer_types": [
+      "full_attention"
+    ],
+    "mtp_use_hidden_state_from_layer": null,
+    "num_hidden_layers": 1,
+    "rope_theta": 10000000
+  },
+  "raw_bytes_by_dtype": {
+    "BF16": 106636800,
+    "F32": 196608,
+    "F8_E4M3": 805306368
+  },
+  "raw_total_bytes": 912139776,
+  "runtime_mtp_only_ignore_lines": [
+    1002,
+    2491
+  ],
+  "runtime_sha256": "6e0bac4c340c90ece8ecfceb5e7ce461266c76c5ea762546377bbf83dee0d9ce",
+  "scale_bytes": 196608,
+  "shards": {
+    "model-00031-of-00033.safetensors": {
+      "header_bytes": 439328,
+      "header_sha256": "eceb0362a04bc1550f023289b54a75bd075b2aadff20c9db000ec76022559ef1",
+      "tensors": 1542
+    },
+    "model-00032-of-00033.safetensors": {
+      "header_bytes": 60944,
+      "header_sha256": "305331a49f32ad94965e615501a8fe148f6642e0f514a1f9d00731603524187e",
+      "tensors": 9
+    },
+    "model-00033-of-00033.safetensors": {
+      "header_bytes": 83864,
+      "header_sha256": "a1585e0a1f3eca8badb36a8188ffe7cce4902ff43a28918d5902abcd691e7406",
+      "tensors": 14
+    }
+  },
+  "source_revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+  "tensor_counts_by_dtype": {
+    "BF16": 29,
+    "F32": 768,
+    "F8_E4M3": 768
+  },
+  "vocab": 248320
+}

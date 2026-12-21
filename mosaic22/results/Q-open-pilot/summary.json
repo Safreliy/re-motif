@@ -1,0 +1,307 @@
+{
+  "stage": "pilot",
+  "scope": "Open matched Q timing and stops, excluding short from quality",
+  "short_counted_as_quality": false,
+  "arms": {
+    "dp6-documents": {
+      "plan_sha256": "146e3663bf154c3fed1340e6982646ab034f1f046e2fc4db8b60fffec8c24164",
+      "stage": "pilot",
+      "status": "complete",
+      "reason": null,
+      "missing": [],
+      "timeouts": [],
+      "terminal_sha256": "96fd3824c374fd2c44f7a3315e18000fcd93e62d7df8600793302eb067678b28",
+      "cases": [
+        {
+          "case_id": "open-documents-01",
+          "input_sha256": "42074baec9f3c2d686093919eee424df44d939609b98770340ae56ffffe1493d",
+          "stop": "eos",
+          "tokens": 3,
+          "elapsed_s": 1.3897624000092037,
+          "wall_s": 1.389999999999418,
+          "ttft_s": 0.7193305999971926,
+          "decode_s": 0.6688390000053914,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "d6cd16a2830ea4c5325a372eefe11aaf3e00e943182e76b4ef167c4ba12ca1ed",
+          "case_sha256": "6483469fd0d1ec6bd6805dba698405c6f2d1f1f7c2c0f7ab93a451d9e682f010"
+        },
+        {
+          "case_id": "open-documents-02",
+          "input_sha256": "c5fac4b1c21a59920e9558d7d4a0544f363ebab05a97f9c8b2310de60673fe98",
+          "stop": "eos",
+          "tokens": 5,
+          "elapsed_s": 2.14497229999688,
+          "wall_s": 2.1560000000026776,
+          "ttft_s": 0.6965468999987934,
+          "decode_s": 1.446842999997898,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "11bda4643d0d5d97438b56b5eefb150a17b1fc6553f72dd07cac29dfe6bfbf5d",
+          "case_sha256": "368582461aee20f7ebf32ff18eb3d1d4c616f9877f7c8d87868efe82d8b34f62"
+        },
+        {
+          "case_id": "open-documents-03",
+          "input_sha256": "9c09d183b6fdc79560f90f102c40b1976d63d836c024f812356f4bb2d29caa59",
+          "stop": "eos",
+          "tokens": 5,
+          "elapsed_s": 2.119263200002024,
+          "wall_s": 2.110000000000582,
+          "ttft_s": 0.7088739000027999,
+          "decode_s": 1.4089887000009185,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "50914ac43c6f89a44d5155dd559db552fdf87d7f35f7b074d795da102430991c",
+          "case_sha256": "f6eff255371061be4be867e11973da70a85fdf382b17769560b87fc7ee1e7302"
+        }
+      ]
+    },
+    "dp6-python": {
+      "plan_sha256": "8155b318072e558e820e6627699dc8de213c7d3dbf6a8fd9a01cd65c27d53f32",
+      "stage": "pilot",
+      "status": "complete",
+      "reason": null,
+      "missing": [],
+      "timeouts": [],
+      "terminal_sha256": "75c08534b4fb7573fe914f9b3deff76be3a887caa81c1581075021f0fe3bcebe",
+      "cases": [
+        {
+          "case_id": "open-python-01",
+          "input_sha256": "046724b98b81a8936bcf178cc191ed103e6e6f3406d4dc0fcc60b80117c9b15f",
+          "stop": "eos",
+          "tokens": 2,
+          "elapsed_s": 1.011743099996238,
+          "wall_s": 1.0,
+          "ttft_s": 0.6720650999923237,
+          "decode_s": 0.3381576999963727,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "2338c79aa8291cc408032d9585bd61a36e5c7c2c427d48677bba6fc3090393a3",
+          "case_sha256": "ac12e4bceaa940edee45f366a8fea3b7011db61bcffe8cb5516fce0bae33d6d9"
+        },
+        {
+          "case_id": "open-python-02",
+          "input_sha256": "4903f127aa478fcf9fb770fb9150ea326bc7a3c86b938124a245cfb94e355ab7",
+          "stop": "eos",
+          "tokens": 2,
+          "elapsed_s": 1.002829400007613,
+          "wall_s": 1.0,
+          "ttft_s": 0.6572873999975855,
+          "decode_s": 0.3441030999965733,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "80a55a2cba2977a71d452a3434c0e8cbb8b65d61c0a7b5817967c2f0b9756b3b",
+          "case_sha256": "00f77ad03d599ef1ecc32bcfb2e0e7a7620abf4fe5fa15de4272856dd2e1069a"
+        },
+        {
+          "case_id": "open-python-03",
+          "input_sha256": "6d3c1bf5ae897f951f02eb7e608cc7b05aa77ab2947cc2e3ce71e32c618b7300",
+          "stop": "eos",
+          "tokens": 2,
+          "elapsed_s": 1.0343536000000313,
+          "wall_s": 1.0320000000065193,
+          "ttft_s": 0.6907366000086768,
+          "decode_s": 0.3422463000024436,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "70dde1b9bf8b79ec522363522e070704c69dc8062c1f28b6a2f74ce95b4ba5e8",
+          "case_sha256": "85802d5ebc9475d9aec8900a7db3b145aa02926072dd201efcb12b6a8f175944"
+        }
+      ]
+    },
+    "dp6-sql": {
+      "plan_sha256": "98da406be11c2c18431026a8cfbe77ad30202e2d47184b6c5b3d8b4004c63839",
+      "stage": "pilot",
+      "status": "complete",
+      "reason": null,
+      "missing": [],
+      "timeouts": [],
+      "terminal_sha256": "51bba912c1c085415330fd53c4d6829d344152e93e1cdd5f250e154c69b808c7",
+      "cases": [
+        {
+          "case_id": "open-sql-01",
+          "input_sha256": "93b9b72ae529c338cde899c931f9cf23feb8ee60029bfb03aa876c631fc3e379",
+          "stop": "eos",
+          "tokens": 19,
+          "elapsed_s": 6.86567530001048,
+          "wall_s": 6.875,
+          "ttft_s": 0.7400711999944178,
+          "decode_s": 6.124090199999046,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "966045bdd3f140551cf431f2524fed121782aaf34b0513c555ed149bed0ba35c",
+          "case_sha256": "c5bdf766251312dacc2a6a743e1e38c2e3b89a7ebe473107e19557dca84cb352"
+        },
+        {
+          "case_id": "open-sql-02",
+          "input_sha256": "16185368fe9a14018e9bc12dfb61da5d0b7e4039b2318ccce051f1a153912513",
+          "stop": "eos",
+          "tokens": 22,
+          "elapsed_s": 9.532635800002026,
+          "wall_s": 9.531000000002678,
+          "ttft_s": 0.7024393000028795,
+          "decode_s": 8.828711800000747,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "deb51d6246ea671547dcce0521ebea5fa844155a3a9d45beea37d6f6060d2309",
+          "case_sha256": "7efc3d625175e0feb2b08af4c63d52c8e4c8e1bc784e28eae530e31e8a291714"
+        },
+        {
+          "case_id": "open-sql-03",
+          "input_sha256": "d8f3841b8cbabc9c7ac09c4f57cc480453dc85a5620387d172da61430e4ded94",
+          "stop": "eos",
+          "tokens": 17,
+          "elapsed_s": 6.6122997000056785,
+          "wall_s": 6.625,
+          "ttft_s": 0.7757854000083171,
+          "decode_s": 5.835137599991867,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "07328597ee0754b8199118f3d11964f011bbafbcc5f549183d6942c9822fadc9",
+          "case_sha256": "cf283b0b34004441fd5bcb9294f007c151cd0568aa0bf1e41a3355b1703fcb81"
+        }
+      ]
+    },
+    "shared2001-documents": {
+      "plan_sha256": "59ccd253ddfb5a3b150fad3a2252994aaacdcae89d5ee54a12e5a0d7a992a066",
+      "stage": "pilot",
+      "status": "complete",
+      "reason": null,
+      "missing": [],
+      "timeouts": [],
+      "terminal_sha256": "04df4195e476625d39205b78c8d6af14444c59588561d0e2850046f1919eff57",
+      "cases": [
+        {
+          "case_id": "open-documents-01",
+          "input_sha256": "42074baec9f3c2d686093919eee424df44d939609b98770340ae56ffffe1493d",
+          "stop": "eos",
+          "tokens": 3,
+          "elapsed_s": 1.4082919000065885,
+          "wall_s": 1.4069999999919673,
+          "ttft_s": 0.7292521000053966,
+          "decode_s": 0.6774035999987973,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "d6cd16a2830ea4c5325a372eefe11aaf3e00e943182e76b4ef167c4ba12ca1ed",
+          "case_sha256": "dfc3ee8870a58f6864ae846450c6e82d90fe388afa80456da1082fd55ab67ae7"
+        },
+        {
+          "case_id": "open-documents-02",
+          "input_sha256": "c5fac4b1c21a59920e9558d7d4a0544f363ebab05a97f9c8b2310de60673fe98",
+          "stop": "eos",
+          "tokens": 5,
+          "elapsed_s": 2.1697720999945886,
+          "wall_s": 2.172000000005937,
+          "ttft_s": 0.7739315999933751,
+          "decode_s": 1.3941040000063367,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "11bda4643d0d5d97438b56b5eefb150a17b1fc6553f72dd07cac29dfe6bfbf5d",
+          "case_sha256": "71b179c66e196ad66647e71abee3a422f09c76e4314e55a2668badf1cb0ef592"
+        },
+        {
+          "case_id": "open-documents-03",
+          "input_sha256": "9c09d183b6fdc79560f90f102c40b1976d63d836c024f812356f4bb2d29caa59",
+          "stop": "eos",
+          "tokens": 5,
+          "elapsed_s": 2.4499964999995427,
+          "wall_s": 2.452999999994063,
+          "ttft_s": 0.9924477999884402,
+          "decode_s": 1.4559915000136243,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "50914ac43c6f89a44d5155dd559db552fdf87d7f35f7b074d795da102430991c",
+          "case_sha256": "1064c5eb405d6a9b7d1b039558b2ba91f62f8a2e287ac95d07e143d8781080eb"
+        }
+      ]
+    },
+    "shared2001-python": {
+      "plan_sha256": "4c3845d794787d7ed6f802084bff3145e7f0826764adbbb50c08d0ddf4d839ea",
+      "stage": "pilot",
+      "status": "complete",
+      "reason": null,
+      "missing": [],
+      "timeouts": [],
+      "terminal_sha256": "b0e39a3491e8fc75db90ea2d1706e2c8f37f2e294f4c7cbd67227a5139d08223",
+      "cases": [
+        {
+          "case_id": "open-python-01",
+          "input_sha256": "046724b98b81a8936bcf178cc191ed103e6e6f3406d4dc0fcc60b80117c9b15f",
+          "stop": "eos",
+          "tokens": 2,
+          "elapsed_s": 1.0158594999957131,
+          "wall_s": 1.0160000000032596,
+          "ttft_s": 0.6691103000048315,
+          "decode_s": 0.3452118999994127,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "2338c79aa8291cc408032d9585bd61a36e5c7c2c427d48677bba6fc3090393a3",
+          "case_sha256": "145b39d3559324f304927b9decf098b4f88bb37d9b1bd65082d24ab6ca2ff85e"
+        },
+        {
+          "case_id": "open-python-02",
+          "input_sha256": "4903f127aa478fcf9fb770fb9150ea326bc7a3c86b938124a245cfb94e355ab7",
+          "stop": "eos",
+          "tokens": 2,
+          "elapsed_s": 1.5762629999953788,
+          "wall_s": 1.5779999999940628,
+          "ttft_s": 0.9319988999923225,
+          "decode_s": 0.6426859999919543,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "80a55a2cba2977a71d452a3434c0e8cbb8b65d61c0a7b5817967c2f0b9756b3b",
+          "case_sha256": "3be67a593d861b0632a922db5389b12cc3cfbf5944385b4d2ba1ab928f0f031c"
+        },
+        {
+          "case_id": "open-python-03",
+          "input_sha256": "6d3c1bf5ae897f951f02eb7e608cc7b05aa77ab2947cc2e3ce71e32c618b7300",
+          "stop": "eos",
+          "tokens": 2,
+          "elapsed_s": 1.015491900005145,
+          "wall_s": 1.0160000000032596,
+          "ttft_s": 0.6680831999983639,
+          "decode_s": 0.3460696999973152,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "70dde1b9bf8b79ec522363522e070704c69dc8062c1f28b6a2f74ce95b4ba5e8",
+          "case_sha256": "d3cd010825d0398c135db0df1d2978b70fb8cae277b073536c6fe09252e48c18"
+        }
+      ]
+    },
+    "shared2001-sql": {
+      "plan_sha256": "87470b49cfe3ccc8d1b9ffed76ffdd4be40d714425a4695a1f65437ce5e9fb42",
+      "stage": "pilot",
+      "status": "complete",
+      "reason": null,
+      "missing": [],
+      "timeouts": [],
+      "terminal_sha256": "ea8282e1d4316cb59e56b253b62ebccbb8af5beed38e0e31aa8df56a6216d3bd",
+      "cases": [
+        {
+          "case_id": "open-sql-01",
+          "input_sha256": "93b9b72ae529c338cde899c931f9cf23feb8ee60029bfb03aa876c631fc3e379",
+          "stop": "eos",
+          "tokens": 19,
+          "elapsed_s": 9.403422599993064,
+          "wall_s": 9.406000000002678,
+          "ttft_s": 0.7418346000049496,
+          "decode_s": 8.660049900005106,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "966045bdd3f140551cf431f2524fed121782aaf34b0513c555ed149bed0ba35c",
+          "case_sha256": "947d222e7c22da135db78cada56e4f2a8b60806e02e254a05d1fdedd46ca282d"
+        },
+        {
+          "case_id": "open-sql-02",
+          "input_sha256": "16185368fe9a14018e9bc12dfb61da5d0b7e4039b2318ccce051f1a153912513",
+          "stop": "eos",
+          "tokens": 27,
+          "elapsed_s": 9.783812200010289,
+          "wall_s": 9.781000000002678,
+          "ttft_s": 0.7145120999921346,
+          "decode_s": 9.067859999995562,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "b2dade29375c6364527bbc9cae92557695d1593ac5c772bbadfd8372962d383f",
+          "case_sha256": "e0d6b73ba1f0db34cd8d44bcfd57cc129bc141ca6b0e5bcbfe1dc1fb287977f2"
+        },
+        {
+          "case_id": "open-sql-03",
+          "input_sha256": "d8f3841b8cbabc9c7ac09c4f57cc480453dc85a5620387d172da61430e4ded94",
+          "stop": "eos",
+          "tokens": 17,
+          "elapsed_s": 6.355741899998975,
+          "wall_s": 6.360000000000582,
+          "ttft_s": 0.7153796999918995,
+          "decode_s": 5.638995599991176,
+          "terminal_eos_id": 248046,
+          "output_token_sha256": "07328597ee0754b8199118f3d11964f011bbafbcc5f549183d6942c9822fadc9",
+          "case_sha256": "ebfcca4f29f0d8b3a114e7f442fc2af1d0b03a59afdc8ea17ca4debaca042355"
+        }
+      ]
+    }
+  }
+}

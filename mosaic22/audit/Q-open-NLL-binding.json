@@ -1,0 +1,59 @@
+{
+  "open_reference_tokens_sha256": "4acd01b897ca507116d3656938921a9a12884ab36d41352450beb9b82ec703ec",
+  "cases": {
+    "open-sql-01": {
+      "target_sha256": "383216dee9e6519b976a9e2016b2ed5539583e6d0e9c649fcb6ba5a28dbd65a6",
+      "combined_sha256": "35d8168a2ef0f07af0161388c47dd64f291294f08439234c2f222b62dfc04ec1",
+      "prefill_tokens": 91,
+      "target_tokens": 16
+    },
+    "open-python-01": {
+      "target_sha256": "eba09f2f48f209cfa2dfbf19fc678d755d05559671eceda0164f3e080cb49765",
+      "combined_sha256": "9a5b8fb6f83e204bcc060a6af4f8447ee63222349a342a5b39f71f306c850efb",
+      "prefill_tokens": 55,
+      "target_tokens": 1
+    },
+    "open-documents-01": {
+      "target_sha256": "6147cf8c909b2759b94520f536d9b0e9ee960cbc2925c0664b07e44dea9e93e8",
+      "combined_sha256": "0130451424cf090560e7a8835dbffc8bd3e81b372a2f9d955566c446dd77e5d5",
+      "prefill_tokens": 86,
+      "target_tokens": 2
+    },
+    "open-sql-02": {
+      "target_sha256": "3a748a450bb95083d1ffa6f68a53216444cda67a5bdbb189020bfe5dfa2b7156",
+      "combined_sha256": "39474b6f70697750eac2d40737737e24ecce760009a041c695eab54fd650501d",
+      "prefill_tokens": 88,
+      "target_tokens": 18
+    },
+    "open-python-02": {
+      "target_sha256": "44b34ba1e158565cd98b8b42da82ab3da3855b9828ef66847eed4a66a20c22b4",
+      "combined_sha256": "6e672c30983b323a3f64c6656e0c2c0ab506d1f458aec857b463f87ae52bb4c7",
+      "prefill_tokens": 52,
+      "target_tokens": 1
+    },
+    "open-documents-02": {
+      "target_sha256": "507a5ddfa85bbe478993642a6b89e3be6a1f8e5d2fc7f445883db43e20aef492",
+      "combined_sha256": "2d2dd7f3fca91d27b844bd3501891590dd6c5b1dcf2a5adf561c69547f57bd00",
+      "prefill_tokens": 77,
+      "target_tokens": 4
+    },
+    "open-sql-03": {
+      "target_sha256": "06591d2202dc8674a2e3df1ad058abbbf2e7f54a61976458b98905d99d1edb48",
+      "combined_sha256": "735b8aff6b93309c65ab53a2d2ae0feebb3ddd42e096f24f56e2b7737fae3648",
+      "prefill_tokens": 87,
+      "target_tokens": 15
+    },
+    "open-python-03": {
+      "target_sha256": "7d8e29fa389a36cca29bc0f07a7892dddd6f9070b9e33d12dce8ce3569f81810",
+      "combined_sha256": "d69392aa101da458b8f8afe6319e7121da4903342436c4acec80c343998f7622",
+      "prefill_tokens": 55,
+      "target_tokens": 1
+    },
+    "open-documents-03": {
+      "target_sha256": "b46d3046ab04dfa3e0888ec1bc831535955071885540859d5f7cc8b45381403b",
+      "combined_sha256": "3def3e5b3ac63fae5a4a6f90b3ee66f83bf306e5371cae8687f83610fd6e3505",
+      "prefill_tokens": 67,
+      "target_tokens": 4
+    }
+  }
+}

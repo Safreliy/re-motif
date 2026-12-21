@@ -1,0 +1,843 @@
+{
+  "id": "M-Q-JOINT-ADMISSION-01",
+  "status": "eligible_pending_M",
+  "implicit_authorization": false,
+  "families_per_domain": 30,
+  "available_s": 12000.0,
+  "generation_max_gpu_s": 8400,
+  "nll_max_gpu_s": 3600,
+  "nll_technical_startup_reserve_s": 120,
+  "candidates": [
+    {
+      "families_per_domain": 1,
+      "generation_eta_s": 1920.0,
+      "nll_eta_s": 1920.0,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 300.0,
+        "dp6-python": 300.0,
+        "dp6-sql": 300.0,
+        "shared2001-documents": 300.0,
+        "shared2001-python": 300.0,
+        "shared2001-sql": 300.0
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 2,
+      "generation_eta_s": 1953.172252000004,
+      "nll_eta_s": 1927.4052946249685,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 301.31076237499656,
+        "dp6-python": 300.9570322500076,
+        "dp6-sql": 301.3474999999926,
+        "shared2001-documents": 301.30874999998923,
+        "shared2001-python": 301.21124999999665,
+        "shared2001-sql": 301.2699999999859
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 3,
+      "generation_eta_s": 1986.3445040000079,
+      "nll_eta_s": 1934.810589249937,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 302.6215247499931,
+        "dp6-python": 301.91406450001523,
+        "dp6-sql": 302.69499999998516,
+        "shared2001-documents": 302.61749999997846,
+        "shared2001-python": 302.4224999999933,
+        "shared2001-sql": 302.53999999997177
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 4,
+      "generation_eta_s": 2019.5167560000118,
+      "nll_eta_s": 1942.2158838749056,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 303.93228712498967,
+        "dp6-python": 302.87109675002284,
+        "dp6-sql": 304.04249999997774,
+        "shared2001-documents": 303.9262499999677,
+        "shared2001-python": 303.63374999998996,
+        "shared2001-sql": 303.80999999995765
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 5,
+      "generation_eta_s": 2052.6890080000157,
+      "nll_eta_s": 1949.621178499874,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 305.2430494999862,
+        "dp6-python": 303.82812900003046,
+        "dp6-sql": 305.3899999999703,
+        "shared2001-documents": 305.2349999999569,
+        "shared2001-python": 304.8449999999866,
+        "shared2001-sql": 305.07999999994354
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 6,
+      "generation_eta_s": 2085.8612600000197,
+      "nll_eta_s": 1957.0264731248426,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 306.5538118749828,
+        "dp6-python": 304.7851612500381,
+        "dp6-sql": 306.7374999999629,
+        "shared2001-documents": 306.54374999994616,
+        "shared2001-python": 306.05624999998327,
+        "shared2001-sql": 306.3499999999294
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 7,
+      "generation_eta_s": 2119.0335120000236,
+      "nll_eta_s": 1964.4317677498111,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 307.86457424997934,
+        "dp6-python": 305.7421935000457,
+        "dp6-sql": 308.08499999995547,
+        "shared2001-documents": 307.8524999999354,
+        "shared2001-python": 307.2674999999799,
+        "shared2001-sql": 307.6199999999153
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 8,
+      "generation_eta_s": 2152.2057640000276,
+      "nll_eta_s": 1971.8370623747796,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 309.1753366249759,
+        "dp6-python": 306.6992257500533,
+        "dp6-sql": 309.43249999994805,
+        "shared2001-documents": 309.1612499999246,
+        "shared2001-python": 308.47874999997657,
+        "shared2001-sql": 308.8899999999012
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 9,
+      "generation_eta_s": 2185.3780160000315,
+      "nll_eta_s": 1979.2423569997482,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 310.48609899997246,
+        "dp6-python": 307.6562580000609,
+        "dp6-sql": 310.7799999999406,
+        "shared2001-documents": 310.46999999991385,
+        "shared2001-python": 309.6899999999732,
+        "shared2001-sql": 310.1599999998871
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 10,
+      "generation_eta_s": 2218.5502680000354,
+      "nll_eta_s": 1986.6476516247167,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 311.796861374969,
+        "dp6-python": 308.61329025006853,
+        "dp6-sql": 312.1274999999332,
+        "shared2001-documents": 311.7787499999031,
+        "shared2001-python": 310.9012499999699,
+        "shared2001-sql": 311.42999999987296
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 11,
+      "generation_eta_s": 2251.7225200000394,
+      "nll_eta_s": 1994.0529462496852,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 313.10762374996557,
+        "dp6-python": 309.57032250007614,
+        "dp6-sql": 313.4749999999258,
+        "shared2001-documents": 313.0874999998923,
+        "shared2001-python": 312.11249999996653,
+        "shared2001-sql": 312.69999999985885
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 12,
+      "generation_eta_s": 2284.8947720000433,
+      "nll_eta_s": 2001.4582408746537,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 314.4183861249621,
+        "dp6-python": 310.52735475008376,
+        "dp6-sql": 314.82249999991836,
+        "shared2001-documents": 314.39624999988155,
+        "shared2001-python": 313.3237499999632,
+        "shared2001-sql": 313.96999999984473
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 13,
+      "generation_eta_s": 2318.0670240000472,
+      "nll_eta_s": 2008.8635354996222,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 315.7291484999587,
+        "dp6-python": 311.4843870000914,
+        "dp6-sql": 316.16999999991094,
+        "shared2001-documents": 315.7049999998708,
+        "shared2001-python": 314.53499999995984,
+        "shared2001-sql": 315.2399999998306
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 14,
+      "generation_eta_s": 2351.239276000051,
+      "nll_eta_s": 2016.2688301245907,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 317.03991087495524,
+        "dp6-python": 312.441419250099,
+        "dp6-sql": 317.5174999999035,
+        "shared2001-documents": 317.01374999986,
+        "shared2001-python": 315.7462499999565,
+        "shared2001-sql": 316.5099999998165
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 15,
+      "generation_eta_s": 2384.411528000055,
+      "nll_eta_s": 2023.6741247495593,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 318.3506732499518,
+        "dp6-python": 313.3984515001066,
+        "dp6-sql": 318.8649999998961,
+        "shared2001-documents": 318.32249999984924,
+        "shared2001-python": 316.95749999995314,
+        "shared2001-sql": 317.7799999998024
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 16,
+      "generation_eta_s": 2417.583780000059,
+      "nll_eta_s": 2031.0794193745278,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 319.66143562494835,
+        "dp6-python": 314.3554837501142,
+        "dp6-sql": 320.2124999998887,
+        "shared2001-documents": 319.6312499998385,
+        "shared2001-python": 318.1687499999498,
+        "shared2001-sql": 319.04999999978827
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 17,
+      "generation_eta_s": 2450.756032000063,
+      "nll_eta_s": 2038.4847139994963,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 320.9721979999449,
+        "dp6-python": 315.31251600012183,
+        "dp6-sql": 321.55999999988126,
+        "shared2001-documents": 320.9399999998277,
+        "shared2001-python": 319.37999999994645,
+        "shared2001-sql": 320.31999999977415
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 18,
+      "generation_eta_s": 2483.928284000067,
+      "nll_eta_s": 2045.8900086244648,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 322.28296037494147,
+        "dp6-python": 316.26954825012945,
+        "dp6-sql": 322.90749999987383,
+        "shared2001-documents": 322.24874999981694,
+        "shared2001-python": 320.5912499999431,
+        "shared2001-sql": 321.58999999976004
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 19,
+      "generation_eta_s": 2517.100536000071,
+      "nll_eta_s": 2053.2953032494333,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 323.593722749938,
+        "dp6-python": 317.22658050013706,
+        "dp6-sql": 324.2549999998664,
+        "shared2001-documents": 323.55749999980617,
+        "shared2001-python": 321.80249999993976,
+        "shared2001-sql": 322.8599999997459
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 20,
+      "generation_eta_s": 2550.272788000075,
+      "nll_eta_s": 2060.700597874402,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 324.9044851249346,
+        "dp6-python": 318.1836127501447,
+        "dp6-sql": 325.602499999859,
+        "shared2001-documents": 324.8662499997954,
+        "shared2001-python": 323.0137499999364,
+        "shared2001-sql": 324.1299999997318
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 21,
+      "generation_eta_s": 2583.4450400000787,
+      "nll_eta_s": 2068.1058924993704,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 326.21524749993114,
+        "dp6-python": 319.1406450001523,
+        "dp6-sql": 326.94999999985157,
+        "shared2001-documents": 326.17499999978463,
+        "shared2001-python": 324.22499999993306,
+        "shared2001-sql": 325.3999999997177
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 22,
+      "generation_eta_s": 2616.6172920000827,
+      "nll_eta_s": 2075.511187124339,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 327.5260098749277,
+        "dp6-python": 320.0976772501599,
+        "dp6-sql": 328.29749999984415,
+        "shared2001-documents": 327.48374999977386,
+        "shared2001-python": 325.4362499999297,
+        "shared2001-sql": 326.6699999997036
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 23,
+      "generation_eta_s": 2649.7895440000866,
+      "nll_eta_s": 2082.9164817493074,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 328.83677224992425,
+        "dp6-python": 321.0547095001675,
+        "dp6-sql": 329.6449999998367,
+        "shared2001-documents": 328.7924999997631,
+        "shared2001-python": 326.64749999992637,
+        "shared2001-sql": 327.93999999968946
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 24,
+      "generation_eta_s": 2682.9617960000905,
+      "nll_eta_s": 2090.321776374276,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 330.1475346249208,
+        "dp6-python": 322.01174175017513,
+        "dp6-sql": 330.9924999998293,
+        "shared2001-documents": 330.1012499997523,
+        "shared2001-python": 327.858749999923,
+        "shared2001-sql": 329.20999999967535
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 25,
+      "generation_eta_s": 2716.1340480000945,
+      "nll_eta_s": 2097.7270709992445,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 331.45829699991737,
+        "dp6-python": 322.96877400018275,
+        "dp6-sql": 332.3399999998219,
+        "shared2001-documents": 331.40999999974156,
+        "shared2001-python": 329.0699999999197,
+        "shared2001-sql": 330.47999999966123
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 26,
+      "generation_eta_s": 2749.3063000000984,
+      "nll_eta_s": 2105.132365624213,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 332.7690593749139,
+        "dp6-python": 323.92580625019036,
+        "dp6-sql": 333.68749999981446,
+        "shared2001-documents": 332.7187499997308,
+        "shared2001-python": 330.2812499999163,
+        "shared2001-sql": 331.7499999996471
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 27,
+      "generation_eta_s": 2782.4785520001024,
+      "nll_eta_s": 2112.5376602491815,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 334.0798217499105,
+        "dp6-python": 324.882838500198,
+        "dp6-sql": 335.03499999980704,
+        "shared2001-documents": 334.02749999972,
+        "shared2001-python": 331.492499999913,
+        "shared2001-sql": 333.019999999633
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 28,
+      "generation_eta_s": 2815.6508040001063,
+      "nll_eta_s": 2119.94295487415,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 335.39058412490704,
+        "dp6-python": 325.8398707502056,
+        "dp6-sql": 336.3824999997996,
+        "shared2001-documents": 335.33624999970925,
+        "shared2001-python": 332.70374999990963,
+        "shared2001-sql": 334.2899999996189
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 29,
+      "generation_eta_s": 2848.8230560001102,
+      "nll_eta_s": 2127.3482494991185,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 336.7013464999036,
+        "dp6-python": 326.7969030002132,
+        "dp6-sql": 337.7299999997922,
+        "shared2001-documents": 336.6449999996985,
+        "shared2001-python": 333.9149999999063,
+        "shared2001-sql": 335.55999999960477
+      },
+      "fits": true
+    },
+    {
+      "families_per_domain": 30,
+      "generation_eta_s": 2881.995308000114,
+      "nll_eta_s": 2134.753544124087,
+      "nll_seconds_by_profile": {
+        "dp6-documents": 338.01210887490015,
+        "dp6-python": 327.7539352502208,
+        "dp6-sql": 339.0774999997848,
+        "shared2001-documents": 337.9537499996877,
+        "shared2001-python": 335.12624999990294,
+        "shared2001-sql": 336.82999999959065
+      },
+      "fits": true
+    }
+  ],
+  "nll_profiles": {
+    "dp6-documents": {
+      "arm": "dp6",
+      "domain": "documents",
+      "scores": [
+        {
+          "case_id": "open-documents-01",
+          "input_sha256": "42074baec9f3c2d686093919eee424df44d939609b98770340ae56ffffe1493d",
+          "tokens": 2,
+          "wall_s": 1.0469999999913853,
+          "elapsed_s": 1.0486098999972455,
+          "nll_sum": 0.32658207416534424,
+          "case_sha256": "42e91f60c260c4acd6189bf0541da21cb9aefe0dc506d02f9e9d073ad24bb56e",
+          "target_token_sha256": "6147cf8c909b2759b94520f536d9b0e9ee960cbc2925c0664b07e44dea9e93e8",
+          "combined_sha256": "0130451424cf090560e7a8835dbffc8bd3e81b372a2f9d955566c446dd77e5d5",
+          "prefill_tokens": 86
+        },
+        {
+          "case_id": "open-documents-02",
+          "input_sha256": "c5fac4b1c21a59920e9558d7d4a0544f363ebab05a97f9c8b2310de60673fe98",
+          "tokens": 4,
+          "wall_s": 0.7340000000112923,
+          "elapsed_s": 0.7278575999953318,
+          "nll_sum": 0.22544284164905548,
+          "case_sha256": "f411b996d4fad66357d45961a884d70895051a2ee6d2486a5804efb49976d877",
+          "target_token_sha256": "507a5ddfa85bbe478993642a6b89e3be6a1f8e5d2fc7f445883db43e20aef492",
+          "combined_sha256": "2d2dd7f3fca91d27b844bd3501891590dd6c5b1dcf2a5adf561c69547f57bd00",
+          "prefill_tokens": 77
+        },
+        {
+          "case_id": "open-documents-03",
+          "input_sha256": "9c09d183b6fdc79560f90f102c40b1976d63d836c024f812356f4bb2d29caa59",
+          "tokens": 4,
+          "wall_s": 1.0,
+          "elapsed_s": 0.9977687999926275,
+          "nll_sum": 0.09510640799999237,
+          "case_sha256": "2cb7a96963be41ed18139513497a7d08c7451fbd136956e9078416cd5ebae054",
+          "target_token_sha256": "b46d3046ab04dfa3e0888ec1bc831535955071885540859d5f7cc8b45381403b",
+          "combined_sha256": "3def3e5b3ac63fae5a4a6f90b3ee66f83bf306e5371cae8687f83610fd6e3505",
+          "prefill_tokens": 67
+        }
+      ],
+      "startup_wall_s": 59.26600000000326,
+      "startup_s": 120,
+      "timeout_s": 180,
+      "worker_sha256": "f5ae47375eedcd5df76fc823a95e9d3300f5a1e922572c14906c5a1cf1f09d97",
+      "owner_sha256": "0292816922d5aa966e352acd2d9d0d21801720ee42d4d5e89f61b6628aadce38",
+      "terminal_sha256": "bebf363c560a08dec20345a4e823c460c208d77d0e968506b8540a7db7862446",
+      "plan_sha256": "f29463c4fdd4aa7ba6b23414ab950a4d5c358bcca11d9bba5d0ea11d9f9e0dfb",
+      "guarded_case_s": 1.310762374996557,
+      "startup_with_margin_s": 74.08250000000407,
+      "ready": true
+    },
+    "dp6-python": {
+      "arm": "dp6",
+      "domain": "python",
+      "scores": [
+        {
+          "case_id": "open-python-01",
+          "input_sha256": "046724b98b81a8936bcf178cc191ed103e6e6f3406d4dc0fcc60b80117c9b15f",
+          "tokens": 1,
+          "wall_s": 0.7649999999994179,
+          "elapsed_s": 0.7656258000060916,
+          "nll_sum": 1.455600380897522,
+          "case_sha256": "857f57f016317795d57f42afd3ba18b675215f4958bb8b02108a5d79ffd2f1f0",
+          "target_token_sha256": "eba09f2f48f209cfa2dfbf19fc678d755d05559671eceda0164f3e080cb49765",
+          "combined_sha256": "9a5b8fb6f83e204bcc060a6af4f8447ee63222349a342a5b39f71f306c850efb",
+          "prefill_tokens": 55
+        },
+        {
+          "case_id": "open-python-02",
+          "input_sha256": "4903f127aa478fcf9fb770fb9150ea326bc7a3c86b938124a245cfb94e355ab7",
+          "tokens": 1,
+          "wall_s": 0.6880000000091968,
+          "elapsed_s": 0.6862359999940963,
+          "nll_sum": 2.660447120666504,
+          "case_sha256": "ea8380a7c3aa573bdd691b094d77487c038990bc6bc2cb53e51d1132c20f76c2",
+          "target_token_sha256": "44b34ba1e158565cd98b8b42da82ab3da3855b9828ef66847eed4a66a20c22b4",
+          "combined_sha256": "6e672c30983b323a3f64c6656e0c2c0ab506d1f458aec857b463f87ae52bb4c7",
+          "prefill_tokens": 52
+        },
+        {
+          "case_id": "open-python-03",
+          "input_sha256": "6d3c1bf5ae897f951f02eb7e608cc7b05aa77ab2947cc2e3ce71e32c618b7300",
+          "tokens": 1,
+          "wall_s": 0.7029999999940628,
+          "elapsed_s": 0.7018422999972245,
+          "nll_sum": 0.2658429443836212,
+          "case_sha256": "2f4ff65dcab448c914dea539116ec568bfb6a1c2a17049d42f7782d4089e67cf",
+          "target_token_sha256": "7d8e29fa389a36cca29bc0f07a7892dddd6f9070b9e33d12dce8ce3569f81810",
+          "combined_sha256": "d69392aa101da458b8f8afe6319e7121da4903342436c4acec80c343998f7622",
+          "prefill_tokens": 55
+        }
+      ],
+      "startup_wall_s": 58.421999999991385,
+      "startup_s": 120,
+      "timeout_s": 180,
+      "worker_sha256": "93899cf6c86e7dc0e1f1bf37268353f7a7b3f429c2791e5865d7161a8dcfc620",
+      "owner_sha256": "64c14318902e0e92eedcbfa7a7440c5cb8c0246bd0511ba3da4da85907183da1",
+      "terminal_sha256": "7f00256a4c9df8dd069dcb9f63b8b1d4eeb3bb158a4c73c82ddc3d6def84d704",
+      "plan_sha256": "4f8000dfbb1faa4833845e172d79c86909370cb80fabfdc051f7a29d2e721d1e",
+      "guarded_case_s": 0.9570322500076145,
+      "startup_with_margin_s": 73.02749999998923,
+      "ready": true
+    },
+    "dp6-sql": {
+      "arm": "dp6",
+      "domain": "sql",
+      "scores": [
+        {
+          "case_id": "open-sql-01",
+          "input_sha256": "93b9b72ae529c338cde899c931f9cf23feb8ee60029bfb03aa876c631fc3e379",
+          "tokens": 16,
+          "wall_s": 1.0779999999940628,
+          "elapsed_s": 1.0757235000055516,
+          "nll_sum": 15.166200637817383,
+          "case_sha256": "1a1fec677cd31be45ced79439408c4fff248934d634da443d405d044d0b5a667",
+          "target_token_sha256": "383216dee9e6519b976a9e2016b2ed5539583e6d0e9c649fcb6ba5a28dbd65a6",
+          "combined_sha256": "35d8168a2ef0f07af0161388c47dd64f291294f08439234c2f222b62dfc04ec1",
+          "prefill_tokens": 91
+        },
+        {
+          "case_id": "open-sql-02",
+          "input_sha256": "16185368fe9a14018e9bc12dfb61da5d0b7e4039b2318ccce051f1a153912513",
+          "tokens": 18,
+          "wall_s": 0.7970000000059372,
+          "elapsed_s": 0.786063199993805,
+          "nll_sum": 11.315694808959961,
+          "case_sha256": "4a2a87f8ec173ca2268359e63c502564e4c9670f547ad1a15f301c34cea9e51d",
+          "target_token_sha256": "3a748a450bb95083d1ffa6f68a53216444cda67a5bdbb189020bfe5dfa2b7156",
+          "combined_sha256": "39474b6f70697750eac2d40737737e24ecce760009a041c695eab54fd650501d",
+          "prefill_tokens": 88
+        },
+        {
+          "case_id": "open-sql-03",
+          "input_sha256": "d8f3841b8cbabc9c7ac09c4f57cc480453dc85a5620387d172da61430e4ded94",
+          "tokens": 15,
+          "wall_s": 1.0310000000026776,
+          "elapsed_s": 1.0442528999992646,
+          "nll_sum": 0.1746225655078888,
+          "case_sha256": "a1fd106f4a940557a04e611ccef93819136110cad0a5b24b77901624aa4ceed6",
+          "target_token_sha256": "06591d2202dc8674a2e3df1ad058abbbf2e7f54a61976458b98905d99d1edb48",
+          "combined_sha256": "735b8aff6b93309c65ab53a2d2ae0feebb3ddd42e096f24f56e2b7737fae3648",
+          "prefill_tokens": 87
+        }
+      ],
+      "startup_wall_s": 58.687000000005355,
+      "startup_s": 120,
+      "timeout_s": 180,
+      "worker_sha256": "12be4f91fb740b60bc91ead91b5f4bd4cb0336c1fdd19b63e07a623451ce5ac0",
+      "owner_sha256": "3ae74b5a0cc1193c9ae13be7dd3674e4c4bafe83be27732cae0e01b3536e6d81",
+      "terminal_sha256": "0f99d7c1525543e475ecef380f8133bcd0b1ca094d68267e5d69caad2233be01",
+      "plan_sha256": "9521152eca3a865f098de682b2dd843edb56b63e53d424f998a13e44814680c5",
+      "guarded_case_s": 1.3474999999925785,
+      "startup_with_margin_s": 73.3587500000067,
+      "ready": true
+    },
+    "shared2001-documents": {
+      "arm": "shared2001",
+      "domain": "documents",
+      "scores": [
+        {
+          "case_id": "open-documents-01",
+          "input_sha256": "42074baec9f3c2d686093919eee424df44d939609b98770340ae56ffffe1493d",
+          "tokens": 2,
+          "wall_s": 1.0469999999913853,
+          "elapsed_s": 1.0457550999999512,
+          "nll_sum": 0.2511475384235382,
+          "case_sha256": "25a27e761b9bebed6fd519256f774b8482aa953b7eadb8277d7564fb63a197b3",
+          "target_token_sha256": "6147cf8c909b2759b94520f536d9b0e9ee960cbc2925c0664b07e44dea9e93e8",
+          "combined_sha256": "0130451424cf090560e7a8835dbffc8bd3e81b372a2f9d955566c446dd77e5d5",
+          "prefill_tokens": 86
+        },
+        {
+          "case_id": "open-documents-02",
+          "input_sha256": "c5fac4b1c21a59920e9558d7d4a0544f363ebab05a97f9c8b2310de60673fe98",
+          "tokens": 4,
+          "wall_s": 1.0310000000026776,
+          "elapsed_s": 1.0349427000037394,
+          "nll_sum": 0.2190638780593872,
+          "case_sha256": "7b6841c24ab61ad2495e3c9e088ead9b882e77b792141ad0c45455f72cf451b4",
+          "target_token_sha256": "507a5ddfa85bbe478993642a6b89e3be6a1f8e5d2fc7f445883db43e20aef492",
+          "combined_sha256": "2d2dd7f3fca91d27b844bd3501891590dd6c5b1dcf2a5adf561c69547f57bd00",
+          "prefill_tokens": 77
+        },
+        {
+          "case_id": "open-documents-03",
+          "input_sha256": "9c09d183b6fdc79560f90f102c40b1976d63d836c024f812356f4bb2d29caa59",
+          "tokens": 4,
+          "wall_s": 1.0160000000032596,
+          "elapsed_s": 1.01638840000669,
+          "nll_sum": 0.04896796867251396,
+          "case_sha256": "65e1cf75fdba8d43f7a38d782e61c531283c86d8ad16f760e8e36bfdc9f99213",
+          "target_token_sha256": "b46d3046ab04dfa3e0888ec1bc831535955071885540859d5f7cc8b45381403b",
+          "combined_sha256": "3def3e5b3ac63fae5a4a6f90b3ee66f83bf306e5371cae8687f83610fd6e3505",
+          "prefill_tokens": 67
+        }
+      ],
+      "startup_wall_s": 59.953000000008615,
+      "startup_s": 120,
+      "timeout_s": 180,
+      "worker_sha256": "9679b1c0b3b84bd6cf75c9032bd082c3802952e7e823d448ddfbae8dc6adc05f",
+      "owner_sha256": "ab8b3f792da0b7444e5388b591bd46e63633421fdc8b6609248f9ad95976e6c9",
+      "terminal_sha256": "02b7dc66452e0ca1790ab4c13d0cfcfd599b5ce9720464f245a798bf1fd2cc16",
+      "plan_sha256": "84d65afdb12987b58d2211b5267a3735bb8963bb69605024898abdbe3d94a75c",
+      "guarded_case_s": 1.3087499999892316,
+      "startup_with_margin_s": 74.94125000001077,
+      "ready": true
+    },
+    "shared2001-python": {
+      "arm": "shared2001",
+      "domain": "python",
+      "scores": [
+        {
+          "case_id": "open-python-01",
+          "input_sha256": "046724b98b81a8936bcf178cc191ed103e6e6f3406d4dc0fcc60b80117c9b15f",
+          "tokens": 1,
+          "wall_s": 0.7190000000118744,
+          "elapsed_s": 0.7096483000059379,
+          "nll_sum": 1.109524130821228,
+          "case_sha256": "29cebbf5455e95145ecdf220a5f51e2e52b292af4a6464c5fcc9522bae2be91a",
+          "target_token_sha256": "eba09f2f48f209cfa2dfbf19fc678d755d05559671eceda0164f3e080cb49765",
+          "combined_sha256": "9a5b8fb6f83e204bcc060a6af4f8447ee63222349a342a5b39f71f306c850efb",
+          "prefill_tokens": 55
+        },
+        {
+          "case_id": "open-python-02",
+          "input_sha256": "4903f127aa478fcf9fb770fb9150ea326bc7a3c86b938124a245cfb94e355ab7",
+          "tokens": 1,
+          "wall_s": 0.7339999999967404,
+          "elapsed_s": 0.7351204000005964,
+          "nll_sum": 1.870418906211853,
+          "case_sha256": "cd8c8e584bd735f430273ecfef7bc679def73f1ff9ed38b67fda059df77e797c",
+          "target_token_sha256": "44b34ba1e158565cd98b8b42da82ab3da3855b9828ef66847eed4a66a20c22b4",
+          "combined_sha256": "6e672c30983b323a3f64c6656e0c2c0ab506d1f458aec857b463f87ae52bb4c7",
+          "prefill_tokens": 52
+        },
+        {
+          "case_id": "open-python-03",
+          "input_sha256": "6d3c1bf5ae897f951f02eb7e608cc7b05aa77ab2947cc2e3ce71e32c618b7300",
+          "tokens": 1,
+          "wall_s": 0.9689999999973224,
+          "elapsed_s": 0.9601554999971995,
+          "nll_sum": 0.3978866934776306,
+          "case_sha256": "a8dc4d6041de4f110a6958e098fe8e7a3a5af5e08b45018be557a9d49be354f7",
+          "target_token_sha256": "7d8e29fa389a36cca29bc0f07a7892dddd6f9070b9e33d12dce8ce3569f81810",
+          "combined_sha256": "d69392aa101da458b8f8afe6319e7121da4903342436c4acec80c343998f7622",
+          "prefill_tokens": 55
+        }
+      ],
+      "startup_wall_s": 58.875,
+      "startup_s": 120,
+      "timeout_s": 180,
+      "worker_sha256": "c39d8348268fba9725db0ed26fd8a69213c57f418ac65b513d132af4a5492581",
+      "owner_sha256": "f54527d3abe22d6d057120839cd9818030669a42d83208debd332e00e2307a9c",
+      "terminal_sha256": "afebb6f4c01dae7d84613dc1f091d1a9ec85c5b9b8ec63303ae5a9ae8f017e1d",
+      "plan_sha256": "a3d9d8eb2e18378354ee2f5b5d7e25d982990339591e10cad1962b810298ad30",
+      "guarded_case_s": 1.211249999996653,
+      "startup_with_margin_s": 73.59375,
+      "ready": true
+    },
+    "shared2001-sql": {
+      "arm": "shared2001",
+      "domain": "sql",
+      "scores": [
+        {
+          "case_id": "open-sql-01",
+          "input_sha256": "93b9b72ae529c338cde899c931f9cf23feb8ee60029bfb03aa876c631fc3e379",
+          "tokens": 16,
+          "wall_s": 0.9840000000112923,
+          "elapsed_s": 0.9923493999958737,
+          "nll_sum": 14.600798606872559,
+          "case_sha256": "403814bfb52e915e82a6e5f54b465070765e7750c3cb4c72972e0f83274d09c1",
+          "target_token_sha256": "383216dee9e6519b976a9e2016b2ed5539583e6d0e9c649fcb6ba5a28dbd65a6",
+          "combined_sha256": "35d8168a2ef0f07af0161388c47dd64f291294f08439234c2f222b62dfc04ec1",
+          "prefill_tokens": 91
+        },
+        {
+          "case_id": "open-sql-02",
+          "input_sha256": "16185368fe9a14018e9bc12dfb61da5d0b7e4039b2318ccce051f1a153912513",
+          "tokens": 18,
+          "wall_s": 1.0159999999887077,
+          "elapsed_s": 1.0127932999894256,
+          "nll_sum": 11.114664077758789,
+          "case_sha256": "6ff8b155a1ee83ab541b43d35386192ba0f7a8ad19ea30081772ddba2cd1b9bf",
+          "target_token_sha256": "3a748a450bb95083d1ffa6f68a53216444cda67a5bdbb189020bfe5dfa2b7156",
+          "combined_sha256": "39474b6f70697750eac2d40737737e24ecce760009a041c695eab54fd650501d",
+          "prefill_tokens": 88
+        },
+        {
+          "case_id": "open-sql-03",
+          "input_sha256": "d8f3841b8cbabc9c7ac09c4f57cc480453dc85a5620387d172da61430e4ded94",
+          "tokens": 15,
+          "wall_s": 0.7810000000026776,
+          "elapsed_s": 0.7741863999981433,
+          "nll_sum": 0.44023650884628296,
+          "case_sha256": "547af9541f6a3fbe9446ea545b4a66591722cca9e3645f5a516b5275b12f3f10",
+          "target_token_sha256": "06591d2202dc8674a2e3df1ad058abbbf2e7f54a61976458b98905d99d1edb48",
+          "combined_sha256": "735b8aff6b93309c65ab53a2d2ae0feebb3ddd42e096f24f56e2b7737fae3648",
+          "prefill_tokens": 87
+        }
+      ],
+      "startup_wall_s": 59.421999999991385,
+      "startup_s": 120,
+      "timeout_s": 180,
+      "worker_sha256": "42bcf6e0e44d67637d1076fa232a6644508030f06dd94e876ce7711e8475c9b5",
+      "owner_sha256": "d29331f44d2ac13ea7c494f7a4428654635049be9ac91e426d5ed390bf971544",
+      "terminal_sha256": "c29aacf5d0f9542c7c1810407da5908a6b5ae146772bdec195cb6135d0fb4cac",
+      "plan_sha256": "494431ec0663da9529474a3d93d1c19a3a55d56a466d885dd3187d469f8afdcf",
+      "guarded_case_s": 1.2699999999858846,
+      "startup_with_margin_s": 74.27749999998923,
+      "ready": true
+    }
+  },
+  "strict_quality_power": {
+    "pilot_strict_deltas_by_domain": {
+      "sql": [
+        0,
+        -1,
+        0
+      ],
+      "python": [
+        0,
+        0,
+        0
+      ],
+      "documents": [
+        0,
+        0,
+        0
+      ]
+    },
+    "open_pooled_discordance": 0.1111111111111111,
+    "normal_approximation_at_planned_pairs": [
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "0.25",
+        "discordance": 0.25,
+        "per_domain": 0.2009555512304163,
+        "equal_weight_macro": 0.49068556766996924
+      },
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "0.5",
+        "discordance": 0.5,
+        "per_domain": 0.1225467337083937,
+        "equal_weight_macro": 0.2731463118216043
+      },
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "0.75",
+        "discordance": 0.75,
+        "per_domain": 0.09758271778793537,
+        "equal_weight_macro": 0.19677962616387867
+      },
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "open_pooled",
+        "discordance": 0.1111111111111111,
+        "per_domain": 0.40626692782861434,
+        "equal_weight_macro": 0.8469662793373242
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "0.25",
+        "discordance": 0.25,
+        "per_domain": 0.6665883501491283,
+        "equal_weight_macro": 0.9853871760650157
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "0.5",
+        "discordance": 0.5,
+        "per_domain": 0.3652905359222114,
+        "equal_weight_macro": 0.7988593616322248
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "0.75",
+        "discordance": 0.75,
+        "per_domain": 0.2552128782122974,
+        "equal_weight_macro": 0.6147913277517881
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "open_pooled",
+        "discordance": 0.1111111111111111,
+        "per_domain": null,
+        "equal_weight_macro": null
+      }
+    ],
+    "limitation": "Normal approximation of paired binary difference in strict success for planning, not the bootstrap decision. Variance per family is discordance p minus delta squared. Use equal n per domain and independence by source, with per-domain and balanced macro estimates. Show true absolute differences 0.10 and 0.20, separately using 0.25, 0.5 and 0.75 total discordance, plus pilot pooled discordance when estimable. Pilot three pairs per domain is descriptive, inability to estimate within-domain variability reliably does not set power to 100%. Power does not choose n."
+  },
+  "profiles_in_order": [
+    "shared2001-sql",
+    "dp6-sql",
+    "dp6-python",
+    "shared2001-python",
+    "shared2001-documents",
+    "dp6-documents"
+  ],
+  "data_release": [
+    "Planner reads only redacted open pilot data, fixed digests and limits.",
+    "After approved M, release frozen selected request IDs to the isolated generator. No labels or reference tokens at generation or in its package.",
+    "After both arms have immutable terminal generation receipts for the planned panel, release labels and SQL fixtures to the independent auditor. Fixed answer target tokens are separately hashed by the auditor and released for a distinct teacher-forced NLL run only after generation. No prompt-tail substitution for confirmatory NLL."
+  ],
+  "closed_request_commitment": "f4f6c6d55f3004d298f4a2404220425144d3f6504b7579727ddda5ae9292edad",
+  "closed_label_commitment": "a3da21b469968cd6906a609c6fc98f9d07d839f0149d29f717b845dfd8119232",
+  "generation_receipt_sha256": "bd8f2e8d182ec083bec955ef5590888ecd0348ffad83866ab8feb10ffbe7409f",
+  "open_nll_summary_sha256": "a9a07114996aaad3193bf822d3cec921ff5aea14c4eeb7223240b141f6f2176e",
+  "nll_admission_sha256": "0172f879f9d715d930a2d15ee46ebbdf8b8d7d07aa678c338b757104fe4498c9"
+}

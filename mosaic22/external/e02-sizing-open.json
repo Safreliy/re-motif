@@ -1,0 +1,855 @@
+{
+  "id": "E-02-M-DECISION-01",
+  "status": "eligible_pending_M",
+  "implicit_authorization": false,
+  "closed_commitment_sha256": "ee0883709d5e1f0ed92441a1bc99781f7862ce460b1e4fe3a961fb53079371ec",
+  "reserved_allocation_s": 7200.0,
+  "seconds_before_cutoff": 70209.00009,
+  "available_s": 7200.0,
+  "decision_as_of": "2026-12-21T14:14:09.999910+00:00",
+  "selected_closed_balanced_prefix_count": 18,
+  "per_domain": 6,
+  "layers": [
+    0,
+    20,
+    39
+  ],
+  "candidates": [
+    {
+      "families": 9,
+      "families_per_domain": 3,
+      "full_cases": 27,
+      "seconds_by_layer": {
+        "0": 689.6800000000803,
+        "20": 616.25,
+        "39": 686.5839390001202
+      },
+      "recovery_reserve_s": 326.21000000001004,
+      "eta_s": 2318.7239390002105,
+      "fits": true
+    },
+    {
+      "families": 12,
+      "families_per_domain": 4,
+      "full_cases": 36,
+      "seconds_by_layer": {
+        "0": 768.3100000001104,
+        "20": 667.34375,
+        "39": 764.0529161251652
+      },
+      "recovery_reserve_s": 326.21000000001004,
+      "eta_s": 2525.9166661252857,
+      "fits": true
+    },
+    {
+      "families": 15,
+      "families_per_domain": 5,
+      "full_cases": 45,
+      "seconds_by_layer": {
+        "0": 846.9400000001406,
+        "20": 718.4375,
+        "39": 841.5218932502103
+      },
+      "recovery_reserve_s": 326.21000000001004,
+      "eta_s": 2733.109393250361,
+      "fits": true
+    },
+    {
+      "families": 18,
+      "families_per_domain": 6,
+      "full_cases": 54,
+      "seconds_by_layer": {
+        "0": 925.5700000001707,
+        "20": 769.53125,
+        "39": 918.9908703752553
+      },
+      "recovery_reserve_s": 326.21000000001004,
+      "eta_s": 2940.302120375436,
+      "fits": true
+    }
+  ],
+  "pilot_evidence_by_layer": {
+    "0": {
+      "layer": 0,
+      "fits_unchanged_caps": true,
+      "observed_startup_s": 124.625,
+      "startup_with_margin_s": 155.78125,
+      "startup_cap_s": 300,
+      "max_observed_case_s": 20.968000000008033,
+      "guarded_case_s": 26.21000000001004,
+      "case_cap_s": 180,
+      "min_observed_cuda_free_bytes": 633573376,
+      "max_observed_cuda_reserved_bytes": 14799601664,
+      "profile_sha256": "d5b99a42b6fe3320f2104929f7436454509aa4e3877ab17ebf45ac424dfea0c6",
+      "terminal_sha256": "53dcc068047e51259f3a0c0c3f3ccd11413cc9ce2cfd47b260860c6f450e92ed",
+      "pilot_manifest_sha256": "74238bf4336b06a22b2b5949e2077bba464760993d5a39b9d359606e31afbcb1",
+      "pilot_worker_sha256": "6601862d9624606ebffa5ef3114ea827fcd6206a3e4a337e0548dee9cb03f69c",
+      "pilot_case_sha256": [
+        "f3f133775fac8dbbc509d64c6e99e851a0c886f79e15189ad6fe36e23abe411a",
+        "5370adde675341684c99e63ddb46fc1e97811fc54dd3beaf98e78996cac78a3f",
+        "8ec1169db7937b845ef947874c7bbce72b554032a6d3c9fb2493326a0f707b3f"
+      ],
+      "preparation_sha256": "dbbae8a33a9906c8a1f4e132732e601a9db3919cffcaf3497feb5902164de63c",
+      "same_preparation": {
+        "train_token_sha256": [
+          "bfdaf291f837f3e4924a44873f702f83b4a4cae5f85c1df316bc320d11706e34",
+          "b5199bc1c1fade6163782a60eabe143e39822a60d8d387e786e89f2822892127",
+          "4175a99174360f512f7412e4b36584f5bb91001041ef7e929bcb1bbef3a53ef6",
+          "9fc6f4e821b209adde55137915232c9aa8ce3881fc78b46ddd21100ba5e97499",
+          "7dcb3a7e69ffb2f2bfe6d2a238a17851d726789271e4b4669025f267144e4a5f",
+          "84cb0cdf4d54047be5f30b258f77fd24189199bd25f71392b205072bac645d27",
+          "b9427a0eda6495ac8ba2a7538012a357e65dd35cc6d89f23eeb6c1c862c262fa",
+          "71202fb45198bea48cb3ba829efaeb124170ca498688e305fc22681f3fd76747",
+          "124e29ca768137e23a404ec994364192400466579482b461d6cb2c14a8d0de63",
+          "b9b1cbbb2e4134b4d97352f2364d63f7b5d1b92fab19771938e98cd8375e65c9",
+          "3c3ba8b219b2797cc720d06bf3b6bf10c3d5686c3d3e96e7d93b1d7edcd024f7",
+          "48848cefac1c26bf3c57a5f7bb0a3ed8c5b3c9a5095f8f1d07772b8c7c38bc6a"
+        ],
+        "validation_token_sha256": [
+          "85f362f29b23e7c1cdbba1d5897653b62044887db182bd848035ffd4da376a86",
+          "980e7bf05b3af37c54e11a72f30b544826969e8b4d948ccabf47f755b4ebfad2",
+          "0ea749d098ef58b84da53c5949d71a330acac11a31bdaca6e8b1ba496bb008f3"
+        ],
+        "repair_tensor_hashes": {
+          "private": {
+            "coef": "1a9105f979fdec45f4c0ec5db8f93305068f1fc2a0202eedbe54231615c9ec5c",
+            "down": "a71be321b5f9ba218698d69e4b12e4fd290405a46177ea94a451cb894b6b7995",
+            "gate": "0ac5371c6085d62ff4b00cc61c6fc496b918099ebde85b93e0f5a26960de160a",
+            "links": "42312a9038149eaa65ffd6680fa26edab561487fc2452a569c0964c91d17d6f8",
+            "mask": "c527e3a944711e36928cfdbc77b03d8a488defdf7aec82f94b3ca171ac575d91",
+            "up": "43ae7351e914cced799861897a561821474a643deaf4b3c4b67ac0f59b22e885"
+          },
+          "shared": {
+            "coef": "f649303200577ef185592e706b661cd6f0e24ee94008d6b27ee8f66962421b4d",
+            "down": "b026acf99d341ea5da0eef642c4105ee0c6ab0b05b4fd9a3534543915559ad6f",
+            "gate": "6482c5032e14ec8ac4a78ccc7a987939a9717be8b5cbf83eb19afe11a5cd38a0",
+            "links": "d1d3f40e469038d45e8bf19f7fcc8be64f9fbfcc1fb862c1e4085e1c5af67e7a",
+            "mask": "7534c9d07225bbcd96452f72c093556a7f4288e1fc9446bf83042e79adb672ce",
+            "up": "79af92971f47b40d908b40457b7f0b0324bb11d5cf45c4ef04baf7582b3d4be2"
+          }
+        },
+        "codec_data_sha256": {
+          "mixed_equal": "a1d1a9a0790f521198a17f026dfb0e6d3d80988d71f7d746af7779dd27c65a32",
+          "q4_0": "0a38a27de7caaf804bdb428fbd402e805038409ec04f37a6d3750bbe3346932e"
+        },
+        "serialization": {
+          "mixed_equal": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453764480,
+            "metadata_sha256": "735a6cc5fd23e7c99fa080eb32ced832a345ecf5ba42d74b50418057b37def28",
+            "q5_promoted_blocks": 187904,
+            "quant_payload_bytes": 453736448,
+            "repair_payload_bytes": 0,
+            "tail_alignment_bytes": 0
+          },
+          "q4_0": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453012864,
+            "metadata_sha256": "df7cd525107810d528e75da89cb6a3a16a153a25c636baee59d3a1a4cef9d40c",
+            "q5_promoted_blocks": 0,
+            "quant_payload_bytes": 452984832,
+            "repair_payload_bytes": 0,
+            "tail_alignment_bytes": 0
+          },
+          "q4_0_repair": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453764480,
+            "metadata_sha256": "af45efc06334e8deff9c19d368878940630f421e0d6eeb485270e26d8e0f48ae",
+            "q5_promoted_blocks": 0,
+            "quant_payload_bytes": 452984832,
+            "repair_payload_bytes": 751616,
+            "tail_alignment_bytes": 0
+          }
+        },
+        "frozen_tensor_count": 2312
+      }
+    },
+    "20": {
+      "layer": 20,
+      "fits_unchanged_caps": true,
+      "observed_startup_s": 152.89100000000326,
+      "startup_with_margin_s": 191.11375000000407,
+      "startup_cap_s": 300,
+      "max_observed_case_s": 13.625,
+      "guarded_case_s": 17.03125,
+      "case_cap_s": 180,
+      "min_observed_cuda_free_bytes": 621649920,
+      "max_observed_cuda_reserved_bytes": 14801698816,
+      "profile_sha256": "1cdb06c3be7c5c6c089c723e8b314bb008f69a3b4af60cb8a72ddca913182ed9",
+      "terminal_sha256": "5a574a998712f17a00bc3a446052fd170413900908b2681064e5d20b88de0a47",
+      "pilot_manifest_sha256": "7ec740706975309a54aefa626cc7ee9b6f560b125cc5caa146b817c2b3373261",
+      "pilot_worker_sha256": "6c41bf5c306f704e65608dcdeb79bea8c57a16c039fc0035b2f892210a3095b9",
+      "pilot_case_sha256": [
+        "2184674e0ce78250bb31e58d5a0532ff7ad995f2ff17f364cc6cb52bd26e3490",
+        "6bb2bd5472d26c5f958e9a8e9f701fd5892696709c8487f4c41a928219fae527",
+        "966ec4a06d5f5d48b30d44ec2e1822fed46c3faf6f7d107bd464dcc372e38c99"
+      ],
+      "preparation_sha256": "9bdaa40a3f389881acc7a4e588274db1dd3cbdbc6d28a59289ac147876fb842d",
+      "same_preparation": {
+        "train_token_sha256": [
+          "bfdaf291f837f3e4924a44873f702f83b4a4cae5f85c1df316bc320d11706e34",
+          "b5199bc1c1fade6163782a60eabe143e39822a60d8d387e786e89f2822892127",
+          "4175a99174360f512f7412e4b36584f5bb91001041ef7e929bcb1bbef3a53ef6",
+          "9fc6f4e821b209adde55137915232c9aa8ce3881fc78b46ddd21100ba5e97499",
+          "7dcb3a7e69ffb2f2bfe6d2a238a17851d726789271e4b4669025f267144e4a5f",
+          "84cb0cdf4d54047be5f30b258f77fd24189199bd25f71392b205072bac645d27",
+          "b9427a0eda6495ac8ba2a7538012a357e65dd35cc6d89f23eeb6c1c862c262fa",
+          "71202fb45198bea48cb3ba829efaeb124170ca498688e305fc22681f3fd76747",
+          "124e29ca768137e23a404ec994364192400466579482b461d6cb2c14a8d0de63",
+          "b9b1cbbb2e4134b4d97352f2364d63f7b5d1b92fab19771938e98cd8375e65c9",
+          "3c3ba8b219b2797cc720d06bf3b6bf10c3d5686c3d3e96e7d93b1d7edcd024f7",
+          "48848cefac1c26bf3c57a5f7bb0a3ed8c5b3c9a5095f8f1d07772b8c7c38bc6a"
+        ],
+        "validation_token_sha256": [
+          "85f362f29b23e7c1cdbba1d5897653b62044887db182bd848035ffd4da376a86",
+          "980e7bf05b3af37c54e11a72f30b544826969e8b4d948ccabf47f755b4ebfad2",
+          "0ea749d098ef58b84da53c5949d71a330acac11a31bdaca6e8b1ba496bb008f3"
+        ],
+        "repair_tensor_hashes": {
+          "private": {
+            "coef": "8bac4c5ed4420144744071e2fcc0cb9a357f9d9b98f724db3c462b8935d6e2aa",
+            "down": "ff66ab9c02f8a90012cae05045d6471874a6585c89201a8778c55ba4aabdec64",
+            "gate": "540bd73848b18f85d8c4e4a27eef412e9ffb3a8c797a1c037d77c06f89df6d1d",
+            "links": "8847dd46b76463a50eed1cf23d6cfddfb16640382a609c6a1d41a06401f707f6",
+            "mask": "e5a3c1e330904f90467a0b2d20fdc5bb90d154f944e48fa47bf95d5774d411a9",
+            "up": "08c699fabf0d806c4d01995fdade543d6826cb5922198ac1071b803cf2ae61cf"
+          },
+          "shared": {
+            "coef": "79afaedc8e7b32cca9ed5ba128349de9882206e8c6661217fbb940943462c01c",
+            "down": "7b1583e359f4e103cc3be7fa9fa2ed536cc2f39bd637592ecf5e3a1456cc1cbf",
+            "gate": "2a6d7150d12935a5b0ee615fc19c5804a85b6fa92d21af58f0b38e5a4030537e",
+            "links": "b3250a538ebd88065aa97b8def110647af8ef402bb2acff9aaf7859e40f5b44a",
+            "mask": "7161e11b1936d6465a1f2ffd6fb4e00ae5b4dfcc887de13bae9c10af7af36e6b",
+            "up": "46f720cf927005059daabb1d1d07e90a8e8ab96f7e58fbaaca371938bfb81efc"
+          }
+        },
+        "codec_data_sha256": {
+          "mixed_equal": "dff3bee0518acd90da5a20a31b93ea4cbc319b53c4c7d7ecb0a6030aefe257fd",
+          "q4_0": "aa072c195d7b6e2fa483c7f88cee3203065e17ad58cc01c14c7e3f55995d4e26"
+        },
+        "serialization": {
+          "mixed_equal": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453764480,
+            "metadata_sha256": "f64c5253ed5033eacca8ce33b604efa1a643bde5c185c9220ca3f3ed02169c6f",
+            "q5_promoted_blocks": 187904,
+            "quant_payload_bytes": 453736448,
+            "repair_payload_bytes": 0,
+            "tail_alignment_bytes": 0
+          },
+          "q4_0": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453012864,
+            "metadata_sha256": "45f2a1480c98e700808b74ef067b0cd22059f368519a3377a95a701e74dc370b",
+            "q5_promoted_blocks": 0,
+            "quant_payload_bytes": 452984832,
+            "repair_payload_bytes": 0,
+            "tail_alignment_bytes": 0
+          },
+          "q4_0_repair": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453764480,
+            "metadata_sha256": "71519ac047c5a5dd63e17e89a9e40ce6b3e2e71acfdcc492ef9c9d0bcbc29a5a",
+            "q5_promoted_blocks": 0,
+            "quant_payload_bytes": 452984832,
+            "repair_payload_bytes": 751616,
+            "tail_alignment_bytes": 0
+          }
+        },
+        "frozen_tensor_count": 2312
+      }
+    },
+    "39": {
+      "layer": 39,
+      "fits_unchanged_caps": true,
+      "observed_startup_s": 149.88999999999942,
+      "startup_with_margin_s": 187.36249999999927,
+      "startup_cap_s": 300,
+      "max_observed_case_s": 20.658393900012015,
+      "guarded_case_s": 25.82299237501502,
+      "case_cap_s": 180,
+      "min_observed_cuda_free_bytes": 602312704,
+      "max_observed_cuda_reserved_bytes": 14799601664,
+      "profile_sha256": "5e7ab8ced54bb5d8dd2f6e5905355e9acf1826715426a840c0acdb0b46066553",
+      "terminal_sha256": "b266e72503f0128be3cdd21c679942000aa503d31b5b73647f3f7257320e80ff",
+      "pilot_manifest_sha256": "db6aacb8ec2c8526f42fc005e7aa542a4ec6220d97794360cc8edff4484330e5",
+      "pilot_worker_sha256": "9018535ac4ce8ebebefa55953569f72781a0ac6751d94c91eac277eae3b410c1",
+      "pilot_case_sha256": [
+        "30bb052b2af4efe7410ad1ec0c2b28f209336a0729d1feef7b62cedaea2cb3a5",
+        "5d6d6ef79f34ae258e6428a676742a1ff5a45f9fd95e5d1dadea74c0acdbacdc",
+        "5b3db81d8acdfc8de9c7e4150aa26e20ab31b4e4151b68b77263e61a3a47fb04"
+      ],
+      "preparation_sha256": "0da0247477fcb84c4220100ca3446f90a0663a36fe919d4038502fd088ae4f76",
+      "same_preparation": {
+        "train_token_sha256": [
+          "bfdaf291f837f3e4924a44873f702f83b4a4cae5f85c1df316bc320d11706e34",
+          "b5199bc1c1fade6163782a60eabe143e39822a60d8d387e786e89f2822892127",
+          "4175a99174360f512f7412e4b36584f5bb91001041ef7e929bcb1bbef3a53ef6",
+          "9fc6f4e821b209adde55137915232c9aa8ce3881fc78b46ddd21100ba5e97499",
+          "7dcb3a7e69ffb2f2bfe6d2a238a17851d726789271e4b4669025f267144e4a5f",
+          "84cb0cdf4d54047be5f30b258f77fd24189199bd25f71392b205072bac645d27",
+          "b9427a0eda6495ac8ba2a7538012a357e65dd35cc6d89f23eeb6c1c862c262fa",
+          "71202fb45198bea48cb3ba829efaeb124170ca498688e305fc22681f3fd76747",
+          "124e29ca768137e23a404ec994364192400466579482b461d6cb2c14a8d0de63",
+          "b9b1cbbb2e4134b4d97352f2364d63f7b5d1b92fab19771938e98cd8375e65c9",
+          "3c3ba8b219b2797cc720d06bf3b6bf10c3d5686c3d3e96e7d93b1d7edcd024f7",
+          "48848cefac1c26bf3c57a5f7bb0a3ed8c5b3c9a5095f8f1d07772b8c7c38bc6a"
+        ],
+        "validation_token_sha256": [
+          "85f362f29b23e7c1cdbba1d5897653b62044887db182bd848035ffd4da376a86",
+          "980e7bf05b3af37c54e11a72f30b544826969e8b4d948ccabf47f755b4ebfad2",
+          "0ea749d098ef58b84da53c5949d71a330acac11a31bdaca6e8b1ba496bb008f3"
+        ],
+        "repair_tensor_hashes": {
+          "private": {
+            "coef": "f02a071494daef1581775d5991a8dcde89d77357355268358699893766a77162",
+            "down": "a097de12b7be0202b16ad8fd6c1b806eede00a8eb6cd06a4b539eeb645d3f404",
+            "gate": "47c1e16797edf725a38355c4c9615f5f1945e69bb88b9350efceabdde4f25684",
+            "links": "780a661bbc494bd9e3ab0532c6e8622bae131c0e98e3a5e5e540d4436e73bc78",
+            "mask": "3616ba60fbffe1cfbdb510c06794a3c338a5199a870e252c3435464d2c483cc1",
+            "up": "8a53fed7e20c9bfc2f79c0a8a6d4df1262eb4be07e234c0e7d31ad4fa3400920"
+          },
+          "shared": {
+            "coef": "c0e670360023aa9ffae6a1879f56dc730ff17abf8e24435427eadf81081e0140",
+            "down": "026e656f7f1242257224ea452fc26e4c9f1f04d89b0b3c9854c653ba5de9c399",
+            "gate": "ee7934ce74f32c507f5dcbc988c89ce765d3438a43f0a27b0ec769c3bcb972b8",
+            "links": "ad024b5e75d2e5cad1d6c132adce6719f2b46628f8363e2fd5c0eb4d77c464b2",
+            "mask": "19bfeba0484425468f7939a11e53115e98b7e41cc38604633572326245d1853d",
+            "up": "e8e8e32d88a57797ae19acfb1b087f686433c962fae1b39bcb7a0ecbf9723632"
+          }
+        },
+        "codec_data_sha256": {
+          "mixed_equal": "7796436fc9c281dd7e188577e3a2bde98426f0106fd437a62ec9c30f7f0ba717",
+          "q4_0": "002360fd8f2dbbe1b312448045e4526318256b0772e32c426fa7631750a5202b"
+        },
+        "serialization": {
+          "mixed_equal": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453764480,
+            "metadata_sha256": "109b0f7c23d43441ed97405146ed01d1492cc02baa9e9471d4fd63c148b91bfb",
+            "q5_promoted_blocks": 187904,
+            "quant_payload_bytes": 453736448,
+            "repair_payload_bytes": 0,
+            "tail_alignment_bytes": 0
+          },
+          "q4_0": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453012864,
+            "metadata_sha256": "51e2cb0a67c9dfcf11ffdf134986fd17cd4404542b2704672bf7b5f6230af64f",
+            "q5_promoted_blocks": 0,
+            "quant_payload_bytes": 452984832,
+            "repair_payload_bytes": 0,
+            "tail_alignment_bytes": 0
+          },
+          "q4_0_repair": {
+            "descriptor_and_header_bytes": 27976,
+            "descriptor_count": 768,
+            "header_alignment_bytes": 56,
+            "layer_bytes": 453764480,
+            "metadata_sha256": "a77cb0e10fe2ca2d080eb05f594609ee2534ad38043fe3d5ed31300dab36aa75",
+            "q5_promoted_blocks": 0,
+            "quant_payload_bytes": 452984832,
+            "repair_payload_bytes": 751616,
+            "tail_alignment_bytes": 0
+          }
+        },
+        "frozen_tensor_count": 2312
+      }
+    }
+  },
+  "precision_nat_per_token": {
+    "L0": {
+      "shared_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          -0.016964867001488096,
+          0.007035754975818452,
+          -0.014235723586309524
+        ],
+        "pilot_mean": -0.008054945203993056,
+        "across_family_sd_planning_scale": 0.013139976403436783,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.01227092121940723,
+            "double_sd": 0.02454184243881446
+          },
+          "12": {
+            "pooled_sd": 0.010626929503844184,
+            "double_sd": 0.021253859007688367
+          },
+          "15": {
+            "pooled_sd": 0.009505014705077482,
+            "double_sd": 0.019010029410154963
+          },
+          "18": {
+            "pooled_sd": 0.008676851605648753,
+            "double_sd": 0.017353703211297505
+          }
+        }
+      },
+      "shared_minus_mixed_equal": {
+        "pilot_deltas_nat_per_token": [
+          -0.04246666317894345,
+          0.013629247271825396,
+          0.03717985607328869
+        ],
+        "pilot_mean": 0.002780813388723545,
+        "across_family_sd_planning_scale": 0.04091648073253699,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.03821033586582656,
+            "double_sd": 0.07642067173165312
+          },
+          "12": {
+            "pooled_sd": 0.033091121546941465,
+            "double_sd": 0.06618224309388293
+          },
+          "15": {
+            "pooled_sd": 0.029597598892267644,
+            "double_sd": 0.05919519778453529
+          },
+          "18": {
+            "pooled_sd": 0.027018787602141513,
+            "double_sd": 0.054037575204283025
+          }
+        }
+      },
+      "shared_minus_private": {
+        "pilot_deltas_nat_per_token": [
+          -0.029676891508556548,
+          0.025874304392981152,
+          0.008941650390625
+        ],
+        "pilot_mean": 0.0017130210916832013,
+        "across_family_sd_planning_scale": 0.028472331353067922,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.026589220881323164,
+            "double_sd": 0.05317844176264633
+          },
+          "12": {
+            "pooled_sd": 0.023026940750061523,
+            "double_sd": 0.046053881500123045
+          },
+          "15": {
+            "pooled_sd": 0.020595921932399022,
+            "double_sd": 0.041191843864798044
+          },
+          "18": {
+            "pooled_sd": 0.01880141839165056,
+            "double_sd": 0.03760283678330112
+          }
+        }
+      },
+      "pruned_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          0.006412808857266865,
+          -0.003993927486359127,
+          -0.017470344664558532
+        ],
+        "pilot_mean": -0.005017154431216931,
+        "across_family_sd_planning_scale": 0.011974410239017306,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.011182443573750485,
+            "double_sd": 0.02236488714750097
+          },
+          "12": {
+            "pooled_sd": 0.009684280211253966,
+            "double_sd": 0.01936856042250793
+          },
+          "15": {
+            "pooled_sd": 0.008661883546207956,
+            "double_sd": 0.017323767092415912
+          },
+          "18": {
+            "pooled_sd": 0.0079071816812349,
+            "double_sd": 0.0158143633624698
+          }
+        }
+      }
+    },
+    "L20": {
+      "shared_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          -0.00692046634734623,
+          0.0006415957496279762,
+          -0.00047084263392857144
+        ],
+        "pilot_mean": -0.0022499044105489417,
+        "across_family_sd_planning_scale": 0.004082890078534714,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.0038128548304009833,
+            "double_sd": 0.007625709660801967
+          },
+          "12": {
+            "pooled_sd": 0.003302029144069459,
+            "double_sd": 0.006604058288138918
+          },
+          "15": {
+            "pooled_sd": 0.0029534246519299025,
+            "double_sd": 0.005906849303859805
+          },
+          "18": {
+            "pooled_sd": 0.002696095506256419,
+            "double_sd": 0.005392191012512838
+          }
+        }
+      },
+      "shared_minus_mixed_equal": {
+        "pilot_deltas_nat_per_token": [
+          -0.007917616102430556,
+          -0.015818035791790676,
+          -0.012321835472470238
+        ],
+        "pilot_mean": -0.012019162455563823,
+        "across_family_sd_planning_scale": 0.003958897072844871,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.0036970625064376293,
+            "double_sd": 0.007394125012875259
+          },
+          "12": {
+            "pooled_sd": 0.003201750049953957,
+            "double_sd": 0.006403500099907914
+          },
+          "15": {
+            "pooled_sd": 0.002863732303464158,
+            "double_sd": 0.005727464606928316
+          },
+          "18": {
+            "pooled_sd": 0.002614217968772582,
+            "double_sd": 0.005228435937545164
+          }
+        }
+      },
+      "shared_minus_private": {
+        "pilot_deltas_nat_per_token": [
+          -0.001293121822296627,
+          -0.008528936476934524,
+          -0.0017751057942708333
+        ],
+        "pilot_mean": -0.0038657213645006613,
+        "across_family_sd_planning_scale": 0.004045646861248975,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.003778074814726751,
+            "double_sd": 0.007556149629453502
+          },
+          "12": {
+            "pooled_sd": 0.003271908766951553,
+            "double_sd": 0.006543817533903106
+          },
+          "15": {
+            "pooled_sd": 0.0029264841676324756,
+            "double_sd": 0.005852968335264951
+          },
+          "18": {
+            "pooled_sd": 0.002671502321323395,
+            "double_sd": 0.00534300464264679
+          }
+        }
+      },
+      "pruned_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          -0.06741793193514385,
+          0.017209007626488096,
+          0.000743805416046627
+        ],
+        "pilot_mean": -0.01648837296420304,
+        "across_family_sd_planning_scale": 0.04486803654817742,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.041900542653042085,
+            "double_sd": 0.08380108530608417
+          },
+          "12": {
+            "pooled_sd": 0.03628693436988787,
+            "double_sd": 0.07257386873977574
+          },
+          "15": {
+            "pooled_sd": 0.032456020778457106,
+            "double_sd": 0.06491204155691421
+          },
+          "18": {
+            "pooled_sd": 0.029628157845362234,
+            "double_sd": 0.05925631569072447
+          }
+        }
+      }
+    },
+    "L39": {
+      "shared_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          -0.0023142496744791665,
+          -0.005884564112103175,
+          0.003292507595486111
+        ],
+        "pilot_mean": -0.0016354353970320769,
+        "across_family_sd_planning_scale": 0.004626040736851378,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.004320082448917081,
+            "double_sd": 0.008640164897834162
+          },
+          "12": {
+            "pooled_sd": 0.003741301147205482,
+            "double_sd": 0.007482602294410964
+          },
+          "15": {
+            "pooled_sd": 0.0033463214757797617,
+            "double_sd": 0.006692642951559523
+          },
+          "18": {
+            "pooled_sd": 0.0030547595949142552,
+            "double_sd": 0.0061095191898285104
+          }
+        }
+      },
+      "shared_minus_mixed_equal": {
+        "pilot_deltas_nat_per_token": [
+          -0.001544528537326389,
+          -0.0007786826481894841,
+          5.619109623015873e-05
+        ],
+        "pilot_mean": -0.0007556733630952381,
+        "across_family_sd_planning_scale": 0.0008006078357808917,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.0007476570260763869,
+            "double_sd": 0.0014953140521527738
+          },
+          "12": {
+            "pooled_sd": 0.0006474899779000756,
+            "double_sd": 0.0012949799558001512
+          },
+          "15": {
+            "pooled_sd": 0.0005791326421337622,
+            "double_sd": 0.0011582652842675244
+          },
+          "18": {
+            "pooled_sd": 0.0005286733531403807,
+            "double_sd": 0.0010573467062807613
+          }
+        }
+      },
+      "shared_minus_private": {
+        "pilot_deltas_nat_per_token": [
+          0.002998230949280754,
+          -0.008107261052207342,
+          0.00422547355530754
+        ],
+        "pilot_mean": -0.0002945188492063493,
+        "across_family_sd_planning_scale": 0.006793801340297378,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.006344471136591068,
+            "double_sd": 0.012688942273182137
+          },
+          "12": {
+            "pooled_sd": 0.005494473177864997,
+            "double_sd": 0.010988946355729994
+          },
+          "15": {
+            "pooled_sd": 0.004914406210502169,
+            "double_sd": 0.009828812421004338
+          },
+          "18": {
+            "pooled_sd": 0.004486218563725867,
+            "double_sd": 0.008972437127451735
+          }
+        }
+      },
+      "pruned_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          -0.005778236994667659,
+          0.007665967184399802,
+          0.003654601081969246
+        ],
+        "pilot_mean": 0.0018474437572337963,
+        "across_family_sd_planning_scale": 0.006901885227919433,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.006445406543883779,
+            "double_sd": 0.012890813087767558
+          },
+          "12": {
+            "pooled_sd": 0.0055818858047218135,
+            "double_sd": 0.011163771609443627
+          },
+          "15": {
+            "pooled_sd": 0.004992590440799636,
+            "double_sd": 0.009985180881599273
+          },
+          "18": {
+            "pooled_sd": 0.004557590674684369,
+            "double_sd": 0.009115181349368739
+          }
+        }
+      }
+    },
+    "three_layer_equal_weight": {
+      "shared_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          -0.008733194341104497,
+          0.0005975955377810844,
+          -0.0038046862082506613
+        ],
+        "pilot_mean": -0.0039800950038580245,
+        "across_family_sd_planning_scale": 0.004667867406553095,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.004359142775436822,
+            "double_sd": 0.008718285550873645
+          },
+          "12": {
+            "pooled_sd": 0.003775128382251693,
+            "double_sd": 0.007550256764503386
+          },
+          "15": {
+            "pooled_sd": 0.003376577474601438,
+            "double_sd": 0.006753154949202876
+          },
+          "18": {
+            "pooled_sd": 0.003082379416671725,
+            "double_sd": 0.00616475883334345
+          }
+        }
+      },
+      "shared_minus_mixed_equal": {
+        "pilot_deltas_nat_per_token": [
+          -0.017309602606233467,
+          -0.000989157056051588,
+          0.008304737232349537
+        ],
+        "pilot_mean": -0.003331340809978506,
+        "across_family_sd_planning_scale": 0.012966802608757275,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.012109200838294351,
+            "double_sd": 0.024218401676588702
+          },
+          "12": {
+            "pooled_sd": 0.010486875545490729,
+            "double_sd": 0.020973751090981457
+          },
+          "15": {
+            "pooled_sd": 0.009379746636518983,
+            "double_sd": 0.018759493273037966
+          },
+          "18": {
+            "pooled_sd": 0.008562498027507762,
+            "double_sd": 0.017124996055015523
+          }
+        }
+      },
+      "shared_minus_private": {
+        "pilot_deltas_nat_per_token": [
+          -0.00932392746052414,
+          0.0030793689546130955,
+          0.0037973393838872356
+        ],
+        "pilot_mean": -0.0008157397073412699,
+        "across_family_sd_planning_scale": 0.007377046462974614,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.006889141441334078,
+            "double_sd": 0.013778282882668157
+          },
+          "12": {
+            "pooled_sd": 0.005966171498459455,
+            "double_sd": 0.01193234299691891
+          },
+          "15": {
+            "pooled_sd": 0.005336306014390849,
+            "double_sd": 0.010672612028781697
+          },
+          "18": {
+            "pooled_sd": 0.0048713586297205935,
+            "double_sd": 0.009742717259441187
+          }
+        }
+      },
+      "pruned_minus_q4_0_layer": {
+        "pilot_deltas_nat_per_token": [
+          -0.022261120024181548,
+          0.006960349108176257,
+          -0.004357312722180887
+        ],
+        "pilot_mean": -0.006552694546062059,
+        "across_family_sd_planning_scale": 0.014733918032139512,
+        "within_stratum_sd": null,
+        "stratified_pilot_ci95": null,
+        "mde_at_80_percent": {
+          "9": {
+            "pooled_sd": 0.013759442321243388,
+            "double_sd": 0.027518884642486776
+          },
+          "12": {
+            "pooled_sd": 0.0119160265921035,
+            "double_sd": 0.023832053184207
+          },
+          "15": {
+            "pooled_sd": 0.010658018192655432,
+            "double_sd": 0.021316036385310863
+          },
+          "18": {
+            "pooled_sd": 0.009729394970696371,
+            "double_sd": 0.019458789941392742
+          }
+        }
+      }
+    }
+  },
+  "precision_limit": "Two-sided normal approximation at alpha=0.05 and target power=0.80, (z_0.975 + z_0.80) times assumed common within-stratum paired SD divided by sqrt(n). Show pooled observed across-family pilot SD and 2x that scale as scenarios. With one family per stratum the within-stratum SD and exact power cannot be estimated. The approximation and program do not change the main stratified bootstrap, contrasts, acceptance rule or chosen n.",
+  "required_before_execution": "Require an operator preflight receipt for RAM, VRAM and disk at placement and a separate M decision. Bind per-layer pilot profile, training and validation token digests, both repair digests and serialized layouts, plus the sealed family commitment. No final inputs are required for planning.",
+  "admission_sha256": "4c0f0578508b2899c0a4e6201cbbf0cea1224e576988fc9e11f9c6744a8c5af9",
+  "protocol_sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+  "open_lock_sha256": "ee86235ac9cf8ea4d4b147b17c21c4f418faf8b413dc8e60c4308928064f02a8"
+}

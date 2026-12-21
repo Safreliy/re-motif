@@ -1,0 +1,94 @@
+{
+  "layer": 20,
+  "status": "complete",
+  "sources": 3,
+  "target_tokens": 189,
+  "terminal_sha256": "5a574a998712f17a00bc3a446052fd170413900908b2681064e5d20b88de0a47",
+  "preparation_sha256": "9bdaa40a3f389881acc7a4e588274db1dd3cbdbc6d28a59289ac147876fb842d",
+  "comparisons": {
+    "dp6": {
+      "nll_per_token_source_macro": 3.3543873943349043,
+      "nll_delta_vs_q4_0_source_macro": -0.017965892004588292,
+      "nll_delta_per_source": [
+        -0.05107358902219742,
+        -0.01115054175967262,
+        0.008326454768105158
+      ]
+    },
+    "fp8_layer": {
+      "nll_per_token_source_macro": 3.3761998736669145,
+      "nll_delta_vs_q4_0_source_macro": 0.0038465873274222883,
+      "nll_delta_per_source": [
+        -0.001109774150545635,
+        -0.00841921851748512,
+        0.02106875465029762
+      ]
+    },
+    "mixed_equal": {
+      "nll_per_token_source_macro": 3.382122544384507,
+      "nll_delta_vs_q4_0_source_macro": 0.009769258045014882,
+      "nll_delta_per_source": [
+        0.0009971497550843255,
+        0.016459631541418652,
+        0.011850992838541666
+      ]
+    },
+    "private": {
+      "nll_per_token_source_macro": 3.3739691032934442,
+      "nll_delta_vs_q4_0_source_macro": 0.0016158169539517197,
+      "nll_delta_per_source": [
+        -0.005627344525049603,
+        0.0091705322265625,
+        0.001304263160342262
+      ]
+    },
+    "pruned": {
+      "nll_per_token_source_macro": 3.355864913375289,
+      "nll_delta_vs_q4_0_source_macro": -0.01648837296420304,
+      "nll_delta_per_source": [
+        -0.06741793193514385,
+        0.017209007626488096,
+        0.000743805416046627
+      ]
+    },
+    "q4_0_layer": {
+      "nll_per_token_source_macro": 3.3723532863394925,
+      "nll_delta_vs_q4_0_source_macro": 0.0,
+      "nll_delta_per_source": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "shared": {
+      "nll_per_token_source_macro": 3.3701033819289434,
+      "nll_delta_vs_q4_0_source_macro": -0.0022499044105489417,
+      "nll_delta_per_source": [
+        -0.00692046634734623,
+        0.0006415957496279762,
+        -0.00047084263392857144
+      ]
+    }
+  },
+  "local_nmse_source_macro": {
+    "fp8_layer": 0.0,
+    "mixed_equal": 0.017921987051440286,
+    "private": 0.018006944725179733,
+    "pruned": 0.11981716353986976,
+    "q4_0_layer": 0.018023720182192074,
+    "shared": 0.018028840783191665
+  },
+  "shared_local_error_recovered": -0.0002841034452283342,
+  "private_local_error_recovered": 0.0009307433117451414,
+  "equal_total_layer_bytes": 453764480,
+  "capture_and_encode_s": 99.16195100000186,
+  "training_s": 0.5113338000082877,
+  "case_wall_s": [
+    13.625,
+    12.530999999988126,
+    12.469000000011874
+  ],
+  "startup_wall_s": 152.89100000000326,
+  "max_case_reserved_bytes": 14801698816,
+  "inference": "Three open sources, one per stratum. The stratified interval is uninformative. Descriptive effects only; teacher-forced partial network, no native GGUF speed result."
+}

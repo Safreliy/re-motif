@@ -1,0 +1,31 @@
+{
+  "archive_sha256": "026e41cc51e5042e18a00b53245a94beeb3f1219c6254e826d8585922de6f472",
+  "arms": {
+    "dp6": {
+      "four_logit_examples": 12,
+      "logit_max_abs_delta": 0.0,
+      "matched_tokens_and_reference": 30,
+      "median_case_wall_s": 0.8515000000043074,
+      "nll_examples": 18,
+      "nll_max_abs_delta": 0.0,
+      "plan_sha256": "89692297bbabbf22d842ec4771078253f51f254e54755e99a454cb96767909f7",
+      "startup_wall_s": 55.296999999991385,
+      "terminal_sha256": "890939e6cae849a0ecefed049a8e421a44daa126cc1492c589edb86fa6b04733",
+      "timeouts": 0
+    },
+    "shared2001": {
+      "four_logit_examples": 12,
+      "logit_max_abs_delta": 0.0,
+      "matched_tokens_and_reference": 30,
+      "median_case_wall_s": 0.9224999999933061,
+      "nll_examples": 18,
+      "nll_max_abs_delta": 0.0,
+      "plan_sha256": "d30c1c37c9c5c1e11fd90bb17d46a58a86be854706ccc562ecef78dbcb411e1f",
+      "startup_wall_s": 55.04700000000594,
+      "terminal_sha256": "8b8f485dd0652d5af0b7fb3bab3c2f1628c7881b1ed85caaa476e201d7537499",
+      "timeouts": 0
+    }
+  },
+  "package": "S-open-v3",
+  "status": "pass"
+}

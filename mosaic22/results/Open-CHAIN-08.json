@@ -1,0 +1,247 @@
+{
+  "utc": "2026-12-21T14:17:12.6988503Z",
+  "manifest_sha256": "3199541d7b9939d273d98c3be356768950cf8fb16ee04a482dd6dc7775784430",
+  "chain": {
+    "chain_sha256": "3199541d7b9939d273d98c3be356768950cf8fb16ee04a482dd6dc7775784430",
+    "current": null,
+    "deadline": 1797869341.4799087,
+    "finished_utc": "2026-12-21T14:16:52.469930+00:00",
+    "pid": 30068,
+    "results": [
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T14:10:28.388958+00:00",
+        "package_id": "B-FUSED-CONF-01-fixed-256-short",
+        "reason": null,
+        "started_utc": "2026-12-21T14:09:01.480908+00:00",
+        "status": "complete",
+        "terminal_sha256": "6407ac5349347cc27b7993104c2cf90472a48e6daafce6bfbdec2ea7123e9367"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T14:12:35.715322+00:00",
+        "package_id": "B-FUSED-CONF-01-fixed-2048-short",
+        "reason": null,
+        "started_utc": "2026-12-21T14:10:28.390960+00:00",
+        "status": "complete",
+        "terminal_sha256": "ee1d6118e829d1230e121b5727d7c90e12d6c9cd4844475bb53da7021e4fce51"
+      },
+      {
+        "exit_code": 1,
+        "finished_utc": "2026-12-21T14:15:48.620044+00:00",
+        "package_id": "B-FUSED-CONF-01-fixed-8192-short",
+        "reason": "Unexpected stop 'mismatch'",
+        "started_utc": "2026-12-21T14:12:35.717322+00:00",
+        "status": "stopped",
+        "terminal_sha256": "76488dceec655b05b0ba3e828b1fc209b8441423821d25793cfec8af0cd1daab"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T14:16:52.468932+00:00",
+        "package_id": "B-FUSED-CONF-01-eos-short",
+        "reason": null,
+        "started_utc": "2026-12-21T14:15:48.621045+00:00",
+        "status": "complete",
+        "terminal_sha256": "9b293b7e2fe995927cb4469e1b124031e8f1202d625f549ae7a11581163f1a0a"
+      }
+    ],
+    "started_utc": "2026-12-21T14:09:01.479908+00:00",
+    "status": "finished"
+  },
+  "launcher": {
+    "pid": 15940,
+    "created_utc": "2026-12-21T14:09:01.2612565Z",
+    "deployment": "Open-CHAIN-08",
+    "review_sha256": "683dff122f1dc91b78d1c87ca19b6d86c485876075b2c571773493bcc7970758"
+  },
+  "lock": "readable_exclusive_at_probe",
+  "live": [],
+  "packages": [
+    {
+      "package_id": "B-FUSED-CONF-01-fixed-256-short",
+      "manifest_sha256": "c42ea9e8444e6e0d1d583b5615bb0ab58f48622b26f2a318ec74ff1ca137e3a4",
+      "metadata": {
+        "terminal": {
+          "arm_timeout_s": 85,
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "B-FUSED-CONF-01-fixed-256-short",
+          "phase_bind": "batch_decode_v1",
+          "plan_sha256": "c42ea9e8444e6e0d1d583b5615bb0ab58f48622b26f2a318ec74ff1ca137e3a4",
+          "profile_sha256": "df57ac6af7be7e9829985f8af91cb748caba6f0488c8ea94aaa86a622332ad7b",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "9b5f01590fafde5142cc553f4d41929b7d93c4ba0dd02962a539f1130d745758"
+          ],
+          "require_match": true,
+          "required_tokens": 129,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 420,
+          "timeouts": [],
+          "utc": "2026-12-21T14:10:28.376318+00:00"
+        },
+        "owner": {
+          "deadline": 1797863491.5386114,
+          "pid": 22868,
+          "plan_sha256": "c42ea9e8444e6e0d1d583b5615bb0ab58f48622b26f2a318ec74ff1ca137e3a4",
+          "utc": "2026-12-21T14:09:01.538611+00:00"
+        },
+        "worker": {
+          "pid": 20248,
+          "startup_wall_s": 56.296999999991385,
+          "utc": "2026-12-21T14:09:57.825399+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "9b5f01590fafde5142cc553f4d41929b7d93c4ba0dd02962a539f1130d745758",
+          "case_id": "B-FUSED-CONF-01-fixed-256-short/P01",
+          "stop": "pilot_cap",
+          "tokens": 17
+        }
+      ]
+    },
+    {
+      "package_id": "B-FUSED-CONF-01-fixed-2048-short",
+      "manifest_sha256": "8e328805cd320bc65ede832a9699d215f6e96682115c844c6db0c71bb93ab8c8",
+      "metadata": {
+        "terminal": {
+          "arm_timeout_s": 120,
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "B-FUSED-CONF-01-fixed-2048-short",
+          "phase_bind": "batch_decode_v1",
+          "plan_sha256": "8e328805cd320bc65ede832a9699d215f6e96682115c844c6db0c71bb93ab8c8",
+          "profile_sha256": "0781101838b281862209b27ac29438cf889c35ac281160e8bab16c26c1623bdd",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "d43b3ee3f5fdc791971c1cb82cd7a0b332dd055816e6c7e99d6859bfa546bf82"
+          ],
+          "require_match": true,
+          "required_tokens": 129,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 560,
+          "timeouts": [],
+          "utc": "2026-12-21T14:12:35.701284+00:00"
+        },
+        "owner": {
+          "deadline": 1797863998.454879,
+          "pid": 4452,
+          "plan_sha256": "8e328805cd320bc65ede832a9699d215f6e96682115c844c6db0c71bb93ab8c8",
+          "utc": "2026-12-21T14:10:28.454879+00:00"
+        },
+        "worker": {
+          "pid": 19900,
+          "startup_wall_s": 57.953000000008615,
+          "utc": "2026-12-21T14:11:26.409715+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "d43b3ee3f5fdc791971c1cb82cd7a0b332dd055816e6c7e99d6859bfa546bf82",
+          "case_id": "B-FUSED-CONF-01-fixed-2048-short/P01",
+          "stop": "pilot_cap",
+          "tokens": 17
+        }
+      ]
+    },
+    {
+      "package_id": "B-FUSED-CONF-01-fixed-8192-short",
+      "manifest_sha256": "43f71c52efbb91b6745a7fcdae0ba966c3c5e6bc93ea4d713d051117f8d2f429",
+      "metadata": {
+        "terminal": {
+          "arm_timeout_s": 150,
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "B-FUSED-CONF-01-fixed-8192-short",
+          "phase_bind": "batch_decode_v1",
+          "plan_sha256": "43f71c52efbb91b6745a7fcdae0ba966c3c5e6bc93ea4d713d051117f8d2f429",
+          "profile_sha256": "349507866d8b48bac40e68823a96991b90e81aad16c6d581244be5284dfc1105",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "reason": "Unexpected stop 'mismatch'",
+          "receipts": [
+            "ab8bea3b262c00eaffcf5752975cb214ae506510da24682f4650d413cd197284"
+          ],
+          "require_match": true,
+          "required_tokens": 129,
+          "stage": "short",
+          "status": "stopped",
+          "timeout_s": 720,
+          "timeouts": [],
+          "utc": "2026-12-21T14:15:48.607536+00:00"
+        },
+        "owner": {
+          "deadline": 1797864605.7829537,
+          "pid": 24996,
+          "plan_sha256": "43f71c52efbb91b6745a7fcdae0ba966c3c5e6bc93ea4d713d051117f8d2f429",
+          "utc": "2026-12-21T14:12:35.782953+00:00"
+        },
+        "worker": {
+          "pid": 31676,
+          "startup_wall_s": 56.280999999988126,
+          "utc": "2026-12-21T14:13:32.065902+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "ab8bea3b262c00eaffcf5752975cb214ae506510da24682f4650d413cd197284",
+          "case_id": "B-FUSED-CONF-01-fixed-8192-short/P01",
+          "stop": "mismatch",
+          "tokens": 17
+        }
+      ]
+    },
+    {
+      "package_id": "B-FUSED-CONF-01-eos-short",
+      "manifest_sha256": "7108d65a078837edcbbe5f232418f3e0c50d32821e3be8295300249bb712be4c",
+      "metadata": {
+        "terminal": {
+          "arm_timeout_s": 85,
+          "missing": [],
+          "mode": "generation",
+          "package_id": "B-FUSED-CONF-01-eos-short",
+          "phase_bind": "batch_decode_v1",
+          "plan_sha256": "7108d65a078837edcbbe5f232418f3e0c50d32821e3be8295300249bb712be4c",
+          "profile_sha256": "6d4ea0fb9ff37b6d1daf98abaaf22a7c1c5647c2498094abf24d37de472681eb",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "c4612dab1426d02c4e14673cc3d4fe08546b11ffc45c6d653e7b3bf78943ef46"
+          ],
+          "require_match": true,
+          "required_tokens": 64,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 420,
+          "timeouts": [],
+          "utc": "2026-12-21T14:16:52.455723+00:00"
+        },
+        "owner": {
+          "deadline": 1797863898.6860585,
+          "pid": 28808,
+          "plan_sha256": "7108d65a078837edcbbe5f232418f3e0c50d32821e3be8295300249bb712be4c",
+          "utc": "2026-12-21T14:15:48.686058+00:00"
+        },
+        "worker": {
+          "pid": 31320,
+          "startup_wall_s": 57.219000000011874,
+          "utc": "2026-12-21T14:16:45.903682+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "c4612dab1426d02c4e14673cc3d4fe08546b11ffc45c6d653e7b3bf78943ef46",
+          "case_id": "B-FUSED-CONF-01-eos-short/open-python-01",
+          "stop": "eos",
+          "tokens": 2
+        }
+      ]
+    }
+  ],
+  "gpu_sample": "1184, 14812, 2, 31.43"
+}

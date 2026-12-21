@@ -1,0 +1,12 @@
+{
+  "status": "exact on two bounded ABBA slots",
+  "context": 256,
+  "source": "P02",
+  "greedy_tokens_including_anchors": 34,
+  "decode_speed_gain": 0.11615385119702126,
+  "ttft_geometric_change": -0.03714905194558937,
+  "comparison_count": 2,
+  "jit_setup_s": 0.039361200004350394,
+  "terminal_sha256": "ab7d089cb7dd6027fa5dc508c752e3ec829d5713c50e39c85842f29913524919",
+  "scope": "One open source, fixed 16 decode steps, no EOS, no meaningful CI."
+}

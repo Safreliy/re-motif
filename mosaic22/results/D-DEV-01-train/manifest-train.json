@@ -1,0 +1,54 @@
+{
+  "command": [
+    "D:/MosaicXI/env/Scripts/python.exe",
+    "-IB",
+    "E:/MosaicXXII/D-DEV-01/mosaic22/draft/worker.py",
+    "--root",
+    "E:/MosaicXXII",
+    "--inputs",
+    "E:/MosaicXXII/S-open-v3/open",
+    "--binding",
+    "E:/MosaicXXII/D-DEV-01/profile.json",
+    "--binding-sha256",
+    "40e40e88e96f3ea34e8a6a3eb1750d3343add53735219de17f747298cf3e7000",
+    "--dev",
+    "E:/MosaicXXII/D-DEV-01/mosaic22/draft/dev.json",
+    "--dev-sha256",
+    "94c70a8bc08b2f896ef319e1189ed7d9db9301ae7c25f850758fe76556ed38ad",
+    "--cases",
+    "E:/MosaicXXII/D-DEV-01/cases.json",
+    "--cases-sha256",
+    "b5736ae9d8f44dc2a3cf65ebf330af2188a544093c991d0d4faad2cd0ccf63b1",
+    "--pilot",
+    "E:/MosaicXXII/D-DEV-01/pilot",
+    "--checkpoints",
+    "E:/MosaicXXII/checkpoints"
+  ],
+  "mode": "fixed",
+  "package_id": "D-DEV-01-train",
+  "planned_tasks": 1,
+  "profile_sha256": "40e40e88e96f3ea34e8a6a3eb1750d3343add53735219de17f747298cf3e7000",
+  "proof": "D-DEV-01/proof.json",
+  "proof_sha256": "6e64979158e053c97171afd8b9697ca91bd5ab9a0726a85347e1b76fc55cb624",
+  "protocol": "D-DEV-01/mosaic22/protocol.json",
+  "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+  "require_match": true,
+  "required_tokens": 762,
+  "series_s": 900,
+  "stage": "bounded",
+  "startup_s": 120,
+  "tasks": [
+    {
+      "case_id": "D/open-distill",
+      "controls": [
+        "shared",
+        "no_bank",
+        "private_copy"
+      ],
+      "input_sha256": "94c70a8bc08b2f896ef319e1189ed7d9db9301ae7c25f850758fe76556ed38ad",
+      "mode": "train",
+      "open": true
+    }
+  ],
+  "timeout_s": 480
+}

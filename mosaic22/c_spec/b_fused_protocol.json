@@ -1,0 +1,16 @@
+{
+  "id": "B-FUSED-01",
+  "status": "separate open CUDA probe, needs matching real-shape micro receipt and independent gate",
+  "target": "Frozen J30 dd5 joint16 shared seed 2001 CUDA",
+  "profile_evidence": {"commit": "1a7198f", "case_sha256": "cdb5895d7af2c595e23e951b25f937772bab6e05683bcb905ece282be73b65d8", "rshift_gpu_ms": 458.669557, "rshift_cuda_calls": 17354, "bf16_multiply_gpu_ms": 198.332225, "cudaLaunchKernel_cpu_ms": 812.66, "cudaLaunchKernel_calls": 164874},
+  "kernel": {"nvcc_release": "12.8.61", "nvrtc_dll": "nvrtc64_120_0.dll", "torch": "cu128", "cc": "12.0", "source_sha256": "f7f826928a39c6320c55e656771c5dab2a17ab9867d31a69cd53bd719cff8336", "glue_sha256": "ab79c5beb2c6a171d574c437d9e796903a9a788c1d5372d97b0579b8cebfbc48"},
+  "micro": {"source": "Actual frozen packed expert matrices, matching scales and real routed activations on an open prefix",
+            "geometry": [[1024, 2048], [2048, 512]], "bit_widths": [2, 3, 4, 5, 6],
+            "outputs": "GU, post-SwiGLU and down. Report max abs, normalized RMS, exact tensor fraction and positional drift. FP32 warp reduction order may affect BF16 output. No claim of whole-model speed from this test.",
+            "time": "CUDA synchronized pair timings, same inputs, warmup and no JIT in decode window. CPU launch overhead separate from GPU time."},
+  "model": {"arms": ["fused", "fused_fast", "fast_route"], "ordered_per_arm": ["target/candidate", "candidate/target"],
+            "open_source": "P02 independent lock at 256 context, 16 fixed decode steps after TTFT",
+            "same_tokens": "100% parity with unchanged target ID sequence. Separate real EOS check before any longer admission.",
+            "limits": "Record JIT/setup, TTFT, decode and step p95, CUDA memory plus WDDM if exposed. If optimizer violates greedy, preserve the observed mismatch and stop the affected configuration. Claim only the measured relative configuration. Additional contexts and repetitions need the standard gate."},
+  "implementation": "Patch only routed Group.evaluate for single-token occupancy. Keep packed bit and scale buffer layout and original SwiGLU. Preserve multi-token calls. Test the currently audited FusedMatvec ABI and use original CUDA stream. Compare independently with the one-transfer fast_route wrapper and their combination."
+}

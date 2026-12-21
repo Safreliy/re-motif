@@ -1,0 +1,38 @@
+{
+  "commit": "1d07f36",
+  "files": {
+    "mosaic22/draft/dev_inputs.py": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f",
+    "mosaic22/draft/verify.py": "53807b0433b7371d36e4f400296894651a024f1dee92d2f3554da77dc6e2f459",
+    "mosaic22/external/codec.py": "1cf613f706e192759c7b287bedf45fb917a280ca1be23522f32928fefa628543",
+    "mosaic22/external/e02-open.json": "ee86235ac9cf8ea4d4b147b17c21c4f418faf8b413dc8e60c4308928064f02a8",
+    "mosaic22/external/e02-protocol.json": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+    "mosaic22/external/e02_plan.py": "23c4f41f5a4411650bb0ee18681720f3eb6a11cfe078806c225b0650571b3383",
+    "mosaic22/external/e02_worker.py": "d08cb4df43786b07c3033ab85a9bcf2f05d82c029bda449cdcc9c47bb431f7d7",
+    "mosaic22/external/full_layer.py": "350b78b35f3c3c85e1204dd4a91ee3711f3baf7f3754eb5f510a7f3e307b2ad0",
+    "mosaic22/external/layout.py": "ee914fe5f7d6f7a18f2df005a6d1916b97743ed7e6d6e5b92a194e01ad3a1ff1",
+    "mosaic22/external/partial.py": "60d883c35f964df6e9d24863a317b1c42402b61f3f5ca27363ce31e78ddf9d44",
+    "mosaic22/model/runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "mosaic22/model/smoke.py": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f",
+    "mosaic22/model/target.py": "81b13d8c63ec4673d600a30ba2363ed43e76f57b9b41098d018dbb900601ec98",
+    "mosaic22/model/worker.py": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e",
+    "mosaic22/ops/guard.py": "1f450927aa906a6f6670b052a77486e70175cf832ffcabbb76acf924b6a0f95b",
+    "mosaic22/ops/process_job.py": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667",
+    "mosaic22/ops/queue_runner.py": "4b0f6377cc00001d7235ae02318a94418b77bbe50af68cc0d3ea7f76a1e90b42",
+    "source/pilot/V01.json": "44efa434e859d6b259d21519068cc1a0f46c90933329adc6c92a19649aed35ff",
+    "source/pilot/V02.json": "1ba2f75130db03f1e2581c4d1abfb885379431884273393c9436a2a09e6b4e89",
+    "source/pilot/V03.json": "3b22ac6c3e335af0fb5be6a8588bff11a34063d2a31aa57c0f57f00e5474332c",
+    "source/train/T01.json": "be00e17a0ffb08bb0b5152a92fbe577f530500b45999d8e4c8f73df68c5505eb",
+    "source/train/T02.json": "f5f9e751b68c56bb16c325f2c89d88f2a7ab1875bbaa01860af9bc9563ae8fba",
+    "source/train/T03.json": "140ce48e161a56cddd4390277d3ba801f60c17c6151960626777f25830bb394b",
+    "source/train/T04.json": "42debe2906e198bea9b833cf4e966279c09bc91a12602ac4b90d95c5cd8634e1",
+    "source/train/T05.json": "40c0ce6d24961c0d8d89bffce2a10d3f62fcf72416f6cbe4f95ddcaa8f8a8aad",
+    "source/train/T06.json": "a65b89baec4ad2e83fdfafe5fb21752890941f4d665d69a7eb582645eedee1e0"
+  },
+  "l0_pilot": {
+    "minimum_free_vram_bytes": 14799601664,
+    "terminal_sha256": "53dcc068047e51259f3a0c0c3f3ccd11413cc9ce2cfd47b260860c6f450e92ed"
+  },
+  "layer": 20,
+  "smoke_sha256": "88039a0fed22468bac9f11fe1590a91ccd3c223cefe2be4ab8a68ef1a43d6d52",
+  "tile_terminal_sha256": "344e3d2b47ea9d2de492663d4e0cab14e55834fac8ee7b6ca4809f41be60f0fd"
+}

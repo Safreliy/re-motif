@@ -1,0 +1,20 @@
+{
+  "case": "D-DEV-01-forced_reject-256-k2",
+  "case_sha256": "3cd40b70cc5b04b3b23eb98942bbfa949ee8c81134bdf284fcfa65444bbf8386",
+  "measured_context": 256,
+  "decoded_tokens": 8,
+  "proposals": 13,
+  "accepted": 0,
+  "token_match": true,
+  "reference_tps": 2.6884212820632265,
+  "candidate_tps": 1.3785610493613976,
+  "paired_speed_gain": -0.4872228327610091,
+  "reference_ttft_s": 1.0794461999903433,
+  "candidate_ttft_s": 0.8104636999923969,
+  "measured_prepare_and_verify_s_per_block": 0.46629104285966605,
+  "optimistic_break_even_tokens_per_verify": 1.2535867632593822,
+  "wall_s": 13.297000000005937,
+  "rollback_s": 2.539022200013278,
+  "terminal_reason": "D per-arm projection [48.691031800059136, 93.66090369994345] exceeds the 85s limit",
+  "scope": "Single bounded open prefix; no CI. Optimistic break-even excludes rollback and tail."
+}

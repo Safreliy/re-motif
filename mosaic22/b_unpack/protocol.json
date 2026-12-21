@@ -1,0 +1,27 @@
+{
+  "id": "B-02-EXACT-UNPACK",
+  "status": "Prospective separate engineering candidate. No GPU dispatch without audit and operator seal.",
+  "predecessor": "B-CONF-01 STOP at P01/8192 position 14. Its other points and primary conclusion remain as registered. Do not read B01–B12 for this diagnostic.",
+  "hypothesis": "Replacing only expert unpack can reduce per-step time while preserving original BF16 operands, torch.bmm, SiLU, multiplication, routing and expert sum.",
+  "source_binding": {
+    "governing_protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+    "packed.py": "a019e5c0d733022fc93197edf2539336d8a29d371c7bc7f14e3d95c6d98fac6c",
+    "packed_dp.py": "5e766dbf17f3d82bac4f2493d7ff51f11de14d21c632d5fd5879d35d78f25a1a"
+  },
+  "implementation": "Patch only the unpack symbol used inside the unchanged original Group.evaluate. Produce the same tensor shape, BF16 bytes, contiguous layout and CUDA stream dependency. Keep original torch.bmm calls, route and sum. Install only after hash checks on original modules. One isolated NVRTC kernel without fast_math.",
+  "bitwise_precondition": {
+    "active_bits": [2, 3, 4, 5, 6],
+    "fixture": "Exhaust all codes for each active precision across real block columns and plane boundaries. Include positive/negative finite scales, positive/negative zero, BF16 rounding ties and BF16 normal and subnormal values. Compare byte-for-byte, shape, dtype and stride with frozen unpack. No numeric tolerance.",
+    "real_weights": "Compare selected gate/up and down matrices from the earliest real group of each active precision and the first, middle and last model layer with group coverage. Compare each actual call before timing. Require all active precisions represented or report the gap.",
+    "skipped_experts": "Force all routes to skipped experts and assert no unpack calls; then mix active and skipped expert IDs in the same source and require bitwise equality of the original DP route output. Include B1 and a multi-token routing case.",
+    "control": "Use the same Group.evaluate and DPExperts.forward in both arms. One mismatch stops the candidate. A CPU bit-layout fixture is a preparation check and cannot substitute for CUDA bitwise verification."
+  },
+  "through_model": {
+    "model": "Frozen J30 dd5 joint16 shared seed 2001 B1, no fast_route or fusion",
+    "diagnostic_order": ["P01 256 fixed", "P01 2048 fixed", "P01 8192 fixed", "separate open real EOS"],
+    "pilot": "Open predeclared P01/P03/P05 independent families for each length and separate open EOS tasks with the original same-profile guard. Any position mismatch, including 8K or EOS, stops the affected series. Preserve missing and partial cases.",
+    "limits_and_metrics": "Reuse B-CONF-01 short/pilot unchanged limits and ABBA schedule. Record exact greedy IDs including EOS, TTFT and step, decode ratios, startup/JIT, RAM/VRAM, WDDM and measured energy or explicit unavailable. Preserve fixed-output and real-EOS outcomes separately.",
+    "thresholds": "At least 10% geometric paired decode gain, positive lower 95% source-cluster interval, p50 and p95 TTFT within 1.05× at each length, 100% checked ID agreement. Open diagnostics do not establish this claim.",
+    "no_selection": "No tuning, fallback switch, or selection by a known token ID or a source-specific condition. Use independent new reserve only if a later separate decision approves it."
+  }
+}

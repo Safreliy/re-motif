@@ -1,0 +1,80 @@
+[
+  {
+    "domain": "technical",
+    "id": "P01",
+    "prior_max_12gram": 0,
+    "source": "https://www.rfc-editor.org/rfc/rfc2045.txt",
+    "source_sha256": "9bb251635dd37fda97dcce6c08dea019432117a0f1e389051d2ecbf7b76350b0",
+    "text_sha256": "13cbb62d2b18012e4f66cf2dc07cd66664b6148718be680ad7b5a0d5a3591d2b",
+    "token_sha256": {
+      "2048": "78813b4e33912bb58af16facb47884df327dee5384be8344c7667800b1d5dcc6",
+      "256": "a6b30ce62c117858f56813f38c051aafda3dc27b11eac2bc6ab30b59aaf5654d",
+      "8192": "0555ec9423e112649e842cb075e61905555aede192a04c15aa8ff095f926435c"
+    }
+  },
+  {
+    "domain": "code",
+    "id": "P02",
+    "prior_max_12gram": 0.0,
+    "source": "https://raw.githubusercontent.com/git/git/v2.48.0/diff.c",
+    "source_sha256": "f278bc2ed29d8fa5f4aac9e05e9e4f00010784dee84c123ec29abb502b9c0d78",
+    "text_sha256": "5a892d785ccea931da47fbf6d93758e485c30a797e10f32b16a91f1d966591c9",
+    "token_sha256": {
+      "2048": "7a9fa7d2af1f4ea2d889c58e87d1ca7c1e27e771a75a8f46aad62482dbe23615",
+      "256": "fb12afe3523f4d1c0a81dd5dd9debaa358b7285dd4bcbb50dd502f29e232164e",
+      "8192": "9f2083b702ecac9b67cce091f4dc60dc4cf785546606f92e00ff44d9e95aad99"
+    }
+  },
+  {
+    "domain": "prose",
+    "id": "P03",
+    "prior_max_12gram": 0.0,
+    "source": "https://www.gutenberg.org/cache/epub/4300/pg4300.txt",
+    "source_sha256": "8a1378ceaf6dedc20e9144b737fcba9360d4d74bd983459925b31583dc07fff0",
+    "text_sha256": "6d8d578f384c198dabe49c5b212655413c91719ae1cd2a794e32bb1b91da670a",
+    "token_sha256": {
+      "2048": "8a641d41c42edde4a6d5d900d680ae98f1a77a090fcd67534c60fdd189ee199a",
+      "256": "8d679991c8bea60b8cf503d55cfb67861399f57248677cb2e13454f634a05690",
+      "8192": "627611e8cb91f12970b6fa4c9a2fe6e0d788020f775161f8b8ad16cbd6920457"
+    }
+  },
+  {
+    "domain": "technical",
+    "id": "P04",
+    "prior_max_12gram": 0.0,
+    "source": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+    "source_sha256": "f45344838ab6690412eb5cb3bfbad8f5d860ca28c84012b202af9057e1f05046",
+    "text_sha256": "68b63e15bbc82c89a77f7b030b08cd0cad462e393354d5b659139ab439a4c991",
+    "token_sha256": {
+      "2048": "58e22f81a4dc652236adec0b27a9c23639617479dad6988fd03ec6c93725e60f",
+      "256": "822b5775a420437ec6b129330af01e69913e65e7d8c247b7bf22e21bd0ea60da",
+      "8192": "c3d8a05b322a2ac92daa4eefc36f7e0b52ac13ccdcaf7110691587ffcffdc12a"
+    }
+  },
+  {
+    "domain": "code",
+    "id": "P05",
+    "prior_max_12gram": 0.0,
+    "source": "https://raw.githubusercontent.com/curl/curl/curl-8_11_0/lib/url.c",
+    "source_sha256": "c0263e7ed1183aea3dfe0c5cced5d0ee6de6dc6f38aab54666cd2b2612a6b21d",
+    "text_sha256": "d67a1dd4c443038845bd09e9592855b9f600395a5940ab117bf9ee63268b3e68",
+    "token_sha256": {
+      "2048": "b3faba339f88d053a0b390fcc7745a2cb2fa4dca66e94a6e7036d23fca56d67a",
+      "256": "343e318c334a07f3678fe07cf8c71143670ae55bc610b14a271135670e5a5c92",
+      "8192": "6428a0f5bc5034fdb2da89a6a53fedcb0f77f6a087324ffad73ee3921b40f4f9"
+    }
+  },
+  {
+    "domain": "prose",
+    "id": "P06",
+    "prior_max_12gram": 0.0,
+    "source": "https://www.gutenberg.org/cache/epub/8800/pg8800.txt",
+    "source_sha256": "187a66566d3bfe8ee0e4bf472f25be3d4ac6f57f7d1c1792df4e2e00c3cd5998",
+    "text_sha256": "43600c5359f0be13ee737d3f727b329b18bb5d2e9bbc3e34536c5212f8283c73",
+    "token_sha256": {
+      "2048": "a9029d9bb2f9dc00f81f4d131968c3602e6d05a4cab5cd73f439d473e15d80cc",
+      "256": "c26e191959e4b81fb98ed26ff398ace02235844d0b7a6ad21034157f828d18a4",
+      "8192": "2c80423e42a76038d469b816f82dd8a0d8af1e1d6f60283846311d6dc7fa4f5c"
+    }
+  }
+]

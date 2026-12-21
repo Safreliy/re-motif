@@ -1,0 +1,13 @@
+{
+  "id": "M-Q-JOINT-ADMISSION-01",
+  "decision_reference": "Conductor #14329",
+  "generation_admission_sha256": "3cd8bd9dc9fc0a35327fe46f9f013a1b5bd6ec97d465ac0eba92171b01101500",
+  "open_reference_tokens_sha256": "4acd01b897ca507116d3656938921a9a12884ab36d41352450beb9b82ec703ec",
+  "authorized_total_gpu_s": 12000,
+  "generation_max_gpu_s": 8400,
+  "nll_max_gpu_s": 3600,
+  "time_margin": 1.25,
+  "recovery_reserve": "One largest existing NLL startup cap reserved. No retry is authorized by this decision artifact.",
+  "forecast": "One process for each observed NLL model/domain profile. For every candidate n, reserve measured max(case wall, elapsed) times 1.25, the whole existing startup cap and one last-case watchdog per profile. Reject a profile if either guarded observation exceeds its sealed cap. Require all three complete open reference-answer cases per profile and exact paired inputs, outputs and answer target IDs from the previously audited fixture. Preserve opening order and label separation from M-Q-MATCHED-01.",
+  "power": "Reuse generation planner's conditional paired strict-outcome power at the jointly allowed n. NLL timings and NLL values do not change the primary outcome or the selection rule."
+}

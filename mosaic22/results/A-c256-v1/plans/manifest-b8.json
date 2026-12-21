@@ -1,0 +1,87 @@
+{
+  "command": [
+    "D:/MosaicXI/env/Scripts/python.exe",
+    "-IB",
+    "-u",
+    "E:/MosaicXXII/A-c256-v1/mosaic22/profile/worker.py",
+    "--root",
+    "E:/MosaicXXII",
+    "--inputs",
+    "E:/MosaicXXII/S-open-v3/open",
+    "--binding",
+    "E:/MosaicXXII/A-c256-v1/profile-b8.json",
+    "--binding-sha256",
+    "2b4fb565f8b41432a983e50a7c36c831d0d9d95b4e1b8e618d661e6949c33e96",
+    "--fixtures",
+    "E:/MosaicXXII/A-c256-v1/fixtures.json",
+    "--fixtures-sha256",
+    "a97f44edf77bf8a496abfb9e93dad95b557fb102d00f80fcc01dc889be023ffa"
+  ],
+  "mode": "fixed",
+  "package_id": "A-c256-v1-b8",
+  "phase_bind": "batch_decode_v1",
+  "planned_tasks": 3,
+  "profile_sha256": "2b4fb565f8b41432a983e50a7c36c831d0d9d95b4e1b8e618d661e6949c33e96",
+  "proof": "A-c256-v1/proof.json",
+  "proof_sha256": "004926543009e5395a4ce9d39986593de0318cc687573b3110194dc038b4134e",
+  "protocol": "A-c256-v1/mosaic22/protocol.json",
+  "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+  "require_match": true,
+  "required_tokens": 17,
+  "series_s": 600,
+  "stage": "short",
+  "startup_s": 120,
+  "tasks": [
+    {
+      "case_id": "A/256/b8",
+      "context": 256,
+      "input_sha256": "6df65a91f98318d4d1f0db82f96015fb1f0aa2c984f792800d39c7359e0f53bc",
+      "open": true,
+      "order": [
+        "sequential",
+        "batched",
+        "batched",
+        "sequential"
+      ],
+      "pilot_cap": true,
+      "prefixes": [
+        {
+          "name": "P01",
+          "token_sha256": "a6b30ce62c117858f56813f38c051aafda3dc27b11eac2bc6ab30b59aaf5654d"
+        },
+        {
+          "name": "P02",
+          "token_sha256": "fb12afe3523f4d1c0a81dd5dd9debaa358b7285dd4bcbb50dd502f29e232164e"
+        },
+        {
+          "name": "P03",
+          "token_sha256": "8d679991c8bea60b8cf503d55cfb67861399f57248677cb2e13454f634a05690"
+        },
+        {
+          "name": "P04",
+          "token_sha256": "822b5775a420437ec6b129330af01e69913e65e7d8c247b7bf22e21bd0ea60da"
+        },
+        {
+          "name": "P05",
+          "token_sha256": "343e318c334a07f3678fe07cf8c71143670ae55bc610b14a271135670e5a5c92"
+        },
+        {
+          "name": "P06",
+          "token_sha256": "c26e191959e4b81fb98ed26ff398ace02235844d0b7a6ad21034157f828d18a4"
+        },
+        {
+          "name": "P07",
+          "token_sha256": "6bcd5299399e05835e4cc75ad4cd89e5777798c27ab7b2e2dd481b51676c290b"
+        },
+        {
+          "name": "P08",
+          "token_sha256": "21fa8fd2e97fa1766fd357b97f3ce5baa788474342a00e8ded34b899ce769b64"
+        }
+      ],
+      "profile": false,
+      "steps": 8,
+      "warmup": true
+    }
+  ],
+  "timeout_s": 180
+}

@@ -1,0 +1,446 @@
+{
+  "utc": "2026-12-21T13:59:59.6931980Z",
+  "manifest_sha256": "14397942dc68b3afd250c6c971780b9d1f3b1367a59614a01471c522b80a9242",
+  "chain": {
+    "chain_sha256": "14397942dc68b3afd250c6c971780b9d1f3b1367a59614a01471c522b80a9242",
+    "current": null,
+    "deadline": 1797868330.4814727,
+    "finished_utc": "2026-12-21T13:59:11.909207+00:00",
+    "pid": 31212,
+    "results": [
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:53:43.659865+00:00",
+        "package_id": "Q-open-shared2001-sql-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T13:52:10.483472+00:00",
+        "status": "complete",
+        "terminal_sha256": "ea8282e1d4316cb59e56b253b62ebccbb8af5beed38e0e31aa8df56a6216d3bd"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:55:03.759242+00:00",
+        "package_id": "Q-open-dp6-sql-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T13:53:43.661863+00:00",
+        "status": "complete",
+        "terminal_sha256": "51bba912c1c085415330fd53c4d6829d344152e93e1cdd5f250e154c69b808c7"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:56:03.379025+00:00",
+        "package_id": "Q-open-dp6-python-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T13:55:03.760243+00:00",
+        "status": "complete",
+        "terminal_sha256": "75c08534b4fb7573fe914f9b3deff76be3a887caa81c1581075021f0fe3bcebe"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:57:03.780970+00:00",
+        "package_id": "Q-open-shared2001-python-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T13:56:03.381026+00:00",
+        "status": "complete",
+        "terminal_sha256": "b0e39a3491e8fc75db90ea2d1706e2c8f37f2e294f4c7cbd67227a5139d08223"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:58:06.574263+00:00",
+        "package_id": "Q-open-shared2001-documents-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T13:57:03.782473+00:00",
+        "status": "complete",
+        "terminal_sha256": "04df4195e476625d39205b78c8d6af14444c59588561d0e2850046f1919eff57"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:59:11.908205+00:00",
+        "package_id": "Q-open-dp6-documents-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T13:58:06.576261+00:00",
+        "status": "complete",
+        "terminal_sha256": "96fd3824c374fd2c44f7a3315e18000fcd93e62d7df8600793302eb067678b28"
+      }
+    ],
+    "started_utc": "2026-12-21T13:52:10.481472+00:00",
+    "status": "finished"
+  },
+  "launcher": {
+    "pid": 11312,
+    "created_utc": "2026-12-21T13:52:10.2502485Z",
+    "deployment": "Open-CHAIN-06",
+    "review_sha256": "0a481c1efc5c642d3a36ee6bcab58694a9454a90917b4caeb49a62b807665811"
+  },
+  "lock": "readable_exclusive_at_probe",
+  "live": [],
+  "packages": [
+    {
+      "package_id": "Q-open-shared2001-sql-pilot",
+      "manifest_sha256": "87470b49cfe3ccc8d1b9ffed76ffdd4be40d714425a4695a1f65437ce5e9fb42",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-shared2001-sql-pilot",
+          "phase_bind": null,
+          "plan_sha256": "87470b49cfe3ccc8d1b9ffed76ffdd4be40d714425a4695a1f65437ce5e9fb42",
+          "profile_sha256": "8a1989f849d7be71d6cfe2afacbe969e63ba03f10ac2a157e7f50f7d1178b6ee",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "947d222e7c22da135db78cada56e4f2a8b60806e02e254a05d1fdedd46ca282d",
+            "e0d6b73ba1f0db34cd8d44bcfd57cc129bc141ca6b0e5bcbfe1dc1fb287977f2",
+            "ebfcca4f29f0d8b3a114e7f442fc2af1d0b03a59afdc8ea17ca4debaca042355"
+          ],
+          "require_match": false,
+          "required_tokens": 128,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:53:43.646864+00:00"
+        },
+        "owner": {
+          "deadline": 1797862030.5364728,
+          "pid": 27252,
+          "plan_sha256": "87470b49cfe3ccc8d1b9ffed76ffdd4be40d714425a4695a1f65437ce5e9fb42",
+          "utc": "2026-12-21T13:52:10.536472+00:00"
+        },
+        "worker": {
+          "pid": 30736,
+          "startup_wall_s": 67.54699999999139,
+          "utc": "2026-12-21T13:53:18.080382+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "947d222e7c22da135db78cada56e4f2a8b60806e02e254a05d1fdedd46ca282d",
+          "case_id": "open-sql-01",
+          "stop": "eos",
+          "tokens": 19
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "e0d6b73ba1f0db34cd8d44bcfd57cc129bc141ca6b0e5bcbfe1dc1fb287977f2",
+          "case_id": "open-sql-02",
+          "stop": "eos",
+          "tokens": 27
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "ebfcca4f29f0d8b3a114e7f442fc2af1d0b03a59afdc8ea17ca4debaca042355",
+          "case_id": "open-sql-03",
+          "stop": "eos",
+          "tokens": 17
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-dp6-sql-pilot",
+      "manifest_sha256": "98da406be11c2c18431026a8cfbe77ad30202e2d47184b6c5b3d8b4004c63839",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-dp6-sql-pilot",
+          "phase_bind": null,
+          "plan_sha256": "98da406be11c2c18431026a8cfbe77ad30202e2d47184b6c5b3d8b4004c63839",
+          "profile_sha256": "201be99e2e91dd3970f6ee23463869e1b7388e244a9e58a3f82e5b085141aa75",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "c5bdf766251312dacc2a6a743e1e38c2e3b89a7ebe473107e19557dca84cb352",
+            "7efc3d625175e0feb2b08af4c63d52c8e4c8e1bc784e28eae530e31e8a291714",
+            "cf283b0b34004441fd5bcb9294f007c151cd0568aa0bf1e41a3355b1703fcb81"
+          ],
+          "require_match": false,
+          "required_tokens": 128,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:55:03.745839+00:00"
+        },
+        "owner": {
+          "deadline": 1797862123.732864,
+          "pid": 30932,
+          "plan_sha256": "98da406be11c2c18431026a8cfbe77ad30202e2d47184b6c5b3d8b4004c63839",
+          "utc": "2026-12-21T13:53:43.732864+00:00"
+        },
+        "worker": {
+          "pid": 30532,
+          "startup_wall_s": 56.96899999999732,
+          "utc": "2026-12-21T13:54:40.712778+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "c5bdf766251312dacc2a6a743e1e38c2e3b89a7ebe473107e19557dca84cb352",
+          "case_id": "open-sql-01",
+          "stop": "eos",
+          "tokens": 19
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "7efc3d625175e0feb2b08af4c63d52c8e4c8e1bc784e28eae530e31e8a291714",
+          "case_id": "open-sql-02",
+          "stop": "eos",
+          "tokens": 22
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "cf283b0b34004441fd5bcb9294f007c151cd0568aa0bf1e41a3355b1703fcb81",
+          "case_id": "open-sql-03",
+          "stop": "eos",
+          "tokens": 17
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-dp6-python-pilot",
+      "manifest_sha256": "8155b318072e558e820e6627699dc8de213c7d3dbf6a8fd9a01cd65c27d53f32",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-dp6-python-pilot",
+          "phase_bind": null,
+          "plan_sha256": "8155b318072e558e820e6627699dc8de213c7d3dbf6a8fd9a01cd65c27d53f32",
+          "profile_sha256": "ef83dbf4fc19c59a203ceb428a140acf09a5047670bcd73c0decbdbb0f2cc01b",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "ac12e4bceaa940edee45f366a8fea3b7011db61bcffe8cb5516fce0bae33d6d9",
+            "00f77ad03d599ef1ecc32bcfb2e0e7a7620abf4fe5fa15de4272856dd2e1069a",
+            "85802d5ebc9475d9aec8900a7db3b145aa02926072dd201efcb12b6a8f175944"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:56:03.366255+00:00"
+        },
+        "owner": {
+          "deadline": 1797862203.8322656,
+          "pid": 9588,
+          "plan_sha256": "8155b318072e558e820e6627699dc8de213c7d3dbf6a8fd9a01cd65c27d53f32",
+          "utc": "2026-12-21T13:55:03.832265+00:00"
+        },
+        "worker": {
+          "pid": 30456,
+          "startup_wall_s": 56.46899999999732,
+          "utc": "2026-12-21T13:56:00.293676+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "ac12e4bceaa940edee45f366a8fea3b7011db61bcffe8cb5516fce0bae33d6d9",
+          "case_id": "open-python-01",
+          "stop": "eos",
+          "tokens": 2
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "00f77ad03d599ef1ecc32bcfb2e0e7a7620abf4fe5fa15de4272856dd2e1069a",
+          "case_id": "open-python-02",
+          "stop": "eos",
+          "tokens": 2
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "85802d5ebc9475d9aec8900a7db3b145aa02926072dd201efcb12b6a8f175944",
+          "case_id": "open-python-03",
+          "stop": "eos",
+          "tokens": 2
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-shared2001-python-pilot",
+      "manifest_sha256": "4c3845d794787d7ed6f802084bff3145e7f0826764adbbb50c08d0ddf4d839ea",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-shared2001-python-pilot",
+          "phase_bind": null,
+          "plan_sha256": "4c3845d794787d7ed6f802084bff3145e7f0826764adbbb50c08d0ddf4d839ea",
+          "profile_sha256": "bb50e11b74e95940abbeb1a6424f273ef0992c144e176907abb2361daf2677b4",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "145b39d3559324f304927b9decf098b4f88bb37d9b1bd65082d24ab6ca2ff85e",
+            "3be67a593d861b0632a922db5389b12cc3cfbf5944385b4d2ba1ab928f0f031c",
+            "d3cd010825d0398c135db0df1d2978b70fb8cae277b073536c6fe09252e48c18"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:57:03.766922+00:00"
+        },
+        "owner": {
+          "deadline": 1797862263.4480274,
+          "pid": 30752,
+          "plan_sha256": "4c3845d794787d7ed6f802084bff3145e7f0826764adbbb50c08d0ddf4d839ea",
+          "utc": "2026-12-21T13:56:03.448027+00:00"
+        },
+        "worker": {
+          "pid": 30088,
+          "startup_wall_s": 56.687000000005355,
+          "utc": "2026-12-21T13:57:00.136881+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "145b39d3559324f304927b9decf098b4f88bb37d9b1bd65082d24ab6ca2ff85e",
+          "case_id": "open-python-01",
+          "stop": "eos",
+          "tokens": 2
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "3be67a593d861b0632a922db5389b12cc3cfbf5944385b4d2ba1ab928f0f031c",
+          "case_id": "open-python-02",
+          "stop": "eos",
+          "tokens": 2
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "d3cd010825d0398c135db0df1d2978b70fb8cae277b073536c6fe09252e48c18",
+          "case_id": "open-python-03",
+          "stop": "eos",
+          "tokens": 2
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-shared2001-documents-pilot",
+      "manifest_sha256": "59ccd253ddfb5a3b150fad3a2252994aaacdcae89d5ee54a12e5a0d7a992a066",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-shared2001-documents-pilot",
+          "phase_bind": null,
+          "plan_sha256": "59ccd253ddfb5a3b150fad3a2252994aaacdcae89d5ee54a12e5a0d7a992a066",
+          "profile_sha256": "0629c53c5e5841265783488799ab1e14dbd473d06c8eab2fc3f893176ee59ce4",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "dfc3ee8870a58f6864ae846450c6e82d90fe388afa80456da1082fd55ab67ae7",
+            "71b179c66e196ad66647e71abee3a422f09c76e4314e55a2668badf1cb0ef592",
+            "1064c5eb405d6a9b7d1b039558b2ba91f62f8a2e287ac95d07e143d8781080eb"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:58:06.560261+00:00"
+        },
+        "owner": {
+          "deadline": 1797862323.8524776,
+          "pid": 14676,
+          "plan_sha256": "59ccd253ddfb5a3b150fad3a2252994aaacdcae89d5ee54a12e5a0d7a992a066",
+          "utc": "2026-12-21T13:57:03.852477+00:00"
+        },
+        "worker": {
+          "pid": 25020,
+          "startup_wall_s": 56.64100000000326,
+          "utc": "2026-12-21T13:58:00.510692+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "dfc3ee8870a58f6864ae846450c6e82d90fe388afa80456da1082fd55ab67ae7",
+          "case_id": "open-documents-01",
+          "stop": "eos",
+          "tokens": 3
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "71b179c66e196ad66647e71abee3a422f09c76e4314e55a2668badf1cb0ef592",
+          "case_id": "open-documents-02",
+          "stop": "eos",
+          "tokens": 5
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "1064c5eb405d6a9b7d1b039558b2ba91f62f8a2e287ac95d07e143d8781080eb",
+          "case_id": "open-documents-03",
+          "stop": "eos",
+          "tokens": 5
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-dp6-documents-pilot",
+      "manifest_sha256": "146e3663bf154c3fed1340e6982646ab034f1f046e2fc4db8b60fffec8c24164",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-dp6-documents-pilot",
+          "phase_bind": null,
+          "plan_sha256": "146e3663bf154c3fed1340e6982646ab034f1f046e2fc4db8b60fffec8c24164",
+          "profile_sha256": "bf2d0aa2aaec67231dcae2b731f638605e7a97bbe083a2e4b38bdd6e6da472ec",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "6483469fd0d1ec6bd6805dba698405c6f2d1f1f7c2c0f7ab93a451d9e682f010",
+            "368582461aee20f7ebf32ff18eb3d1d4c616f9877f7c8d87868efe82d8b34f62",
+            "f6eff255371061be4be867e11973da70a85fdf382b17769560b87fc7ee1e7302"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:59:11.895206+00:00"
+        },
+        "owner": {
+          "deadline": 1797862386.6450508,
+          "pid": 23544,
+          "plan_sha256": "146e3663bf154c3fed1340e6982646ab034f1f046e2fc4db8b60fffec8c24164",
+          "utc": "2026-12-21T13:58:06.645050+00:00"
+        },
+        "worker": {
+          "pid": 30260,
+          "startup_wall_s": 59.562999999994645,
+          "utc": "2026-12-21T13:59:06.225461+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "6483469fd0d1ec6bd6805dba698405c6f2d1f1f7c2c0f7ab93a451d9e682f010",
+          "case_id": "open-documents-01",
+          "stop": "eos",
+          "tokens": 3
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "368582461aee20f7ebf32ff18eb3d1d4c616f9877f7c8d87868efe82d8b34f62",
+          "case_id": "open-documents-02",
+          "stop": "eos",
+          "tokens": 5
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "f6eff255371061be4be867e11973da70a85fdf382b17769560b87fc7ee1e7302",
+          "case_id": "open-documents-03",
+          "stop": "eos",
+          "tokens": 5
+        }
+      ]
+    }
+  ],
+  "gpu_sample": "1304, 14692, 0, 15.25"
+}

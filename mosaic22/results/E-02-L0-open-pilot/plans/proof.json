@@ -1,0 +1,17 @@
+{
+  "decision": "GO",
+  "conductor_notices": [
+    14086,
+    14108
+  ],
+  "audit": "concrete seal pending; no GPU before independent check",
+  "tile_terminal_sha256": "344e3d2b47ea9d2de492663d4e0cab14e55834fac8ee7b6ca4809f41be60f0fd",
+  "short_terminal_sha256": "6a72cbc0f5f833986aa004d269b4e4d016a40e096955eb8ebb0b7c65a28e3e3c",
+  "short_case_sha256": "e60c97c05cbb36e14b25da5cf8c4bf5763a5e7677c4e5faf8932e1c9c3d3cb49",
+  "linear_full_wall_per_case_s": 87.79470930005482,
+  "pilot_count": 3,
+  "serialized_bytes_shared_private_equal_mix": 453764480,
+  "startup_bound_s": 300,
+  "case_timeout_s": 180,
+  "series_s": 900
+}

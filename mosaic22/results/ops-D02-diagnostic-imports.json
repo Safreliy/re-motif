@@ -1,0 +1,26 @@
+[
+  {
+    "package": "P01-IDX8-DRIFT-02",
+    "imports": [
+      "mosaic22.c_spec.boundary",
+      "mosaic22.c_spec.drift",
+      "mosaic22.c_spec.drift_worker",
+      "mosaic22.model.target"
+    ],
+    "python": "3.12.7",
+    "torch": "2.11.0+cu128",
+    "cuda_initialized": false
+  },
+  {
+    "package": "D02-CROP-ISOLATION-01",
+    "imports": [
+      "mosaic22.a_fp8.worker",
+      "mosaic22.c_spec.crop_isolation",
+      "mosaic22.c_spec.crop_isolation_worker",
+      "mosaic22.model.target"
+    ],
+    "python": "3.12.7",
+    "torch": "2.11.0+cu128",
+    "cuda_initialized": false
+  }
+]

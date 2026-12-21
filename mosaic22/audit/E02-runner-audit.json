@@ -1,0 +1,38 @@
+{
+  "board": 5804,
+  "checks": {
+    "chain_budget": 4,
+    "chain_resume": 2,
+    "e02_main": 3,
+    "e_guard": 8,
+    "independent_queue": 18,
+    "mutant_rejections": 18,
+    "paired_intervals": 32,
+    "synthetic_cases": 54
+  },
+  "decision": "PASS fixture and preflight, pending final seal",
+  "evaluation_manifest_sha256": "ee0883709d5e1f0ed92441a1bc99781f7862ce460b1e4fe3a961fb53079371ec",
+  "layer_preparation_sha256": {
+    "0": "dbbae8a33a9906c8a1f4e132732e601a9db3919cffcaf3497feb5902164de63c",
+    "20": "9bdaa40a3f389881acc7a4e588274db1dd3cbdbc6d28a59289ac147876fb842d",
+    "39": "0da0247477fcb84c4220100ca3446f90a0663a36fe919d4038502fd088ae4f76"
+  },
+  "operator_preflight_sha256": "4e62c73bc16d3889ee7e8b7ee51a07fbe915296f59111a9fe0aed0b82c10e21d",
+  "ops": {
+    "build_chain.py": "87d9b78bc2407671a037154e801e26b77d27526c8777383bb8a3d85d5d5186f5",
+    "guard.py": "73e061d686665f04ff553d0e6cb116371fcc60508b9c95d889c25fbc292b5491",
+    "process_job.py": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667",
+    "queue_runner.py": "829c4f148c1b7c7fdb561e0df511274079d88deaed1cd36259fea8bbe0436d43",
+    "run_chain.py": "be1f6ef719636955888b537560dcf78467bcaf0649f4ff7a9965fb0929e74a22"
+  },
+  "package": "E-02",
+  "planner_sha256": "fd8b4bedfc5dacb5724bc5a670bd56f07783d06524ec65a07f61f585986ef4f3",
+  "scope": "18 families, three independent substitutions, seven arms, 7200 seconds total. No GPU dispatch before seal verification.",
+  "sizing_sha256": "5cfe1f7714e1652924dd049758584941d01ca57e7c0a9d150a052831b55c2171",
+  "test_sha256": {
+    "e02_fixture.py": "d2782c4eac451c6566fcadcedff53e2c605a0678e058fb31410ead03194e325e",
+    "e02_queue.py": "09dd5d8ada2c5e43e2920ed923badbb4ace1d401776fad278a738e9f148257e9",
+    "test_chain_resume.py": "d3c1968ab92a4844703c89a3c3ce46c6a88ab99b9f5f239598b54babab85058b"
+  },
+  "worker_sha256": "0c4d7bf48803960c9227824574177b2b0c8e4e393d2279e818ddbfa8c48b5671"
+}

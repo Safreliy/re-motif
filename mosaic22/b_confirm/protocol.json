@@ -1,0 +1,136 @@
+{
+  "id": "B-FUSED-CONF-01",
+  "state": "prospective decision #5792/#14245, short admission then open pilots; separate B-only performance sources sealed until an independent Conductor decision",
+  "relationship": "Only fusion of routed single-token packed matvec for CUDA J30 dd5 joint16 shared seed 2001. Predecessor B-FUSED-01 P02 16-step single-family sanity signal; no fast_route/fused_fast, draft, retraining or alteration of H1 or prior runs. No S/Q/E holdout access.",
+  "base_protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+  "predecessor": {
+    "commit": "60a39d6",
+    "receipt_sha256": [
+      "e2b225e881c10598a53d27f9c1bf8b7b97d9d966bf63e19b24b5975c7d10fe0b",
+      "936cd3ba2fe1eb484453ff249b41f54c2151ba338f3a81a942a6bb44e6c8f96c"
+    ],
+    "terminal_sha256": "ab7d089cb7dd6027fa5dc508c752e3ec829d5713c50e39c85842f29913524919",
+    "context": 256,
+    "decoded_steps": 16,
+    "exact_generated_ids": 34,
+    "decode_geometric_signal": 0.11615
+  },
+  "artifacts": {
+    "fused_experts_sha256": "d7002008f400adfa7806d24107c691a58a686a78a9e0f9d61923132fc3228f96",
+    "nvrtc_sha256": "ab79c5beb2c6a171d574c437d9e796903a9a788c1d5372d97b0579b8cebfbc48",
+    "cuda_source_sha256": "f7f826928a39c6320c55e656771c5dab2a17ab9867d31a69cd53bd719cff8336",
+    "nvrtc_binary": "nvrtc64_120_0.dll",
+    "cuda_placement": "single RTX 5070 Ti, WDDM, CUDA B1; no CPU weight or PLE offload",
+    "seal": "Independent operator binds runtime libraries / GPU firmware reported version, exact code, profile, weights, prefixes, caps and current approved proof hash."
+  },
+  "fixed": {
+    "context_tokens": [
+      256,
+      2048,
+      8192
+    ],
+    "steps": 128,
+    "short_steps": 16,
+    "prefill_chunk": 256,
+    "warmup_steps": 4,
+    "generation": "Raw independently hashed unpadded prefix, same B1 prompt tokens, frozen greedy, first output token excluded from fixed decode time. Continue even after EOS solely for fixed timing.",
+    "profile": [
+      {
+        "context": 256,
+        "arm_timeout_s": 85,
+        "case_timeout_s": 420
+      },
+      {
+        "context": 2048,
+        "arm_timeout_s": 120,
+        "case_timeout_s": 560
+      },
+      {
+        "context": 8192,
+        "arm_timeout_s": 150,
+        "case_timeout_s": 720
+      }
+    ],
+    "startup_s": 90,
+    "pilot_sources": [
+      {
+        "id": "P01",
+        "domain": "technical",
+        "file_sha256": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042",
+        "input_sha256": {
+          "256": "a6b30ce62c117858f56813f38c051aafda3dc27b11eac2bc6ab30b59aaf5654d",
+          "2048": "78813b4e33912bb58af16facb47884df327dee5384be8344c7667800b1d5dcc6",
+          "8192": "0555ec9423e112649e842cb075e61905555aede192a04c15aa8ff095f926435c"
+        }
+      },
+      {
+        "id": "P03",
+        "domain": "prose",
+        "file_sha256": "97b725a9cdf522d13016ac0e744ed4cc345e66aa64237fd188db5e43ec6a59e4",
+        "input_sha256": {
+          "256": "8d679991c8bea60b8cf503d55cfb67861399f57248677cb2e13454f634a05690",
+          "2048": "8a641d41c42edde4a6d5d900d680ae98f1a77a090fcd67534c60fdd189ee199a",
+          "8192": "627611e8cb91f12970b6fa4c9a2fe6e0d788020f775161f8b8ad16cbd6920457"
+        }
+      },
+      {
+        "id": "P05",
+        "domain": "code",
+        "file_sha256": "59cdbc78f60dff5dd93d467dfbc4b43cd04c7b5ec6f5f3e688ddadbf9dbf1cb8",
+        "input_sha256": {
+          "256": "343e318c334a07f3678fe07cf8c71143670ae55bc610b14a271135670e5a5c92",
+          "2048": "b3faba339f88d053a0b390fcc7745a2cb2fa4dca66e94a6e7036d23fca56d67a",
+          "8192": "6428a0f5bc5034fdb2da89a6a53fedcb0f77f6a087324ffad73ee3921b40f4f9"
+        }
+      }
+    ],
+    "short_source": "P01",
+    "pilot_scope": "Exactly three sources per context; P01 (known historical drift) first, then P03 and P05. Record P01 drift even when parity passes here. P02 and P01–P06 cannot enter independent panel.",
+    "order": "ABBA within odd ordinal, BAAB within even ordinal, A=original J30 and B=fused-only. Run short profiles 256, 2048, 8192 in that order, then separate EOS short; run admitted full open profiles in the same order. For each B-only confirmation source, run all three full context blocks in the cyclically shifted order 256/2048/8192, 2048/8192/256, 8192/256/2048 by source ordinal, wrapping every three. Preserve each case order and do not replace failed or slower sources.",
+    "candidate_switch": "Only the existing packed expert evaluator is patched; fallback remains on the original path for unsupported occupancy. One common resident J30 and separate fresh cache per arm."
+  },
+  "real_eos": {
+    "requests_sha256": "389dfc7eba0e3321e07f81bae84c9f2a3bc90927e6513ed833e0d9c164b8e86c",
+    "source_ids": [
+      "open-python-01",
+      "open-documents-01",
+      "open-python-02"
+    ],
+    "short_source": "open-python-01",
+    "cap_total": 64,
+    "short_total": 8,
+    "eos_ids": [
+      248046,
+      248044
+    ],
+    "thinking": false,
+    "arm_timeout_s": 85,
+    "case_timeout_s": 420,
+    "startup_s": 90,
+    "measure": "Same canonical open Q IDs, no new rendering. Same ABBA/BAAB; verify sampled EOS and actual termination independently from fixed decode. Mark token-limit-only panel as EOS unverified; at least one pair with real terminal ID and exact entire sequence is required. Report EOS separately from fallback caps."
+  },
+  "estimator": {
+    "primary": "exp(mean over equal contexts of mean over sources of mean of the two temporal paired log speed ratios))-1",
+    "ci": "Source-cluster paired percentile bootstrap jointly across contexts, all ABBA trials included, 10000 resamples using seed 220224 and linear percentiles",
+    "acceptance": {
+      "minimum_estimate": 0.1,
+      "ci_lower_strictly_greater_than": 0,
+      "per_context_ttft_candidate_max_ratio_p50": 1.05,
+      "per_context_ttft_candidate_max_ratio_p95": 1.05,
+      "exact_greedy_tokens_required": 1.0,
+      "requires_observed_terminal_eos": true
+    },
+    "metrics": "Synchronised decode, fixed token count, p50/p95 step and TTFT, per-arm WDDM/peak GPU and available energy, JIT/load separate; EOS time to response and configuration failures reported separately."
+  },
+  "admission": {
+    "phase_bind": "batch_decode_v1",
+    "max_total_gpu_seconds": 18000,
+    "budget_scope": "Decision #14245: cumulative short, open pilot, real EOS and B-only confirmation, including model load, compilation and repetitions, within remaining B quota and watchdog. For confirmation using one queue package per ABBA block, account for one remaining measured-and-margined startup per context block.",
+    "after_each_arm": "Stop issuing more arms at first greedy mismatch, timeout, shorter result, OOM or loss of input binding. Preserve rows completed before stopping.",
+    "before_pilot": "Passing same-profile one-source short at actual context and phase-based ETA. Independently extrapolate each measured arm (non-decode cost kept fixed and decode scaled by requested steps) and reject any already over its individual cap or the ABBA case cap. Matching observed EOS uses actual duration. Use original caps and per-arm watchdog, aggregate warmups and TTFT independently. Three full-length actual ABBA source cases per distinct context plus separate real-EOS admission. Before confirmation require max measured wall with 25% margin both for each arm and for whole case. Recheck bound inputs/projections on restart.",
+    "eta": "For each context use max observed ABBA wall time (conservative p95 for n=3) times 1.25, including warmup and overhead, then add all remaining startup, verified reserve and reporting boundary. Per-arm 95% guard and memory margins must also fit.",
+    "power": "Use n=3 joint source effects centered then shifted by log(1.10). For each n=6..12 use 10000 pilot-resampled outer trials, seed 220223. Nested percentile bootstrap per unique simulated source count cell, 10000 draws. Report detection probability lower CI>0 and joint throughput-probability with estimate>=10%, without pretending EOS/TTFT gates have same power.",
+    "size": "Freeze before opening independent B panel: choose largest prescheduled n=6..12 that fits measured ETA and operator-frozen remaining B allocation, report power of chosen n. Available GPU seconds come from the single operator queue, bounded by the current A/B ledger allocation and hard watchdog minus reporting reserve. Bind total granted seconds and setup seconds in the size receipt before reading B01–B12. If none fits or short/pilot/EOS fails no confirmatory claim. Estimate positive, negative, or inadequate accordingly without data-dependent candidate changes.",
+    "independent_panel": "Auditor prepares 6–12 fresh distinct public-source families B01..B12, completely separate from all previous datasets and all S/Q/E holdouts. Lock file SHA, token prefixes at all 3 lengths, no family substitution, then release only after successful pilots, prospective size commitment and separate GO for this B-only family list. No access to sealed S/Q/E."
+  }
+}

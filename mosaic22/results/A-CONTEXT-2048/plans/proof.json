@@ -1,0 +1,15 @@
+{
+  "conductor_notice": 14093,
+  "decision": "GO bounded diagnostics, conditional on concrete independent seal",
+  "eta": {
+    "case_timeout_s": 120,
+    "decode_steps": 8,
+    "max_p95_device_decode_step_s": 0.6298831329345703,
+    "planning_s": 24.93182995427138,
+    "scope": "Planning projection from the short B1/256 sample, not a measured TTFT at this context",
+    "source_case_sha256": "1b889218488b9c5cd16d831f95225f5c856be3cb3382e982658145e3faf88a09",
+    "ttft_s_scaled_linearly": 7.994227999937721,
+    "warmup_s_reserved": 6.91217090000282
+  },
+  "frozen_smoke_sha256": "88039a0fed22468bac9f11fe1590a91ccd3c223cefe2be4ab8a68ef1a43d6d52"
+}

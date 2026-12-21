@@ -1,0 +1,400 @@
+{
+  "awq": {
+    "base": "Qwen/Qwen4-35B-A3B",
+    "chat_template.jinja": "4dada88856f447abf65ec4b2367af98e68ade2e9",
+    "model-00001-of-00008.safetensors": {
+      "pointerSize": 135,
+      "sha256": "2c6cf8b3fc81dfc7c88ef007f156da381c2e932d69b6e46b65d2419601750677",
+      "size": 2093748744
+    },
+    "model-00002-of-00008.safetensors": {
+      "pointerSize": 136,
+      "sha256": "853449348e109d3fb3638204eb4477f975941dfa4cbf6ba47bea7b5f5e8a6666",
+      "size": 40960917696
+    },
+    "model-00003-of-00008.safetensors": {
+      "pointerSize": 135,
+      "sha256": "862c27062bb16d43e865e06768c0f421eac8663c0a76602e58dca668bc14ff8d",
+      "size": 3433141400
+    },
+    "model-00004-of-00008.safetensors": {
+      "pointerSize": 135,
+      "sha256": "1a8e007c8b8a522d8dbd4feb88af1419c1e8c334159db83b2028803c89cb0b2d",
+      "size": 4001983776
+    },
+    "model-00005-of-00008.safetensors": {
+      "pointerSize": 135,
+      "sha256": "f7bf5eac12b1d91f6877ce317b5003a82c67ea91eabfa9af4e2a4a2ab5d178ed",
+      "size": 4002697936
+    },
+    "model-00006-of-00008.safetensors": {
+      "pointerSize": 135,
+      "sha256": "520b77f786e12ee1a415574c0b6d04d49375e484b4e62868f3adbbe0bd22b442",
+      "size": 4002704480
+    },
+    "model-00007-of-00008.safetensors": {
+      "pointerSize": 135,
+      "sha256": "8edbef17f1862968e5f8db5a1af3969676b2bfc06f6ac6eece8cda99152752f1",
+      "size": 4002704816
+    },
+    "model-00008-of-00008.safetensors": {
+      "pointerSize": 135,
+      "sha256": "34ac1fd2b44e268c88dfedab5ac9dfec33ec699342b914da6ff38374e9848a17",
+      "size": 3472161472
+    },
+    "repo": "MyBrainz/Qwen4-35B-A3B-AWQ-W4A16",
+    "rev": "b535083465a125b5a2d736a27a035a0f9f84672e",
+    "tokenizer.json": "56ca6598031f546fdcc96fe408ca07831404490b236b4b4c82c7e3e0f8bd8308",
+    "tokenizer_config.json": "3774fbcdda0af5da7c63e8b2862d00f83f1e9c27"
+  },
+  "b13565": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13565/cudart-llama-bin-win-cuda-12.4-x64.zip",
+        "digest": "sha256:8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+        "size": 391443627
+      },
+      {
+        "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13565/cudart-llama-bin-win-cuda-13.5-x64.zip",
+        "digest": "sha256:c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba",
+        "size": 426314199
+      },
+      {
+        "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13565/llama-b13565-bin-win-cuda-12.4-x64.zip",
+        "digest": "sha256:d1aa6e54e3eabce44715f04554cfa3adbfb48fc6312157c20a124794328014ee",
+        "size": 407672675
+      },
+      {
+        "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13565/llama-b13565-bin-win-cuda-13.5-x64.zip",
+        "digest": "sha256:29a4f4ef3df6160ad69497c1b9f48577e3f988f4d0e91d8c782592221f5cfa93",
+        "size": 239827812
+      }
+    ],
+    "commit": "223a76a1f31bb95728a96ea5278a11c5f469a9c3",
+    "release": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565"
+  },
+  "bf": {
+    "README-tokenizer.md": "109b640233124ac245ae381c287fe2cbb6dbda92",
+    "base": null,
+    "repo": "Qwen/Qwen4-35B-A3B",
+    "rev": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "tokenizer-compat/chat_template.jinja": "b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+    "tokenizer-compat/merges.txt": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+    "tokenizer-compat/tokenizer.json": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+    "tokenizer-compat/tokenizer_config.json": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+    "tokenizer-compat/vocab.json": "c36b3f76fb349636411f482a284d25df1bf7fdd1",
+    "tokenizer_config.json": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a"
+  },
+  "fp8": {
+    "README-tokenizer.md": "109b640233124ac245ae381c287fe2cbb6dbda92",
+    "base": [
+      "Qwen/Qwen4-35B-A3B"
+    ],
+    "config.json_sha256": "fd8c8182b75563f52bec557fabaa54b451dbb2a34ae80e2d641cf1c3ea51e70f",
+    "generation": {
+      "bos_token_id": 248044,
+      "do_sample": true,
+      "eos_token_id": [
+        248046,
+        248044
+      ],
+      "pad_token_id": 248044,
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 0.95
+    },
+    "generation_config.json_sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+    "model.safetensors.index.json_sha256": "2b2c439ee21216b63d9fb49fe214c37f527077f4b40454a34c6e87ced12c0d28",
+    "mtp_keys": 1565,
+    "repo": "Qwen/Qwen4-35B-A3B-FP8",
+    "rev": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+    "tokenizer-compat/chat_template.jinja": "b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+    "tokenizer-compat/chat_template.jinja_sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+    "tokenizer-compat/merges.txt": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+    "tokenizer-compat/tokenizer.json": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+    "tokenizer-compat/tokenizer_config.json": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+    "tokenizer-compat/vocab.json": "c36b3f76fb349636411f482a284d25df1bf7fdd1",
+    "tokenizer_config.json": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a"
+  },
+  "gguf": {
+    "Q2_K_bytes": 27864673920,
+    "Q4_K_M_bytes": 32897838496,
+    "Qwen4-35B-A3B-Q2_K-00001-of-00003.gguf": {
+      "header": {
+        "directory_end": 10948235,
+        "general.architecture": "qwen4exp",
+        "general.file_type": 10,
+        "prefix_bytes": 10948256,
+        "prefix_sha256": "6461af7b5ba3b888925e85cfbd15834705e30e69234c528963170b1ee051efd1",
+        "split.count": 3,
+        "split.no": 0,
+        "split.tensors.count": 882,
+        "tokenizer.chat_template": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.clean_spaces": false,
+        "tokenizer.ggml.eos_token_id": 248046,
+        "tokenizer.ggml.merges": [
+          247587,
+          "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01"
+        ],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 248044,
+        "tokenizer.ggml.pre": "qwen4",
+        "tokenizer.ggml.token_type": [
+          248320,
+          "c8ddcaab0dd4470621ec008e429a31aa7ab76d22a078aa8877cc7930edc5da97"
+        ],
+        "tokenizer.ggml.tokens": [
+          248320,
+          "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63"
+        ],
+        "types": {}
+      },
+      "pointerSize": 133,
+      "sha256": "6461af7b5ba3b888925e85cfbd15834705e30e69234c528963170b1ee051efd1",
+      "size": 10948256
+    },
+    "Qwen4-35B-A3B-Q2_K-00002-of-00003.gguf": {
+      "header": {
+        "blk.0.ffn_down_exps.weight": [
+          [
+            512,
+            2048,
+            256
+          ],
+          "Q4_K",
+          11696451584
+        ],
+        "blk.0.ffn_gate_exps.weight": [
+          [
+            2048,
+            512,
+            256
+          ],
+          "Q2_K",
+          32768
+        ],
+        "blk.0.ffn_up_exps.weight": [
+          [
+            2048,
+            512,
+            256
+          ],
+          "Q2_K",
+          88113152
+        ],
+        "directory_end": 8753,
+        "per_layer_token_embd.weight": [
+          [
+            128,
+            160003584
+          ],
+          "IQ4_NL",
+          176193536
+        ],
+        "prefix_bytes": 1048576,
+        "prefix_sha256": "4d47d1a5416e884ee84cdaa385f316064e1ab83005e273c73f6533376db974da",
+        "split.count": 3,
+        "split.no": 1,
+        "split.tensors.count": 882,
+        "types": {
+          "BF16": 1,
+          "F32": 4,
+          "IQ4_NL": 1,
+          "Q2_K": 72,
+          "Q4_K": 37,
+          "Q8_0": 3
+        }
+      },
+      "pointerSize": 136,
+      "sha256": "71b83f6501e5356adffa7ae5c4dbb485018e2c47b9c1784b44d903cc31af174f",
+      "size": 23459811904
+    },
+    "Qwen4-35B-A3B-Q2_K-00003-of-00003.gguf": {
+      "header": {
+        "directory_end": 48022,
+        "prefix_bytes": 1048576,
+        "prefix_sha256": "0460bc01522840407538f3312964318bbfb1f0c8f34c2534b59482fd123c0b03",
+        "split.count": 3,
+        "split.no": 2,
+        "split.tensors.count": 882,
+        "types": {
+          "BF16": 132,
+          "F32": 320,
+          "Q2_K": 8,
+          "Q4_K": 3,
+          "Q8_0": 301
+        }
+      },
+      "pointerSize": 135,
+      "sha256": "92caba995e51efe9f9ccca4752f14d4cf753d893e7ed57d5d171483f66a86f8f",
+      "size": 4393913760
+    },
+    "Qwen4-35B-A3B-Q4_K-00001-of-00003.gguf": {
+      "pointerSize": 133,
+      "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+      "size": 10948032
+    },
+    "Qwen4-35B-A3B-Q4_K-00002-of-00003.gguf": {
+      "pointerSize": 136,
+      "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+      "size": 27989660224
+    },
+    "Qwen4-35B-A3B-Q4_K-00003-of-00003.gguf": {
+      "pointerSize": 135,
+      "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "size": 4897230240
+    },
+    "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf": {
+      "header": {
+        "directory_end": 10948001,
+        "general.architecture": "qwen4exp",
+        "general.file_type": 15,
+        "prefix_bytes": 10948032,
+        "prefix_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+        "split.count": 3,
+        "split.no": 0,
+        "split.tensors.count": 882,
+        "tokenizer.chat_template": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+        "tokenizer.ggml.add_bos_token": false,
+        "tokenizer.ggml.add_eos_token": false,
+        "tokenizer.ggml.clean_spaces": false,
+        "tokenizer.ggml.eos_token_id": 248046,
+        "tokenizer.ggml.merges": [
+          247587,
+          "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01"
+        ],
+        "tokenizer.ggml.model": "gpt2",
+        "tokenizer.ggml.padding_token_id": 248044,
+        "tokenizer.ggml.pre": "qwen4",
+        "tokenizer.ggml.token_type": [
+          248320,
+          "c8ddcaab0dd4470621ec008e429a31aa7ab76d22a078aa8877cc7930edc5da97"
+        ],
+        "tokenizer.ggml.tokens": [
+          248320,
+          "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63"
+        ],
+        "types": {}
+      },
+      "pointerSize": 133,
+      "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+      "size": 10948032
+    },
+    "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf": {
+      "header": {
+        "blk.0.ffn_down_exps.weight": [
+          [
+            512,
+            2048,
+            256
+          ],
+          "Q4_K",
+          11822280704
+        ],
+        "blk.0.ffn_gate_exps.weight": [
+          [
+            2048,
+            512,
+            256
+          ],
+          "Q4_K",
+          32768
+        ],
+        "blk.0.ffn_up_exps.weight": [
+          [
+            2048,
+            512,
+            256
+          ],
+          "Q4_K",
+          151027712
+        ],
+        "directory_end": 8753,
+        "per_layer_token_embd.weight": [
+          [
+            128,
+            160003584
+          ],
+          "IQ4_NL",
+          302022656
+        ],
+        "prefix_bytes": 1048576,
+        "prefix_sha256": "0b5fac66f60c20974fd6f0b5ffcf723b0b1353d7b4ab3fbc3d93f0b6abc5e7ff",
+        "split.count": 3,
+        "split.no": 1,
+        "split.tensors.count": 882,
+        "types": {
+          "BF16": 1,
+          "F32": 4,
+          "IQ4_NL": 1,
+          "Q4_K": 109,
+          "Q8_0": 3
+        }
+      },
+      "pointerSize": 136,
+      "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+      "size": 27989660224
+    },
+    "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf": {
+      "header": {
+        "directory_end": 48022,
+        "prefix_bytes": 1048576,
+        "prefix_sha256": "0671a1d733ee31aac8012d8f55ca869ee73e63400e83096de0be871ce9f7c98c",
+        "split.count": 3,
+        "split.no": 2,
+        "split.tensors.count": 882,
+        "types": {
+          "BF16": 132,
+          "F32": 320,
+          "Q4_K": 11,
+          "Q8_0": 301
+        }
+      },
+      "pointerSize": 135,
+      "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "size": 4897230240
+    },
+    "Qwen4-35B-A3B-Q8_0-00001-of-00003.gguf": {
+      "pointerSize": 133,
+      "sha256": "b03df4acf9c15005f646f0fe5800e08f6612d8e91542037c5efec740752afe97",
+      "size": 10948032
+    },
+    "Qwen4-35B-A3B-Q8_0-00002-of-00003.gguf": {
+      "pointerSize": 136,
+      "sha256": "3c4409015f3c39342f41797094ba5d0789c4001c8cf5ad0162292f9737146ff7",
+      "size": 42619392576
+    },
+    "Qwen4-35B-A3B-Q8_0-00003-of-00003.gguf": {
+      "pointerSize": 135,
+      "sha256": "1711040e2f336c3772a028c25efd184327278ee07461ae4f2e913da883f15a8d",
+      "size": 6373625248
+    },
+    "base": [
+      "Qwen/Qwen4-35B-A3B"
+    ],
+    "mmproj-Qwen4-35B-A3B-Q8_0.gguf": {
+      "pointerSize": 134,
+      "sha256": "a9a7a9f782a7865bf7df063814d0c7914d4c726979c397f9bcad7bd8a79cc491",
+      "size": 614194208
+    },
+    "mtp-Qwen4-35B-A3B-BF16.gguf": {
+      "pointerSize": 135,
+      "sha256": "1897fef74c257e268b30741b90b53437ffeaaab75fc1b25edfb3aebbf67520b9",
+      "size": 3763560128
+    },
+    "mtp-Qwen4-35B-A3B-Q4_0.gguf": {
+      "pointerSize": 135,
+      "sha256": "a0ffbc982c16e9a51d47a1cd71259ee1aef68bcf37f1435b1d6df23949e2ae57",
+      "size": 1087188640
+    },
+    "mtp-Qwen4-35B-A3B-Q8_0.gguf": {
+      "pointerSize": 135,
+      "sha256": "26cf4dec3de9cbca3ed3f5a72278b091f86ab90320d4eaffc2b1557b744f7eb2",
+      "size": 2006806176
+    },
+    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "rev": "3491e7cd686ae33d406931faf76db98fc6cb9c06"
+  }
+}

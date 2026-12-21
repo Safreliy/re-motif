@@ -1,0 +1,23 @@
+{
+  "decision": "GO",
+  "operator_basis": "measured 16-expert tile and conservative startup projection",
+  "conductor_notices": [
+    14086,
+    14108
+  ],
+  "tile_terminal_sha256": "344e3d2b47ea9d2de492663d4e0cab14e55834fac8ee7b6ca4809f41be60f0fd",
+  "tile_case_sha256": "d3f7b49564c2e89ecea021225b600c3db2364b1bc3470c6fe2978e98426b31ab",
+  "encode_act_16_s": 2.316612900001928,
+  "encode_act_256_linear_estimate_s": 37.06580640003085,
+  "tile_cuda_free_bytes": 597839872,
+  "startup_bound_s": 300,
+  "expected_startup_components_s": {
+    "assembly_margin": 70,
+    "capture_margin": 25,
+    "encode_margin": 56,
+    "train_and_init_allowance": 90
+  },
+  "worker_commit": "1d07f36",
+  "case_timeout_s": 180,
+  "series_s": 900
+}

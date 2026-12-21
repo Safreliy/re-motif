@@ -1,0 +1,11 @@
+{
+  "conductor_board_pin": 5792,
+  "decision": "S",
+  "independent_code_notice": 13908,
+  "inventory": {
+    "small": "e44d26a1a6fc7d896d378e4993a18d3c0e14153b06f3072ae873db3aecc1fee6",
+    "weights": "5f46c2f144acf89cc4c694aa5f1551af76162bec9bf8026198282876b13cf1eb"
+  },
+  "protocol_commit": "ff2977963d38fd492a8706002d6454c26868c93c",
+  "worker_commit": "1d5cfca422965b363e5de82ee7e2896c8e99847c"
+}

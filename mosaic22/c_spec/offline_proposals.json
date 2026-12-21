@@ -1,0 +1,17 @@
+{
+  "id": "C-D-OFFLINE-PROPOSALS-01",
+  "scope": "Existing open J30 sequential trajectories P01/P02 only. CPU replay; no model, weights, checkpoint or GPU reload.",
+  "inputs": {
+    "sources": {
+      "P01": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042",
+      "P02": "c8dd08357f8f438f33fdd2d0d11002fb754582f6c8ebca44fe088e754886d26a"
+    },
+    "shared": "389932207890318b6e97c224932ed098bbf71f57bc19287a3c7657cf8ef42ef4",
+    "no_bank": "3dba8da9511ebca0ef37dccd314e04482f606d06eaa1bf3e853a06dd3cb0135f",
+    "suffix_timing": "3f234515e917b35289ed4b0c871ba059ee788c698bfc22c237f70c6c85a6d13a",
+    "p02_reference": "50893897bc401f62701cf4edd17316f23010529518adf1a78a8cfc26917a5ed4"
+  },
+  "method": "Prefix length 256. At each available reference step supply prompt and emitted IDs through the current anchor only. Run frozen SuffixDraft(maximum=8) for up to k=2, with no EOS in the fixed trajectories. Primary matched comparison uses only P01 indices 1–6 with full k=2, shared and no-bank and suffix on the same six decision points. Report the final one-token opportunity separately and suffix-only P02 separately, each with offered and correct first-token counts, mean match length including zero, and histogram. Do not mix the number of steps and the number of independent sources.",
+  "shared_and_no_bank_censoring": "No raw proposals or hidden frames are retained. The P01 prefix match lengths are recoverable as zero only if both arms emitted the same complete B1 output, all accepted-prefix lengths are zero, the offer count matches every non-final eligible decision, and the original verifier replayed one anchor after each rejection. Then its first selected prediction matches B1 and disagrees with each actual first proposal. This proves zero-length prefix for those saved decisions without reconstructing any proposal IDs. P02 and other k for learned arms remain unavailable.",
+  "cost": "Use each frozen measured candidate decode / iterator count and its paired B1 rate to estimate needed emissions/iteration for +10%, minus one for needed mean accepted prefix length. Also show D shared excluding measured rollback as a conditional break-even. Suffix cost is observed on the diverging trajectory, only descriptive. Offline overlapping proposals cannot be treated as achieved throughput or as a new confirmatory sample."
+}

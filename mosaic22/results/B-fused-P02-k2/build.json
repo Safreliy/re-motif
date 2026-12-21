@@ -1,0 +1,118 @@
+{
+  "cases.json": {
+    "bytes": 6448,
+    "sha256": "4684d3ce2512d11d54a01441a693df2847e389373b69eb9b91ff102d7c27c348"
+  },
+  "manifest-bounded.json": {
+    "bytes": 9092,
+    "sha256": "ad3c9ac013e7924c21eab282ef0a4e4bd0386c8c43aba596da71c3a5c4116c33"
+  },
+  "mosaic22/c_spec/b_fused_protocol.json": {
+    "bytes": 2327,
+    "sha256": "1aef9688217046689fc1aaabee1398a28a17c9f817e9e01188384971e9985268"
+  },
+  "mosaic22/c_spec/d02-protocol.json": {
+    "bytes": 3779,
+    "sha256": "0681caba4494fe5743e3c5ff9cb386bfeae3a26a846680190b91257be1c534d5"
+  },
+  "mosaic22/c_spec/native_train.py": {
+    "bytes": 2183,
+    "sha256": "b56cfaef08635c0c4b6cd69326e814d2d1c0fed377da6de728f0a95f2c39fc6e"
+  },
+  "mosaic22/c_spec/native_verify.py": {
+    "bytes": 3938,
+    "sha256": "18cff9716f6b1a1644787081062ac8944d9d602f1bc8e00f0cbb7f95d1ecec54"
+  },
+  "mosaic22/c_spec/probe_plan.py": {
+    "bytes": 4443,
+    "sha256": "0bf9c28bdcceb7b9a1d55992adfcd99fc89da21a37284af2009b76008a3a9201"
+  },
+  "mosaic22/c_spec/tiny.py": {
+    "bytes": 4379,
+    "sha256": "09bf438d2fef0b23b3ab5aecaabc9360c434fd112d553f4c02b705c5fa1eddfd"
+  },
+  "mosaic22/c_spec/worker.py": {
+    "bytes": 12416,
+    "sha256": "817ee3ebdc392c0046c3b1d3d1acee6ec57602fe6538f56a54e24150f93120e1"
+  },
+  "mosaic22/draft/dev.json": {
+    "bytes": 2751,
+    "sha256": "94c70a8bc08b2f896ef319e1189ed7d9db9301ae7c25f850758fe76556ed38ad"
+  },
+  "mosaic22/draft/dev_inputs.py": {
+    "bytes": 1353,
+    "sha256": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f"
+  },
+  "mosaic22/draft/graph.py": {
+    "bytes": 4359,
+    "sha256": "34ce61b83eed211d976fba3711b705c0f31301658e41fc4dd1d49fc151fc8627"
+  },
+  "mosaic22/draft/phase_budget.py": {
+    "bytes": 1051,
+    "sha256": "56edbd55c818df94dee77b98a0eb07ae6a24ea321e9e33d9469df24a99d28d7f"
+  },
+  "mosaic22/draft/power.py": {
+    "bytes": 3633,
+    "sha256": "2c3125f8d179e1a4f6116b6f7db2df807a19f667d58b586096b18fc891a6d8ed"
+  },
+  "mosaic22/draft/verify.py": {
+    "bytes": 5519,
+    "sha256": "53807b0433b7371d36e4f400296894651a024f1dee92d2f3554da77dc6e2f459"
+  },
+  "mosaic22/model/fast_route.py": {
+    "bytes": 3311,
+    "sha256": "d226e76347c5c1f63e6cd4dcb7b200d957bce33bcecfc97458f7a2079c6bf2d3"
+  },
+  "mosaic22/model/fused_experts.py": {
+    "bytes": 1902,
+    "sha256": "d7002008f400adfa7806d24107c691a58a686a78a9e0f9d61923132fc3228f96"
+  },
+  "mosaic22/model/runtime.py": {
+    "bytes": 3797,
+    "sha256": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d"
+  },
+  "mosaic22/model/smoke.py": {
+    "bytes": 3639,
+    "sha256": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f"
+  },
+  "mosaic22/model/target.py": {
+    "bytes": 1844,
+    "sha256": "81b13d8c63ec4673d600a30ba2363ed43e76f57b9b41098d018dbb900601ec98"
+  },
+  "mosaic22/model/worker.py": {
+    "bytes": 2980,
+    "sha256": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e"
+  },
+  "mosaic22/ops/guard.py": {
+    "bytes": 5980,
+    "sha256": "1f450927aa906a6f6670b052a77486e70175cf832ffcabbb76acf924b6a0f95b"
+  },
+  "mosaic22/ops/process_job.py": {
+    "bytes": 3993,
+    "sha256": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667"
+  },
+  "mosaic22/ops/queue_runner.py": {
+    "bytes": 19866,
+    "sha256": "fc38644d20e8274351f2c8e72beb5f9157fbc6deca59abade5d1d3a52cb821b4"
+  },
+  "mosaic22/profile/fused_qmv.cu": {
+    "bytes": 2045,
+    "sha256": "f7f826928a39c6320c55e656771c5dab2a17ab9867d31a69cd53bd719cff8336"
+  },
+  "mosaic22/profile/nvrtc_qmv.py": {
+    "bytes": 4323,
+    "sha256": "ab79c5beb2c6a171d574c437d9e796903a9a788c1d5372d97b0579b8cebfbc48"
+  },
+  "mosaic22/protocol.json": {
+    "bytes": 17795,
+    "sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d"
+  },
+  "profile.json": {
+    "bytes": 2896,
+    "sha256": "22d36be2d0563c570785e7613f2cd94848f89f9b0bc9e018348eabefc5092eff"
+  },
+  "proof.json": {
+    "bytes": 135,
+    "sha256": "5e08492fcc0771a1cd4369d329f16d39bbebf7cbbab4365a2933a08e3bd0f7d0"
+  }
+}

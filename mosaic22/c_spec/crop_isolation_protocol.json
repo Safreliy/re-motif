@@ -1,0 +1,46 @@
+{
+  "id": "D02-CROP-ISOLATION-01",
+  "status": "One bounded open mechanism diagnostic. H1 and D02 remain unchanged. No speed claim or EOS gate.",
+  "predecessor": {
+    "commit": "60a39d6",
+    "receipt_sha256": "f729f0a1ca3a8529c2e3d3f0a4d7d2756b181a651a105d2ecafc57e9ca11acab",
+    "decision": "Earlier state differences mix numerical block effects with crop. D02 speed remains stopped."
+  },
+  "input": {
+    "source": "P01",
+    "source_file_sha256": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042",
+    "prefix_tokens": 256,
+    "input_sha256": "a6b30ce62c117858f56813f38c051aafda3dc27b11eac2bc6ab30b59aaf5654d",
+    "frozen_greedy_ids": [17, 23, 198, 256, 220, 16, 18, 13, 49265],
+    "eos_ids": [248046, 248044]
+  },
+  "arms": {
+    "order": ["retain_anchor_B1", "retain_anchor_suffix_a", "retain_anchor_suffix_b", "retain_two_B1", "retain_two_suffix_a", "retain_two_suffix_b"],
+    "retained": [1, 2],
+    "offsets": [[1, 17], [257, 271]],
+    "suffix_rule": "Each suffix has two forced input IDs offset from the canonical correction modulo vocabulary. Both first suffix tokens differ from the frozen sequential correction. Record whether each differs from the block prediction as a separate observation.",
+    "continuation": "Teacher-force the same three canonical inputs beginning with the correction. Report actual greedy IDs and logits at each step. EOS is not tested."
+  },
+  "comparisons": {
+    "crop_reconstruction": "Before native crop, take independent CPU clones of the retained physical KV, conv window, recurrent entries and QSA visible pools/raw tail from the same block records. Record provisional QSA separately. After crop demand byte equality and matching count, dtype and shape for all visible/discrete states. Missing state is an error. Cross-check PLE ID and PLE conv separately from ordinary conv; compare both length counters.",
+    "suffix_influence": "Compare the two cropped arms at their retained boundary and three steps under identical input IDs. Require exact visible state and exact greedy IDs between the suffix alternatives for these bounded cases. Logit deltas and masked pools are reported separately.",
+    "block_vs_b1": "Separately compare the retained snapshot and post-crop observations against clean serial B1 at the same positions. Report deltas and IDs. Failure here cannot by itself identify a crop discrepancy.",
+    "masked_qsa": "A block can fill a group that is not complete at the retained boundary. Its pre-crop provisional pool is recorded separately from all completed pools and the retained raw tail. Observe provisional pools at each subsequent step without using them as the crop equality gate."
+  },
+  "runtime_sha256": {
+    "runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "modeling_qwen4_moe.py": "6e0bac4c340c90ece8ecfceb5e7ce461266c76c5ea762546377bbf83dee0d9ce",
+    "cache_utils.py": "ecba41a19b244632e40e74569747deaa3128ea3ac16c1271dd07da6e0dfb6a2f"
+  },
+  "resource_envelope": {
+    "placement": "CUDA B1 with one live GPU cache. CPU clones only, per scenario. No additional downloads or weights.",
+    "startup_s": 120,
+    "case_s": 180,
+    "worker_soft_s": 150,
+    "series_s": 330,
+    "max_forwards": 35,
+    "host_free_min_bytes": 2147483648,
+    "expected_snapshot_max_bytes": 536870912,
+    "gate": "Open bounded diagnostic only after independent code review and operator seal. No follow-on or retries. Existing stop and watchdog rules apply."
+  }
+}

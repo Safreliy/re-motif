@@ -1,0 +1,32 @@
+{
+  "catalog_sha256": "27879013042e4fad14b57917995cc0481fc64b65b09175195d508f37548511cc",
+  "coverage": "19 prose and Spider metadata; 20 open audit manifests; 21 task catalogs, replay metadata and diagnostics references; 20 new timing prefixes",
+  "dedup": {
+    "peak_24char": 0.10526315789473684,
+    "peak_8token": 0.0,
+    "template_matches": 99,
+    "threshold": 0.65
+  },
+  "documents": "one exact case-sensitive value, no aliases",
+  "extracted": "first nonempty stripped line after optional opening Markdown fence (bare/sql/sqlite/text/python), stop at closing fence",
+  "missing": "coverage always separately, completed paired quality and strict operational success per planned pair",
+  "n_per_domain": {
+    "open": 3,
+    "sealed": 30
+  },
+  "open": {
+    "labels.jsonl": "b1066ea4319c000b30b8cc28dafaaa33f1f6bd94c284d059f3f47d90d7a6fbac",
+    "prompts.jsonl": "fa350b0e9c3ed9a6022cad7bb7a193a63c534a39e22ae4f6806effa4243d1bea",
+    "requests.jsonl": "389dfc7eba0e3321e07f81bae84c9f2a3bc90927e6513ed833e0d9c164b8e86c"
+  },
+  "order": "first n per domain, paired, no substitutions",
+  "primary": "strict per-domain response after stripping surrounding whitespace only",
+  "python": "printed base-10 integer exact text, no submitted code execution",
+  "scorer_sha256": "baa0ab27c46cbb3df78ae6caf6f3b715fce795abfd4caab3c1a7ca2ecd34a681",
+  "sealed": {
+    "labels.jsonl": "a3da21b469968cd6906a609c6fc98f9d07d839f0149d29f717b845dfd8119232",
+    "prompts.jsonl": "c375b091610ef41d636f240745b84c892e58c2d37a84009182cbf91306824add",
+    "requests.jsonl": "f4f6c6d55f3004d298f4a2404220425144d3f6504b7579727ddda5ae9292edad"
+  },
+  "sql": "one SELECT, required order and multiplicity, exact SQLite result lists on both databases, numeric equality, no tolerance"
+}

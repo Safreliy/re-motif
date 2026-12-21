@@ -1,0 +1,16 @@
+{
+  "decision": "GO",
+  "conductor_notice": 14170,
+  "independent_L0_notice": 14202,
+  "tile_terminal_sha256": "344e3d2b47ea9d2de492663d4e0cab14e55834fac8ee7b6ca4809f41be60f0fd",
+  "l0_pilot_terminal_sha256": "53dcc068047e51259f3a0c0c3f3ccd11413cc9ce2cfd47b260860c6f450e92ed",
+  "layer": 20,
+  "scope": "Same 768 shapes, distinct layer parameters and repair digests. Cross-layer ETA is planning only.",
+  "l0_startup_wall_s": 124.625,
+  "l0_max_case_wall_s": 20.968000000008033,
+  "l0_max_cuda_reserved_bytes": 14799601664,
+  "startup_budget_s": 300,
+  "case_timeout_s": 180,
+  "series_s": 900,
+  "required_review": "independent exact seal before any launch"
+}

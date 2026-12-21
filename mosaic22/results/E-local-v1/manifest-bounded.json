@@ -1,0 +1,51 @@
+{
+  "command": [
+    "D:/MosaicXI/env/Scripts/python.exe",
+    "-IB",
+    "-u",
+    "E:/MosaicXXII/E-local-v1/mosaic22/external/worker.py",
+    "--root",
+    "E:/MosaicXXII",
+    "--inputs",
+    "E:/MosaicXXII/S-open-v3/open",
+    "--binding",
+    "E:/MosaicXXII/E-local-v1/profile.json",
+    "--binding-sha256",
+    "4c421af6ca31f1327ca59437916e97cec8b922e24847546fc9cc171937f1ccec",
+    "--wheel",
+    "E:/MosaicXXII/E-local-v1/wheel/gguf-0.19.0-py3-none-any.whl",
+    "--pilot",
+    "E:/MosaicXXII/E-local-v1/mosaic22/external/pilot.json",
+    "--pilot-sha256",
+    "8d72ec1ffaa7c091341a918363cbd9694a088c716f778cebbb47116c02f18792",
+    "--pilot-dir",
+    "E:/MosaicXXII/E-local-v1/sources",
+    "--dev",
+    "E:/MosaicXXII/E-local-v1/mosaic22/draft/dev.json",
+    "--dev-sha256",
+    "94c70a8bc08b2f896ef319e1189ed7d9db9301ae7c25f850758fe76556ed38ad",
+    "--case-id",
+    "E/local01"
+  ],
+  "mode": "fixed",
+  "package_id": "E-local-v1-bounded",
+  "planned_tasks": 1,
+  "profile_sha256": "4c421af6ca31f1327ca59437916e97cec8b922e24847546fc9cc171937f1ccec",
+  "proof": "E-local-v1/audit.json",
+  "proof_sha256": "ac5ac676a751ae7ec92906b2491c3a8fea79fd6f73ece8499a394c226e5ca8e3",
+  "protocol": "E-local-v1/mosaic22/protocol.json",
+  "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+  "require_match": true,
+  "required_tokens": 189,
+  "series_s": 1200,
+  "stage": "bounded",
+  "startup_s": 240,
+  "tasks": [
+    {
+      "case_id": "E/local01",
+      "input_sha256": "8d72ec1ffaa7c091341a918363cbd9694a088c716f778cebbb47116c02f18792",
+      "open": true
+    }
+  ],
+  "timeout_s": 600
+}

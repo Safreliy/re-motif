@@ -1,0 +1,662 @@
+{
+  "source_archive_sha256": "69061b45033f38bbef1b77664604a02dd4ef93dfb0197a063101f9509345a54e",
+  "group": "weights",
+  "batches": [
+    {
+      "utc": "2026-12-21T11:53:33.7552348Z",
+      "files": [
+        {
+          "path": "E:/MosaicXIX/model/model-00001-of-00033.safetensors",
+          "bytes": 1920045114,
+          "sha256": "590b39795890b183ec2611a98426cb940769ab4ed0ec99d37c1483dc93250554",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "590b39795890b183ec2611a98426cb940769ab4ed0ec99d37c1483dc93250554"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00002-of-00033.safetensors",
+          "bytes": 1920044992,
+          "sha256": "1b259768572b67f4d552398fd02d9392c6b97541473bcac720cdfd80357d8a0d",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "1b259768572b67f4d552398fd02d9392c6b97541473bcac720cdfd80357d8a0d"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00003-of-00033.safetensors",
+          "bytes": 1920044992,
+          "sha256": "7232efe5ad1b509f5395b4161fb53de238432e35c72b0e97ff441ccac0840053",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "7232efe5ad1b509f5395b4161fb53de238432e35c72b0e97ff441ccac0840053"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00004-of-00033.safetensors",
+          "bytes": 1920044992,
+          "sha256": "4edb8b804706f1c2c079846688cdeb317cbd71517e5f66626a48f4e31899f3ca",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "4edb8b804706f1c2c079846688cdeb317cbd71517e5f66626a48f4e31899f3ca"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00005-of-00033.safetensors",
+          "bytes": 1920044992,
+          "sha256": "2f7cf2fbc45bb3a070e7a1fe06d351485a2ce24078a211986a6af3b68989aa1b",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "2f7cf2fbc45bb3a070e7a1fe06d351485a2ce24078a211986a6af3b68989aa1b"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00006-of-00033.safetensors",
+          "bytes": 1920044992,
+          "sha256": "65b02d642526b9c88498b226e6fe268ad28013e8885ed325847d1e49e758376d",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "65b02d642526b9c88498b226e6fe268ad28013e8885ed325847d1e49e758376d"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00007-of-00033.safetensors",
+          "bytes": 1920044992,
+          "sha256": "14c77631d60cf2bbcf18de77ed508943194b52a5653a3f1777d02fce7002f95f",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "14c77631d60cf2bbcf18de77ed508943194b52a5653a3f1777d02fce7002f95f"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00008-of-00033.safetensors",
+          "bytes": 1920044992,
+          "sha256": "0c1f67f91b7427f3302d025fb83e82e06664c39dec09d894b2ac0014b78611a3",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "0c1f67f91b7427f3302d025fb83e82e06664c39dec09d894b2ac0014b78611a3"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00009-of-00033.safetensors",
+          "bytes": 1920045000,
+          "sha256": "f4e6292823969e6255073f9d4512ee1b9730ccf5514c1bbafc4beab2f39dbba6",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "f4e6292823969e6255073f9d4512ee1b9730ccf5514c1bbafc4beab2f39dbba6"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00010-of-00033.safetensors",
+          "bytes": 1920045000,
+          "sha256": "25bca5d4e2298594af8968bea60b4ca6031c2d7f97aafb47b41636114c349d8d",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "25bca5d4e2298594af8968bea60b4ca6031c2d7f97aafb47b41636114c349d8d"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    },
+    {
+      "utc": "2026-12-21T11:53:46.5854985Z",
+      "files": [
+        {
+          "path": "E:/MosaicXIX/model/model-00011-of-00033.safetensors",
+          "bytes": 1841239424,
+          "sha256": "dcf8a4a0de7b8ec037346419730efa457c6c9af816e0e1b7793c3e2f3612e3f8",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "dcf8a4a0de7b8ec037346419730efa457c6c9af816e0e1b7793c3e2f3612e3f8"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00012-of-00033.safetensors",
+          "bytes": 1880020064,
+          "sha256": "0fe1c383327a46b88fb6d5b575b625a9bf25de4186c2944186655846d6c4eef0",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "0fe1c383327a46b88fb6d5b575b625a9bf25de4186c2944186655846d6c4eef0"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00013-of-00033.safetensors",
+          "bytes": 1611445048,
+          "sha256": "1ccd75d58b0acbbcd293bf880ff22cd9410a2af8ae8cd0c3d7e506f57b085d8c",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "1ccd75d58b0acbbcd293bf880ff22cd9410a2af8ae8cd0c3d7e506f57b085d8c"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00014-of-00033.safetensors",
+          "bytes": 1611445048,
+          "sha256": "7fedd361d91743099116970af1618aed011337eab391bc9ea4910cb3a485fee5",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "7fedd361d91743099116970af1618aed011337eab391bc9ea4910cb3a485fee5"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00015-of-00033.safetensors",
+          "bytes": 1611445048,
+          "sha256": "1f701e139138ea97f8d78224f15a4238906cc8bdff7a636cf98e41159eabe6cb",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "1f701e139138ea97f8d78224f15a4238906cc8bdff7a636cf98e41159eabe6cb"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00016-of-00033.safetensors",
+          "bytes": 1611446584,
+          "sha256": "994f5895c63e83e04094fe0d1de00d1952c5d9fcf1ed6a0aa8e2456e54868027",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "994f5895c63e83e04094fe0d1de00d1952c5d9fcf1ed6a0aa8e2456e54868027"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00017-of-00033.safetensors",
+          "bytes": 1611513792,
+          "sha256": "e18e5f4039ec4a64fa876679544cddde10a9391a229a42c3f49b73f7e825d5cf",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "e18e5f4039ec4a64fa876679544cddde10a9391a229a42c3f49b73f7e825d5cf"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00018-of-00033.safetensors",
+          "bytes": 1611448120,
+          "sha256": "c8064280afc7f6f5db62a0b440fab295143bbb733206c70c0fdcc9ba03f34d25",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "c8064280afc7f6f5db62a0b440fab295143bbb733206c70c0fdcc9ba03f34d25"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00019-of-00033.safetensors",
+          "bytes": 1628225560,
+          "sha256": "2638b74dec33c509cc40747582221690321afc7a137ad73e23e6b603033745da",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "2638b74dec33c509cc40747582221690321afc7a137ad73e23e6b603033745da"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00020-of-00033.safetensors",
+          "bytes": 1613611120,
+          "sha256": "a7a852d73d7f667ec5dc8134e905aefc481bcaf37c59be99cc637cd76f5a1274",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "a7a852d73d7f667ec5dc8134e905aefc481bcaf37c59be99cc637cd76f5a1274"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    },
+    {
+      "utc": "2026-12-21T11:53:58.7605846Z",
+      "files": [
+        {
+          "path": "E:/MosaicXIX/model/model-00021-of-00033.safetensors",
+          "bytes": 1615642608,
+          "sha256": "b274bbd769a5336ae1d0349429d559f5d3856359be3bded0ae24b6801f055fb2",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "b274bbd769a5336ae1d0349429d559f5d3856359be3bded0ae24b6801f055fb2"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00022-of-00033.safetensors",
+          "bytes": 1611448120,
+          "sha256": "4688193b50b7c161d9eec8c54517f7daa780efce5e55b6d91b2943bc430de7f4",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "4688193b50b7c161d9eec8c54517f7daa780efce5e55b6d91b2943bc430de7f4"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00023-of-00033.safetensors",
+          "bytes": 1611464648,
+          "sha256": "c0b41f8fdcea2908d02fb919d16251b13c7a8cb8e9ed0b474a5ec5dcf855f596",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "c0b41f8fdcea2908d02fb919d16251b13c7a8cb8e9ed0b474a5ec5dcf855f596"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00024-of-00033.safetensors",
+          "bytes": 1611448120,
+          "sha256": "0f751896eeb14d9a1d2b1d5e06d5bcff6286ac2dd9c42c6f19a53184c0d1b1ab",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "0f751896eeb14d9a1d2b1d5e06d5bcff6286ac2dd9c42c6f19a53184c0d1b1ab"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00025-of-00033.safetensors",
+          "bytes": 1612496832,
+          "sha256": "1fcc83952a05816836530bce4eb7157a4205b88bb6f98a115b2b92c5ace8c9b9",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "1fcc83952a05816836530bce4eb7157a4205b88bb6f98a115b2b92c5ace8c9b9"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00026-of-00033.safetensors",
+          "bytes": 1611448120,
+          "sha256": "eea002917b42fc5943672758014f188b0367834ae89e05c25703580045292891",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "eea002917b42fc5943672758014f188b0367834ae89e05c25703580045292891"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00027-of-00033.safetensors",
+          "bytes": 1682752024,
+          "sha256": "99c8abd88da7007b948b3f247c7376b1fb57caf6cb2c6a47ccb68589f5820180",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "99c8abd88da7007b948b3f247c7376b1fb57caf6cb2c6a47ccb68589f5820180"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00028-of-00033.safetensors",
+          "bytes": 1613545432,
+          "sha256": "90df3470c7652c5e9afd5a9b31df9dc249fd0d5e08314d50fde5f8bda69f81f5",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "90df3470c7652c5e9afd5a9b31df9dc249fd0d5e08314d50fde5f8bda69f81f5"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00029-of-00033.safetensors",
+          "bytes": 1611513808,
+          "sha256": "fb4b395a1b844972323c5d23963643b5a014373f0ed5ebe0f958e6bfdd0900f5",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "fb4b395a1b844972323c5d23963643b5a014373f0ed5ebe0f958e6bfdd0900f5"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00030-of-00033.safetensors",
+          "bytes": 1611464648,
+          "sha256": "056888b2ef57e7e69a7ca0af343189f766272c7984835fb486ba40edae4ffe92",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "056888b2ef57e7e69a7ca0af343189f766272c7984835fb486ba40edae4ffe92"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    },
+    {
+      "utc": "2026-12-21T11:54:05.3525061Z",
+      "files": [
+        {
+          "path": "E:/MosaicXIX/model/model-00031-of-00033.safetensors",
+          "bytes": 2380878184,
+          "sha256": "24af2a2940a18bda08409d2be50d53778b8ddacc9d11d403b0a95441a05e6f8d",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "24af2a2940a18bda08409d2be50d53778b8ddacc9d11d403b0a95441a05e6f8d"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00032-of-00033.safetensors",
+          "bytes": 3983573400,
+          "sha256": "3673dc5c3af753b83c52a1e654b7c5fd2337f9d8d43b5d90b406050f73293c6e",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "3673dc5c3af753b83c52a1e654b7c5fd2337f9d8d43b5d90b406050f73293c6e"
+        },
+        {
+          "path": "E:/MosaicXIX/model/model-00033-of-00033.safetensors",
+          "bytes": 1775814456,
+          "sha256": "59865f32c67e822cb00fec3e8ba42fc2c5e151618d2d912c725619882c13ff58",
+          "state": "match",
+          "role": "teacher_shard",
+          "expected_sha256": "59865f32c67e822cb00fec3e8ba42fc2c5e151618d2d912c725619882c13ff58"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L24.pt",
+          "bytes": 379989,
+          "sha256": "ec7417199dc5060d51186357b1addf256afcd25f73d65d1fef7eec2f34756ba7",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "ec7417199dc5060d51186357b1addf256afcd25f73d65d1fef7eec2f34756ba7"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L25.pt",
+          "bytes": 379989,
+          "sha256": "e10e35a1bc1cc81f8698515382e48fc3f24f13fcc23142e3db5ad24d6f360d90",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "e10e35a1bc1cc81f8698515382e48fc3f24f13fcc23142e3db5ad24d6f360d90"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L26.pt",
+          "bytes": 379989,
+          "sha256": "5f986951eb95e5d9297188425be37a86a9015c915905c0b74bd7ea1f5297c697",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "5f986951eb95e5d9297188425be37a86a9015c915905c0b74bd7ea1f5297c697"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L27.pt",
+          "bytes": 379989,
+          "sha256": "ad37776f8e5d98fcea7a426834276a6b38497ee54b002fee9403c720df0b2c16",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "ad37776f8e5d98fcea7a426834276a6b38497ee54b002fee9403c720df0b2c16"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L28.pt",
+          "bytes": 379989,
+          "sha256": "0d8a362a29cce1832283eae57872f54b5fd7d99cd13d4af3e5062da261a30780",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "0d8a362a29cce1832283eae57872f54b5fd7d99cd13d4af3e5062da261a30780"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L29.pt",
+          "bytes": 379989,
+          "sha256": "e871d51f79680f38d56d662bad6018385d8886931cb45c56eafc522ac3b918fe",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "e871d51f79680f38d56d662bad6018385d8886931cb45c56eafc522ac3b918fe"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L30.pt",
+          "bytes": 379989,
+          "sha256": "c28a3fa450c9e84fb8bfb69e5fe580bdfb75302de77568fdf3fd067ef719d1a5",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "c28a3fa450c9e84fb8bfb69e5fe580bdfb75302de77568fdf3fd067ef719d1a5"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    },
+    {
+      "utc": "2026-12-21T11:54:06.1298284Z",
+      "files": [
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L31.pt",
+          "bytes": 379989,
+          "sha256": "69e0fecfbaea7898cd8976e9032b7ab16d00508c077023fb03374483a3c3c321",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "69e0fecfbaea7898cd8976e9032b7ab16d00508c077023fb03374483a3c3c321"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L32.pt",
+          "bytes": 379989,
+          "sha256": "24ff8d9ee9f12ee69a88832799beb8a2bccc857c45f91003ffa34a04a46cfe42",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "24ff8d9ee9f12ee69a88832799beb8a2bccc857c45f91003ffa34a04a46cfe42"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L33.pt",
+          "bytes": 379989,
+          "sha256": "9da7d1a232c292720d128e46ad8c84cf8bb5ba5862320fb686faf05024b409ec",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "9da7d1a232c292720d128e46ad8c84cf8bb5ba5862320fb686faf05024b409ec"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L34.pt",
+          "bytes": 379989,
+          "sha256": "6c4d8267b032f4910954a67d6bc02f69ddbcf170a41dbba8789928edec602211",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "6c4d8267b032f4910954a67d6bc02f69ddbcf170a41dbba8789928edec602211"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L35.pt",
+          "bytes": 379989,
+          "sha256": "0c5ffd21435f49cae65139bbdec2c99eecfbb29723a6a78d3ef9165ed0cc71f7",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "0c5ffd21435f49cae65139bbdec2c99eecfbb29723a6a78d3ef9165ed0cc71f7"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L36.pt",
+          "bytes": 379989,
+          "sha256": "4a5ec335e3bcff39d62812f3a0d30b4c1f2da44bc196507e959fb9754b400775",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "4a5ec335e3bcff39d62812f3a0d30b4c1f2da44bc196507e959fb9754b400775"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L37.pt",
+          "bytes": 379989,
+          "sha256": "c6bddc3db24be90dc22801d53ddac584a3d05a49667fa1d4279e28e8f99c6db4",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "c6bddc3db24be90dc22801d53ddac584a3d05a49667fa1d4279e28e8f99c6db4"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L38.pt",
+          "bytes": 379989,
+          "sha256": "4b1d917896df9d80877fe6eb26bda19a653418db9c5bdc324247ea8ba7c05d38",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "4b1d917896df9d80877fe6eb26bda19a653418db9c5bdc324247ea8ba7c05d38"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_dd5_joint16_shared_2001_L39.pt",
+          "bytes": 379989,
+          "sha256": "d029d267fb04edeaad4b5fc89b03d55948b9b5441767ce58a1f13d959a1dfaf5",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "d029d267fb04edeaad4b5fc89b03d55948b9b5441767ce58a1f13d959a1dfaf5"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L02.pt",
+          "bytes": 380653,
+          "sha256": "0adca7fca595bc8cda87df8b467ecb4af66ff78430dfd8ab33b5b0f988d8175e",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "0adca7fca595bc8cda87df8b467ecb4af66ff78430dfd8ab33b5b0f988d8175e"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    },
+    {
+      "utc": "2026-12-21T11:54:06.9769709Z",
+      "files": [
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L03.pt",
+          "bytes": 380653,
+          "sha256": "f0d6b103de2172a1eadb55641834fd307a6982bcdfb8413c54a63a6063b44c40",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "f0d6b103de2172a1eadb55641834fd307a6982bcdfb8413c54a63a6063b44c40"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L09.pt",
+          "bytes": 380653,
+          "sha256": "531b4ff46141a2d30122644f9dbd89f9381d7b7ffb21e1286963121fe6e6fb94",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "531b4ff46141a2d30122644f9dbd89f9381d7b7ffb21e1286963121fe6e6fb94"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L11.pt",
+          "bytes": 380653,
+          "sha256": "fca81ec4a0d55bc1f5a5650fcf4757edb1229cfadafc86f86f18f45a71613a05",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "fca81ec4a0d55bc1f5a5650fcf4757edb1229cfadafc86f86f18f45a71613a05"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L12.pt",
+          "bytes": 380653,
+          "sha256": "27cabb77ede8a735c6ba11b23bb323cba264062b23f06a67ece64da261c5e4cf",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "27cabb77ede8a735c6ba11b23bb323cba264062b23f06a67ece64da261c5e4cf"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L13.pt",
+          "bytes": 380653,
+          "sha256": "257fd217679c98ce1dcdf32f148b9e7ffc7317c347ffdd37c4337beffef96560",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "257fd217679c98ce1dcdf32f148b9e7ffc7317c347ffdd37c4337beffef96560"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L17.pt",
+          "bytes": 380653,
+          "sha256": "7beda4457a6ba6f1c8d762235a6465e63155fe816d726827250cc68f2312fbc4",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "7beda4457a6ba6f1c8d762235a6465e63155fe816d726827250cc68f2312fbc4"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L19.pt",
+          "bytes": 380653,
+          "sha256": "6847b4a70d8aa145a31cab4abed0f7b17b6ced47ad9843ae97b25eda457c16aa",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "6847b4a70d8aa145a31cab4abed0f7b17b6ced47ad9843ae97b25eda457c16aa"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L22.pt",
+          "bytes": 380653,
+          "sha256": "ab1937c88b1696c7e921fc067f9f39f83c96da4641fbcf9cc6f2b91ca631f4a7",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "ab1937c88b1696c7e921fc067f9f39f83c96da4641fbcf9cc6f2b91ca631f4a7"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_depth30_shared_2001_L23.pt",
+          "bytes": 380653,
+          "sha256": "3c0aa7b2ea88b474e1be10fe5c7585ce93816fe3983f1a2a6a994b85f24f6ea6",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "3c0aa7b2ea88b474e1be10fe5c7585ce93816fe3983f1a2a6a994b85f24f6ea6"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_keep30_shared_2001_L20.pt",
+          "bytes": 380641,
+          "sha256": "2ec82a9cf6f0ae1bdfbef6eb3b832b696d6b44cf63c591239b4358ed58c669f0",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "2ec82a9cf6f0ae1bdfbef6eb3b832b696d6b44cf63c591239b4358ed58c669f0"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    },
+    {
+      "utc": "2026-12-21T11:54:07.7171398Z",
+      "files": [
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L00.pt",
+          "bytes": 380677,
+          "sha256": "d66ee14ca2d7545d1a659f8493c9eb469820ed28db9e9071c830c47f100698ce",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "d66ee14ca2d7545d1a659f8493c9eb469820ed28db9e9071c830c47f100698ce"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L01.pt",
+          "bytes": 380677,
+          "sha256": "3ab89b1d565404d79acff2a98da28a30f777a6216719e3922fe61189967710cf",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "3ab89b1d565404d79acff2a98da28a30f777a6216719e3922fe61189967710cf"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L04.pt",
+          "bytes": 380677,
+          "sha256": "0272d33ffff5e2f2a33bf6ae167401453b7c6d55733dc2afdd6189c9e5e3d5da",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "0272d33ffff5e2f2a33bf6ae167401453b7c6d55733dc2afdd6189c9e5e3d5da"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L05.pt",
+          "bytes": 380677,
+          "sha256": "b6a49b9fb7d84dd4be4e570bf14b2c282dd54a82cdf89fae0b9ac52f304b816b",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "b6a49b9fb7d84dd4be4e570bf14b2c282dd54a82cdf89fae0b9ac52f304b816b"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L06.pt",
+          "bytes": 380677,
+          "sha256": "5e504a754ba43da17621192b2d8c42e07d0be2253f8d91fa82deb036a8f80d43",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "5e504a754ba43da17621192b2d8c42e07d0be2253f8d91fa82deb036a8f80d43"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L07.pt",
+          "bytes": 380677,
+          "sha256": "0d109bea4783fc2f4faf50b9343a4d411e401495b4912139e793c3360d67b703",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "0d109bea4783fc2f4faf50b9343a4d411e401495b4912139e793c3360d67b703"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L08.pt",
+          "bytes": 380677,
+          "sha256": "744ee1c39db0641da59e34357330e3d36eabcbd24a0a327ae757a49d8f6459ea",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "744ee1c39db0641da59e34357330e3d36eabcbd24a0a327ae757a49d8f6459ea"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L10.pt",
+          "bytes": 380677,
+          "sha256": "651a4e0a007b9bc6897fbf8f971e9a61c1a9e244bc23052b3e65717b9be6a2bb",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "651a4e0a007b9bc6897fbf8f971e9a61c1a9e244bc23052b3e65717b9be6a2bb"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L14.pt",
+          "bytes": 380677,
+          "sha256": "51ae6702913167d463bb825c041650dc0a61e054d7e4d9e72c211d89ee7ba339",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "51ae6702913167d463bb825c041650dc0a61e054d7e4d9e72c211d89ee7ba339"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L15.pt",
+          "bytes": 380677,
+          "sha256": "224091c1d905b7a7fa08e4cb0196b761372bf16ba37328544f8754e47a43c219",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "224091c1d905b7a7fa08e4cb0196b761372bf16ba37328544f8754e47a43c219"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    },
+    {
+      "utc": "2026-12-21T11:54:08.5539162Z",
+      "files": [
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L16.pt",
+          "bytes": 380677,
+          "sha256": "05e4b1192f8da453bad81a1616e519135c2fdb6af97ca1ee146782bd120fb4bc",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "05e4b1192f8da453bad81a1616e519135c2fdb6af97ca1ee146782bd120fb4bc"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L18.pt",
+          "bytes": 380677,
+          "sha256": "ad0238facf1ee84bade9c9516fabdc03c02093b1b6139c114dcd19dd25ffd0fe",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "ad0238facf1ee84bade9c9516fabdc03c02093b1b6139c114dcd19dd25ffd0fe"
+        },
+        {
+          "path": "E:/MosaicXX/runs/a_protect30_shared_2001_L21.pt",
+          "bytes": 380677,
+          "sha256": "6366278c5f5981163bb51d49752ec9fa4f1b04cffad1eb2bee39a15cfe61fe15",
+          "state": "match",
+          "role": "bank",
+          "expected_sha256": "6366278c5f5981163bb51d49752ec9fa4f1b04cffad1eb2bee39a15cfe61fe15"
+        }
+      ],
+      "python": "3.12.7",
+      "transformers": "transformers-5.27.1.dist-info",
+      "torch": "torch-2.11.0+cu128.dist-info",
+      "chat_template": []
+    }
+  ]
+}

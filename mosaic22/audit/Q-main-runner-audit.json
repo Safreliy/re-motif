@@ -1,0 +1,59 @@
+{
+  "board": 5807,
+  "decision": "PASS generation runner fixture and sizing only",
+  "scope": "M-Q generation. Operator preflight and final package seal separately required. No reference release.",
+  "planner_revision": "2e01d60",
+  "operator_revision": "11982bc",
+  "joint_sizing_sha256": "39584cfa991fa28c0677cf8efe0b71048cfc8e6be9f22989f84384af269435a4",
+  "files": {
+    "mosaic22/protocol.json": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+    "mosaic22/draft/verify.py": "53807b0433b7371d36e4f400296894651a024f1dee92d2f3554da77dc6e2f459",
+    "mosaic22/c_spec/worker.py": "9917a6cfaa6c390a5c0b8c48fab0d2a77ce420a01de6522ab13fa4a592d5c9cc",
+    "mosaic22/external/e02_main.py": "fd8b4bedfc5dacb5724bc5a670bd56f07783d06524ec65a07f61f585986ef4f3",
+    "mosaic22/external/e02_admission.py": "195defac58074f349e4554194af4e8028234eb64a2a58550cc813c9399889952",
+    "mosaic22/q_open/main_plan.py": "4265d883391307e224fee5e60532286905e8ac02e4b65f050344a07dcb179167",
+    "mosaic22/q_open/main_worker.py": "d3049d9a8965899a27690472db9e95222c3acf83193f6844d6204a9360819e0a",
+    "mosaic22/q_open/main_admission.py": "9cab543f22c91b851abe7bcf67d6c043d0cfa70df8e67c52436e6e0722ba427f",
+    "mosaic22/model/runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "mosaic22/model/smoke.py": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f",
+    "mosaic22/model/worker.py": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e",
+    "mosaic22/model/target.py": "81b13d8c63ec4673d600a30ba2363ed43e76f57b9b41098d018dbb900601ec98",
+    "mosaic22/q_open/joint-sizing-open.json": "39584cfa991fa28c0677cf8efe0b71048cfc8e6be9f22989f84384af269435a4",
+    "mosaic22/q_open/generation-sizing-open.json": "bd8f2e8d182ec083bec955ef5590888ecd0348ffad83866ab8feb10ffbe7409f",
+    "mosaic22/ops/guard.py": "73e061d686665f04ff553d0e6cb116371fcc60508b9c95d889c25fbc292b5491",
+    "mosaic22/ops/queue_runner.py": "4308bb8ba2878d7c828cd5bd4940a0b2a17f738069574b53b3688ae2e615d4a9",
+    "mosaic22/ops/process_job.py": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667"
+  },
+  "run_chain_sha256": "be1f6ef719636955888b537560dcf78467bcaf0649f4ff7a9965fb0929e74a22",
+  "fixture_sha256": "f5eac122f84c706bea9e4f6dc0f79a40d80ec409035d930419d7c5850cb69d09",
+  "verification": {
+    "ops_and_planner_tests": 23,
+    "independent_tests": 6,
+    "open_priors": 12,
+    "synthetic_generation": 180,
+    "synthetic_reference": 180,
+    "sealed_inputs_read": 0,
+    "isolated_imports": true,
+    "postchecks": [
+      "receipt substitution",
+      "reference combined SHA at dispatch and resume",
+      "NO_NEW_TASKS",
+      "expired watchdog",
+      "phase mixing",
+      "resume after saved task",
+      "sticky stop after two timeouts in ten",
+      "one timeout marked incomplete"
+    ]
+  },
+  "families_per_domain": 30,
+  "budgets_s": [
+    8400,
+    3600
+  ],
+  "forecast_s": [
+    2881.995308000114,
+    2134.753544124087
+  ],
+  "stress_generation_s": 10157.219428447617,
+  "caveat": "Main queue incomplete after a single timeout is a valid terminal state. 2e01d60 main_replay.collect and main_plan.release_labels refuse it. Before reference release require six frozen terminal censuses and separate permission. Preserve incomplete statuses and missing pairs. Never rerun based on outcomes."
+}

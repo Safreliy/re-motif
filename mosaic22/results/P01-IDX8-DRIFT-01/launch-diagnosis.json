@@ -1,0 +1,9 @@
+{
+  "scope": "package startup",
+  "chain_index": 2,
+  "reason_code": "missing_packaged_dependency",
+  "exception": "ModuleNotFoundError: No module named 'mosaic22.c_spec.boundary'",
+  "received_ready": false,
+  "completed_cases": 0,
+  "retry_issued": false
+}

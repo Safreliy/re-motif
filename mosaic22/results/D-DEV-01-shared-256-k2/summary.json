@@ -1,0 +1,20 @@
+{
+  "case": "D-DEV-01-shared-256-k2",
+  "case_sha256": "389932207890318b6e97c224932ed098bbf71f57bc19287a3c7657cf8ef42ef4",
+  "measured_context": 256,
+  "decoded_tokens": 8,
+  "proposals": 13,
+  "accepted": 0,
+  "token_match": true,
+  "reference_tps": 2.7390670566348843,
+  "candidate_tps": 1.367133802615067,
+  "paired_speed_gain": -0.5008761106072823,
+  "reference_ttft_s": 1.0752591999917058,
+  "candidate_ttft_s": 0.7980311999999685,
+  "measured_prepare_and_verify_s_per_block": 0.45322708571204984,
+  "optimistic_break_even_tokens_per_verify": 1.241419379648511,
+  "wall_s": 18.562000000005355,
+  "rollback_s": 2.6789774999924703,
+  "terminal_reason": "D per-arm projection [47.806499200101825, 94.42456560004211] exceeds the 85s limit",
+  "scope": "Single bounded open prefix; no CI. Optimistic break-even excludes rollback and tail."
+}

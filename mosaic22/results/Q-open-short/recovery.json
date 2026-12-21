@@ -1,0 +1,350 @@
+{
+  "utc": "2026-12-21T13:39:43.6198522Z",
+  "manifest_sha256": "0912bf2209dbeb14755119c5fe6c8510cc09a53cd8de72af1bef17d91b1d3d17",
+  "chain": {
+    "chain_sha256": "0912bf2209dbeb14755119c5fe6c8510cc09a53cd8de72af1bef17d91b1d3d17",
+    "current": null,
+    "deadline": 1797866848.4133775,
+    "finished_utc": "2026-12-21T13:33:25.703787+00:00",
+    "pid": 2856,
+    "results": [
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:28:35.297605+00:00",
+        "package_id": "Q-open-shared2001-sql-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:27:28.415378+00:00",
+        "status": "complete",
+        "terminal_sha256": "79a74c04e58a8b80f5c00ea98f0606224ef834cf109393d62eccc85e5add45c8"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:29:34.901306+00:00",
+        "package_id": "Q-open-dp6-sql-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:28:35.299154+00:00",
+        "status": "complete",
+        "terminal_sha256": "dab35507fe5e06d03faf18e37269a99fa0ece92b323028aec24c600f3a8eedad"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:30:31.538552+00:00",
+        "package_id": "Q-open-dp6-python-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:29:34.902307+00:00",
+        "status": "complete",
+        "terminal_sha256": "5be7c1d2d4300ad463ab499f4983cd8865bea10c3a62ff79ab714f92f590d431"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:31:30.214658+00:00",
+        "package_id": "Q-open-shared2001-python-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:30:31.539552+00:00",
+        "status": "complete",
+        "terminal_sha256": "d566fef042c29384f3a4d9daf9054bdce5967a10725d1316089945fbd7eab2ec"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:32:28.617247+00:00",
+        "package_id": "Q-open-shared2001-documents-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:31:30.215659+00:00",
+        "status": "complete",
+        "terminal_sha256": "999baa86c611ba737d1a8a9a5658e6c1d3efc751ab82cc3da8dda404d5ba5408"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:33:25.702784+00:00",
+        "package_id": "Q-open-dp6-documents-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:32:28.618244+00:00",
+        "status": "complete",
+        "terminal_sha256": "59dde8d35341dc2dfd1f2656e7f970bac30c57694c81ae3d0adf3f4bdd6614ed"
+      }
+    ],
+    "started_utc": "2026-12-21T13:27:28.413377+00:00",
+    "status": "finished"
+  },
+  "launcher": {
+    "pid": 31700,
+    "created_utc": "2026-12-21T13:27:28.2017130Z",
+    "deployment": "Open-CHAIN-04",
+    "review_sha256": "59ead32370da1faa9be8277277be3fbd39310699645eaa531a424644a35e5792"
+  },
+  "lock": "readable_exclusive_at_probe",
+  "live": [],
+  "packages": [
+    {
+      "package_id": "Q-open-shared2001-sql-short",
+      "manifest_sha256": "d537bfb12d02706da30e1d4941f63da9a7208d733d20a829f4bc383f2c0232bd",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-shared2001-sql-short",
+          "phase_bind": null,
+          "plan_sha256": "d537bfb12d02706da30e1d4941f63da9a7208d733d20a829f4bc383f2c0232bd",
+          "profile_sha256": "8a1989f849d7be71d6cfe2afacbe969e63ba03f10ac2a157e7f50f7d1178b6ee",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "7eb3c01ecff5976cdbc7c2514d6c571efdc16c74a6fadb47fa5daed93cd070cf"
+          ],
+          "require_match": false,
+          "required_tokens": 128,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:28:35.283572+00:00"
+        },
+        "owner": {
+          "deadline": 1797860548.471493,
+          "pid": 30756,
+          "plan_sha256": "d537bfb12d02706da30e1d4941f63da9a7208d733d20a829f4bc383f2c0232bd",
+          "utc": "2026-12-21T13:27:28.471493+00:00"
+        },
+        "worker": {
+          "pid": 12692,
+          "startup_wall_s": 61.625,
+          "utc": "2026-12-21T13:28:30.093151+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "7eb3c01ecff5976cdbc7c2514d6c571efdc16c74a6fadb47fa5daed93cd070cf",
+          "case_id": "open-sql-01",
+          "stop": "pilot_cap",
+          "tokens": 8
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-dp6-sql-short",
+      "manifest_sha256": "672b0a1e2fa345017212d5b47242007a1ef7610c042acfb8620dec83846fbe56",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-dp6-sql-short",
+          "phase_bind": null,
+          "plan_sha256": "672b0a1e2fa345017212d5b47242007a1ef7610c042acfb8620dec83846fbe56",
+          "profile_sha256": "201be99e2e91dd3970f6ee23463869e1b7388e244a9e58a3f82e5b085141aa75",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "a9f972878058df874db090af3cf61c917de9bbd44abef05dde0fe4036f97858d"
+          ],
+          "require_match": false,
+          "required_tokens": 128,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:29:34.887307+00:00"
+        },
+        "owner": {
+          "deadline": 1797860615.360604,
+          "pid": 29052,
+          "plan_sha256": "672b0a1e2fa345017212d5b47242007a1ef7610c042acfb8620dec83846fbe56",
+          "utc": "2026-12-21T13:28:35.360604+00:00"
+        },
+        "worker": {
+          "pid": 5204,
+          "startup_wall_s": 56.42200000000594,
+          "utc": "2026-12-21T13:29:31.788763+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "a9f972878058df874db090af3cf61c917de9bbd44abef05dde0fe4036f97858d",
+          "case_id": "open-sql-01",
+          "stop": "pilot_cap",
+          "tokens": 8
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-dp6-python-short",
+      "manifest_sha256": "4bb9f45bca92044a36851015b0aa19bc9d6157ffeb60fe478a4adaf87ad0aee3",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-dp6-python-short",
+          "phase_bind": null,
+          "plan_sha256": "4bb9f45bca92044a36851015b0aa19bc9d6157ffeb60fe478a4adaf87ad0aee3",
+          "profile_sha256": "ef83dbf4fc19c59a203ceb428a140acf09a5047670bcd73c0decbdbb0f2cc01b",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "67e484674f86dd47f03d991c6ab31b68665f9df20a63b46d712d49a908c667e9"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:30:31.526552+00:00"
+        },
+        "owner": {
+          "deadline": 1797860674.9652135,
+          "pid": 30968,
+          "plan_sha256": "4bb9f45bca92044a36851015b0aa19bc9d6157ffeb60fe478a4adaf87ad0aee3",
+          "utc": "2026-12-21T13:29:34.965213+00:00"
+        },
+        "worker": {
+          "pid": 30996,
+          "startup_wall_s": 55.48399999999674,
+          "utc": "2026-12-21T13:30:30.455856+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "67e484674f86dd47f03d991c6ab31b68665f9df20a63b46d712d49a908c667e9",
+          "case_id": "open-python-01",
+          "stop": "eos",
+          "tokens": 2
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-shared2001-python-short",
+      "manifest_sha256": "549902537cc89da5c357f17c590ddbef09b89e7fb5cad952e2dcdda1aee8d2a6",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-shared2001-python-short",
+          "phase_bind": null,
+          "plan_sha256": "549902537cc89da5c357f17c590ddbef09b89e7fb5cad952e2dcdda1aee8d2a6",
+          "profile_sha256": "bb50e11b74e95940abbeb1a6424f273ef0992c144e176907abb2361daf2677b4",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "aeca46a54952a934a41a7374907404b5fddaaf587a37c3bd87edd99d84f4979c"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:31:30.202653+00:00"
+        },
+        "owner": {
+          "deadline": 1797860731.6025524,
+          "pid": 14084,
+          "plan_sha256": "549902537cc89da5c357f17c590ddbef09b89e7fb5cad952e2dcdda1aee8d2a6",
+          "utc": "2026-12-21T13:30:31.602552+00:00"
+        },
+        "worker": {
+          "pid": 31160,
+          "startup_wall_s": 57.20299999999406,
+          "utc": "2026-12-21T13:31:28.814332+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "aeca46a54952a934a41a7374907404b5fddaaf587a37c3bd87edd99d84f4979c",
+          "case_id": "open-python-01",
+          "stop": "eos",
+          "tokens": 2
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-shared2001-documents-short",
+      "manifest_sha256": "639420273603df076863e6527d407a13ccbee2a1b7ae2039bebc706d5f5d77e3",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-shared2001-documents-short",
+          "phase_bind": null,
+          "plan_sha256": "639420273603df076863e6527d407a13ccbee2a1b7ae2039bebc706d5f5d77e3",
+          "profile_sha256": "0629c53c5e5841265783488799ab1e14dbd473d06c8eab2fc3f893176ee59ce4",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "70b5f7f3a19522e213aa433ee8cb59e10730ac412e4febb66547c210f0825e0b"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:32:28.605245+00:00"
+        },
+        "owner": {
+          "deadline": 1797860790.2758682,
+          "pid": 26916,
+          "plan_sha256": "639420273603df076863e6527d407a13ccbee2a1b7ae2039bebc706d5f5d77e3",
+          "utc": "2026-12-21T13:31:30.276868+00:00"
+        },
+        "worker": {
+          "pid": 7760,
+          "startup_wall_s": 56.655999999988126,
+          "utc": "2026-12-21T13:32:26.944131+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "70b5f7f3a19522e213aa433ee8cb59e10730ac412e4febb66547c210f0825e0b",
+          "case_id": "open-documents-01",
+          "stop": "eos",
+          "tokens": 3
+        }
+      ]
+    },
+    {
+      "package_id": "Q-open-dp6-documents-short",
+      "manifest_sha256": "7542d61734824a89df2d0f54656844ff612abbf4c3ebaac4981313a8a8d62dee",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "Q-open-dp6-documents-short",
+          "phase_bind": null,
+          "plan_sha256": "7542d61734824a89df2d0f54656844ff612abbf4c3ebaac4981313a8a8d62dee",
+          "profile_sha256": "bf2d0aa2aaec67231dcae2b731f638605e7a97bbe083a2e4b38bdd6e6da472ec",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "cdc5c6f4d65c6e695108a94ab3a1176d236531e6148be51fa0c37c7dcf3cfc3d"
+          ],
+          "require_match": false,
+          "required_tokens": 64,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:33:25.690784+00:00"
+        },
+        "owner": {
+          "deadline": 1797860848.679248,
+          "pid": 29520,
+          "plan_sha256": "7542d61734824a89df2d0f54656844ff612abbf4c3ebaac4981313a8a8d62dee",
+          "utc": "2026-12-21T13:32:28.679248+00:00"
+        },
+        "worker": {
+          "pid": 13796,
+          "startup_wall_s": 55.453000000008615,
+          "utc": "2026-12-21T13:33:24.124570+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "cdc5c6f4d65c6e695108a94ab3a1176d236531e6148be51fa0c37c7dcf3cfc3d",
+          "case_id": "open-documents-01",
+          "stop": "eos",
+          "tokens": 3
+        }
+      ]
+    }
+  ],
+  "gpu_sample": "1358, 14638, 0, 18.65"
+}

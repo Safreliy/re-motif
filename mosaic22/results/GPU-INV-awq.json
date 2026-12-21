@@ -1,0 +1,53 @@
+{
+  "repo": "MyBrainz/Qwen4-35B-A3B-AWQ-W4A16",
+  "commit": "b535083465a125b5a2d736a27a035a0f9f84672e",
+  "inspection_url": "https://huggingface.co/api/models/MyBrainz/Qwen4-35B-A3B-AWQ-W4A16?blobs=true",
+  "source_repo": "Qwen/Qwen4-35B-A3B",
+  "source_revision": "c06f0c19d9411aba77f8d5948f69ae825c7161cb",
+  "method": "GPTQModel 7.15.0 AWQ_TORCH / W4A16 GEMM, group 128, asymmetric routed experts",
+  "native_runtime_observed_by_author": "vLLM + Marlin on A100 40 GB with Engram CPU offload",
+  "weights_bytes": 65970060320,
+  "shards": [
+    {
+      "file": "model-00001-of-00008.safetensors",
+      "bytes": 2093748744,
+      "sha256": "2c6cf8b3fc81dfc7c88ef007f156da381c2e932d69b6e46b65d2419601750677"
+    },
+    {
+      "file": "model-00002-of-00008.safetensors",
+      "bytes": 40960917696,
+      "sha256": "853449348e109d3fb3638204eb4477f975941dfa4cbf6ba47bea7b5f5e8a6666"
+    },
+    {
+      "file": "model-00003-of-00008.safetensors",
+      "bytes": 3433141400,
+      "sha256": "862c27062bb16d43e865e06768c0f421eac8663c0a76602e58dca668bc14ff8d"
+    },
+    {
+      "file": "model-00004-of-00008.safetensors",
+      "bytes": 4001983776,
+      "sha256": "1a8e007c8b8a522d8dbd4feb88af1419c1e8c334159db83b2028803c89cb0b2d"
+    },
+    {
+      "file": "model-00005-of-00008.safetensors",
+      "bytes": 4002697936,
+      "sha256": "f7bf5eac12b1d91f6877ce317b5003a82c67ea91eabfa9af4e2a4a2ab5d178ed"
+    },
+    {
+      "file": "model-00006-of-00008.safetensors",
+      "bytes": 4002704480,
+      "sha256": "520b77f786e12ee1a415574c0b6d04d49375e484b4e62868f3adbbe0bd22b442"
+    },
+    {
+      "file": "model-00007-of-00008.safetensors",
+      "bytes": 4002704816,
+      "sha256": "8edbef17f1862968e5f8db5a1af3969676b2bfc06f6ac6eece8cda99152752f1"
+    },
+    {
+      "file": "model-00008-of-00008.safetensors",
+      "bytes": 3472161472,
+      "sha256": "34ac1fd2b44e268c88dfedab5ac9dfec33ec699342b914da6ff38374e9848a17"
+    }
+  ],
+  "decision": "not admitted on RTX 5070 Ti host; storage floor and tested stack"
+}

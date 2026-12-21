@@ -1,0 +1,103 @@
+{
+  "id": "XXII-D-C-DEV-01",
+  "split": "open development only",
+  "generation": {
+    "source_module": "mosaic22.draft.dev_inputs",
+    "add_special_tokens": false,
+    "eos_ids": [
+      248046,
+      248044
+    ],
+    "thinking": false,
+    "sampling": false,
+    "prefill_chunk": 256,
+    "fixed_decode_steps": 128,
+    "warmup_decode_steps": 4,
+    "real_eos_cap": 64,
+    "time_limit_seconds": 180,
+    "source_module_sha256": "fc1f01c65334556234f81b7cedb95d2727ee443c867f02d6dec83f070b2a141f"
+  },
+  "train": {
+    "families": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "sequence_cap": 128,
+    "bank_layers": [
+      0,
+      24
+    ],
+    "connector_width": 64,
+    "head_shortlist_teacher": 32,
+    "head_shortlist_dynamic": 128,
+    "head_shortlist_frequency": 128,
+    "seeds": {
+      "initialization": 2201,
+      "sample_order": 2201
+    },
+    "lr": 0.0003,
+    "optimizer": "AdamW",
+    "updates": [
+      16,
+      32,
+      64
+    ],
+    "checkpoint": "lowest family-macro top32 KL on validation, earliest exact tie",
+    "loss": "KL plus 0.1 times normalized hidden MSE"
+  },
+  "validation": {
+    "source": "historical distinct open XX dev",
+    "file": "data/dev.jsonl",
+    "source_sha256": "3d67e110237436f921a39f135633c7bef7f2103ba4e55f165d3de3cfcc6c77ff",
+    "rule": "first example by input order from each of python, sql and prose"
+  },
+  "pilot": {
+    "families": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "contexts": [
+      256,
+      2048,
+      8192
+    ],
+    "maximum_case_count_per_profile": 6,
+    "minimum_full_pilot_case_count": 3,
+    "short_probe_caps": [
+      3,
+      8
+    ],
+    "k": [
+      1,
+      2,
+      3,
+      4,
+      8
+    ],
+    "controls": [
+      "suffix",
+      "no_bank",
+      "private_copy",
+      "shared"
+    ],
+    "split_note": "Open synthetic routine sequences are stress inputs and may be easier than natural text; keep the confirmation sources fully separate.",
+    "independent_prompt_lock_sha256": "a3fab2d48fc99a5522b1b182bfb268296ea14b2c9267a3ec69f5b0df328afb6e",
+    "case_file_sha256": {
+      "P01": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042",
+      "P02": "c8dd08357f8f438f33fdd2d0d11002fb754582f6c8ebca44fe088e754886d26a",
+      "P03": "97b725a9cdf522d13016ac0e744ed4cc345e66aa64237fd188db5e43ec6a59e4",
+      "P04": "6edb34e2a3503c99f03f81f7afa1304203b9798c80ecd00cbf75e698689daee4",
+      "P05": "59cdbc78f60dff5dd93d467dfbc4b43cd04c7b5ec6f5f3e688ddadbf9dbf1cb8",
+      "P06": "1f86b5933d6b81440718e319c3f9ed68becdddd75fd7a7c3015070e7ae174616"
+    },
+    "case_file_scope": "P01–06 case files supplied by independent auditor; source, text and per-context token SHA locked separately"
+  }
+}

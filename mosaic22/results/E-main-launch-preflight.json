@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-21T14:48:07.7018410Z",
+  "ram_available_bytes": 115103440896,
+  "ram_total_bytes": 134813700096,
+  "disk_E_free_bytes": 16070959104,
+  "volume_label": "",
+  "gpu_mib": "14941, 16303",
+  "root_reparse": false,
+  "gpu_free_bytes": 15666774016,
+  "last_chain": "Open-CHAIN-10",
+  "lock": "readable_exclusive_at_probe",
+  "own_processes": [],
+  "floors_bytes": {
+    "vram": 14801698816,
+    "disk_E": 12885914658,
+    "host_ram": 2147483648
+  },
+  "remaining_s": 68171.298159,
+  "E_main_budget_s": 7200,
+  "pass": true
+}

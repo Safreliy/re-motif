@@ -1,0 +1,166 @@
+{
+  "utc": "2026-12-21T14:08:04.9462821Z",
+  "manifest_sha256": "993cf7e7e8b347d433d66fa6fd806222acf4b94ddf19059193a3c0663afdb931",
+  "chain": {
+    "chain_sha256": "993cf7e7e8b347d433d66fa6fd806222acf4b94ddf19059193a3c0663afdb931",
+    "current": null,
+    "deadline": 1797868839.802878,
+    "finished_utc": "2026-12-21T14:07:18.969355+00:00",
+    "pid": 31700,
+    "results": [
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T14:03:51.432565+00:00",
+        "package_id": "E-02-L20-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T14:00:39.804874+00:00",
+        "status": "complete",
+        "terminal_sha256": "5a574a998712f17a00bc3a446052fd170413900908b2681064e5d20b88de0a47"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T14:07:18.968355+00:00",
+        "package_id": "E-02-L39-pilot",
+        "reason": null,
+        "started_utc": "2026-12-21T14:03:51.434565+00:00",
+        "status": "complete",
+        "terminal_sha256": "b266e72503f0128be3cdd21c679942000aa503d31b5b73647f3f7257320e80ff"
+      }
+    ],
+    "started_utc": "2026-12-21T14:00:39.802877+00:00",
+    "status": "finished"
+  },
+  "launcher": {
+    "pid": 27848,
+    "created_utc": "2026-12-21T14:00:39.5992761Z",
+    "deployment": "Open-CHAIN-07",
+    "review_sha256": "a48650ccda8dbb1d70c4a4e8dad1225fa880c4d7bcb4f0266ac16ce7bb566643"
+  },
+  "lock": "readable_exclusive_at_probe",
+  "live": [],
+  "packages": [
+    {
+      "package_id": "E-02-L20-pilot",
+      "manifest_sha256": "7ec740706975309a54aefa626cc7ee9b6f560b125cc5caa146b817c2b3373261",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "E-02-L20-pilot",
+          "phase_bind": null,
+          "plan_sha256": "7ec740706975309a54aefa626cc7ee9b6f560b125cc5caa146b817c2b3373261",
+          "profile_sha256": "1cdb06c3be7c5c6c089c723e8b314bb008f69a3b4af60cb8a72ddca913182ed9",
+          "protocol_sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+          "receipts": [
+            "2184674e0ce78250bb31e58d5a0532ff7ad995f2ff17f364cc6cb52bd26e3490",
+            "6bb2bd5472d26c5f958e9a8e9f701fd5892696709c8487f4c41a928219fae527",
+            "966ec4a06d5f5d48b30d44ec2e1822fed46c3faf6f7d107bd464dcc372e38c99"
+          ],
+          "require_match": true,
+          "required_tokens": 63,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T14:03:51.419565+00:00"
+        },
+        "owner": {
+          "deadline": 1797862539.857874,
+          "pid": 26648,
+          "plan_sha256": "7ec740706975309a54aefa626cc7ee9b6f560b125cc5caa146b817c2b3373261",
+          "utc": "2026-12-21T14:00:39.857874+00:00"
+        },
+        "worker": {
+          "pid": 14748,
+          "startup_wall_s": 152.89100000000326,
+          "utc": "2026-12-21T14:03:12.777277+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "2184674e0ce78250bb31e58d5a0532ff7ad995f2ff17f364cc6cb52bd26e3490",
+          "case_id": "E-02-L20-pilot/V01",
+          "stop": "fixed",
+          "tokens": 63
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "6bb2bd5472d26c5f958e9a8e9f701fd5892696709c8487f4c41a928219fae527",
+          "case_id": "E-02-L20-pilot/V02",
+          "stop": "fixed",
+          "tokens": 63
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "966ec4a06d5f5d48b30d44ec2e1822fed46c3faf6f7d107bd464dcc372e38c99",
+          "case_id": "E-02-L20-pilot/V03",
+          "stop": "fixed",
+          "tokens": 63
+        }
+      ]
+    },
+    {
+      "package_id": "E-02-L39-pilot",
+      "manifest_sha256": "db6aacb8ec2c8526f42fc005e7aa542a4ec6220d97794360cc8edff4484330e5",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "E-02-L39-pilot",
+          "phase_bind": null,
+          "plan_sha256": "db6aacb8ec2c8526f42fc005e7aa542a4ec6220d97794360cc8edff4484330e5",
+          "profile_sha256": "5e7ab8ced54bb5d8dd2f6e5905355e9acf1826715426a840c0acdb0b46066553",
+          "protocol_sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+          "receipts": [
+            "30bb052b2af4efe7410ad1ec0c2b28f209336a0729d1feef7b62cedaea2cb3a5",
+            "5d6d6ef79f34ae258e6428a676742a1ff5a45f9fd95e5d1dadea74c0acdbacdc",
+            "5b3db81d8acdfc8de9c7e4150aa26e20ab31b4e4151b68b77263e61a3a47fb04"
+          ],
+          "require_match": true,
+          "required_tokens": 63,
+          "stage": "pilot",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T14:07:18.952354+00:00"
+        },
+        "owner": {
+          "deadline": 1797862731.5048678,
+          "pid": 28580,
+          "plan_sha256": "db6aacb8ec2c8526f42fc005e7aa542a4ec6220d97794360cc8edff4484330e5",
+          "utc": "2026-12-21T14:03:51.504867+00:00"
+        },
+        "worker": {
+          "pid": 2136,
+          "startup_wall_s": 149.88999999999942,
+          "utc": "2026-12-21T14:06:21.438239+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "30bb052b2af4efe7410ad1ec0c2b28f209336a0729d1feef7b62cedaea2cb3a5",
+          "case_id": "E-02-L39-pilot/V01",
+          "stop": "fixed",
+          "tokens": 63
+        },
+        {
+          "name": "case-00001.json",
+          "sha256": "5d6d6ef79f34ae258e6428a676742a1ff5a45f9fd95e5d1dadea74c0acdbacdc",
+          "case_id": "E-02-L39-pilot/V02",
+          "stop": "fixed",
+          "tokens": 63
+        },
+        {
+          "name": "case-00002.json",
+          "sha256": "5b3db81d8acdfc8de9c7e4150aa26e20ab31b4e4151b68b77263e61a3a47fb04",
+          "case_id": "E-02-L39-pilot/V03",
+          "stop": "fixed",
+          "tokens": 63
+        }
+      ]
+    }
+  ],
+  "gpu_sample": "1088, 14908, 3, 20.18"
+}

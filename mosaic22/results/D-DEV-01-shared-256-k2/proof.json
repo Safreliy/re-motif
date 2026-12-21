@@ -1,0 +1,7 @@
+{
+  "decision": "GO",
+  "conductor_notice": 13985,
+  "independent_notice": 13984,
+  "independent_worker_sha256": "5829c005026085ccf63165782c41d4442456c7b00234400314f0a96890be79be",
+  "smoke_sha256": "88039a0fed22468bac9f11fe1590a91ccd3c223cefe2be4ab8a68ef1a43d6d52"
+}

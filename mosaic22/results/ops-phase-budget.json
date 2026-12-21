@@ -1,0 +1,80 @@
+{
+  "sampled_utc": "2026-12-21T14:14:09.999910+00:00",
+  "queue_cutoff_utc": "2026-12-22T09:44:19+00:00",
+  "hard_stop_utc": "2026-12-22T10:44:19Z",
+  "wall_s_until_queue_cutoff": 70209.00009,
+  "limits_s": {
+    "E_02_M": 7200,
+    "Q_M_generation": 8400,
+    "Q_M_NLL": 3600
+  },
+  "limits_decisions": [
+    14316,
+    14329,
+    14332
+  ],
+  "open": {
+    "chain_06": {
+      "sha256": "0520870c694e64493369ae9432b9388f54e0ea5d558e6585fb72746ea5b90d34",
+      "wall_s": 421.427735
+    },
+    "chain_07": {
+      "sha256": "4225b07b9bb507a97e3f10eb2e02f92750b685001400d031bec0cc6a6cd25984",
+      "wall_s": 399.166478
+    },
+    "E02_L0_pilot": {
+      "startup_wall_s": 124.625,
+      "case_wall_s": [
+        20.968000000008033,
+        20.812999999994645,
+        16.281000000002678
+      ],
+      "terminal_sha256": "53dcc068047e51259f3a0c0c3f3ccd11413cc9ce2cfd47b260860c6f450e92ed",
+      "summary": "mosaic22/results/E-02-L0-open-pilot/summary.json"
+    },
+    "E02_L20_pilot": {
+      "startup_wall_s": 152.89100000000326,
+      "case_wall_s": [
+        13.625,
+        12.530999999988126,
+        12.469000000011874
+      ],
+      "terminal_sha256": "5a574a998712f17a00bc3a446052fd170413900908b2681064e5d20b88de0a47",
+      "summary": "mosaic22/results/E-02-L20-open-pilot/summary.json"
+    },
+    "E02_L39_pilot": {
+      "startup_wall_s": 149.88999999999942,
+      "case_wall_s": [
+        20.65700000000652,
+        19.71799999999348,
+        17.10899999999674
+      ],
+      "terminal_sha256": "b266e72503f0128be3cdd21c679942000aa503d31b5b73647f3f7257320e80ff",
+      "summary": "mosaic22/results/E-02-L39-open-pilot/summary.json"
+    },
+    "Q_dp6-documents": {
+      "startup_wall_s": 59.562999999994645,
+      "terminal_sha256": "96fd3824c374fd2c44f7a3315e18000fcd93e62d7df8600793302eb067678b28"
+    },
+    "Q_dp6-python": {
+      "startup_wall_s": 56.46899999999732,
+      "terminal_sha256": "75c08534b4fb7573fe914f9b3deff76be3a887caa81c1581075021f0fe3bcebe"
+    },
+    "Q_dp6-sql": {
+      "startup_wall_s": 56.96899999999732,
+      "terminal_sha256": "51bba912c1c085415330fd53c4d6829d344152e93e1cdd5f250e154c69b808c7"
+    },
+    "Q_shared2001-documents": {
+      "startup_wall_s": 56.64100000000326,
+      "terminal_sha256": "04df4195e476625d39205b78c8d6af14444c59588561d0e2850046f1919eff57"
+    },
+    "Q_shared2001-python": {
+      "startup_wall_s": 56.687000000005355,
+      "terminal_sha256": "b0e39a3491e8fc75db90ea2d1706e2c8f37f2e294f4c7cbd67227a5139d08223"
+    },
+    "Q_shared2001-sql": {
+      "startup_wall_s": 67.54699999999139,
+      "terminal_sha256": "ea8282e1d4316cb59e56b253b62ebccbb8af5beed38e0e31aa8df56a6216d3bd"
+    }
+  }
+}

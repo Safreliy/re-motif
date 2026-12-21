@@ -1,0 +1,676 @@
+{
+  "id": "M-Q-MATCHED-01",
+  "status": "eligible_pending_M",
+  "implicit_authorization": false,
+  "families_per_domain": 30,
+  "available_s": 12000.0,
+  "as_of_utc": "2026-12-21T14:06:00+00:00",
+  "exclusive_allocation_s": 12000.0,
+  "seconds_before_cutoff": 70699.0,
+  "separate_nll_reserve_s": 3600.0,
+  "technical_recovery_startup_reserve_s": 120,
+  "closed_request_commitment": "f4f6c6d55f3004d298f4a2404220425144d3f6504b7579727ddda5ae9292edad",
+  "closed_label_commitment": "a3da21b469968cd6906a609c6fc98f9d07d839f0149d29f717b845dfd8119232",
+  "profiles_in_order": [
+    "shared2001-sql",
+    "dp6-sql",
+    "dp6-python",
+    "shared2001-python",
+    "shared2001-documents",
+    "dp6-documents"
+  ],
+  "profiles": {
+    "shared2001-sql": {
+      "cases": [
+        {
+          "case_id": "open-sql-01",
+          "stop": "eos",
+          "tokens": 19,
+          "completed": true,
+          "wall_s": 9.406000000002678,
+          "ttft_s": 0.7418346000049496,
+          "decode_s": 8.660049900005106,
+          "strict": true,
+          "empty": false,
+          "response_s": 9.401884500010055
+        },
+        {
+          "case_id": "open-sql-02",
+          "stop": "eos",
+          "tokens": 27,
+          "completed": true,
+          "wall_s": 9.783812200010289,
+          "ttft_s": 0.7145120999921346,
+          "decode_s": 9.067859999995562,
+          "strict": false,
+          "empty": false,
+          "response_s": 9.782372099987697
+        },
+        {
+          "case_id": "open-sql-03",
+          "stop": "eos",
+          "tokens": 17,
+          "completed": true,
+          "wall_s": 6.360000000000582,
+          "ttft_s": 0.7153796999918995,
+          "decode_s": 5.638995599991176,
+          "strict": true,
+          "empty": false,
+          "response_s": 6.354375299983076
+        }
+      ],
+      "ready": true,
+      "reason": null,
+      "terminal_sha256": "ea8282e1d4316cb59e56b253b62ebccbb8af5beed38e0e31aa8df56a6216d3bd",
+      "plan_sha256": "87470b49cfe3ccc8d1b9ffed76ffdd4be40d714425a4695a1f65437ce5e9fb42",
+      "profile_sha256": "8a1989f849d7be71d6cfe2afacbe969e63ba03f10ac2a157e7f50f7d1178b6ee",
+      "missing": [],
+      "eos": 3,
+      "token_limit": 0,
+      "empty": 0,
+      "timeouts": 0,
+      "complete": 3,
+      "expected": 3,
+      "observed_completion_fraction": 1.0,
+      "time_to_strict_open_s": [
+        9.401884500010055,
+        6.354375299983076
+      ],
+      "worker_sha256": "a193c8308e5f7a65103a48106976590855d4ac80013201d41845754c0f774927",
+      "owner_sha256": "ce8a70168ff616eaba7a3fbf170b09085ebb3fccdb95f1a4ffa03440d6a64ee1",
+      "observed_startup_s": 67.54699999999139,
+      "startup_with_margin_s": 84.43374999998923,
+      "guarded_case_s": 12.22976525001286,
+      "full_token_cap_stress_s": 77.30412222921788
+    },
+    "dp6-sql": {
+      "cases": [
+        {
+          "case_id": "open-sql-01",
+          "stop": "eos",
+          "tokens": 19,
+          "completed": true,
+          "wall_s": 6.875,
+          "ttft_s": 0.7400711999944178,
+          "decode_s": 6.124090199999046,
+          "strict": true,
+          "empty": false,
+          "response_s": 6.864161399993463
+        },
+        {
+          "case_id": "open-sql-02",
+          "stop": "eos",
+          "tokens": 22,
+          "completed": true,
+          "wall_s": 9.532635800002026,
+          "ttft_s": 0.7024393000028795,
+          "decode_s": 8.828711800000747,
+          "strict": true,
+          "empty": false,
+          "response_s": 9.531151100003626
+        },
+        {
+          "case_id": "open-sql-03",
+          "stop": "eos",
+          "tokens": 17,
+          "completed": true,
+          "wall_s": 6.625,
+          "ttft_s": 0.7757854000083171,
+          "decode_s": 5.835137599991867,
+          "strict": true,
+          "empty": false,
+          "response_s": 6.610923000000184
+        }
+      ],
+      "ready": true,
+      "reason": null,
+      "terminal_sha256": "51bba912c1c085415330fd53c4d6829d344152e93e1cdd5f250e154c69b808c7",
+      "plan_sha256": "98da406be11c2c18431026a8cfbe77ad30202e2d47184b6c5b3d8b4004c63839",
+      "profile_sha256": "201be99e2e91dd3970f6ee23463869e1b7388e244a9e58a3f82e5b085141aa75",
+      "missing": [],
+      "eos": 3,
+      "token_limit": 0,
+      "empty": 0,
+      "timeouts": 0,
+      "complete": 3,
+      "expected": 3,
+      "observed_completion_fraction": 1.0,
+      "time_to_strict_open_s": [
+        6.864161399993463,
+        9.531151100003626,
+        6.610923000000184
+      ],
+      "worker_sha256": "0daaf2a3c42a5daa474477701e445e8eaaee988561ed68d403b186c3c788c727",
+      "owner_sha256": "d9f715d9d9579d2bd4d683e00731c977208053ea5d12a675b9e6914744762e50",
+      "observed_startup_s": 56.96899999999732,
+      "startup_with_margin_s": 71.21124999999665,
+      "guarded_case_s": 11.915794750002533,
+      "full_token_cap_stress_s": 67.71058880953984
+    },
+    "dp6-python": {
+      "cases": [
+        {
+          "case_id": "open-python-01",
+          "stop": "eos",
+          "tokens": 2,
+          "completed": true,
+          "wall_s": 1.011743099996238,
+          "ttft_s": 0.6720650999923237,
+          "decode_s": 0.3381576999963727,
+          "strict": true,
+          "empty": false,
+          "response_s": 1.0102227999886964
+        },
+        {
+          "case_id": "open-python-02",
+          "stop": "eos",
+          "tokens": 2,
+          "completed": true,
+          "wall_s": 1.002829400007613,
+          "ttft_s": 0.6572873999975855,
+          "decode_s": 0.3441030999965733,
+          "strict": false,
+          "empty": false,
+          "response_s": 1.0013904999941587
+        },
+        {
+          "case_id": "open-python-03",
+          "stop": "eos",
+          "tokens": 2,
+          "completed": true,
+          "wall_s": 1.0343536000000313,
+          "ttft_s": 0.6907366000086768,
+          "decode_s": 0.3422463000024436,
+          "strict": true,
+          "empty": false,
+          "response_s": 1.0329829000111204
+        }
+      ],
+      "ready": true,
+      "reason": null,
+      "terminal_sha256": "75c08534b4fb7573fe914f9b3deff76be3a887caa81c1581075021f0fe3bcebe",
+      "plan_sha256": "8155b318072e558e820e6627699dc8de213c7d3dbf6a8fd9a01cd65c27d53f32",
+      "profile_sha256": "ef83dbf4fc19c59a203ceb428a140acf09a5047670bcd73c0decbdbb0f2cc01b",
+      "missing": [],
+      "eos": 3,
+      "token_limit": 0,
+      "empty": 0,
+      "timeouts": 0,
+      "complete": 3,
+      "expected": 3,
+      "observed_completion_fraction": 1.0,
+      "time_to_strict_open_s": [
+        1.0102227999886964,
+        1.0329829000111204
+      ],
+      "worker_sha256": "0ad37625ca9c13be1ebe145f320c32c038af453310bc94be46dead4cbd2a87a1",
+      "owner_sha256": "5a1c9cb5dae98b1262b0288e17abd28c0759eb78d8c7d8e3a35c7db0896bdad6",
+      "observed_startup_s": 56.46899999999732,
+      "startup_with_margin_s": 70.58624999999665,
+      "guarded_case_s": 1.2929420000000391,
+      "full_token_cap_stress_s": 27.961539874740993
+    },
+    "shared2001-python": {
+      "cases": [
+        {
+          "case_id": "open-python-01",
+          "stop": "eos",
+          "tokens": 2,
+          "completed": true,
+          "wall_s": 1.0160000000032596,
+          "ttft_s": 0.6691103000048315,
+          "decode_s": 0.3452118999994127,
+          "strict": true,
+          "empty": false,
+          "response_s": 1.0143222000042442
+        },
+        {
+          "case_id": "open-python-02",
+          "stop": "eos",
+          "tokens": 2,
+          "completed": true,
+          "wall_s": 1.5779999999940628,
+          "ttft_s": 0.9319988999923225,
+          "decode_s": 0.6426859999919543,
+          "strict": false,
+          "empty": false,
+          "response_s": 1.5746848999842769
+        },
+        {
+          "case_id": "open-python-03",
+          "stop": "eos",
+          "tokens": 2,
+          "completed": true,
+          "wall_s": 1.0160000000032596,
+          "ttft_s": 0.6680831999983639,
+          "decode_s": 0.3460696999973152,
+          "strict": true,
+          "empty": false,
+          "response_s": 1.014152899995679
+        }
+      ],
+      "ready": true,
+      "reason": null,
+      "terminal_sha256": "b0e39a3491e8fc75db90ea2d1706e2c8f37f2e294f4c7cbd67227a5139d08223",
+      "plan_sha256": "4c3845d794787d7ed6f802084bff3145e7f0826764adbbb50c08d0ddf4d839ea",
+      "profile_sha256": "bb50e11b74e95940abbeb1a6424f273ef0992c144e176907abb2361daf2677b4",
+      "missing": [],
+      "eos": 3,
+      "token_limit": 0,
+      "empty": 0,
+      "timeouts": 0,
+      "complete": 3,
+      "expected": 3,
+      "observed_completion_fraction": 1.0,
+      "time_to_strict_open_s": [
+        1.0143222000042442,
+        1.014152899995679
+      ],
+      "worker_sha256": "702bb65b7603797205925c0a6089fa2415276b9da6695779454c47f35e5c481a",
+      "owner_sha256": "4c76bdc4827e825d355511157c9e41ddecc0160fd8fff37ef3ef9228297e8d5a",
+      "observed_startup_s": 56.687000000005355,
+      "startup_with_margin_s": 70.8587500000067,
+      "guarded_case_s": 1.9724999999925785,
+      "full_token_cap_stress_s": 51.776521124356805
+    },
+    "shared2001-documents": {
+      "cases": [
+        {
+          "case_id": "open-documents-01",
+          "stop": "eos",
+          "tokens": 3,
+          "completed": true,
+          "wall_s": 1.4082919000065885,
+          "ttft_s": 0.7292521000053966,
+          "decode_s": 0.6774035999987973,
+          "strict": true,
+          "empty": false,
+          "response_s": 1.406655700004194
+        },
+        {
+          "case_id": "open-documents-02",
+          "stop": "eos",
+          "tokens": 5,
+          "completed": true,
+          "wall_s": 2.172000000005937,
+          "ttft_s": 0.7739315999933751,
+          "decode_s": 1.3941040000063367,
+          "strict": true,
+          "empty": false,
+          "response_s": 2.168035599999712
+        },
+        {
+          "case_id": "open-documents-03",
+          "stop": "eos",
+          "tokens": 5,
+          "completed": true,
+          "wall_s": 2.452999999994063,
+          "ttft_s": 0.9924477999884402,
+          "decode_s": 1.4559915000136243,
+          "strict": true,
+          "empty": false,
+          "response_s": 2.4484393000020646
+        }
+      ],
+      "ready": true,
+      "reason": null,
+      "terminal_sha256": "04df4195e476625d39205b78c8d6af14444c59588561d0e2850046f1919eff57",
+      "plan_sha256": "59ccd253ddfb5a3b150fad3a2252994aaacdcae89d5ee54a12e5a0d7a992a066",
+      "profile_sha256": "0629c53c5e5841265783488799ab1e14dbd473d06c8eab2fc3f893176ee59ce4",
+      "missing": [],
+      "eos": 3,
+      "token_limit": 0,
+      "empty": 0,
+      "timeouts": 0,
+      "complete": 3,
+      "expected": 3,
+      "observed_completion_fraction": 1.0,
+      "time_to_strict_open_s": [
+        1.406655700004194,
+        2.168035599999712,
+        2.4484393000020646
+      ],
+      "worker_sha256": "0f12ef042b8e688b9db56cb3d31e89541c1c68938ff77c0963d7a548af7921cf",
+      "owner_sha256": "039b98cc5d243547748ffa34035f82dd682cdad766c5f3e2005ff68b740f5be5",
+      "observed_startup_s": 56.64100000000326,
+      "startup_with_margin_s": 70.80125000000407,
+      "guarded_case_s": 3.0662499999925785,
+      "full_token_cap_stress_s": 29.90539240650378
+    },
+    "dp6-documents": {
+      "cases": [
+        {
+          "case_id": "open-documents-01",
+          "stop": "eos",
+          "tokens": 3,
+          "completed": true,
+          "wall_s": 1.389999999999418,
+          "ttft_s": 0.7193305999971926,
+          "decode_s": 0.6688390000053914,
+          "strict": true,
+          "empty": false,
+          "response_s": 1.388169600002584
+        },
+        {
+          "case_id": "open-documents-02",
+          "stop": "eos",
+          "tokens": 5,
+          "completed": true,
+          "wall_s": 2.1560000000026776,
+          "ttft_s": 0.6965468999987934,
+          "decode_s": 1.446842999997898,
+          "strict": true,
+          "empty": false,
+          "response_s": 2.1433898999966914
+        },
+        {
+          "case_id": "open-documents-03",
+          "stop": "eos",
+          "tokens": 5,
+          "completed": true,
+          "wall_s": 2.119263200002024,
+          "ttft_s": 0.7088739000027999,
+          "decode_s": 1.4089887000009185,
+          "strict": true,
+          "empty": false,
+          "response_s": 2.1178626000037184
+        }
+      ],
+      "ready": true,
+      "reason": null,
+      "terminal_sha256": "96fd3824c374fd2c44f7a3315e18000fcd93e62d7df8600793302eb067678b28",
+      "plan_sha256": "146e3663bf154c3fed1340e6982646ab034f1f046e2fc4db8b60fffec8c24164",
+      "profile_sha256": "bf2d0aa2aaec67231dcae2b731f638605e7a97bbe083a2e4b38bdd6e6da472ec",
+      "missing": [],
+      "eos": 3,
+      "token_limit": 0,
+      "empty": 0,
+      "timeouts": 0,
+      "complete": 3,
+      "expected": 3,
+      "observed_completion_fraction": 1.0,
+      "time_to_strict_open_s": [
+        1.388169600002584,
+        2.1433898999966914,
+        2.1178626000037184
+      ],
+      "worker_sha256": "54cef1ac77899f0bcb7258574917c2d7bb522f7d3dded2ea4cecf483a616f95b",
+      "owner_sha256": "d9403c0abc00ffd4ebf8fcf5fc6948fea5b09ed7720d3e8c73e8acf9b421ed60",
+      "observed_startup_s": 59.562999999994645,
+      "startup_with_margin_s": 74.4537499999933,
+      "guarded_case_s": 2.695000000003347,
+      "full_token_cap_stress_s": 29.383884812455108
+    }
+  },
+  "candidates": [
+    {
+      "families_per_domain": 1,
+      "model_requests": 6,
+      "eta_s": 5520.0,
+      "fits": true
+    },
+    {
+      "families_per_domain": 2,
+      "model_requests": 12,
+      "eta_s": 5553.172252000004,
+      "fits": true
+    },
+    {
+      "families_per_domain": 3,
+      "model_requests": 18,
+      "eta_s": 5586.344504000008,
+      "fits": true
+    },
+    {
+      "families_per_domain": 4,
+      "model_requests": 24,
+      "eta_s": 5619.516756000012,
+      "fits": true
+    },
+    {
+      "families_per_domain": 5,
+      "model_requests": 30,
+      "eta_s": 5652.689008000016,
+      "fits": true
+    },
+    {
+      "families_per_domain": 6,
+      "model_requests": 36,
+      "eta_s": 5685.86126000002,
+      "fits": true
+    },
+    {
+      "families_per_domain": 7,
+      "model_requests": 42,
+      "eta_s": 5719.033512000024,
+      "fits": true
+    },
+    {
+      "families_per_domain": 8,
+      "model_requests": 48,
+      "eta_s": 5752.205764000028,
+      "fits": true
+    },
+    {
+      "families_per_domain": 9,
+      "model_requests": 54,
+      "eta_s": 5785.3780160000315,
+      "fits": true
+    },
+    {
+      "families_per_domain": 10,
+      "model_requests": 60,
+      "eta_s": 5818.550268000035,
+      "fits": true
+    },
+    {
+      "families_per_domain": 11,
+      "model_requests": 66,
+      "eta_s": 5851.722520000039,
+      "fits": true
+    },
+    {
+      "families_per_domain": 12,
+      "model_requests": 72,
+      "eta_s": 5884.894772000043,
+      "fits": true
+    },
+    {
+      "families_per_domain": 13,
+      "model_requests": 78,
+      "eta_s": 5918.067024000047,
+      "fits": true
+    },
+    {
+      "families_per_domain": 14,
+      "model_requests": 84,
+      "eta_s": 5951.239276000051,
+      "fits": true
+    },
+    {
+      "families_per_domain": 15,
+      "model_requests": 90,
+      "eta_s": 5984.411528000055,
+      "fits": true
+    },
+    {
+      "families_per_domain": 16,
+      "model_requests": 96,
+      "eta_s": 6017.583780000059,
+      "fits": true
+    },
+    {
+      "families_per_domain": 17,
+      "model_requests": 102,
+      "eta_s": 6050.756032000063,
+      "fits": true
+    },
+    {
+      "families_per_domain": 18,
+      "model_requests": 108,
+      "eta_s": 6083.928284000067,
+      "fits": true
+    },
+    {
+      "families_per_domain": 19,
+      "model_requests": 114,
+      "eta_s": 6117.100536000071,
+      "fits": true
+    },
+    {
+      "families_per_domain": 20,
+      "model_requests": 120,
+      "eta_s": 6150.272788000075,
+      "fits": true
+    },
+    {
+      "families_per_domain": 21,
+      "model_requests": 126,
+      "eta_s": 6183.445040000079,
+      "fits": true
+    },
+    {
+      "families_per_domain": 22,
+      "model_requests": 132,
+      "eta_s": 6216.617292000083,
+      "fits": true
+    },
+    {
+      "families_per_domain": 23,
+      "model_requests": 138,
+      "eta_s": 6249.789544000087,
+      "fits": true
+    },
+    {
+      "families_per_domain": 24,
+      "model_requests": 144,
+      "eta_s": 6282.9617960000905,
+      "fits": true
+    },
+    {
+      "families_per_domain": 25,
+      "model_requests": 150,
+      "eta_s": 6316.1340480000945,
+      "fits": true
+    },
+    {
+      "families_per_domain": 26,
+      "model_requests": 156,
+      "eta_s": 6349.306300000098,
+      "fits": true
+    },
+    {
+      "families_per_domain": 27,
+      "model_requests": 162,
+      "eta_s": 6382.478552000102,
+      "fits": true
+    },
+    {
+      "families_per_domain": 28,
+      "model_requests": 168,
+      "eta_s": 6415.650804000106,
+      "fits": true
+    },
+    {
+      "families_per_domain": 29,
+      "model_requests": 174,
+      "eta_s": 6448.82305600011,
+      "fits": true
+    },
+    {
+      "families_per_domain": 30,
+      "model_requests": 180,
+      "eta_s": 6481.995308000114,
+      "fits": true
+    }
+  ],
+  "power": {
+    "pilot_strict_deltas_by_domain": {
+      "sql": [
+        0,
+        -1,
+        0
+      ],
+      "python": [
+        0,
+        0,
+        0
+      ],
+      "documents": [
+        0,
+        0,
+        0
+      ]
+    },
+    "open_pooled_discordance": 0.1111111111111111,
+    "normal_approximation_at_planned_pairs": [
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "0.25",
+        "discordance": 0.25,
+        "per_domain": 0.2009555512304163,
+        "equal_weight_macro": 0.49068556766996924
+      },
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "0.5",
+        "discordance": 0.5,
+        "per_domain": 0.1225467337083937,
+        "equal_weight_macro": 0.2731463118216043
+      },
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "0.75",
+        "discordance": 0.75,
+        "per_domain": 0.09758271778793537,
+        "equal_weight_macro": 0.19677962616387867
+      },
+      {
+        "true_abs_accuracy_difference": 0.1,
+        "scenario": "open_pooled",
+        "discordance": 0.1111111111111111,
+        "per_domain": 0.40626692782861434,
+        "equal_weight_macro": 0.8469662793373242
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "0.25",
+        "discordance": 0.25,
+        "per_domain": 0.6665883501491283,
+        "equal_weight_macro": 0.9853871760650157
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "0.5",
+        "discordance": 0.5,
+        "per_domain": 0.3652905359222114,
+        "equal_weight_macro": 0.7988593616322248
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "0.75",
+        "discordance": 0.75,
+        "per_domain": 0.2552128782122974,
+        "equal_weight_macro": 0.6147913277517881
+      },
+      {
+        "true_abs_accuracy_difference": 0.2,
+        "scenario": "open_pooled",
+        "discordance": 0.1111111111111111,
+        "per_domain": null,
+        "equal_weight_macro": null
+      }
+    ],
+    "limitation": "Normal approximation of paired binary difference in strict success for planning, not the bootstrap decision. Variance per family is discordance p minus delta squared. Use equal n per domain and independence by source, with per-domain and balanced macro estimates. Show true absolute differences 0.10 and 0.20, separately using 0.25, 0.5 and 0.75 total discordance, plus pilot pooled discordance when estimable. Pilot three pairs per domain is descriptive, inability to estimate within-domain variability reliably does not set power to 100%. Power does not choose n."
+  },
+  "data_release": [
+    "Planner reads only redacted open pilot data, fixed digests and limits.",
+    "After approved M, release frozen selected request IDs to the isolated generator. No labels or reference tokens at generation or in its package.",
+    "After both arms have immutable terminal generation receipts for the planned panel, release labels and SQL fixtures to the independent auditor. Fixed answer target tokens are separately hashed by the auditor and released for a distinct teacher-forced NLL run only after generation. No prompt-tail substitution for confirmatory NLL."
+  ],
+  "stop": "Admission and check_live after every case and on resume. Stop affected profile at two timeouts among the last ten or sooner on OOM, watchdog fatal failure, identity mismatch, systematic error, failed restart or violated safety/deadline. Report missing pairs. Never relabel a timeout as a wrong content answer. Keep other independent work eligible.",
+  "admission_sha256": "3cd8bd9dc9fc0a35327fe46f9f013a1b5bd6ec97d465ac0eba92171b01101500",
+  "quality_lock_sha256": "6802e39e7bea2c3bf9edb643cf572d64f3c620d85587f69309be47aca546d60a",
+  "timing_summary_sha256": "a10345c1a37446f49ec05ba9888eb645fa313263e0dc8162a1aa81903de680f1",
+  "independent_scored_summary_sha256": "8c4b466b8ad7aa45bbb3e5445e33191fe1684bae7085718882c2b16b985a1173"
+}

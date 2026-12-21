@@ -1,0 +1,97 @@
+{
+  "schema": "mosaic22.prospective.v1",
+  "run": "Neural Mosaic XXII",
+  "state": "preregistered; measurement requires Conductor S",
+  "hypothesis": {
+    "id": "H1",
+    "statement": "An executable composition of frozen J30 weights, a trained draft connector and batched exact-greedy verification improves synchronous B1 decode speed relative to frozen J30.",
+    "primary": "exp(mean_{256,2048,8192}(mean_{sources}(mean_{two temporal pairs}(log(candidate_tps/target_tps))))) - 1",
+    "success": {"estimate_at_least": 0.10, "95_percent_ci_lower_strictly_greater_than": 0, "max_ttft_ratio_by_context_p50_and_p95": 1.05, "token_parity": 1.0, "includes_real_eos": true},
+    "ambition_tps": 10,
+    "ci": {"method": "paired percentile bootstrap", "unit": "independent source family, jointly across contexts and ABBA repeats", "replicates": 10000, "seed": 220222},
+    "negative_controls": ["D graph trained without the borrowed bank, same connector, seed, tokens and updates", "D graph with physically duplicated identical borrowed parameters to isolate storage sharing; run only if resident", "E external basis without a repair and a no-pruning control on the same layers"]
+  },
+  "inputs": {
+    "git_base": "cd6979020c460df1a6011df7be2501df5c42b289",
+    "reference_audit": "docs/audit",
+    "archive_sha256": {
+      "xx-source-b476b238.zip": "43354e67c9a30b709045b7e57e2ff940a74d47831f90a9b340d4538d2788f504",
+      "mosaic21-6123731f.zip": "69061b45033f38bbef1b77664604a02dd4ef93dfb0197a063101f9509345a54e",
+      "series_guard.py": "a217a195c418d3af14730b2fb4660f38431a84f3d53575458dd6b3885aa1256a"
+    },
+    "teacher": {"repo": "Qwen/Qwen4-35B-A3B-FP8", "rev": "96ea0a8503cae69ab63ba4710bce595e50d2998e", "mode": "bounded teacher-forced or forward; amortize shard access; never replay the XXI FP8 generation series"},
+    "target": {"id": "j30_dd5_joint16_shared", "seed": 2001, "bank_layers": 40, "joint_train_layers": [24, 39], "recipe": "mosaic20/d/profiles/dd5j16_shared_2001.json", "expected_sha256": "7607ceeaff443747a7274427bc6b9f6a1ea469b616800ff7f9f5caf721ca4141", "frozen": true},
+    "reference_dp6": {"id": "dp6_dd5", "base": "mosaic20/d/dp6_protected.json", "base_sha256": "d417d27bf086a48e384d6bb2aa339b062bed1c42ca797832f31fc595ca3ec706", "recipe": "mosaic20/d/profiles/dp6_dd5.json", "recipe_sha256": "dc94f8151531b76a0deae7ae37ebe6995b63b9b5f07c20bcdea652accf57b173", "allocation": "protect mixed with expert pruning; no substitution with m8"},
+    "historical_expected": {"cuda_weights_gib": 13.23, "decode_tps_range": [2.6, 2.8], "strict": {"J30": 57, "DP6": 9, "n": 300}, "first_line": {"J30": 213, "DP6": 212, "n": 300}, "FP8_generation_timeout": [74, 75], "FP8_seconds_per_token_approx": 27},
+    "external_audit": {"commit": "a6a8210", "path": "mosaic22/audit/artifacts.json", "sha256": "cb30f1d80f70c4f772043bf068fdb5f3844c89f87e524c71bf8585db5ecc0711"},
+    "inventory_observed": {"gpu": "RTX 5070 Ti WDDM", "driver": "610.62", "vram_mib": 16303, "idle_used_vram_mib": 1285, "free_bytes": {"C": 14879506432, "D": 6493728768, "E": 16144904192}, "E_disk": "XPG GAMMIX S11 Pro", "historical_torch": "2.11.0+cu128", "historical_transformers": "5.27.1"},
+    "runtime_binding": "Before any corresponding execution, a hashed operator receipt records repo/code, package, input/source and expected/actual weight-bank/config/tokenizer SHAs, Python/PyTorch/CUDA/driver/device, dimensions, quantization and placement. Historical expected hashes below do not attest the live host. Missing or divergent entries block the affected arm."
+  },
+  "generation": {
+    "tokenizer_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+    "tokenizers_version_reference": "0.23.3",
+    "chat_template_sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+    "settings": {"temperature": 0, "sampling": false, "beam": 1, "tie": "lowest native vocabulary index by argmax", "eos_ids": [248046, 248044], "bos_injection": false, "padding": false, "thinking": false, "stop_strings": []},
+    "timing_prompt": "identical hashed UTF-8 raw source token prefixes, no chat wrapper and add_special_tokens=false; truncate by token index to the three fixed context sizes",
+    "quality_prompt": "single user message rendered using the pinned same-model chat template, add_generation_prompt=true and enable_thinking=false; canonical render/token SHA recorded before opening. If the external engine cannot consume canonical token IDs, count as an aligned text task and measure its native tokenization separately.",
+    "output": "Record all IDs including the actual EOS and stop cause. For delivered text remove only the final EOS. Log fixed-decode and EOS-aware workloads separately.",
+    "fixed_decode": {"contexts": [256, 2048, 8192], "prefill_chunk": 256, "batch": 1, "exclude_first_token_from_decode": true, "decode_steps": 128, "warmup_decode_steps": 4, "continue_past_eos_for_fixed_timing_only": true, "require_full_sequence_parity": true},
+    "response": {"max_new_tokens_by_domain": {"sql": 128, "python": 64, "documents": 64}, "timeout_seconds": 180, "text_stop": "first model EOS or token limit; no string stopping; deadline is a failure"},
+    "metrics": ["p50/p95 TTFT", "p50/p95 decode step for sequential and effective per-token plus iteration latency for block verification", "synchronous tokens/s", "time to complete correct answer and completion rate", "separate B2/B4/B8 throughput", "prompt and generated token counts", "host resident/peak memory", "GPU allocated/reserved/free", "WDDM dedicated/shared", "PCIe and faults if exposed", "GPU energy from telemetry or explicit unavailable", "load, draft/train, verify, cache, rollback, errors and timeouts"]
+  },
+  "data": {
+    "historical_use": "XIX–XXI known data, including XX/XXI open fixtures, are development/regression only. Never read or extract the closed XX reserve.",
+    "speed_pair_slots": {"contexts": [256, 2048, 8192], "pilot_sources": ["P01", "P02", "P03", "P04", "P05", "P06"], "confirm_sources_in_order": ["S01", "S02", "S03", "S04", "S05", "S06", "S07", "S08", "S09", "S10", "S11", "S12"], "odd_source_order": ["target", "candidate", "candidate", "target"], "even_source_order": ["candidate", "target", "target", "candidate"], "context_rotation": "rotate ordered context list left by (source ordinal minus one) mod 3"},
+    "speed_binding": "Independent source families spanning technical prose, code and other documents. Before dev tuning, auditor seals canonical source IDs, rendered prompt and token SHAs and ordered slots, and keeps S01–S12 hidden. No source or slot replacement after binding. Pair count is a predeclared prefix chosen from ETA without opening holdout.",
+    "quality_interface": {"encoding": "UTF-8 NDJSON", "fields": ["id", "domain", "family", "source", "prompt", "text_sha256"], "case_per_family": 1, "development_pilot_families_per_domain": 3, "confirmation_target_families_per_domain": 30},
+    "quality_split": "Auditor locks source-family-separated open development train, open dev validation and new sealed confirmation sets. Keep labels and final queries away from trainers and selectors. Target at least 30 families per domain if ETA permits. Match identical cases across arms and bootstrap by source.",
+    "dedup": "Check canonical source/work ID, exact text/token fingerprints and high-overlap token/character shingles against XIX–XXI train, dev, results and any available catalogs that require no reserve access, and across all XXII splits; remove shared families before sealing. Report uncovered historical catalogs and approximate thresholds in the binding.",
+    "quality_scoring": {
+      "primary": "strict domain-specific correct final response with content and required format jointly correct, using deterministic references",
+      "sql": "result equality in read-only SQLite on independently authored databases with schema, row-order and set/multiset rules fixed by item",
+      "python": "safe answer/output-prediction tasks scored against predetermined answers without executing submitted code",
+      "documents": "single unambiguous canonical answer from source text, with allowed aliases registered before opening",
+      "secondary": ["locked answer extraction", "content correctness", "format correctness", "generated length", "EOS and timeouts", "choice accuracy when the task has choices", "NLL on identical token IDs"],
+      "failure": "Report completed-only quality with denominator and paired coverage, plus strict operational success among all planned items. Do not treat timeout as model content quality."
+    }
+  },
+  "experiment_plan": {
+    "S": "Inventory and static checks first; auditor validates protocol SHA; Conductor S permits open tests only. Fresh XXII runner reproduces XXI open SHA/logit smoke (18 x 255-token NLL and 12 B1 per arm), exact B1 four logits/argmax/token SHA and NLL absolute total tolerance 0.00006103515625 nat. Historical runner or commands are references only.",
+    "A": "Profile frozen J30 for CPU/CUDA, synchronization, packed matvec, routing, buffers/KV, pressure and available PCIe counters. B1 vs equal independent B2/B4/B8; persistent KV. FP8 short bounded teacher-forced passes on a few inputs only.",
+    "B": "Use profile to bound dequant-matvec or routing/vectorization work. Compare torch, CUDA/Triton where supported, quantization-bit grouping, allocation/sync removal or graph capture. Microbench then frozen full-model parity and end-to-end timing. Pilot independent changes and compatible combination.",
+    "C": "Bounded n-gram/suffix, pinned MTP feasibility, small existing draft if available and a learned hidden predictor. One actual block forward per verification, accepted-prefix state restoration including KV and PLE, fallback on mismatch, exact greedy EOS. If needed measure ideal acceptance using an explicitly labelled oracle; no speed claim from an upper bound.",
+    "D": "Prioritize a real short path referencing actual frozen J30 storage, residual connector trained on open J30 logits, and block verifier. Record physical tensor identity, train time and incremental bytes, n-gram and no-bank/copy controls. Measure draft/verify/rollback time, acceptance by position and accepted length, break-even and failure. Preserve original target weights.",
+    "E_system": "First executable published official control on the same GPU when available. Preflight repo/rev/official release, provenance/source precision, all shard sizes and SHA, actual GGUF tensor qtypes, memory feasibility and tokenizer/template/PLE. Pilot Q2_K if Q4_K_M does not fit. AWQ W4A16 only with verified provenance and support. Dev tune a reasonable native setting before measured aligned tasks. Different engine measures system; CPU offload, different host or size separately. CPU GGUF may serve quality only if viable.",
+    "E_system_candidates": {"repository_candidate": "ggml-org/Qwen4-35B-A3B-GGUF", "Q2_K_reference_candidate": "3491e7cd686ae33d406931faf76db98fc6cb9c06", "llama_cpp_release_candidate": "b13565", "binding": "External auditor records verified repository, revision, full artifact digests and release SHA separately before download or use."},
+    "E_causal": "Use the same reference weights and inputs, real official Q4_0 or verified equivalent external codec; compare intact external basis, newly trained shared J30 on its residuals, equally budgeted private, optional equal-memory LoRA, same-layer no-pruning control. Record delta on fixed base and separately strict total byte budget (including metadata), MAC, train seed, updates, early-stop rule and calibration equality. Measure teacher error fraction recovered only when external-base error is positive; compare practical result with available strong external system separately. If full model unavailable, early/middle/late actual layers and real activations plus paired substitutions in the full model. Label scope and never interpret dequantized FP16 matmul as native external-engine speed.",
+    "E_codec_candidate": {"package": "gguf==0.19.0", "wheel_sha256": "70bcd10edfe697fb2dad6e40af2234b9d8ece9a41a99761405121ebda1c3c1cd", "type": "GGMLQuantizationType.Q4_0", "numeric_check": "verify fixture bytes and reconstructed weights against upstream implementation"},
+    "selection": {"split": "dev validation only", "k_grid_in_order": [1, 2, 3, 4, 8], "filter": "exact fixed and EOS-aware greedy parity, compatible residency, ETA and guard; prioritize completing minimal D and one independent external control", "rank": "highest dev paired decode speed over the three context lengths with TTFT guard; when differences are within 1% relative choose lower peak GPU allocation, then lower k, then earlier immutable candidate ID", "stopping": "no further tie-breaker reruns beyond one already scheduled additional balanced dev pair per tied configuration; for training choose the checkpoint with minimum dev KL on a common prebound schedule, ties choose earliest. No final examples in tuning."},
+    "M": "Auditor approves data, fixed paired plan, command/hashes, guard tests, exact greedy parity and 3–6 open full-size cases for each immutable profile. Conductor freezes variant and pair-count receipt before opening. Scope-change or resume after failure needs new pilot, and changes get new comparison ID.",
+    "R": "Independently verify evidence and reproduce metrics for A–D and external E. Report proof, lack of confirmation or insufficient data by hypothesis including all missing pairs, status, scope and constraints. A benchmark, microtest, oracle or emulator never replaces a missing end-to-end or external result."
+  },
+  "budget": {
+    "absolute_stop_utc": "2026-12-22T10:44:19Z",
+    "watchdog_stop_utc": "2026-12-22T09:44:19Z",
+    "report_reserve_seconds": 3600,
+    "inventory_initial_seconds": 3600,
+    "gpu_share_percent": {"external_E": 30, "profile_A_B": 25, "C_D": 30, "confirmation": 15},
+    "midpoint": "Deliver executable minimal D and a real external-quant observation by half of the 24-hour window.",
+    "power_and_size": "Before M use pilot source-level paired log-speed variance, exact 10000 simulations with seed 220223 at true 10% lift and the registered CI rule, and measured p95 ETA with setup plus 25% margin. Report inferential detection power (lower CI > 0) and joint probability of success including estimate >=10% separately. Take largest affordable prefix of 6–12 complete ABBA sources; if below six, report pilot and insufficient coverage. Record planned and completed counts and exact constraints. For quality select largest balanced per-domain count fitting preassigned ETA before opening, up to 30 families per domain, or publish lower coverage."
+  },
+  "guard": {
+    "policy": "series_guard.py or stricter independent equivalent before pack, after each example before next dispatch, and at resume. Persist atomic UTF-8 receipts, stop and input identity. Failed restart or unconfirmed token binding blocks resume. Tag missing and partial cases; no retroactive per-case limit changes.",
+    "pilots": "3–6 representative, open and full length for each immutable placement/length/model/engine/limit. Check completion, p95 with margin (max for six or fewer), optimistic minimum after first short case, aggregate budgets with load/setup, and RAM/VRAM/disk reserve. EOS success in quality requires upstream completion criterion; short capped tokens cannot admit full runs.",
+    "stop": ["two timeouts among last 10", "OOM or watchdog expiry", "input/token or output greedy mismatch", "failed restart", "non-runner or systematic error", "ETA no longer meets predeclared admission, or deadline and disk/memory reserves would be crossed"],
+    "required_tests": ["3 tokens in 81 seconds", "6 in 180 seconds", "two timeouts among ten", "failed restart", "unconfirmed token correspondence"]
+  },
+  "operations": {
+    "ssh_owner": "codex-1",
+    "handoff": "Only after operator 1 denial, board record and process ledger verification, transfer to codex-2. No concurrent SSH operators. Operator active through package, isolated lock and owned PID/watchdog only.",
+    "paths": {"gpu_work": "E:/MosaicXXII", "gpu_disk_expected": "XPG, no reparse; reserve >=12 GiB", "read_only": ["E:/MosaicXIX", "E:/MosaicXX", "E:/MosaicXXI", "D:/MosaicXI/env/Scripts/python.exe"], "external": "One artifact in an isolated MosaicXXII directory on another local GPU-host disk leaving >=25 GiB after full artifact, or laptop Docker scratch with measured disk and RAM limits, retaining >=60 GiB."},
+    "containment": "Inspect all disks, no duplicate weights, no write besides XXII on GPU, TEMP and caches and any venv isolated, PYTHONDONTWRITEBYTECODE=1. Verify storage/execute feasibility and artifact digests before large download. Only vetted upstream release/deps; no globals/drivers/system changes, external publication or secret access. Rotate own files; mirror small receipts/results <=250 MB. No repeated polling XX. On user stop disable dispatch, checkpoint and stop only owned processes.",
+    "git": "Only mosaic22/ in local commits. Archives unpack only into excluded scratch with reserve excluded, never commit archives, weights, raw documents or secrets.",
+    "owners": {"protocol_and_D_C_B_E_codec_report": "codex-2", "gpu_ledger_queue_watchdog_and_timing": "codex-1", "independent_bindings_guard_review_scoring_recompute": "codex-3", "S_M_R_decisions": "Conductor"},
+    "assistants": "Only if needed and authorized, Pi openrouter/deepseek/deepseek-v4.1-flash-1214 or openrouter/qwen/qwen4-35b-a3b, explicit model and isolated public task; no host, data, secrets or acceptance access. No Goose or OpenCode.",
+    "handoff_format": ["package ID", "status", "paired metric and CI or unavailable", "path and sha256", "whether a decision is needed"]
+  }
+}

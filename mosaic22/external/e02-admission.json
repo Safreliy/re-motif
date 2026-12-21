@@ -1,0 +1,30 @@
+{
+  "id": "E-02-M-DECISION-01",
+  "protocol_sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+  "open_lock_sha256": "ee86235ac9cf8ea4d4b147b17c21c4f418faf8b413dc8e60c4308928064f02a8",
+  "closed_commitment_sha256": "ee0883709d5e1f0ed92441a1bc99781f7862ce460b1e4fe3a961fb53079371ec",
+  "layers": [0, 20, 39],
+  "panel_sizes": [9, 12, 15, 18],
+  "open_target_token_sha256": {
+    "V01": "43792894c9512c471294c49a1d5ad1384d3a6be4d42bc8502d84bbe5ebe52205",
+    "V02": "fc999193c2c14368f007f429e4fba3c277d456edf7e6bcf89e3853c2134ba578",
+    "V03": "9ef9c9acbe8ec2a4d3052dbbb25835fedd641f70c2ef752e009ff88f2fdad666"
+  },
+  "domains_in_order": ["technical", "code", "prose"],
+  "constraints": {
+    "queue_cutoff_utc": "2026-12-22T09:44:19Z",
+    "time_margin": 1.25,
+    "startup_cap_s": 300,
+    "case_cap_s": 180,
+    "one_global_recovery_reserve": "One largest sealed startup cap and one largest guarded full-case duration. Extra work requires separate approval. A lost binding, OOM, adverse result or failed restart does not trigger a retry.",
+    "startup": "One resident process per layer. Report 1.25 times actual startup, which includes capture, encoding and training. Require it to fit the unchanged sealed startup cap and reserve that cap in the ETA.",
+    "case": "1.25 times max trusted pilot case wall by layer. Require it at or below the unchanged sealed case timeout. Budget the full single-case watchdog at the end of each layer because dispatch needs its full remaining allowance.",
+    "selection": "Largest candidate that fits the remaining exclusive allocation and deadline on all layers. Identical prefix size and order per layer, six or fewer families per stratum. A single missing or failed layer pilot blocks selection. No selection by effect or observed route or final data. Below nine, retain open pilot only.",
+    "memory_and_binding": "Require an operator preflight receipt for RAM, VRAM and disk at placement and a separate M decision. Bind per-layer pilot profile, training and validation token digests, both repair digests and serialized layouts, plus the sealed family commitment. No final inputs are required for planning."
+  },
+  "precision": {
+    "sample_unit": "Paired family delta NLL per token, 63 positions per case. Average layers per family before forming joint deltas.",
+    "contrasts": [["shared", "q4_0_layer"], ["shared", "mixed_equal"], ["shared", "private"], ["pruned", "q4_0_layer"]],
+    "planning_mde": "Two-sided normal approximation at alpha=0.05 and target power=0.80, (z_0.975 + z_0.80) times assumed common within-stratum paired SD divided by sqrt(n). Show pooled observed across-family pilot SD and 2x that scale as scenarios. With one family per stratum the within-stratum SD and exact power cannot be estimated. The approximation and program do not change the main stratified bootstrap, contrasts, acceptance rule or chosen n."
+  }
+}

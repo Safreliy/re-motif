@@ -1,0 +1,115 @@
+{
+  "id": "C-ORACLE-01",
+  "status": "complete",
+  "scope": "One open P02 prefix, 256 tokens, fixed 16 decode steps. Ideal proposals obtained from the reference arm and excluded from oracle decode estimate. Wall covers the whole pair. No EOS or speed claim.",
+  "ideal_proposal_acquisition_in_oracle_decode": false,
+  "rows": [
+    {
+      "k": 1,
+      "case_sha256": "50893897bc401f62701cf4edd17316f23010529518adf1a78a8cfc26917a5ed4",
+      "proposal_lengths": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "accepted": 8,
+      "produced_tokens": 16,
+      "reference_tps": 2.7895425280996076,
+      "oracle_tps": 4.893402427342599,
+      "reference_ttft_s": 0.8553469000034966,
+      "oracle_ttft_s": 0.8558656999957748,
+      "verify_s": 3.243709600006696,
+      "fork_s": 0.024493700024322607,
+      "rollback_s": 0.0,
+      "complete_pair_wall_s": 13.5,
+      "token_exact": true
+    },
+    {
+      "k": 2,
+      "case_sha256": "45529f3befcd0f423ac99faaae689afd9740235e3774d834141a6d11b15132a9",
+      "proposal_lengths": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "accepted": 10,
+      "produced_tokens": 16,
+      "reference_tps": 1.7949560053479539,
+      "oracle_tps": 5.852468344339635,
+      "reference_ttft_s": 0.8592061999952421,
+      "oracle_ttft_s": 1.1415679000056116,
+      "verify_s": 2.714625300024636,
+      "fork_s": 0.018236699994304217,
+      "rollback_s": 0.0,
+      "complete_pair_wall_s": 15.968999999997322,
+      "token_exact": true
+    },
+    {
+      "k": 3,
+      "case_sha256": "c41a548e1a7a41705e85e4cdbea9699c086c69d8f228b5c9ff75354256083174",
+      "proposal_lengths": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "accepted": 12,
+      "produced_tokens": 16,
+      "reference_tps": 2.137147286383213,
+      "oracle_tps": 6.054490566483886,
+      "reference_ttft_s": 1.4141406999988249,
+      "oracle_ttft_s": 1.1214315999968676,
+      "verify_s": 2.621427699996275,
+      "fork_s": 0.020637199995690025,
+      "rollback_s": 0.0,
+      "complete_pair_wall_s": 16.296000000002095,
+      "token_exact": true
+    },
+    {
+      "k": 4,
+      "case_sha256": "e3df1fa09a7f8a03d161caa162ae2a6d64d1ec9ffb2499a53fbc99c3ef014535",
+      "proposal_lengths": [
+        4,
+        4,
+        4
+      ],
+      "accepted": 12,
+      "produced_tokens": 16,
+      "reference_tps": 2.804435888425938,
+      "oracle_tps": 9.152907558417942,
+      "reference_ttft_s": 1.0737569000048097,
+      "oracle_ttft_s": 0.8656553000037093,
+      "verify_s": 1.7379404999810504,
+      "fork_s": 0.009535600009257905,
+      "rollback_s": 0.0,
+      "complete_pair_wall_s": 12.718999999997322,
+      "token_exact": true
+    },
+    {
+      "k": 8,
+      "case_sha256": "c92c20147d1585c5c401858e38cfa48e530899b352ae2f321cec1cdc3d1795f1",
+      "proposal_lengths": [
+        8,
+        6
+      ],
+      "accepted": 14,
+      "produced_tokens": 16,
+      "reference_tps": 1.687111203245436,
+      "oracle_tps": 16.227483352468628,
+      "reference_ttft_s": 1.06828220000898,
+      "oracle_ttft_s": 0.9671686999936355,
+      "verify_s": 0.9798976000020048,
+      "fork_s": 0.00598189998709131,
+      "rollback_s": 0.0,
+      "complete_pair_wall_s": 14.875,
+      "token_exact": true
+    }
+  ]
+}

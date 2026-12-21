@@ -1,0 +1,481 @@
+{
+  "id": "A-c256-v1",
+  "arms": {
+    "profile": {
+      "status": "complete",
+      "reason": null,
+      "missing": [],
+      "timeouts": [],
+      "case_sha256": "cdb5895d7af2c595e23e951b25f937772bab6e05683bcb905ece282be73b65d8",
+      "stop": "fixed",
+      "wall_s": 70.71899999999732,
+      "batch": 1,
+      "context": 256,
+      "decode_steps": 4,
+      "token_match": true,
+      "trials": [
+        {
+          "arm": "sequential",
+          "effective_tps": 2.2155255500754207,
+          "decode_s": 1.8054407000017818,
+          "ttft_s": [
+            1.0452278000011574
+          ],
+          "p50_device_step_ms": [
+            435.0899200439453
+          ],
+          "p95_device_step_ms": [
+            578.376187133789
+          ],
+          "peak_allocated_bytes": 14595716096,
+          "peak_reserved_bytes": 14648606720,
+          "energy_j_including_prefill": 426.6860248886543
+        },
+        {
+          "arm": "batched",
+          "effective_tps": 2.1365078992007334,
+          "decode_s": 1.8722140000027139,
+          "ttft_s": [
+            1.0185212000069441
+          ],
+          "p50_device_step_ms": [
+            467.61390686035156
+          ],
+          "p95_device_step_ms": [
+            479.1352249145508
+          ],
+          "peak_allocated_bytes": 14595716096,
+          "peak_reserved_bytes": 14648606720,
+          "energy_j_including_prefill": 449.7034158220739
+        }
+      ],
+      "profile_instrumented": true,
+      "self_device_time_total": [
+        {
+          "calls": 1,
+          "op": "J30 fixed decode",
+          "us": 1872030.403
+        },
+        {
+          "calls": 1,
+          "op": "J30 prefill and first token",
+          "us": 988573.845
+        },
+        {
+          "calls": 17369,
+          "op": "aten::__rshift__",
+          "us": 458683.57399998925
+        },
+        {
+          "calls": 17354,
+          "op": "_ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastINS0_13BinaryFunctorIhhhZZZNS0_18rshift_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE_clEvENKUlvE_clEvEUlhhE_EEEEvS5_RKT_EUliE_EEviT1_",
+          "us": 458669.5569999892
+        },
+        {
+          "calls": 18679,
+          "op": "aten::mul",
+          "us": 213744.5960000027
+        },
+        {
+          "calls": 8455,
+          "op": "_ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastINS0_13BinaryFunctorIN3c108BFloat16ES5_S5_NS0_15binary_internal10MulFunctorIfEEEEEEvRNS_18TensorIteratorBaseERKT_EUliE_EEviT1_",
+          "us": 198332.22499999823
+        },
+        {
+          "calls": 20973,
+          "op": "aten::copy_",
+          "us": 176588.67299997786
+        },
+        {
+          "calls": 4913,
+          "op": "_ZN2at6native27unrolled_elementwise_kernelIZZZNS0_23direct_copy_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE1_clEvENKUlvE10_clEvEUlN3c108BFloat16EE_St5arrayIPcLy2EELi4E23TrivialOffsetCalculatorILi1EjESD_NS0_6memory12LoadWithCastILi1EEENSE_13StoreWithCastILi1EEEEEviT_T0_T2_T3_T4_T5_",
+          "us": 153582.38699999073
+        },
+        {
+          "calls": 24982,
+          "op": "aten::add",
+          "us": 142818.69900002738
+        },
+        {
+          "calls": 12446,
+          "op": "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_15CUDAFunctor_addIhEESt5arrayIPcLy3EEEEviT0_T1_",
+          "us": 102802.1710000234
+        },
+        {
+          "calls": 17349,
+          "op": "aten::__lshift__",
+          "us": 98969.76099999942
+        },
+        {
+          "calls": 17349,
+          "op": "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_13BUnaryFunctorIhhhZZZNS0_18lshift_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE_clEvENKUlvE_clEvEUlhhE_EESt5arrayIPcLy2EEEEviT0_T1_",
+          "us": 98969.76099999942
+        }
+      ],
+      "self_cpu_time_total": [
+        {
+          "calls": 164874,
+          "op": "cudaLaunchKernel",
+          "us": 812660.9999999837
+        },
+        {
+          "calls": 7574,
+          "op": "cudaMemcpyAsync",
+          "us": 354367.89999998634
+        },
+        {
+          "calls": 1,
+          "op": "J30 fixed decode",
+          "us": 346714.1000000774
+        },
+        {
+          "calls": 1,
+          "op": "J30 prefill and first token",
+          "us": 171399.69999999076
+        },
+        {
+          "calls": 24982,
+          "op": "aten::add",
+          "us": 84857.80000002973
+        },
+        {
+          "calls": 51576,
+          "op": "aten::empty",
+          "us": 81332.69999996523
+        },
+        {
+          "calls": 13010,
+          "op": "aten::index",
+          "us": 76965.4000000133
+        },
+        {
+          "calls": 17424,
+          "op": "aten::bitwise_and",
+          "us": 74109.7000000056
+        },
+        {
+          "calls": 18679,
+          "op": "aten::mul",
+          "us": 71133.89999999589
+        },
+        {
+          "calls": 17349,
+          "op": "aten::__lshift__",
+          "us": 54355.60000002403
+        },
+        {
+          "calls": 17369,
+          "op": "aten::__rshift__",
+          "us": 54190.79999999788
+        },
+        {
+          "calls": 20973,
+          "op": "aten::copy_",
+          "us": 53468.10000001617
+        }
+      ]
+    },
+    "b1": {
+      "status": "stopped",
+      "reason": "Optimistic ETA 367.817s exceeds a task or series limit",
+      "missing": [],
+      "timeouts": [],
+      "case_sha256": "1b889218488b9c5cd16d831f95225f5c856be3cb3382e982658145e3faf88a09",
+      "stop": "pilot_cap",
+      "wall_s": 24.452999999994063,
+      "batch": 1,
+      "context": 256,
+      "decode_steps": 8,
+      "token_match": true,
+      "trials": [
+        {
+          "arm": "sequential",
+          "effective_tps": 2.624954477547408,
+          "decode_s": 3.047671899999841,
+          "ttft_s": [
+            0.8378551000059815
+          ],
+          "p50_device_step_ms": [
+            373.2874298095703
+          ],
+          "p95_device_step_ms": [
+            412.4299667358398
+          ],
+          "peak_allocated_bytes": 14595716096,
+          "peak_reserved_bytes": 14648606720,
+          "energy_j_including_prefill": 662.8320509309933
+        },
+        {
+          "arm": "batched",
+          "effective_tps": 2.6828430476810166,
+          "decode_s": 2.9819112999975914,
+          "ttft_s": [
+            0.8414694999955827
+          ],
+          "p50_device_step_ms": [
+            371.55072021484375
+          ],
+          "p95_device_step_ms": [
+            379.99989318847656
+          ],
+          "peak_allocated_bytes": 14595716096,
+          "peak_reserved_bytes": 14648606720,
+          "energy_j_including_prefill": 684.121551154147
+        },
+        {
+          "arm": "batched",
+          "effective_tps": 2.4181301971484768,
+          "decode_s": 3.308341299998574,
+          "ttft_s": [
+            0.842125399998622
+          ],
+          "p50_device_step_ms": [
+            414.35545349121094
+          ],
+          "p95_device_step_ms": [
+            430.21418914794924
+          ],
+          "peak_allocated_bytes": 14595716096,
+          "peak_reserved_bytes": 14648606720,
+          "energy_j_including_prefill": 717.2587522933154
+        },
+        {
+          "arm": "sequential",
+          "effective_tps": 1.7084294378270903,
+          "decode_s": 4.682663400002639,
+          "ttft_s": [
+            0.9992784999922151
+          ],
+          "p50_device_step_ms": [
+            616.5954284667969
+          ],
+          "p95_device_step_ms": [
+            629.8831329345703
+          ],
+          "peak_allocated_bytes": 14595716096,
+          "peak_reserved_bytes": 14648606720,
+          "energy_j_including_prefill": 825.734294411645
+        }
+      ],
+      "profile_instrumented": false,
+      "geometric_mean_tps": {
+        "batched": 2.5470500167462977,
+        "sequential": 2.1176754950648182
+      },
+      "geometric_speed_ratio": 1.2027574681211188
+    },
+    "b2": {
+      "status": "stopped",
+      "reason": "Token correspondence unverified",
+      "missing": [],
+      "timeouts": [],
+      "case_sha256": "7b04b4fc0b2c25f5b840a7bf93b849f14ef49657f844d32637635064d0ebaed0",
+      "stop": "pilot_cap",
+      "wall_s": 35.60899999999674,
+      "batch": 2,
+      "context": 256,
+      "decode_steps": 8,
+      "token_match": false,
+      "trials": [
+        {
+          "arm": "sequential",
+          "effective_tps": 2.632035657508889,
+          "decode_s": 6.078944999986561,
+          "ttft_s": [
+            0.8828442999947583,
+            0.9147263000049861
+          ],
+          "p50_device_step_ms": [
+            374.4619445800781,
+            370.36134338378906
+          ],
+          "p95_device_step_ms": [
+            405.9942993164062,
+            409.9462188720703
+          ],
+          "peak_allocated_bytes": 14597651456,
+          "peak_reserved_bytes": 14795407360,
+          "energy_j_including_prefill": 1364.4442139016312
+        },
+        {
+          "arm": "batched",
+          "effective_tps": 3.783775219167751,
+          "decode_s": 4.2285809999884805,
+          "ttft_s": [
+            1.0190257000067504
+          ],
+          "p50_device_step_ms": [
+            512.6031646728516
+          ],
+          "p95_device_step_ms": [
+            629.9947265625
+          ],
+          "peak_allocated_bytes": 14702182912,
+          "peak_reserved_bytes": 14795407360,
+          "energy_j_including_prefill": 852.9501911025848
+        },
+        {
+          "arm": "batched",
+          "effective_tps": 4.264823353147366,
+          "decode_s": 3.7516208000015467,
+          "ttft_s": [
+            1.244200400004047
+          ],
+          "p50_device_step_ms": [
+            403.915283203125
+          ],
+          "p95_device_step_ms": [
+            624.3525878906249
+          ],
+          "peak_allocated_bytes": 14702182912,
+          "peak_reserved_bytes": 14795407360,
+          "energy_j_including_prefill": 809.4149575109863
+        },
+        {
+          "arm": "sequential",
+          "effective_tps": 2.595242521439254,
+          "decode_s": 6.165127100000973,
+          "ttft_s": [
+            0.8504475000081584,
+            0.8661877999984426
+          ],
+          "p50_device_step_ms": [
+            373.402099609375,
+            379.4495544433594
+          ],
+          "p95_device_step_ms": [
+            380.74881134033205,
+            475.0546310424804
+          ],
+          "peak_allocated_bytes": 14597651456,
+          "peak_reserved_bytes": 14795407360,
+          "energy_j_including_prefill": 1391.6092444277747
+        }
+      ],
+      "profile_instrumented": false,
+      "geometric_mean_tps": {
+        "batched": 4.017105041913506,
+        "sequential": 2.613574344898456
+      },
+      "geometric_speed_ratio": 1.537015792091264
+    },
+    "b4": {
+      "status": "stopped",
+      "reason": "Token correspondence unverified",
+      "missing": [],
+      "timeouts": [],
+      "case_sha256": "c563e250ec7c54779c9f76f8a51f4aaf4b484f60aab1c150a394d2aad90f3ac1",
+      "stop": "pilot_cap",
+      "wall_s": 86.5460000000021,
+      "batch": 4,
+      "context": 256,
+      "decode_steps": 8,
+      "token_match": false,
+      "trials": [
+        {
+          "arm": "sequential",
+          "effective_tps": 1.5533050333777396,
+          "decode_s": 20.601233699999284,
+          "ttft_s": [
+            1.4307179000024917,
+            1.8107351000071503,
+            1.489791600004537,
+            1.4878935999877285
+          ],
+          "p50_device_step_ms": [
+            722.9225158691406,
+            608.513427734375,
+            613.7779235839844,
+            666.951171875
+          ],
+          "p95_device_step_ms": [
+            785.2170288085937,
+            659.579248046875,
+            702.6774536132813,
+            766.3118469238282
+          ],
+          "peak_allocated_bytes": 14599309824,
+          "peak_reserved_bytes": 15009316864,
+          "energy_j_including_prefill": 3499.855651978671
+        },
+        {
+          "arm": "batched",
+          "effective_tps": 4.634673189352388,
+          "decode_s": 6.904478199998266,
+          "ttft_s": [
+            2.242258700003731
+          ],
+          "p50_device_step_ms": [
+            722.7823486328125
+          ],
+          "p95_device_step_ms": [
+            1330.7818725585937
+          ],
+          "peak_allocated_bytes": 14933347328,
+          "peak_reserved_bytes": 15009316864,
+          "energy_j_including_prefill": 1210.6153460956643
+        },
+        {
+          "arm": "batched",
+          "effective_tps": 4.83713429299346,
+          "decode_s": 6.6154872000042815,
+          "ttft_s": [
+            2.270786799999769
+          ],
+          "p50_device_step_ms": [
+            819.9772338867188
+          ],
+          "p95_device_step_ms": [
+            936.7074737548828
+          ],
+          "peak_allocated_bytes": 14933347328,
+          "peak_reserved_bytes": 15009316864,
+          "energy_j_including_prefill": 1182.9407948805392
+        },
+        {
+          "arm": "sequential",
+          "effective_tps": 1.6708424587668376,
+          "decode_s": 19.152015099985874,
+          "ttft_s": [
+            1.4539755000005243,
+            1.4391220999968937,
+            1.4678369999892311,
+            1.4426726000092458
+          ],
+          "p50_device_step_ms": [
+            635.6576843261719,
+            573.8091735839844,
+            626.0567016601562,
+            575.7250671386719
+          ],
+          "p95_device_step_ms": [
+            700.9887664794921,
+            598.8509490966796,
+            680.8203552246093,
+            582.3699890136719
+          ],
+          "peak_allocated_bytes": 14599309824,
+          "peak_reserved_bytes": 15009316864,
+          "energy_j_including_prefill": 3363.1257692432523
+        }
+      ],
+      "profile_instrumented": false,
+      "geometric_mean_tps": {
+        "batched": 4.734821709529706,
+        "sequential": 1.611002172929561
+      },
+      "geometric_speed_ratio": 2.939053583596085
+    },
+    "b8": {
+      "status": "stopped",
+      "reason": "Missing or invalid timing or token count",
+      "missing": [],
+      "timeouts": [
+        "A/256/b8"
+      ],
+      "case_sha256": "93fcd0d5f12c6653f2e5f9e952ad7f96b2081410e15130242439687ee0ea5e6d",
+      "stop": "timeout",
+      "wall_s": 180.01499999999942
+    }
+  }
+}

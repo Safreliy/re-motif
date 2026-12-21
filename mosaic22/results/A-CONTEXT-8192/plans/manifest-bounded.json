@@ -1,0 +1,43 @@
+{
+  "command": [
+    "D:/MosaicXI/env/Scripts/python.exe",
+    "-IB",
+    "-u",
+    "E:/MosaicXXII/A-CONTEXT-8192/mosaic22/profile/context_probe.py",
+    "--root",
+    "E:/MosaicXXII",
+    "--inputs",
+    "E:/MosaicXXII/S-open-v3/open",
+    "--binding",
+    "E:/MosaicXXII/A-CONTEXT-8192/profile.json",
+    "--binding-sha256",
+    "dfb496cf07de784a6547d12ffcb8d398ecf9a7940adb808db28105b527f5d4af",
+    "--fixture",
+    "E:/MosaicXXII/A-CONTEXT-8192/fixture.json",
+    "--fixture-sha256",
+    "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042"
+  ],
+  "mode": "fixed",
+  "package_id": "A-CONTEXT-8192-bounded",
+  "planned_tasks": 1,
+  "profile_sha256": "dfb496cf07de784a6547d12ffcb8d398ecf9a7940adb808db28105b527f5d4af",
+  "proof": "A-CONTEXT-8192/proof.json",
+  "proof_sha256": "cc6dc2e61f0c029aa3f35bb8af91c895fbe0e9531b052f32a8e5ebfa32f4d37f",
+  "protocol": "A-CONTEXT-8192/mosaic22/protocol.json",
+  "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+  "require_match": false,
+  "required_tokens": 9,
+  "series_s": 600,
+  "stage": "bounded",
+  "startup_s": 120,
+  "tasks": [
+    {
+      "case_id": "A/CONTEXT/8192/P01",
+      "context": 8192,
+      "input_sha256": "0555ec9423e112649e842cb075e61905555aede192a04c15aa8ff095f926435c",
+      "open": true,
+      "steps": 8
+    }
+  ],
+  "timeout_s": 120
+}

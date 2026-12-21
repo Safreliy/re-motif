@@ -1,0 +1,66 @@
+{
+  "binding-dp6.json": {
+    "bytes": 1342,
+    "sha256": "5c241eaae5bb7e1bae0d530cf4ee1648a5c0b18ec83abedb564dba4f8d6c86d7"
+  },
+  "binding-shared2001.json": {
+    "bytes": 1349,
+    "sha256": "261ab95c1b635be5497d21d5745613276e065446adfed6967c902a99529ef9ae"
+  },
+  "manifest-dp6.json": {
+    "bytes": 5915,
+    "sha256": "89692297bbabbf22d842ec4771078253f51f254e54755e99a454cb96767909f7"
+  },
+  "manifest-shared2001.json": {
+    "bytes": 5936,
+    "sha256": "d30c1c37c9c5c1e11fd90bb17d46a58a86be854706ccc562ecef78dbcb411e1f"
+  },
+  "mosaic22/model/runtime.py": {
+    "bytes": 3797,
+    "sha256": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d"
+  },
+  "mosaic22/model/smoke.py": {
+    "bytes": 3639,
+    "sha256": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f"
+  },
+  "mosaic22/model/worker.py": {
+    "bytes": 2980,
+    "sha256": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e"
+  },
+  "mosaic22/ops/guard.py": {
+    "bytes": 4072,
+    "sha256": "c3944eb015f0d260f65f46a43680fd167bd65e93a777b4ff73555ea9bad109d4"
+  },
+  "mosaic22/ops/process_job.py": {
+    "bytes": 3993,
+    "sha256": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667"
+  },
+  "mosaic22/ops/queue_runner.py": {
+    "bytes": 16827,
+    "sha256": "f19f126ee2cd948df05fde1c5829217853d2ba8d525a437ba345633f39abb5c7"
+  },
+  "mosaic22/protocol.json": {
+    "bytes": 17795,
+    "sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d"
+  },
+  "open/dp6-signatures.json": {
+    "bytes": 3409,
+    "sha256": "e04658bdafefecec75e948341e8c754773291d3a66190ce5f27aaee9f16f2163"
+  },
+  "open/open-binding.json": {
+    "bytes": 3043,
+    "sha256": "8ef2bdc1b7c4bc6b0970603eef66de13187ab08e87d626ce3d15b99e42260bd2"
+  },
+  "open/r34_dp6dd5.dev.jsonl": {
+    "bytes": 5227,
+    "sha256": "1d17e88239c49c4dd7aea956de0a653bdf6e8be8b3e58bf55d459fe14d8bff0c"
+  },
+  "open/r38_dd5shared2001.dev.jsonl": {
+    "bytes": 5499,
+    "sha256": "e960cb2f2508964640d2ceba3996a8aaede606f81c7a7949c9b5bb92789402f3"
+  },
+  "proof.json": {
+    "bytes": 402,
+    "sha256": "746892d41d0f6d3059121fa40f1f8f685a6d56c0649cc6b1f454d156ca197ed7"
+  }
+}

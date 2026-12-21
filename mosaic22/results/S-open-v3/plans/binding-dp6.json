@@ -1,0 +1,20 @@
+{
+  "arm": "dp6",
+  "code_and_open_input_sha256": {
+    "mosaic22/model/runtime.py": "49151360d31c3da640d463f3ab9ed695fdc5fe0d3193cedbc92bec3cf4a7a80d",
+    "mosaic22/model/smoke.py": "8a73171c08873eb87bc88d32c62941f2887b67ba422d2b4d20b46483af14e80f",
+    "mosaic22/model/worker.py": "aec3901b8aaca50a5244c33c750258dd626928e63c934cbd5cdb08afa60a436e",
+    "mosaic22/ops/guard.py": "c3944eb015f0d260f65f46a43680fd167bd65e93a777b4ff73555ea9bad109d4",
+    "mosaic22/ops/process_job.py": "90ca97db8fe50d015addf0f057d91bfe6bc233219b22a1f5c94a96349a4ad667",
+    "mosaic22/ops/queue_runner.py": "f19f126ee2cd948df05fde1c5829217853d2ba8d525a437ba345633f39abb5c7",
+    "open/dp6-signatures.json": "e04658bdafefecec75e948341e8c754773291d3a66190ce5f27aaee9f16f2163",
+    "open/open-binding.json": "8ef2bdc1b7c4bc6b0970603eef66de13187ab08e87d626ce3d15b99e42260bd2",
+    "open/r34_dp6dd5.dev.jsonl": "1d17e88239c49c4dd7aea956de0a653bdf6e8be8b3e58bf55d459fe14d8bff0c",
+    "open/r38_dd5shared2001.dev.jsonl": "e960cb2f2508964640d2ceba3996a8aaede606f81c7a7949c9b5bb92789402f3"
+  },
+  "inventory": {
+    "small": "e44d26a1a6fc7d896d378e4993a18d3c0e14153b06f3072ae873db3aecc1fee6",
+    "weights": "5f46c2f144acf89cc4c694aa5f1551af76162bec9bf8026198282876b13cf1eb"
+  },
+  "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d"
+}

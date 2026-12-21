@@ -1,0 +1,235 @@
+{
+  "utc": "2026-12-21T13:48:45.7188947Z",
+  "manifest_sha256": "c17c0e7755a82457b53fa4419990d1ea02ab9013d23859756d60e7169fca9ef0",
+  "chain": {
+    "chain_sha256": "c17c0e7755a82457b53fa4419990d1ea02ab9013d23859756d60e7169fca9ef0",
+    "current": null,
+    "deadline": 1797867709.6080542,
+    "finished_utc": "2026-12-21T13:48:18.431657+00:00",
+    "pid": 2592,
+    "results": [
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:44:37.987251+00:00",
+        "package_id": "E-02-L20-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:41:49.609612+00:00",
+        "status": "complete",
+        "terminal_sha256": "261e53a2a3f12f258eaa9377877c5fe56c98dffa8bc729d836db0186facaa821"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:45:39.929989+00:00",
+        "package_id": "D02-forced_native_reject-QOpenPython01-k2-bounded",
+        "reason": null,
+        "started_utc": "2026-12-21T13:44:37.989252+00:00",
+        "status": "complete",
+        "terminal_sha256": "79a93faa577dc53a2a9236c45a7fb8cdefe51c1b77a293e90f81ba01a01fc410"
+      },
+      {
+        "exit_code": 1,
+        "finished_utc": "2026-12-21T13:45:41.473041+00:00",
+        "package_id": "P01-IDX8-DRIFT-01",
+        "reason": "Worker closed stdout",
+        "started_utc": "2026-12-21T13:45:39.930959+00:00",
+        "status": "stopped",
+        "terminal_sha256": "b1d3446f906738e5a17be21eba9f8722ecbdd4ee012d5b97d40e603b6e0d9097"
+      },
+      {
+        "exit_code": 0,
+        "finished_utc": "2026-12-21T13:48:18.430657+00:00",
+        "package_id": "E-02-L39-short",
+        "reason": null,
+        "started_utc": "2026-12-21T13:45:41.474043+00:00",
+        "status": "complete",
+        "terminal_sha256": "72238cebee1333c56a76d2d677ccbee9753b476f0f04de682d2f67623b0edb98"
+      }
+    ],
+    "started_utc": "2026-12-21T13:41:49.608054+00:00",
+    "status": "finished"
+  },
+  "launcher": {
+    "pid": 23024,
+    "created_utc": "2026-12-21T13:41:49.3902440Z",
+    "deployment": "Open-CHAIN-05",
+    "review_sha256": "b414bd2e25762aa478806b012d145a9f3d53b0d1643602654ecf710356b0971a"
+  },
+  "lock": "readable_exclusive_at_probe",
+  "live": [],
+  "packages": [
+    {
+      "package_id": "E-02-L20-short",
+      "manifest_sha256": "1fe51f660a1fdec58a8c80b9594777d7f76a8656601c98800bd052c58f3a6d85",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "E-02-L20-short",
+          "phase_bind": null,
+          "plan_sha256": "1fe51f660a1fdec58a8c80b9594777d7f76a8656601c98800bd052c58f3a6d85",
+          "profile_sha256": "1cdb06c3be7c5c6c089c723e8b314bb008f69a3b4af60cb8a72ddca913182ed9",
+          "protocol_sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+          "receipts": [
+            "7e8a526be1011c8cd31f620c655063ac93e3cf509b5597bd8f5269f95a91f15f"
+          ],
+          "require_match": true,
+          "required_tokens": 63,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:44:37.973251+00:00"
+        },
+        "owner": {
+          "deadline": 1797861409.6657684,
+          "pid": 29628,
+          "plan_sha256": "1fe51f660a1fdec58a8c80b9594777d7f76a8656601c98800bd052c58f3a6d85",
+          "utc": "2026-12-21T13:41:49.665768+00:00"
+        },
+        "worker": {
+          "pid": 24296,
+          "startup_wall_s": 161.39100000000326,
+          "utc": "2026-12-21T13:44:31.103988+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "7e8a526be1011c8cd31f620c655063ac93e3cf509b5597bd8f5269f95a91f15f",
+          "case_id": "E-02-L20-short/V01",
+          "stop": "pilot_cap",
+          "tokens": 7
+        }
+      ]
+    },
+    {
+      "package_id": "D02-forced_native_reject-QOpenPython01-k2-bounded",
+      "manifest_sha256": "b0b2cdf8d845f6e9fbfcacc789334735ccd9aeb387fb02a550cb885d3df34fe2",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "generation",
+          "package_id": "D02-forced_native_reject-QOpenPython01-k2-bounded",
+          "phase_bind": null,
+          "plan_sha256": "b0b2cdf8d845f6e9fbfcacc789334735ccd9aeb387fb02a550cb885d3df34fe2",
+          "profile_sha256": "74bc31dc1138aae59da07c1745e3f60ee79d03931ef73a937ccd0af4b251b868",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "receipts": [
+            "559357bad10931b4ba60b2b236164d6fa94ede9496eec2b58b195c60b46eea36"
+          ],
+          "require_match": true,
+          "required_tokens": 64,
+          "stage": "bounded",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:45:39.916959+00:00"
+        },
+        "owner": {
+          "deadline": 1797861278.0602527,
+          "pid": 15108,
+          "plan_sha256": "b0b2cdf8d845f6e9fbfcacc789334735ccd9aeb387fb02a550cb885d3df34fe2",
+          "utc": "2026-12-21T13:44:38.060252+00:00"
+        },
+        "worker": {
+          "pid": 4676,
+          "startup_wall_s": 57.48500000000058,
+          "utc": "2026-12-21T13:45:35.543983+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "559357bad10931b4ba60b2b236164d6fa94ede9496eec2b58b195c60b46eea36",
+          "case_id": "D02-forced_native_reject-QOpenPython01-k2-bounded/1",
+          "stop": "eos",
+          "tokens": 2
+        }
+      ]
+    },
+    {
+      "package_id": "P01-IDX8-DRIFT-01",
+      "manifest_sha256": "9df82f9cb46181de835a6233db87aad727a27ce5768ad643dc55842ba90ed8a8",
+      "metadata": {
+        "terminal": {
+          "missing": [
+            "P01-IDX8-DRIFT-01/diagnostic"
+          ],
+          "mode": "fixed",
+          "package_id": "P01-IDX8-DRIFT-01",
+          "phase_bind": null,
+          "plan_sha256": "9df82f9cb46181de835a6233db87aad727a27ce5768ad643dc55842ba90ed8a8",
+          "profile_sha256": "12830a265482bc8d2cc8423034e676410d9b8491461f605d0cf4ec275469153a",
+          "protocol_sha256": "6a3d99a3217f5e5334b75989a800219a7d523a102e1696143f91b7f6fe771a5d",
+          "reason": "Worker closed stdout",
+          "receipts": [],
+          "require_match": false,
+          "required_tokens": 9,
+          "stage": "bounded",
+          "status": "stopped",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:45:41.461042+00:00"
+        },
+        "pending": {
+          "case_id": "P01-IDX8-DRIFT-01/diagnostic",
+          "index": 0,
+          "utc": "2026-12-21T13:45:40.004063+00:00"
+        },
+        "owner": {
+          "deadline": 1797861340.0010633,
+          "pid": 15500,
+          "plan_sha256": "9df82f9cb46181de835a6233db87aad727a27ce5768ad643dc55842ba90ed8a8",
+          "utc": "2026-12-21T13:45:40.001063+00:00"
+        }
+      },
+      "cases": []
+    },
+    {
+      "package_id": "E-02-L39-short",
+      "manifest_sha256": "9e8da7189ec381f6eb1af8ad72c39d4c9947891ec38037d52278b02b56741201",
+      "metadata": {
+        "terminal": {
+          "missing": [],
+          "mode": "fixed",
+          "package_id": "E-02-L39-short",
+          "phase_bind": null,
+          "plan_sha256": "9e8da7189ec381f6eb1af8ad72c39d4c9947891ec38037d52278b02b56741201",
+          "profile_sha256": "5e7ab8ced54bb5d8dd2f6e5905355e9acf1826715426a840c0acdb0b46066553",
+          "protocol_sha256": "62c61a061530fb3ac28d6c77d63f8c47e5f98d6f56e3a82bd6bf1344327b9aeb",
+          "receipts": [
+            "2b1e3e0bdec17ad8b9e5be156b8aeae17774e2d82ef52d9015cecb445b246ef6"
+          ],
+          "require_match": true,
+          "required_tokens": 63,
+          "stage": "short",
+          "status": "complete",
+          "timeout_s": 180,
+          "timeouts": [],
+          "utc": "2026-12-21T13:48:18.416658+00:00"
+        },
+        "owner": {
+          "deadline": 1797861641.5320554,
+          "pid": 28904,
+          "plan_sha256": "9e8da7189ec381f6eb1af8ad72c39d4c9947891ec38037d52278b02b56741201",
+          "utc": "2026-12-21T13:45:41.532055+00:00"
+        },
+        "worker": {
+          "pid": 6428,
+          "startup_wall_s": 148.14100000000326,
+          "utc": "2026-12-21T13:48:09.716233+00:00"
+        }
+      },
+      "cases": [
+        {
+          "name": "case-00000.json",
+          "sha256": "2b1e3e0bdec17ad8b9e5be156b8aeae17774e2d82ef52d9015cecb445b246ef6",
+          "case_id": "E-02-L39-short/V01",
+          "stop": "pilot_cap",
+          "tokens": 7
+        }
+      ]
+    }
+  ],
+  "gpu_sample": "1304, 14692, 0, 15.92"
+}

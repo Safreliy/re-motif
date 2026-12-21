@@ -1,0 +1,79 @@
+{
+  "id": "A-FP8-L0-01",
+  "state": "prospective bounded, independent audit and operator seal required",
+  "scope": "Layer 0 of Qwen4 FP8, with original embedding rows and original complete routed weights. Expert matrices are decoded to BF16 with their FP8 block scales. Native BF16 module forward from installed Transformers, no LM head, no generation, no full network or KV.",
+  "repo": "Qwen/Qwen4-35B-A3B-FP8",
+  "revision": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+  "model_config_sha256": "fd8c8182b75563f52bec557fabaa54b451dbb2a34ae80e2d641cf1c3ea51e70f",
+  "model_index_sha256": "2b2c439ee21216b63d9fb49fe214c37f527077f4b40454a34c6e87ced12c0d28",
+  "model_runtime_sha256": "6e0bac4c340c90ece8ecfceb5e7ce461266c76c5ea762546377bbf83dee0d9ce",
+  "tokenizer_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+  "layer": 0,
+  "tokens_per_input": 64,
+  "sources": [
+    {
+      "id": "P01",
+      "domain": "technical",
+      "file_sha256": "aa8d3ac608753d8368c397a6fe3b2d20639f0d072bf9f0bbfb1d53d7b89cb042",
+      "token_sha256_64": "b40178e03c8bceb94dff81d2e2411cec1796e6d8d7c10ed2313b111e72b4878f"
+    },
+    {
+      "id": "P02",
+      "domain": "code",
+      "file_sha256": "c8dd08357f8f438f33fdd2d0d11002fb754582f6c8ebca44fe088e754886d26a",
+      "token_sha256_64": "be8563fbe07eb4ae80369e344593297045abb82137a8bc546095749e3159797c"
+    },
+    {
+      "id": "P03",
+      "domain": "prose",
+      "file_sha256": "97b725a9cdf522d13016ac0e744ed4cc345e66aa64237fd188db5e43ec6a59e4",
+      "token_sha256_64": "7c8117338d73646dce4e94919726a14adc9d3d590e135312341057626fa11084"
+    },
+    {
+      "id": "P04",
+      "domain": "technical",
+      "file_sha256": "6edb34e2a3503c99f03f81f7afa1304203b9798c80ecd00cbf75e698689daee4",
+      "token_sha256_64": "11eef07ded26a59de81d74ddef9decc7316a04a8e7c7fa9a91806b0a4322199f"
+    }
+  ],
+  "verification": {
+    "require_finite": true,
+    "normalized_rms_limit": 0.01,
+    "per_input_max_delta_limit_in_reference_rms_units": 0.1,
+    "baseline_repetition_exact": true,
+    "reason": "Whole-layer floating-point check for grouped computation; compare complete hidden tensors instead of logits or greedy tokens."
+  },
+  "measurement": {
+    "phase_order": [
+      "read and materialize mapped pages in CPU tile",
+      "host to CUDA transfer",
+      "FP8 block decode and placement",
+      "warmup",
+      "B1",
+      "B4",
+      "B4",
+      "B1"
+    ],
+    "batch1": "Four independent full fixed-token forwards with identical position origin and one already-resident layer",
+    "batch4": "Single full fixed-token forward with four independent rows and the same already-resident layer",
+    "load_accounting": "Report one actual load and its cost divided by number of inputs. Show measured forward timings and one-load class totals; an extrapolated reload per input is not a measured latency.",
+    "no_physical_disk_io_claim": "Read phase includes mapped access, CPU staging and possible OS caching."
+  },
+  "memory_budget": {
+    "routed_fp8_bytes": 805306368,
+    "routed_scale_bytes": 196608,
+    "routed_decoded_bytes": 1610612736,
+    "read_transfer_expert_tile": 8,
+    "routed_packed_tile_bytes": 25171968,
+    "prelaunch_min_free_cuda_bytes": 4294967296,
+    "prelaunch_min_free_host_bytes": 2147483648,
+    "host_check": "Operator measures physical host availability before seal. Runner holds only a small FP8 tile plus source mappings; mapping size is not resident RAM."
+  },
+  "admission": {
+    "startup_seconds": 60,
+    "case_timeout_seconds": 180,
+    "series_seconds": 300,
+    "eta": "Conservative preflight 60–180 seconds for the case plus isolated worker import, compared to observed E-02 L0 tile 2.317 s with 16 experts (different codec path). No throughput estimate until real phases. Abort after any completed tile or forward if the case watchdog expires.",
+    "scope_after_result": "Single bounded case only, no follow-up generation or layer loop. Non-finite or out-of-tolerance output blocks reporting performance as valid."
+  }
+}
