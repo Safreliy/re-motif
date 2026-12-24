@@ -1,0 +1,60 @@
+{
+  "queue_sha256": "0ef21cd6b614705302a1a5ab65af9d64b155e52c3876b0de3599e10f945a8dae",
+  "plan_sha256": {
+    "priority.json": "23c6d546010b055105f7f59802d52413fa3ca4334dea216e798316b340292571",
+    "current-plan.json": "fbd476c18668fa4884cb6e9e8a4defc1fbca8afef5b89a98b864935217f4560f"
+  },
+  "controller_start": {
+    "utc": "2026-12-23T07:14:28.671450+00:00",
+    "state": "controller_start",
+    "pid": 11188,
+    "pending": "main-abc-25"
+  },
+  "controller_stop": {
+    "utc": "2026-12-23T21:01:27.349446+00:00",
+    "state": "controller_stop"
+  },
+  "counts": {
+    "passed": 81,
+    "failed": 2
+  },
+  "active_jobs": [],
+  "pending_jobs": [],
+  "replaced_diagnostic_attempts": [
+    {
+      "job": "e-backward-25",
+      "status": "failed"
+    },
+    {
+      "job": "e-backward-r2-25",
+      "status": "failed"
+    }
+  ],
+  "replacement_pass": {
+    "utc": "2026-12-23T07:46:08.241084+00:00",
+    "state": "finish",
+    "job": "e-backward-r3-25",
+    "mode": "e-backward",
+    "status": "passed",
+    "elapsed_s": 17.15600000001723,
+    "receipt_sha256": "ef0f569ab9b3d9ea3d66ac0e77711c36f00eb4c7edddce07c1e163fb6d9d9378",
+    "recovered": false,
+    "after_fix": true
+  },
+  "last_pass": {
+    "utc": "2026-12-23T21:01:27.348446+00:00",
+    "state": "finish",
+    "job": "main-tree-29",
+    "mode": "main-tree",
+    "status": "passed",
+    "elapsed_s": 1172.7660000000033,
+    "receipt_sha256": "6af1a92f84f15c1293cf48e1f188d28b37f3115f776b0eac85a50f80e729104b",
+    "recovered": false,
+    "after_fix": false
+  },
+  "gpu_lock": "free",
+  "plan_lock": "free",
+  "train_processes": [],
+  "disk_free_bytes": 52225810432,
+  "controller_or_watchdog_processes": []
+}

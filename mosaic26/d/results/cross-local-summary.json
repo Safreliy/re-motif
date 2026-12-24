@@ -1,0 +1,60 @@
+{
+  "independent-shared": {
+    "artifact_bytes": 14466057,
+    "cal_mix_nmse_by_layer": {
+      "0": 0.0040058144164193035,
+      "18": 0.02497499889836122,
+      "35": 0.053730120431589125
+    }
+  },
+  "cross-16-16-2501": {
+    "artifact_bytes": 14463871,
+    "total_book_count": 12,
+    "shared_book_count": 12,
+    "cal_mix_nmse_by_layer": {
+      "0": 0.05948043377826122,
+      "18": 0.02913813204699215,
+      "35": 0.05442024314520114
+    }
+  },
+  "cross-16-48-2501": {
+    "artifact_bytes": 14445103,
+    "total_book_count": 4,
+    "shared_book_count": 4,
+    "cal_mix_nmse_by_layer": {
+      "0": 0.007954141560608013,
+      "18": 0.028239816709060336,
+      "35": 0.05531415346798655
+    }
+  },
+  "independent-q4rvq": {
+    "artifact_bytes": 17892841,
+    "cal_mix_nmse_by_layer": {
+      "0": 5.4075675663319774e-05,
+      "18": 0.011730636511503719,
+      "35": 0.028006739701873805
+    }
+  },
+  "cross-q4-16-48-2501": {
+    "artifact_bytes": 17874611,
+    "total_book_count": 2,
+    "shared_book_count": 2,
+    "cal_mix_nmse_by_layer": {
+      "0": 6.712192797331457e-05,
+      "18": 0.011205294946768939,
+      "35": 0.02672630511371852
+    }
+  },
+  "cross-q4-256-48-2501": {
+    "artifact_bytes": 286052631,
+    "independent_bytes": 286318113,
+    "saved_bytes": 265482,
+    "total_book_count": 32,
+    "shared_book_count": 32,
+    "cal_mix_nmse_by_layer": {
+      "0": 3.011000735301941e-05,
+      "18": 0.009366707691707993,
+      "35": 0.01613283202578285
+    }
+  }
+}

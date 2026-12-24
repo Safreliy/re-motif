@@ -1,0 +1,27 @@
+{
+  "xxiii_texts": 13,
+  "xxiii_text_shas": {
+    "austen-emma.txt": "532b122b4e6a76cc556d6fdcd729b5892f5c4ce4a1b7060b9f832adfad8680dc",
+    "austen-persuasion.txt": "7365e47089a3d63c64b011342bd00e2375cc51ee642dcf9af5aaba75cfd771bc",
+    "austen-sense.txt": "7bcd77c45cb32fb8d9f89402561270cc6a911c0a4e20667176d5be779fc3974a",
+    "git-merge.txt": "be6840c6c81da984d86b4b9e5e27a96db443ab352fa69f44d3ad534e6271e748",
+    "git-rebase.txt": "75c5a0edb5b0c80bdd252034a4d8f77556b6ee5b867cd1a32ec898cfa234d496",
+    "pg-indices.txt": "9c7cde42046310cb942190d3b73c24bcf886d755f5415119554c247f52de307b",
+    "pg-query.txt": "6a0b001800fac136fef404ca29d2eb5d1032e3c013c6f33661783cf5a454aec3",
+    "py-descriptor.txt": "8f51d874af5ee43e33c0f41c1b0846fb170e8ab639227d5dd630ae68a4f0d4da",
+    "py-logging.txt": "1c1457354152d40e1f7ef28a56658e6856458c353576f68789f3a565ad5323f0",
+    "py-regex.txt": "69fd30034444ac74f456b3e9c14e852b6f127f08c9620bf703915450457c729b",
+    "py-sorting.txt": "c0e38a56c301e6968f5630a01e27048f07ca1288ffec45d37e6335fd909d2e4d",
+    "wells-time.txt": "2892e919000e17c83e1dac51b30f4675db50536b644d7579fe8a89bb399a9bdc",
+    "wells-war.txt": "8417469e3ab664749f7b36ebb85799075818207b0380b54c27d07d592a44117d"
+  },
+  "xxiii_normalized_exact_matches": 0,
+  "xxiii_max_5gram_containment": {
+    "cal": 0.0030120481927710845,
+    "test": 0.004615384615384616
+  },
+  "xxv_gutenberg_docs": 16,
+  "xxv_gutenberg_document_window_shas": 80,
+  "xxv_gutenberg_exact_manifest_matches": 0,
+  "xxv_gutenberg_text_available_for_5gram_check": false
+}

@@ -1,0 +1,36 @@
+{
+  "native_separate": {
+    "L00-256-shared-2501.pt": {
+      "contents": {
+        "canonical_sha256": "52c764383c755230889e76ca3ec4b7e89e31902ef2a28d4ffa78d0cf9b1da9b4",
+        "tensors": 2112,
+        "tensor_bytes": 76513280
+      },
+      "matching_original_cpu_contents": true,
+      "windows_container_sha256": "76be7bac5ddfe83d67627451c792a9687a35578a92e9d8b9a06680bdffea4beb",
+      "local_container_sha256": "8c0ecfa13904afe4133027c5edce91fadb608626ab84106acefa481a95d6ea6b"
+    },
+    "L18-256-shared-2501.pt": {
+      "contents": {
+        "canonical_sha256": "763e9151b78cb300cd243ebd9abdf40f54807d6d6218bcd11e413ac9b22df3d5",
+        "tensors": 2112,
+        "tensor_bytes": 76513280
+      },
+      "matching_original_cpu_contents": true,
+      "windows_container_sha256": "fc3bff701e33973f56b8a9b59f00703c06d2e193dc59d8cba6f6bc844e2174cf",
+      "local_container_sha256": "78562cf0c7e0a6a1b8b32fd653921ee2d6d97389812d8e4b1fc1adaf376fd05f"
+    },
+    "L35-256-shared-2501.pt": {
+      "contents": {
+        "canonical_sha256": "8ec23f2f1806b1b60c193699cbe7440c3905178155a97c47154ca3da1899d2bc",
+        "tensors": 2112,
+        "tensor_bytes": 76513280
+      },
+      "matching_original_cpu_contents": true,
+      "windows_container_sha256": "a1802fef5c195d8150b99b67384dd61fc2a82506a5d89a97db855f396a663394",
+      "local_container_sha256": "471e3810e98bc2fce2b7ab3dcfd8276b2f62089d60dd489eaa887552deee18c5"
+    }
+  },
+  "check_field_order": true,
+  "check_mutation": true
+}

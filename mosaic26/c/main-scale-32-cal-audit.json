@@ -1,0 +1,68 @@
+{
+  "schema": "mosaic26-c-scale-cal-audit-r1",
+  "split": "cal",
+  "test_used": false,
+  "test_matrix_member": false,
+  "scale": 32,
+  "seed": 25,
+  "documents": 64,
+  "train_sha256": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+  "cal_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+  "source_aggregate": {
+    "commit": "78a81c8",
+    "path": "mosaic26/e/metrics/scale-main-cal-intake.json",
+    "sha256": "ea3ec823f68ea4031b853eef1c6728d1d838cc36a9c92eafffc2940c7e4c18f7"
+  },
+  "runs": [
+    {
+      "job_id": "scale-main-abc32-25",
+      "e_job_sha256": "bb9a75af50407c4402e2a432c8e36351dbfb4ddfa07b16dd3a0638f1c51ced02",
+      "gpu_receipt_sha256": "def9594e52891f36c3302f577e4d596f20ad9fce8d3b10a289de88cca4c64915",
+      "cal_nll": 0.9766215141862631,
+      "parameters": 31884096,
+      "train_seconds": 1049.4829069001134,
+      "log_sha256": "e4f2577840523eb44ee68f9500bc785913cf8d6bcd130d8122cd92747131cc6d",
+      "weight_sha256": "fa853c17424c7ce188f8390b7fa879f397f7689e660b7c6ed2844d700254d195",
+      "candidate": "abc32",
+      "trained_bytes": 131072000,
+      "target_steps": 16000,
+      "e_source_commit": "a00ffb0434471b8719b8468d1036aadde91ccfd9",
+      "seed": 25,
+      "weight_bytes": 127605059
+    },
+    {
+      "job_id": "scale-main-dense32-25",
+      "e_job_sha256": "0d6d4ee92f6c981c6ce39a20bac2981520d6641f95224fa5946beda0a4beaf6d",
+      "gpu_receipt_sha256": "6861fd701d814c718573c6b1545683b53b5d8d94b977a2dd4674984ecf6a527a",
+      "cal_nll": 0.9806735021993518,
+      "parameters": 32068608,
+      "train_seconds": 572.1450259999256,
+      "log_sha256": "6275f8cedb4ab878e76ec1fd3e27a72762561724b82af7f6edff1139695a50f7",
+      "weight_sha256": "af77db7ed533e2c47b9ee9fd2232ffd70947c4949145f20b09c1fa87e61ea810",
+      "candidate": "dense32",
+      "trained_bytes": 131072000,
+      "target_steps": 16000,
+      "e_source_commit": "78a81c8c4defaf37d0efa94b48172c4000e92afd",
+      "seed": 25,
+      "weight_bytes": 128304321
+    }
+  ],
+  "abc_minus_dense": {
+    "pair": [
+      "abc",
+      "dense"
+    ],
+    "delta_nll": -0.004051988013088703,
+    "article_ci95": [
+      -0.006417625583708286,
+      -0.0017394404858350754
+    ],
+    "seed_sd": null,
+    "seed_t_ci95": null,
+    "article_p_two_sided": 0.0008999100089991,
+    "delta_byte_ppl_percent": -0.4043789786436279,
+    "better_articles": 44,
+    "abc_to_dense_train_time_ratio": 1.8342952559378711,
+    "parameter_delta_percent": -0.5753664144075077
+  }
+}

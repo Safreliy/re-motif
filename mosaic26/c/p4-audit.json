@@ -1,0 +1,128 @@
+{
+  "config": {
+    "kind": "full",
+    "d": 128,
+    "layers": 2,
+    "length": 256,
+    "scale": 38,
+    "halves": true,
+    "depth": 2,
+    "link": "sum",
+    "transfer": "shared_aligned",
+    "reuse": true
+  },
+  "seed": 25,
+  "step": 6,
+  "device": "cpu",
+  "precision": "fp32",
+  "unique_parameters": 535520,
+  "weight_sha256": "6b649ac7f6209cdc844b495f2dba1fd6c5097aeaf3deac9baea04c756de65de4",
+  "log_sha256": "a444455286dff72c79d5a3c110b3c2bf73455e934ba0cbe9432e51b6b64fdfca",
+  "split_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+  "max_producer_nll_delta": 4.76837158203125e-07,
+  "docs": [
+    {
+      "sha256": "3c0cf301ac069dcccb09fd4f98af59af23d85f7bdcce43d247437666743cc154",
+      "bytes": 4096,
+      "nll_sum": 19923.197265625
+    }
+  ],
+  "disabled_first_document": {
+    "mid": [
+      {
+        "max_logit_delta": 0.7783204913139343,
+        "delta_nll": 0.24054431915283203
+      }
+    ],
+    "tree": [
+      {
+        "max_logit_delta": 0.15991663932800293,
+        "delta_nll": 0.002930164337158203
+      }
+    ],
+    "specialization": [
+      {
+        "max_logit_delta": 7.11977481842041e-05,
+        "delta_nll": 4.76837158203125e-07
+      }
+    ],
+    "global": [
+      {
+        "max_logit_delta": 0.11549326777458191,
+        "delta_nll": 0.0018897056579589844
+      }
+    ],
+    "stage": [
+      {
+        "max_logit_delta": 0.13995040953159332,
+        "delta_nll": 0.0010128021240234375
+      }
+    ],
+    "local": [
+      {
+        "max_logit_delta": 0.09716127812862396,
+        "delta_nll": 0.0006470680236816406
+      }
+    ],
+    "alignment": [
+      {
+        "max_logit_delta": 0.059266239404678345,
+        "delta_nll": 2.384185791015625e-05
+      }
+    ]
+  },
+  "consumers": {
+    "interlayer_bank.global_rows": [
+      0,
+      1
+    ],
+    "interlayer_bank.stage_rows.0": [
+      0,
+      1
+    ],
+    "blocks.0.ff.node.local_rows": [
+      0
+    ],
+    "blocks.1.ff.node.local_rows": [
+      1
+    ]
+  },
+  "bank_gradients": {
+    "interlayer_bank.global_rows": {
+      "norm": 0.01132882758975029,
+      "max_additivity_error": 1.1641532182693481e-10,
+      "per_invocation_norm": [
+        0.0038694804534316063,
+        0.004476726055145264,
+        0.008321469649672508,
+        0.005647470708936453
+      ]
+    },
+    "interlayer_bank.stage_rows.0": {
+      "norm": 0.009281685575842857,
+      "max_additivity_error": 1.1641532182693481e-10,
+      "per_invocation_norm": [
+        0.002440802287310362,
+        0.004099265672266483,
+        0.007592364680022001,
+        0.0037023655604571104
+      ]
+    },
+    "blocks.0.ff.node.local_rows": {
+      "norm": 0.004769306164234877,
+      "max_additivity_error": 0.0,
+      "per_invocation_norm": [
+        0.002722306875512004,
+        0.0036864357534796
+      ]
+    },
+    "blocks.1.ff.node.local_rows": {
+      "norm": 0.007385669741779566,
+      "max_additivity_error": 0.0,
+      "per_invocation_norm": [
+        0.006747682113200426,
+        0.002902626059949398
+      ]
+    }
+  }
+}

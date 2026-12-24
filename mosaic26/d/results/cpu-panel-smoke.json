@@ -1,0 +1,21 @@
+{
+  "historical_dev_document_sha256": "067b81fabea360ebe5c3d7355de692d32956c6274fa056af45feb3a575624bf7",
+  "torch": "2.15.0+cpu",
+  "layers_reached_after_resume": 2,
+  "cpu_rss_kib": 886260,
+  "physical_executions_by_layer": {
+    "0": 2,
+    "1": 2
+  },
+  "views_mapped_by_layer": {
+    "0": 26,
+    "1": 26
+  },
+  "cal_document_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "bound_cal_arms": [
+    "native",
+    "l00-l18-l35-shared256",
+    "a-adaptive-26"
+  ],
+  "native_canonical_and_a_physical_files_verified": 4
+}

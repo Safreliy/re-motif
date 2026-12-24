@@ -1,0 +1,44 @@
+{
+  "log_sha": "60ffd6e31d38e121b1a591447e32d279a6a0b6d7b0228ba992053e6e9dbbdbac",
+  "stages": [
+    {
+      "step": 2666,
+      "count": 30,
+      "still_top": 30,
+      "by_opening_stage": [
+        30
+      ]
+    },
+    {
+      "step": 5333,
+      "count": 60,
+      "still_top": 47,
+      "by_opening_stage": [
+        17,
+        30
+      ]
+    },
+    {
+      "step": 8000,
+      "count": 90,
+      "still_top": 53,
+      "by_opening_stage": [
+        11,
+        12,
+        30
+      ]
+    },
+    {
+      "step": 10666,
+      "count": 120,
+      "still_top": 72,
+      "by_opening_stage": [
+        18,
+        11,
+        13,
+        30
+      ]
+    }
+  ],
+  "zeros": 0
+}

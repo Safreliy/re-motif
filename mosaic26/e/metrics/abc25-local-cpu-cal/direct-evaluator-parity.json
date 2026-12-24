@@ -1,0 +1,16 @@
+{
+  "run": "ABC25 cal4",
+  "device": "cpu",
+  "precision": "fp32",
+  "threads": 2,
+  "documents": 4,
+  "targets_per_document": 4096,
+  "delta_nll_new_minus_saved": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wall_seconds": 29.588335402004304,
+  "change": "Validate checkpoint step against the frozen run target_steps before test inference. Calibration branch is unchanged."
+}

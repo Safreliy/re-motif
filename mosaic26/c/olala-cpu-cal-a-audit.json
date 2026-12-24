@@ -1,0 +1,119 @@
+{
+  "split": "cal",
+  "test_used": false,
+  "documents_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "documents": 24,
+  "targets_per_condition": 3048,
+  "cpu_native_exact_across_cal_groups": true,
+  "seed": 26,
+  "timing": {
+    "receipt_sha256": "0f48c5bc387f52153110b43af1fda71a1af44da6becac46d44199f1d8e2c730c",
+    "cal_plan_sha256": "ed82dbc7678a923018a028061f85897afae908ace02d6e315986460386974831",
+    "elapsed_seconds": 3249.427902176001,
+    "head_seconds": 292.5147661869996,
+    "peak_rss_kib": 1200564,
+    "physical_executions": 144,
+    "layer_load_seconds": 501.2006285920943,
+    "layer_forward_seconds": 2328.106443189885,
+    "head_executions": 4
+  },
+  "gpu_metrics_receipt_sha256": "4e62e57696135b3e7dab4a1181404ad449cebc586240f4554a9681ca78acd53b",
+  "contrasts": {
+    "a-adaptive-26-a-replay-26": {
+      "cpu": {
+        "delta_nll": -0.004166898452077951,
+        "article_ci95_nll": [
+          -0.009177390358892326,
+          0.00032613346270063105
+        ],
+        "ppl_delta_pct": -0.41582289765112773,
+        "article_ci95_ppl_pct": [
+          -0.9135406643803612,
+          0.032618665000027317
+        ]
+      },
+      "gpu": {
+        "delta_nll": -0.0016976867135115497,
+        "article_ci95_nll": [
+          -0.00519954688905731,
+          0.002033277759401817
+        ],
+        "ppl_delta_pct": -0.16962464585721174,
+        "article_ci95_ppl_pct": [
+          -0.518605264324989,
+          0.20353462703401062
+        ]
+      },
+      "cpu_minus_gpu_effect": -0.002469211738566401,
+      "cpu_minus_gpu_article_ci95_nll": [
+        -0.00808842069520725,
+        0.0029290013425932156
+      ],
+      "max_abs_article_difference_in_effect": 0.029951651265302043
+    },
+    "a-adaptive-26-a-planned-26": {
+      "cpu": {
+        "delta_nll": -0.001479524639960662,
+        "article_ci95_nll": [
+          -0.005262362675403986,
+          0.0020749180961468715
+        ],
+        "ppl_delta_pct": -0.14784306829591615,
+        "article_ci95_ppl_pct": [
+          -0.5248540700982957,
+          0.20770722283246917
+        ]
+      },
+      "gpu": {
+        "delta_nll": 0.0009293675109783183,
+        "article_ci95_nll": [
+          -0.0013586692609812018,
+          0.0032033842066767335
+        ],
+        "ppl_delta_pct": 0.09297995067808053,
+        "article_ci95_ppl_pct": [
+          -0.13577466877720903,
+          0.320852052493372
+        ]
+      },
+      "cpu_minus_gpu_effect": -0.00240889215093898,
+      "cpu_minus_gpu_article_ci95_nll": [
+        -0.007366507072148361,
+        0.002098162656068176
+      ],
+      "max_abs_article_difference_in_effect": 0.033252783647672396
+    },
+    "a-adaptive-26-native": {
+      "cpu": {
+        "delta_nll": 0.0014816632108112645,
+        "article_ci95_nll": [
+          -0.0010327241552157665,
+          0.003907035967809322
+        ],
+        "ppl_delta_pct": 0.14827614160695335,
+        "article_ci95_ppl_pct": [
+          -0.10321910791480189,
+          0.3914678382658006
+        ]
+      },
+      "gpu": {
+        "delta_nll": 0.0015406355144470696,
+        "article_ci95_nll": [
+          -0.002464657067626793,
+          0.005505705130068961
+        ],
+        "ppl_delta_pct": 0.1541822903040641,
+        "article_ci95_ppl_pct": [
+          -0.2461622294133599,
+          0.5520889378433139
+        ]
+      },
+      "cpu_minus_gpu_effect": -5.8972303635804986e-05,
+      "cpu_minus_gpu_article_ci95_nll": [
+        -0.004374061982462725,
+        0.004341087316277772
+      ],
+      "max_abs_article_difference_in_effect": 0.02668534676859698
+    }
+  }
+}

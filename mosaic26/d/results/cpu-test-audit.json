@@ -1,0 +1,36 @@
+{
+  "source_commit": "3ce9a9107e1135ae1755035858ed0b2845585ca9",
+  "source_paths": {
+    "summary": "mosaic26/c/olala-cpu-test-summary.json",
+    "receipt": "mosaic26/c/olala-cpu-test-aggregate-receipt.json",
+    "independent": "mosaic26/c/olala-cpu-test-independent-audit.json"
+  },
+  "source_sha256": {
+    "summary": "bb30eb0275b4e0d5bf5d967d1d23c8b1934513feff76141a1d4d8b700a701a4a",
+    "receipt": "d2601ecedc7ca23d0410affa5b7c731c4a0a656e143485175018beebe0a3b3e9",
+    "independent": "be67c1cd74bab95020b418b07c743b6125a34d25c85f5057270cf46b3a07c2c6"
+  },
+  "input_receipt_sha256": "07bab370ae1cbca96a1848f95e50cde5a7848fba2cf492eb56b84a850af39dee",
+  "cpu_release_sha256": "7e5489cae292d9fc6a73e5f28a08883a503cf79ffc43cb7365d33cc29da15ac1",
+  "cpu_binding_sha256": "852866a7bfc2fb9f04e233d4a0a31c8875a1fb836bc4068f49da2b02037be2c9",
+  "cpu_plan_sha256": "fac20e6f6d988c7be4a52b34012dcaa6815b87a1acc40ad9a7f6b1c2c338355b",
+  "cpu_windows_sha256": "d3d90f2c6aa6f6b9f65353ed4cc2ccdd79e32c33c5e080ff18a95920a7aacece",
+  "cpu_panel_receipt_sha256": "1467abaa399948592e8108a032072c47560200d01b97ce2d1fc4e0dbca42bbc9",
+  "conditions": 22,
+  "contrasts": 17,
+  "tested_documents": 24,
+  "targets_per_condition": 3048,
+  "independent_aggregate_max_difference": 0.0,
+  "max_absolute_delta_nll_reconstruction_error": 1.0842021724855044e-19,
+  "native_eta_cal_source": {
+    "c_path": "mosaic26/c/olala-cpu-cal-native-audit.json",
+    "c_sha256": "f7c402d5cea367c62529647f801d92294263e0351cc0c5b9bee7fd7ffc705173",
+    "d_compact_sha256": "c2b5863cfa02f79b8138ec1010d550df87358e6bfb113bbf46a8e7d6a1ed1ebf"
+  },
+  "tests": {
+    "source_and_timing": true,
+    "run_and_contrast_arithmetic": true,
+    "holm_within_families": true,
+    "local_comparison_intervals_match_exactly": true
+  }
+}

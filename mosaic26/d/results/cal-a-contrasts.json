@@ -1,0 +1,104 @@
+{
+  "adaptive-replay": {
+    "primary": true,
+    "pairs": {
+      "26": [
+        "a-adaptive-26",
+        "a-replay-26"
+      ],
+      "27": [
+        "a-adaptive-27",
+        "a-replay-27"
+      ],
+      "28": [
+        "a-adaptive-28",
+        "a-replay-28"
+      ]
+    }
+  },
+  "adaptive-planned": {
+    "primary": false,
+    "pairs": {
+      "26": [
+        "a-adaptive-26",
+        "a-planned-26"
+      ],
+      "27": [
+        "a-adaptive-27",
+        "a-planned-27"
+      ],
+      "28": [
+        "a-adaptive-28",
+        "a-planned-28"
+      ]
+    }
+  },
+  "replay-planned": {
+    "primary": false,
+    "pairs": {
+      "26": [
+        "a-replay-26",
+        "a-planned-26"
+      ],
+      "27": [
+        "a-replay-27",
+        "a-planned-27"
+      ],
+      "28": [
+        "a-replay-28",
+        "a-planned-28"
+      ]
+    }
+  },
+  "adaptive-native": {
+    "primary": false,
+    "pairs": {
+      "26": [
+        "a-adaptive-26",
+        "native"
+      ],
+      "27": [
+        "a-adaptive-27",
+        "native"
+      ],
+      "28": [
+        "a-adaptive-28",
+        "native"
+      ]
+    }
+  },
+  "replay-native": {
+    "primary": false,
+    "pairs": {
+      "26": [
+        "a-replay-26",
+        "native"
+      ],
+      "27": [
+        "a-replay-27",
+        "native"
+      ],
+      "28": [
+        "a-replay-28",
+        "native"
+      ]
+    }
+  },
+  "planned-native": {
+    "primary": false,
+    "pairs": {
+      "26": [
+        "a-planned-26",
+        "native"
+      ],
+      "27": [
+        "a-planned-27",
+        "native"
+      ],
+      "28": [
+        "a-planned-28",
+        "native"
+      ]
+    }
+  }
+}

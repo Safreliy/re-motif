@@ -1,0 +1,51 @@
+{
+  "l35-shared-private": {
+    "primary": true,
+    "pairs": {
+      "2501": [
+        "l35-q4rvq",
+        "l35-q4rvq-private"
+      ],
+      "2502": [
+        "l35-q4rvq-2502",
+        "l35-q4rvq-private-2502"
+      ],
+      "2503": [
+        "l35-q4rvq-2503",
+        "l35-q4rvq-private-2503"
+      ]
+    }
+  },
+  "l35-shared-native": {
+    "pairs": {
+      "2501": [
+        "l35-q4rvq",
+        "native"
+      ],
+      "2502": [
+        "l35-q4rvq-2502",
+        "native"
+      ],
+      "2503": [
+        "l35-q4rvq-2503",
+        "native"
+      ]
+    }
+  },
+  "l35-private-native": {
+    "pairs": {
+      "2501": [
+        "l35-q4rvq-private",
+        "native"
+      ],
+      "2502": [
+        "l35-q4rvq-private-2502",
+        "native"
+      ],
+      "2503": [
+        "l35-q4rvq-private-2503",
+        "native"
+      ]
+    }
+  }
+}

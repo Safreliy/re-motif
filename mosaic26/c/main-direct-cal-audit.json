@@ -1,0 +1,222 @@
+{
+  "schema": "mosaic26-c-direct-cal-audit-r1",
+  "split": "cal",
+  "seed": 25,
+  "test_used": false,
+  "selected_control": "tree",
+  "selection_receipt_sha256": "1dd945e36004127465230251cbbd227d413fd08d11543eb041611c2553bfb692",
+  "evaluator_and_freeze_sha256": {
+    "mosaic26/JOINT/audit_byte_lm.py": "5ebee4b0e5a9c12694ce8448b642dd9569508ee54e5c67041bf98e951260bca0",
+    "mosaic26/JOINT/freeze.py": "eb33cba63fbcb5bb2b27c6e6c014b0539775f6e72c218549a120f6982e11317e"
+  },
+  "independent_workflow": "freeze_direct with original plans and receipts",
+  "new_weights": 4,
+  "distinct_main_anchors": 3,
+  "extra_anchor_evaluations": 0,
+  "comparisons": [
+    {
+      "control": "dense",
+      "metric": "train_seconds",
+      "seed": 25,
+      "job_ids": [
+        "main-abc-time-25",
+        "main-dense-25"
+      ],
+      "pair": [
+        "main-abc-time-25",
+        "dense"
+      ],
+      "steps": [
+        7993,
+        16000
+      ],
+      "planned_budget": 606.8285332999658,
+      "predicted_budget_by_arm": [
+        606.8342289852649,
+        606.8285332999658
+      ],
+      "budget_by_arm": [
+        595.837410099979,
+        606.8285332999658
+      ],
+      "plan_sha256": "6fb7cd33773ca8154b0cfedd7ce610cab6844e7c29c23d553b949f3116b8e89b",
+      "abc_relative_budget_percent": -1.811240341685394,
+      "cal_audit": {
+        "control": "dense",
+        "metric": "train_seconds",
+        "plan_sha256": "6fb7cd33773ca8154b0cfedd7ce610cab6844e7c29c23d553b949f3116b8e89b",
+        "job_id": "main-abc-time-25",
+        "variant": "abc",
+        "seed": 25,
+        "target_steps": 7993,
+        "trained_bytes": 65478656,
+        "cal_nll": 1.0618049390614033,
+        "train_seconds": 595.837410099979,
+        "anchor_job_id": "main-dense-25",
+        "anchor_weight_sha256": "f99189c24b65d0d7c3fe56b8a46830a6f267716a7a7a289e9cb830562d778bfe",
+        "log_sha256": "7f452cd4b21ca973ee42a5408a8bf1161b8f41976c478bf4ac110170c7920fe7",
+        "weight_sha256": "013ad69b09efdebff1eedaf041641d3177150a7fc0f360c523b19a5de438699d",
+        "gpu_receipt_sha256": "3d6d136fb9278ce6489ca028c454959246be1138c8e531b5799728412541cfc8",
+        "learning_rate_schedule_verified": true,
+        "delta_nll": 0.08491320628672838,
+        "article_ci95": [
+          0.07930512446910143,
+          0.09102458227425814
+        ]
+      }
+    },
+    {
+      "control": "dense",
+      "metric": "ideal",
+      "seed": 25,
+      "job_ids": [
+        "main-abc-25",
+        "main-dense-flop-25"
+      ],
+      "pair": [
+        "abc",
+        "main-dense-flop-25"
+      ],
+      "steps": [
+        16000,
+        14708
+      ],
+      "planned_budget": 9350412238848000,
+      "predicted_budget_by_arm": [
+        9350412238848000.0,
+        9350449886920704.0
+      ],
+      "budget_by_arm": [
+        9350412238848000.0,
+        9350449886920704.0
+      ],
+      "plan_sha256": "6fb7cd33773ca8154b0cfedd7ce610cab6844e7c29c23d553b949f3116b8e89b",
+      "abc_relative_budget_percent": -0.00040263381076988125,
+      "cal_audit": {
+        "control": "dense",
+        "metric": "ideal",
+        "plan_sha256": "6fb7cd33773ca8154b0cfedd7ce610cab6844e7c29c23d553b949f3116b8e89b",
+        "job_id": "main-dense-flop-25",
+        "variant": "dense",
+        "seed": 25,
+        "target_steps": 14708,
+        "trained_bytes": 120487936,
+        "cal_nll": 0.9906402798369527,
+        "train_seconds": 556.6451895001228,
+        "anchor_job_id": "main-abc-25",
+        "anchor_weight_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+        "log_sha256": "b0c8117785b1cb44672f5c735400de4019668a723d81080d6846866f5c9d1f5e",
+        "weight_sha256": "bc1066ca3dad41c301b104cc13d645c23a7f855c2b893c441d1705ebe1afe9fc",
+        "gpu_receipt_sha256": "ee167adc65707fdc17f1c6898db71d3c9304cbf9a9e336a26b1fe7dce08689c9",
+        "learning_rate_schedule_verified": true,
+        "delta_nll": -0.01704359147697687,
+        "article_ci95": [
+          -0.018934497609734535,
+          -0.015109024941921234
+        ]
+      }
+    },
+    {
+      "control": "tree",
+      "metric": "train_seconds",
+      "seed": 25,
+      "job_ids": [
+        "direct-tree-time-25",
+        "main-tree-25"
+      ],
+      "pair": [
+        "direct-tree-time-25",
+        "tree"
+      ],
+      "steps": [
+        14670,
+        16000
+      ],
+      "planned_budget": 1113.7702740998939,
+      "predicted_budget_by_arm": [
+        1113.7568046057595,
+        1113.7702740998939
+      ],
+      "budget_by_arm": [
+        1088.4355286998907,
+        1113.7702740998939
+      ],
+      "plan_sha256": "2794d8eddd5e3a36023785a6ffdd016eb4f0e394c423a3d7e16f17c0edb3febd",
+      "abc_relative_budget_percent": -2.2746832079422963,
+      "cal_audit": {
+        "control": "tree",
+        "metric": "train_seconds",
+        "plan_sha256": "2794d8eddd5e3a36023785a6ffdd016eb4f0e394c423a3d7e16f17c0edb3febd",
+        "job_id": "direct-tree-time-25",
+        "variant": "abc",
+        "seed": 25,
+        "target_steps": 14670,
+        "trained_bytes": 120176640,
+        "cal_nll": 0.9828004017472267,
+        "train_seconds": 1088.4355286998907,
+        "anchor_job_id": "main-tree-25",
+        "anchor_weight_sha256": "7d576fd9e1a7b0c70cde6530d6094c05e1ed0bf51283c8921ae2b24d3b957107",
+        "log_sha256": "9342c305a060a196dc514eed4a79ef995b1f2169e47fabcf52bbad528525ff10",
+        "weight_sha256": "3b543279205b98a2b3ce84db284fdabaadca7d2dfc7516fb5fae35f25ce87bc5",
+        "gpu_receipt_sha256": "8c056cbc6fa5bb3e697729d0cccb0df620f2fa7dd1615832b4896d93ee52bef3",
+        "learning_rate_schedule_verified": true,
+        "delta_nll": 0.009616896510124207,
+        "article_ci95": [
+          0.007828660309314728,
+          0.011389387771487236
+        ]
+      }
+    },
+    {
+      "control": "tree",
+      "metric": "ideal",
+      "seed": 25,
+      "job_ids": [
+        "direct-tree-flop-25",
+        "main-tree-25"
+      ],
+      "pair": [
+        "direct-tree-flop-25",
+        "tree"
+      ],
+      "steps": [
+        15954,
+        16000
+      ],
+      "planned_budget": 9323568693248000,
+      "predicted_budget_by_arm": [
+        9323529803661312.0,
+        9323568693248000.0
+      ],
+      "budget_by_arm": [
+        9323529803661312.0,
+        9323568693248000.0
+      ],
+      "plan_sha256": "2794d8eddd5e3a36023785a6ffdd016eb4f0e394c423a3d7e16f17c0edb3febd",
+      "abc_relative_budget_percent": -0.000417110528894149,
+      "cal_audit": {
+        "control": "tree",
+        "metric": "ideal",
+        "plan_sha256": "2794d8eddd5e3a36023785a6ffdd016eb4f0e394c423a3d7e16f17c0edb3febd",
+        "job_id": "direct-tree-flop-25",
+        "variant": "abc",
+        "seed": 25,
+        "target_steps": 15954,
+        "trained_bytes": 130695168,
+        "cal_nll": 0.9735170314088464,
+        "train_seconds": 1187.1315796001581,
+        "anchor_job_id": "main-tree-25",
+        "anchor_weight_sha256": "7d576fd9e1a7b0c70cde6530d6094c05e1ed0bf51283c8921ae2b24d3b957107",
+        "log_sha256": "20b819455b37b137177f5ba4738d8e4cc9d4592ea47c3b8a64fe6d17e1c9cafc",
+        "weight_sha256": "ab08a78765591ee939e7cfb2ec7a56ff983fcdb017d8477c608e663bce38c924",
+        "gpu_receipt_sha256": "ba8167e0029c90c701af796759848841d07141b7609783cd1174bc86bf5f060c",
+        "learning_rate_schedule_verified": true,
+        "delta_nll": 0.0003335261717438698,
+        "article_ci95": [
+          -0.001986694522202015,
+          0.002700239419937134
+        ]
+      }
+    }
+  ]
+}

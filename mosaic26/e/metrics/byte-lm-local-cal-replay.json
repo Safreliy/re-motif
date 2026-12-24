@@ -1,0 +1,17 @@
+{
+  "splitter_sha256": "ead6cf928da9d9d2dbe02703b7f2da6a37d402e75f70d6bd6a800a43aff23c7b",
+  "source_sha256": "74da360f23826045b3e6ac6375411fdb15f003030aa74f2596ed08b857cb9212",
+  "cal": {
+    "sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+    "manifest_sha256": "d146d0898ad7862d06e86c01fe0fb062115b490c6b718dc8f2d3d8f52760debf",
+    "documents": 64,
+    "bytes": 262208
+  },
+  "wall_s": 56.08393122100097,
+  "peak_rss_kib": 150732,
+  "generated_files": [
+    "cal.bin",
+    "cal.json",
+    "split-receipt.json"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "tiled-eager": {
+    "primary": true,
+    "pairs": {
+      "2501": [
+        "joint-tiled",
+        "joint-eager"
+      ]
+    }
+  },
+  "tiled-native": {
+    "pairs": {
+      "2501": [
+        "joint-tiled",
+        "native"
+      ]
+    }
+  },
+  "eager-native": {
+    "pairs": {
+      "2501": [
+        "joint-eager",
+        "native"
+      ]
+    }
+  }
+}

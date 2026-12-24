@@ -1,0 +1,50 @@
+{
+  "manifest_sha256": "48fb35c02aa151a8c4cfa2440daed8430ea4094f0bb056c928af92d903f55e04",
+  "receipt_sha256": "0bd1fe3bf11a7d77ad81fefff3c8ffc27d92365d15832e81689f795947e3af0f",
+  "bound_plan_sha256": "6d14ae0a35a14e53233d4bce22ce88edb26af9d353672e3915fa0f8523fa7ff7",
+  "scored_positions": 3048,
+  "doc_count": 24,
+  "joint_delta_nll": -0.012807912713899387,
+  "joint_delta_ppl_percent": -1.2726240455416329,
+  "joint_article_ci95_ppl_percent": [
+    -1.7693966535806773,
+    -0.8022373074615906
+  ],
+  "size_accounting": {
+    "native": {
+      "replaced_native_bytes": 0,
+      "patch_file_bytes": 0,
+      "modeled_file_bytes": 13579677592
+    },
+    "l00-shared64": {
+      "replaced_native_bytes": 75497472,
+      "patch_file_bytes": 19285843,
+      "modeled_file_bytes": 13523465963
+    },
+    "l00-shared256": {
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 77159537,
+      "modeled_file_bytes": 13354847241
+    },
+    "l18-shared256": {
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 77159537,
+      "modeled_file_bytes": 13354847241
+    },
+    "l35-shared256": {
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 77159537,
+      "modeled_file_bytes": 13354847241
+    },
+    "l00-l18-l35-shared256": {
+      "replaced_native_bytes": 905969664,
+      "patch_file_bytes": 231478611,
+      "modeled_file_bytes": 12905186539
+    }
+  },
+  "cal_windows_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "cal_source_sha256": "8c564189400380ae7c8966f7447e1b7bab3da1c0a0ef252180179ea082363c44",
+  "restore_receipt_sha256": "7ef8ee89dc1beba596bd726c8b7816b3f1e23e1c6a33bbc367935cad44507edc",
+  "calibration_seed": 2501,
+  "joint_vs_native_only": true
+}

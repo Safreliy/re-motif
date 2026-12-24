@@ -1,0 +1,83 @@
+{
+  "0": {
+    "q4-func": {
+      "cal_mix_nmse": 1.0175707907563943e-05,
+      "artifact_bytes": 85252069,
+      "wall_seconds": 47.482761573999596
+    },
+    "q4rvq": {
+      "cal_mix_nmse": 7.569587022048664e-06,
+      "artifact_bytes": 95439371,
+      "wall_seconds": 26.435372646999895
+    },
+    "q4rvq-private": {
+      "cal_mix_nmse": 4.947711380292562e-06,
+      "artifact_bytes": 95437467,
+      "wall_seconds": 83.03571865399863
+    },
+    "q5": {
+      "cal_mix_nmse": 1.284776905540904e-05,
+      "artifact_bytes": 104121287,
+      "wall_seconds": 12.819842353004788
+    },
+    "shared": {
+      "cal_mix_nmse": 0.014124205360298266,
+      "artifact_bytes": 77159537,
+      "wall_seconds": 73.77688177199889
+    }
+  },
+  "18": {
+    "q4-func": {
+      "cal_mix_nmse": 0.01363185664084019,
+      "artifact_bytes": 85252069,
+      "wall_seconds": 49.81136149200029
+    },
+    "q4rvq": {
+      "cal_mix_nmse": 0.009336112562827356,
+      "artifact_bytes": 95439371,
+      "wall_seconds": 26.16721888200118
+    },
+    "q4rvq-private": {
+      "cal_mix_nmse": 0.010611670190554343,
+      "artifact_bytes": 95435995,
+      "wall_seconds": 82.19951720400422
+    },
+    "q5": {
+      "cal_mix_nmse": 0.003525952290502507,
+      "artifact_bytes": 104121287,
+      "wall_seconds": 13.950321568998334
+    },
+    "shared": {
+      "cal_mix_nmse": 0.021941335331417174,
+      "artifact_bytes": 77159537,
+      "wall_seconds": 68.93232692500169
+    }
+  },
+  "35": {
+    "q4-func": {
+      "cal_mix_nmse": 0.016496270547576117,
+      "artifact_bytes": 85252069,
+      "wall_seconds": 29.55076343700057
+    },
+    "q4rvq": {
+      "cal_mix_nmse": 0.016279300077135392,
+      "artifact_bytes": 95439371,
+      "wall_seconds": 30.89182388700283
+    },
+    "q4rvq-private": {
+      "cal_mix_nmse": 0.019414765238611978,
+      "artifact_bytes": 95435483,
+      "wall_seconds": 81.31494396299968
+    },
+    "q5": {
+      "cal_mix_nmse": 0.005907410786508577,
+      "artifact_bytes": 104121287,
+      "wall_seconds": 9.337800499000878
+    },
+    "shared": {
+      "cal_mix_nmse": 0.03523211226257678,
+      "artifact_bytes": 77159537,
+      "wall_seconds": 88.85905751900282
+    }
+  }
+}

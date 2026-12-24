@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "missing_outputs": [],
+  "elapsed_s": 1509.6720000000205,
+  "preflight": {
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "driver": "WDDM",
+    "total_vram_mib": 16303,
+    "free_vram_mib": 13257,
+    "gpu_utilization_pct": 1,
+    "processes": [
+      {
+        "pid": 2300,
+        "image": "dwm.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 13340,
+        "image": "crossdeviceresume.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 13160,
+        "image": "explorer.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 14612,
+        "image": "startmenuexperiencehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 14604,
+        "image": "searchhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 8988,
+        "image": "msedgewebview2.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 18852,
+        "image": "karing.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 19592,
+        "image": "textinputhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 21004,
+        "image": "chatgpt.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 24220,
+        "image": "codex-computer-use-swift.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 24744,
+        "image": "tailscale-ipn.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 22012,
+        "image": "shellexperiencehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 26560,
+        "image": "applicationframehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 15628,
+        "image": "systemsettings.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 20560,
+        "image": "chrome.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 21580,
+        "image": "chrome.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 36136,
+        "image": "rtkuwp.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 33544,
+        "image": "msedge.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 25556,
+        "image": "discord.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 34572,
+        "image": "steamwebhelper.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 16932,
+        "image": "shellhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      }
+    ],
+    "unclassified_pids": [],
+    "available_ram_gib": 104.75127792358398,
+    "disks_free_gib": {
+      "C": 20.23,
+      "D": 53.43,
+      "E": 45.98
+    }
+  },
+  "code_sha": "5ad1bf4+1b30666+42a38cb",
+  "manifest_sha256": "238649c9c178fb2102ede5fad8b9a796b01d97193d09d55fc6a0c13b7f92737e",
+  "stdout_sha256": "7c17b390085a9ee1c1a2aef9c69437b8fa782063aa5199da6d374efb03ca691e",
+  "outputs_sha256": {
+    "out/full-25.jsonl": "015746c1dd313abe9f26832d70c11a4200220c9faa1a4bc6209734f1b2c4e5cc",
+    "out/full-25.pt": "08e0bf3b0acf1c36d27bcfc73a60ab7305cf385b5784f45a4a6b4ea3aefc4509"
+  },
+  "argv": [
+    "-m",
+    "mosaic26.b.train",
+    "D:/MosaicXXV/c-data",
+    "out",
+    "--cal",
+    "cal",
+    "--seed",
+    "25",
+    "--kinds",
+    "full",
+    "--transfer",
+    "shared_aligned",
+    "--halves",
+    "--scale",
+    "48",
+    "--steps",
+    "16000",
+    "--batch",
+    "32",
+    "--interval",
+    "1000",
+    "--save",
+    "4000",
+    "--docs",
+    "64"
+  ]
+}

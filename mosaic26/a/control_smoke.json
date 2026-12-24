@@ -1,0 +1,55 @@
+{
+  "params": 37660608,
+  "initial": "02e434880cfc0152ec2f06c3caf0b2cb53b6e38a843dc774feb10a44d44de491",
+  "shadow": "02e434880cfc0152ec2f06c3caf0b2cb53b6e38a843dc774feb10a44d44de491",
+  "torch": "2.15.0+cpu",
+  "tiny": {
+    "initial_sha": "91df608f897d02a797ae7e001c82fc66bdd4c9a8aa85ba5596065c8ef58fc2c3",
+    "early": {
+      "3": {
+        "train": true,
+        "docs": true,
+        "load": true,
+        "norm": true,
+        "cal": true,
+        "lr": true
+      },
+      "5": {
+        "train": true,
+        "docs": true,
+        "load": true,
+        "norm": true,
+        "cal": true,
+        "lr": true
+      },
+      "6": {
+        "train": true,
+        "docs": true,
+        "load": true,
+        "norm": true,
+        "cal": true,
+        "lr": true
+      }
+    },
+    "first_equal": 2,
+    "first_count": 2,
+    "checkpoint": "c26e51bd92947d1da12e2c60404f9767b3678275db34fd807955ec862169afb5",
+    "control_code": "767ba73d4cd2b307cdd54dca5a2c95fb5a26e9d38a00f46afb04d6eedceeb512",
+    "cal_spec_minus_control": {
+      "3": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "9": -9.5367431640625e-07,
+      "12": -1.430511474609375e-06,
+      "15": -3.814697265625e-06,
+      "18": 2.86102294921875e-06,
+      "21": 9.5367431640625e-07,
+      "24": 3.0040740966796875e-05,
+      "27": 3.337860107421875e-06,
+      "30": 7.152557373046875e-06,
+      "33": 2.2411346435546875e-05,
+      "36": 7.152557373046875e-06
+    }
+  },
+  "resume_exact": true
+}

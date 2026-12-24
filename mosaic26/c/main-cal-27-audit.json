@@ -1,0 +1,1097 @@
+{
+  "split": "cal",
+  "seed": 27,
+  "test_used": false,
+  "cal_split_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+  "total_train_seconds": 8924.876950899954,
+  "total_central_train_seconds_25_27": 26861.44532760087,
+  "selection_receipt_sha256": "1dd945e36004127465230251cbbd227d413fd08d11543eb041611c2553bfb692",
+  "central_runs": [
+    {
+      "job_id": "main-abc-27",
+      "candidate": "abc",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "1b3df5879c161977b4f6e2d12a6ac433aafc7e5fca06a04421d2ba136cb2ad04",
+      "weight_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+      "weight_bytes": 150106947,
+      "config": {
+        "kind": "full",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": "shared_aligned",
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+        "mosaic26.a.halves": "8007465981653eb7ac73fbe6f784c73df9607efc03e9c51cadb2a8a8afe881ef",
+        "mosaic26.e.reuse": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95",
+        "mosaic26.a.policy": "b0b6847ee4f8eddceedbd1328eccdd1fd24dcb0e06d28e107d9ad5f6b91f6d90",
+        "mosaic26.c.bank": "3d189e2158cc7e4255723e26a2e700b71efdc89092e86a73e1bc6e436c94452e"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['full']",
+        "link": "sum",
+        "transfer": "shared_aligned",
+        "resume": "False",
+        "halves": "True",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": "shared_aligned",
+        "reuse": true,
+        "halves": true
+      },
+      "active_recipe_edits": 40,
+      "active_recipe_edits_sha256": "055b08a179229d99e7dc5e2307f1aea6790f0b8f719795fd8f3b099c2a1058ab",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9693962316960096,
+      "trained_bytes": 131072000,
+      "train_seconds": 1184.5176457999041,
+      "run_seconds_last_attempt": 1197.8959983999957,
+      "parameters": 37509568,
+      "peak_cuda_bytes": 3951928320,
+      "gpu_receipt_sha256": "0d28958f0e4efe1ba5bc6399b9e4316499d6b16fc5dc99fc926fd1c073423761"
+    },
+    {
+      "job_id": "main-dense-27",
+      "candidate": "dense",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "98523f8995df16fb452eaf2744b5a51334843f30352d723ec0792b8b1db1ab12",
+      "weight_sha256": "004e6fd02205aa067655af1a3fe012c7283cd950f6e67c52e2bf18ef851cee5d",
+      "weight_bytes": 150586561,
+      "config": {
+        "kind": "dense",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": false,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['dense']",
+        "link": "sum",
+        "transfer": "False",
+        "resume": "False",
+        "halves": "False",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true,
+        "halves": false
+      },
+      "active_recipe_edits": 0,
+      "active_recipe_edits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9760225126519799,
+      "trained_bytes": 131072000,
+      "train_seconds": 605.3368494999013,
+      "run_seconds_last_attempt": 613.1623159000301,
+      "parameters": 37639168,
+      "peak_cuda_bytes": 2492697600,
+      "gpu_receipt_sha256": "551326e8574d126d6a02b42b15b893c80690a8c4f7ee9da3c92ad38992c6c7f6"
+    },
+    {
+      "job_id": "main-mid-27",
+      "candidate": "mid",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "29417f799bf6ca86fff7110697e1ddb4507aefd441a4707fd5d261da363c4663",
+      "weight_sha256": "707d0627fcb310141a83353eec0d7e8f9b7781773541f4577dab00731170d8b5",
+      "weight_bytes": 150670465,
+      "config": {
+        "kind": "mid",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": false,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+        "mosaic26.e.reuse": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['mid']",
+        "link": "sum",
+        "transfer": "False",
+        "resume": "False",
+        "halves": "False",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true,
+        "halves": false
+      },
+      "active_recipe_edits": 0,
+      "active_recipe_edits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "start_recovery_steps": [],
+      "cal_nll": 0.977804759517312,
+      "trained_bytes": 131072000,
+      "train_seconds": 1061.584844500001,
+      "run_seconds_last_attempt": 1073.509767700045,
+      "parameters": 37660128,
+      "peak_cuda_bytes": 3832651264,
+      "gpu_receipt_sha256": "9ef72e6339108292f09de6e68f29127a158090511b46ccb1e2ef34eeb86cb5bd"
+    },
+    {
+      "job_id": "main-moe-27",
+      "candidate": "moe",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "7f887943a2c35a63ee14529af0f9192eeec93b7f961045eb1ad717629df3d8c8",
+      "weight_sha256": "39aa5d2ad9ce9ea908ad7554d65e7cac3b852ac8e329879d5d86b59fcddcf730",
+      "weight_bytes": 150665893,
+      "config": {
+        "kind": "moe",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": false,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['moe']",
+        "link": "sum",
+        "transfer": "False",
+        "resume": "False",
+        "halves": "False",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true,
+        "halves": false
+      },
+      "active_recipe_edits": 0,
+      "active_recipe_edits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9864554107189178,
+      "trained_bytes": 131072000,
+      "train_seconds": 733.0293223998742,
+      "run_seconds_last_attempt": 742.4049197999993,
+      "parameters": 37659648,
+      "peak_cuda_bytes": 3055818752,
+      "gpu_receipt_sha256": "2dff30b4ce48e960cd01dcab2d2f12f5a20417dea5e74a97f82bc097e4499573"
+    },
+    {
+      "job_id": "main-spec-27",
+      "candidate": "spec",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "2e361c40a6fa5432548688e812aaaad2f192cf9f92ff0109d159b2fb16fa8022",
+      "weight_sha256": "2a388812d6b5b295db822078d51aafa1649370c627e6ebaf173fb5d2dc49da9a",
+      "weight_bytes": 150690035,
+      "config": {
+        "kind": "spec",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+        "mosaic26.a.halves": "8007465981653eb7ac73fbe6f784c73df9607efc03e9c51cadb2a8a8afe881ef",
+        "mosaic26.e.reuse": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95",
+        "mosaic26.a.policy": "b0b6847ee4f8eddceedbd1328eccdd1fd24dcb0e06d28e107d9ad5f6b91f6d90"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['spec']",
+        "link": "sum",
+        "transfer": "False",
+        "resume": "False",
+        "halves": "True",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true,
+        "halves": true
+      },
+      "active_recipe_edits": 40,
+      "active_recipe_edits_sha256": "96a4a2601d0b5afd8ce61569f2656acc14529ba8a38797c88e1b5c554dff4477",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9767328118905425,
+      "trained_bytes": 131072000,
+      "train_seconds": 1077.5528624000726,
+      "run_seconds_last_attempt": 1089.6214398000157,
+      "parameters": 37660608,
+      "peak_cuda_bytes": 3851430400,
+      "gpu_receipt_sha256": "1c1e2e1e2a13ab621fc08090bd24acb5c538a999e128432c18a81b6c9717532c"
+    },
+    {
+      "job_id": "main-tree-27",
+      "candidate": "tree",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "533cbd4b2981c9a3da3c61e79d162ab32fde1ff61c58c14265564bb9b8f170ca",
+      "weight_sha256": "8e308373fc31da01a6cfb09b35ec44d38cc61eab54ba2583f72c51ef7d996be8",
+      "weight_bytes": 150393243,
+      "config": {
+        "kind": "tree",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": false,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+        "mosaic26.e.reuse": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['tree']",
+        "link": "sum",
+        "transfer": "False",
+        "resume": "False",
+        "halves": "False",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true,
+        "halves": false
+      },
+      "active_recipe_edits": 0,
+      "active_recipe_edits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9696399318054318,
+      "trained_bytes": 131072000,
+      "train_seconds": 1110.1676055000862,
+      "run_seconds_last_attempt": 1122.8173280999763,
+      "parameters": 37588448,
+      "peak_cuda_bytes": 3833520128,
+      "gpu_receipt_sha256": "d718fc3d5444bc5ca2271dcddeb6408806f16d44bf817f9c0ebfb05474aaf63d"
+    },
+    {
+      "job_id": "main-ab-27",
+      "candidate": "ab",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "712efdb2bbeb13b14caf917399a98fdfbf5670db8846a643e8fd2dadb9c998e3",
+      "weight_sha256": "e4f9cad473a30dd6df98f553e140d926cb63fbf363d742a6a458eca89893b22d",
+      "weight_bytes": 150406815,
+      "config": {
+        "kind": "full",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+        "mosaic26.a.halves": "8007465981653eb7ac73fbe6f784c73df9607efc03e9c51cadb2a8a8afe881ef",
+        "mosaic26.e.reuse": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95",
+        "mosaic26.a.policy": "b0b6847ee4f8eddceedbd1328eccdd1fd24dcb0e06d28e107d9ad5f6b91f6d90"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['full']",
+        "link": "sum",
+        "transfer": "False",
+        "resume": "False",
+        "halves": "True",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true,
+        "halves": true
+      },
+      "active_recipe_edits": 40,
+      "active_recipe_edits_sha256": "f48158b1ed34fcc132a570c495803e5267ddd3040f3fd1e31100b7a850ad36e9",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9696027105674148,
+      "trained_bytes": 131072000,
+      "train_seconds": 1127.4575009000837,
+      "run_seconds_last_attempt": 1140.2210824000067,
+      "parameters": 37588928,
+      "peak_cuda_bytes": 3845745664,
+      "gpu_receipt_sha256": "1198b21ad83bf9fbd10eb943c53f31441efc462b06c5de383ea75047dfea8628"
+    },
+    {
+      "job_id": "main-ab-aligned-27",
+      "candidate": "ab_aligned",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "eccee260624d00e41478b3de31a48b4f908b432e1a707de95e4fc297dd638bea",
+      "weight_sha256": "d450082faf54d4d07a83b79981b986165c5936a5293b09baeb61363ad9d907c8",
+      "weight_bytes": 150627151,
+      "config": {
+        "kind": "full",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": "independent_aligned",
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+        "mosaic26.a.halves": "8007465981653eb7ac73fbe6f784c73df9607efc03e9c51cadb2a8a8afe881ef",
+        "mosaic26.e.reuse": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95",
+        "mosaic26.a.policy": "b0b6847ee4f8eddceedbd1328eccdd1fd24dcb0e06d28e107d9ad5f6b91f6d90",
+        "mosaic26.c.bank": "3d189e2158cc7e4255723e26a2e700b71efdc89092e86a73e1bc6e436c94452e"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['full']",
+        "link": "sum",
+        "transfer": "independent_aligned",
+        "resume": "False",
+        "halves": "True",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": "independent_aligned",
+        "reuse": true,
+        "halves": true
+      },
+      "active_recipe_edits": 40,
+      "active_recipe_edits_sha256": "d7b0acc0eb3ff7a607d0dd11939527ee9bfe41577ef5efcbaeb81816f7c3e828",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9708328489214182,
+      "trained_bytes": 131072000,
+      "train_seconds": 1177.8099196999683,
+      "run_seconds_last_attempt": 1191.0488605999853,
+      "parameters": 37640128,
+      "peak_cuda_bytes": 3952979968,
+      "gpu_receipt_sha256": "4ec433433891068d7a5d613cc67205341cb752d3e91f4369837290d7358c1c67"
+    },
+    {
+      "job_id": "main-wide-27",
+      "candidate": "wide",
+      "seed": 27,
+      "target_steps": 16000,
+      "log_sha256": "38dcfcb84db5137ddb44075f08e128b77dec1e0d45267bd61a5ed6d499592680",
+      "weight_sha256": "5c17d63a2170d0b85e156cf5afd0f7f904e2a8adf3e9c1f0785678c23760bd98",
+      "weight_bytes": 189993033,
+      "config": {
+        "kind": "wide",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": false,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      },
+      "code_sha256": {
+        "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+        "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0"
+      },
+      "trainer_args": {
+        "root": "D:\\MosaicXXV\\c-data",
+        "out": "out",
+        "device": "cuda",
+        "kinds": "['wide']",
+        "link": "sum",
+        "transfer": "False",
+        "resume": "False",
+        "halves": "False",
+        "repeat": "False",
+        "cal": "cal",
+        "scale": "38",
+        "depth": "2",
+        "save": "4000",
+        "steps": "16000",
+        "batch": "32",
+        "length": "256",
+        "d": "512",
+        "layers": "10",
+        "seed": "27",
+        "interval": "1000",
+        "docs": "64",
+        "lr": "0.0006"
+      },
+      "trainer_torch_version": "2.11.0+cu128",
+      "precision": "bf16",
+      "recipe_shape_config": {
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true,
+        "halves": false
+      },
+      "active_recipe_edits": 0,
+      "active_recipe_edits_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "start_recovery_steps": [],
+      "cal_nll": 0.9831264866515994,
+      "trained_bytes": 131072000,
+      "train_seconds": 847.4204002000624,
+      "run_seconds_last_attempt": 858.4957388999755,
+      "parameters": 47490048,
+      "peak_cuda_bytes": 3671955456,
+      "gpu_receipt_sha256": "2e3578707a5951be59403bbb9318cd750c52b2c65ec8619d387910ba97efcb12"
+    }
+  ],
+  "paired_cal_contrasts": [
+    {
+      "weights": {
+        "abc": 1,
+        "dense": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "004e6fd02205aa067655af1a3fe012c7283cd950f6e67c52e2bf18ef851cee5d",
+          "delta_nll": -0.006626280955970287,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9760225126519799
+        }
+      },
+      "delta_nll": -0.006626280955970287,
+      "article_ci95": [
+        -0.00827131886035204,
+        -0.004933992400765419
+      ],
+      "article_p_two_sided": 9.999000099990002e-05,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "dense"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.9760225126519799,
+      "delta_byte_ppl_percent": -0.6604375566776197
+    },
+    {
+      "weights": {
+        "abc": 1,
+        "moe": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "39aa5d2ad9ce9ea908ad7554d65e7cac3b852ac8e329879d5d86b59fcddcf730",
+          "delta_nll": -0.01705917902290821,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9864554107189178
+        }
+      },
+      "delta_nll": -0.01705917902290821,
+      "article_ci95": [
+        -0.019203429110348225,
+        -0.01496032066643238
+      ],
+      "article_p_two_sided": 9.999000099990002e-05,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "moe"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.9864554107189178,
+      "delta_byte_ppl_percent": -1.6914495126197748
+    },
+    {
+      "weights": {
+        "abc": 1,
+        "mid": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "707d0627fcb310141a83353eec0d7e8f9b7781773541f4577dab00731170d8b5",
+          "delta_nll": -0.008408527821302414,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.977804759517312
+        }
+      },
+      "delta_nll": -0.008408527821302414,
+      "article_ci95": [
+        -0.0102188466116786,
+        -0.0066198017448186874
+      ],
+      "article_p_two_sided": 9.999000099990002e-05,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "mid"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.977804759517312,
+      "delta_byte_ppl_percent": -0.837327502846838
+    },
+    {
+      "weights": {
+        "abc": 1,
+        "tree": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "8e308373fc31da01a6cfb09b35ec44d38cc61eab54ba2583f72c51ef7d996be8",
+          "delta_nll": -0.00024370010942220688,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9696399318054318
+        }
+      },
+      "delta_nll": -0.00024370010942220688,
+      "article_ci95": [
+        -0.002317282371222973,
+        0.0017777271568775177
+      ],
+      "article_p_two_sided": 0.8163183681631837,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "tree"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.9696399318054318,
+      "delta_byte_ppl_percent": -0.024367041696260822
+    },
+    {
+      "weights": {
+        "abc": 1,
+        "spec": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "2a388812d6b5b295db822078d51aafa1649370c627e6ebaf173fb5d2dc49da9a",
+          "delta_nll": -0.007336580194532871,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9767328118905425
+        }
+      },
+      "delta_nll": -0.007336580194532871,
+      "article_ci95": [
+        -0.0091655682772398,
+        -0.005550731904804707
+      ],
+      "article_p_two_sided": 9.999000099990002e-05,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "spec"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.9767328118905425,
+      "delta_byte_ppl_percent": -0.7309733185256979
+    },
+    {
+      "weights": {
+        "abc": 1,
+        "ab": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "e4f9cad473a30dd6df98f553e140d926cb63fbf363d742a6a458eca89893b22d",
+          "delta_nll": -0.00020647887140512466,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9696027105674148
+        }
+      },
+      "delta_nll": -0.00020647887140512466,
+      "article_ci95": [
+        -0.0022254688665270805,
+        0.001847740262746811
+      ],
+      "article_p_two_sided": 0.8443155684431557,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "ab"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.9696027105674148,
+      "delta_byte_ppl_percent": -0.020645755611003423
+    },
+    {
+      "weights": {
+        "abc": 1,
+        "ab_aligned": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "d450082faf54d4d07a83b79981b986165c5936a5293b09baeb61363ad9d907c8",
+          "delta_nll": -0.001436617225408554,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9708328489214182
+        }
+      },
+      "delta_nll": -0.001436617225408554,
+      "article_ci95": [
+        -0.0032762717455625534,
+        0.0004135090857744217
+      ],
+      "article_p_two_sided": 0.12668733126687332,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "ab_aligned"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.9708328489214182,
+      "delta_byte_ppl_percent": -0.14355857848699252
+    },
+    {
+      "weights": {
+        "abc": 1,
+        "wide": -1
+      },
+      "docs": 64,
+      "bytes_per_start": 262144,
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "5c17d63a2170d0b85e156cf5afd0f7f904e2a8adf3e9c1f0785678c23760bd98",
+          "delta_nll": -0.013730254955589771,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9831264866515994
+        }
+      },
+      "delta_nll": -0.013730254955589771,
+      "article_ci95": [
+        -0.015988746657967567,
+        -0.011433813720941544
+      ],
+      "article_p_two_sided": 9.999000099990002e-05,
+      "seed_sd": null,
+      "seed_t_ci95": null,
+      "pair": [
+        "abc",
+        "wide"
+      ],
+      "left_nll": 0.9693962316960096,
+      "right_nll": 0.9831264866515994,
+      "delta_byte_ppl_percent": -1.3636424932635591
+    }
+  ],
+  "tree_specialization_interaction_25_27_by_step": [
+    {
+      "step": 5,
+      "delta_nll": -2.7410686016082764e-05,
+      "article_ci95": [
+        -4.5831004778544106e-05,
+        -9.057422478993733e-06
+      ],
+      "starts": {
+        "25": -3.0316412448883057e-05,
+        "26": -3.082305192947388e-05,
+        "27": -2.1092593669891357e-05
+      }
+    },
+    {
+      "step": 1000,
+      "delta_nll": -0.0002542020132144292,
+      "article_ci95": [
+        -0.0027215039978424707,
+        0.0022786508003870645
+      ],
+      "starts": {
+        "25": 0.011797148734331131,
+        "26": -0.013953881338238716,
+        "27": 0.0013941265642642975
+      }
+    },
+    {
+      "step": 2000,
+      "delta_nll": -0.0034144334495067596,
+      "article_ci95": [
+        -0.0059130266308784485,
+        -0.0010321264465649922
+      ],
+      "starts": {
+        "25": 0.000933818519115448,
+        "26": -0.009424839168787003,
+        "27": -0.0017522796988487244
+      }
+    },
+    {
+      "step": 16000,
+      "delta_nll": -0.0005877440174420675,
+      "article_ci95": [
+        -0.0020607812330126762,
+        0.0009444858878850936
+      ],
+      "starts": {
+        "25": -0.0044076163321733475,
+        "26": 0.0016096578910946846,
+        "27": 0.0010347263887524605
+      }
+    }
+  ],
+  "paired_cal_contrasts_25_27": [
+    {
+      "pair": [
+        "abc",
+        "dense"
+      ],
+      "delta_nll": -0.0063331105435887975,
+      "article_ci95": [
+        -0.007379971134165923,
+        -0.005323246121406555
+      ],
+      "seed_sd": 0.002902606345055089,
+      "seed_t_ci95": [
+        -0.013544166390329812,
+        0.0008779453031522166
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "mid"
+      ],
+      "delta_nll": -0.0029033798103531203,
+      "article_ci95": [
+        -0.0041806573669115705,
+        -0.0016249315813183784
+      ],
+      "seed_sd": 0.0063870603047622475,
+      "seed_t_ci95": [
+        -0.01877099776433686,
+        0.012964238143630619
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "moe"
+      ],
+      "delta_nll": -0.014528928945461908,
+      "article_ci95": [
+        -0.01602628796050946,
+        -0.013029680897792181
+      ],
+      "seed_sd": 0.011199562271218448,
+      "seed_t_ci95": [
+        -0.042352429412342164,
+        0.01329457152141835
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "spec"
+      ],
+      "delta_nll": -0.0038283709436655045,
+      "article_ci95": [
+        -0.004949419759213924,
+        -0.002672376111149788
+      ],
+      "seed_sd": 0.006398088839477825,
+      "seed_t_ci95": [
+        -0.019723387507824968,
+        0.01206664562049396
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "tree"
+      ],
+      "delta_nll": 0.0011116232102115948,
+      "article_ci95": [
+        4.280234376589456e-05,
+        0.0022234758362174034
+      ],
+      "seed_sd": 0.0018086823917097651,
+      "seed_t_ci95": [
+        -0.003381755562233929,
+        0.005605001982657118
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "ab"
+      ],
+      "delta_nll": 0.0007743760943412781,
+      "article_ci95": [
+        -0.0003520818427205085,
+        0.0018930590401093166
+      ],
+      "seed_sd": 0.0031304553907011484,
+      "seed_t_ci95": [
+        -0.007002733842228164,
+        0.008551486030910719
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "ab_aligned"
+      ],
+      "delta_nll": -0.0021015225599209466,
+      "article_ci95": [
+        -0.0032490271454056105,
+        -0.0009500725815693537
+      ],
+      "seed_sd": 0.0005854593669580988,
+      "seed_t_ci95": [
+        -0.003556001634675524,
+        -0.0006470434851663692
+      ]
+    },
+    {
+      "pair": [
+        "ab_aligned",
+        "ab"
+      ],
+      "delta_nll": 0.0028758986542622247,
+      "article_ci95": [
+        0.0018243302280704181,
+        0.00390009768307209
+      ],
+      "seed_sd": 0.0034290199698247138,
+      "seed_t_ci95": [
+        -0.005642946673875755,
+        0.011394743982400203
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "wide"
+      ],
+      "delta_nll": -0.005427195380131404,
+      "article_ci95": [
+        -0.006567566655576229,
+        -0.004254394521315892
+      ],
+      "seed_sd": 0.010583193290731102,
+      "seed_t_ci95": [
+        -0.031719426838361875,
+        0.02086503607809907
+      ]
+    }
+  ]
+}

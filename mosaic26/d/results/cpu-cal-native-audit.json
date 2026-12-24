@@ -1,0 +1,117 @@
+{
+  "split": "cal",
+  "test_used": false,
+  "documents_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "documents": 24,
+  "targets_per_condition": 3048,
+  "native_panel_receipt_sha256": "199722933068fe81b46ebe8861904c578963cb5b7afe4bdedfdc39b6598ffeba",
+  "timing": {
+    "restart_wall_to_receipt_s": 325.69803524017334,
+    "head_s": 314.1864691219962,
+    "non_head_restart_to_receipt_s": 11.511566118177143,
+    "physical_layer_calls": 108,
+    "load_s": 186.27503585605155,
+    "forward_s": 1816.4849061510322,
+    "receipt_wall_s": 2408.3749637849833,
+    "peak_rss_kib": 986856,
+    "calendar_seconds_including_watchdog_and_cpu_slot_handoff": 2722.9507455825806
+  },
+  "contrasts": {
+    "l00-l18-l35-shared256-native": {
+      "cpu": {
+        "delta_nll": 0.006479373441280655,
+        "article_ci95_nll": [
+          0.0006110136277406547,
+          0.012399219778266166
+        ],
+        "ppl_delta_pct": 0.6500409991388252,
+        "article_ci95_ppl_pct": [
+          0.061120033459217106,
+          1.2476408801796501
+        ]
+      },
+      "gpu": {
+        "delta_nll": -0.012807912713899387,
+        "article_ci95_nll": [
+          -0.01785237613938299,
+          -0.008054725454235327
+        ],
+        "ppl_delta_pct": -1.2726240455416329,
+        "article_ci95_ppl_pct": [
+          -1.7693966535806773,
+          -0.8022373074615906
+        ]
+      },
+      "cpu_minus_gpu_effect": 0.019287286155180043,
+      "cpu_minus_gpu_article_ci95_nll": [
+        0.012376622265092344,
+        0.02607242766953516
+      ],
+      "max_abs_article_difference_in_effect": 0.051572364146315205
+    },
+    "l00-l18-l35-private256-native": {
+      "cpu": {
+        "delta_nll": 0.005896936251422551,
+        "article_ci95_nll": [
+          -0.0014701308853670055,
+          0.013286512354853272
+        ],
+        "ppl_delta_pct": 0.5914357406979392,
+        "article_ci95_ppl_pct": [
+          -0.1469050772324304,
+          1.3375170276522879
+        ]
+      },
+      "gpu": {
+        "delta_nll": -0.009558290947140672,
+        "article_ci95_nll": [
+          -0.015363752059736276,
+          -0.003956507510087621
+        ],
+        "ppl_delta_pct": -0.9512755679490295,
+        "article_ci95_ppl_pct": [
+          -1.5246331729120832,
+          -0.3948690846542976
+        ]
+      },
+      "cpu_minus_gpu_effect": 0.015455227198563223,
+      "cpu_minus_gpu_article_ci95_nll": [
+        0.009431012659248091,
+        0.021067562378610526
+      ],
+      "max_abs_article_difference_in_effect": 0.03754606021670845
+    },
+    "l00-l18-l35-shared256-l00-l18-l35-private256": {
+      "cpu": {
+        "delta_nll": 0.0005824371898581036,
+        "article_ci95_nll": [
+          -0.006607052535209756,
+          0.007990613384196765
+        ],
+        "ppl_delta_pct": 0.05826068393332911,
+        "article_ci95_ppl_pct": [
+          -0.658527395408159,
+          0.8022623538777456
+        ]
+      },
+      "gpu": {
+        "delta_nll": -0.003249621766758716,
+        "article_ci95_nll": [
+          -0.009655877674032696,
+          0.0034645060541748686
+        ],
+        "ppl_delta_pct": -0.3244347460658656,
+        "article_ci95_ppl_pct": [
+          -0.9609409371556404,
+          0.3470514391911688
+        ]
+      },
+      "cpu_minus_gpu_effect": 0.0038320589566168198,
+      "cpu_minus_gpu_article_ci95_nll": [
+        -0.0021520233529759205,
+        0.01006931926947566
+      ],
+      "max_abs_article_difference_in_effect": 0.0401810698621855
+    }
+  }
+}

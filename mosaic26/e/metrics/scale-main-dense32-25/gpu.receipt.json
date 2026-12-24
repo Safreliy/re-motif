@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "missing_outputs": [],
+  "elapsed_s": 582.2810000000172,
+  "preflight": {
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "driver": "WDDM",
+    "total_vram_mib": 16303,
+    "free_vram_mib": 13193,
+    "gpu_utilization_pct": 2,
+    "processes": [
+      {
+        "pid": 2300,
+        "image": "dwm.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 13340,
+        "image": "crossdeviceresume.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 13160,
+        "image": "explorer.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 14612,
+        "image": "startmenuexperiencehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 14604,
+        "image": "searchhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 8988,
+        "image": "msedgewebview2.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 18852,
+        "image": "karing.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 19592,
+        "image": "textinputhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 21004,
+        "image": "chatgpt.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 24220,
+        "image": "codex-computer-use-swift.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 24744,
+        "image": "tailscale-ipn.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 22012,
+        "image": "shellexperiencehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 26560,
+        "image": "applicationframehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 15628,
+        "image": "systemsettings.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 20560,
+        "image": "chrome.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 21580,
+        "image": "chrome.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 36136,
+        "image": "rtkuwp.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 33544,
+        "image": "msedge.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 25556,
+        "image": "discord.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 34572,
+        "image": "steamwebhelper.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 16932,
+        "image": "shellhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      }
+    ],
+    "unclassified_pids": [],
+    "available_ram_gib": 104.74546813964844,
+    "disks_free_gib": {
+      "C": 20.24,
+      "D": 53.91,
+      "E": 45.98
+    }
+  },
+  "code_sha": "5ad1bf4+1b30666+42a38cb",
+  "manifest_sha256": "0d6d4ee92f6c981c6ce39a20bac2981520d6641f95224fa5946beda0a4beaf6d",
+  "stdout_sha256": "a4ba2a9831d1759c45965bc08c24c5383399ac144056a163b065c741daa58fee",
+  "outputs_sha256": {
+    "out/dense-25.jsonl": "6275f8cedb4ab878e76ec1fd3e27a72762561724b82af7f6edff1139695a50f7",
+    "out/dense-25.pt": "af77db7ed533e2c47b9ee9fd2232ffd70947c4949145f20b09c1fa87e61ea810"
+  },
+  "argv": [
+    "-m",
+    "mosaic26.b.train",
+    "D:/MosaicXXV/c-data",
+    "out",
+    "--cal",
+    "cal",
+    "--seed",
+    "25",
+    "--kinds",
+    "dense",
+    "--scale",
+    "32",
+    "--steps",
+    "16000",
+    "--batch",
+    "32",
+    "--interval",
+    "1000",
+    "--save",
+    "4000",
+    "--docs",
+    "64"
+  ]
+}

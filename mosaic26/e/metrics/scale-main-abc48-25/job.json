@@ -1,0 +1,56 @@
+{
+  "argv": [
+    "-m",
+    "mosaic26.b.train",
+    "D:/MosaicXXV/c-data",
+    "out",
+    "--cal",
+    "cal",
+    "--seed",
+    "25",
+    "--kinds",
+    "full",
+    "--transfer",
+    "shared_aligned",
+    "--halves",
+    "--scale",
+    "48",
+    "--steps",
+    "16000",
+    "--batch",
+    "32",
+    "--interval",
+    "1000",
+    "--save",
+    "4000",
+    "--docs",
+    "64"
+  ],
+  "code_sha": "5ad1bf4+1b30666+42a38cb",
+  "timeout_s": 2350,
+  "max_output_gib": 1.5,
+  "outputs": [
+    "out/full-25.jsonl",
+    "out/full-25.pt"
+  ],
+  "read_only_inputs_sha256": {
+    "D:/MosaicXXV/c-data/train.bin": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26"
+  },
+  "inputs_sha256": {
+    "cal/cal.bin": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+    "cal/cal.json": "d146d0898ad7862d06e86c01fe0fb062115b490c6b718dc8f2d3d8f52760debf",
+    "gpu_job.py": "4e3b842426aaaedfd563ca1bfd4851e06108c24d555bbdbce7dbab903ee53d1b",
+    "mosaic26/a/halves.py": "8007465981653eb7ac73fbe6f784c73df9607efc03e9c51cadb2a8a8afe881ef",
+    "mosaic26/a/l00.py": "dabd9e8462f606b9cc1e9ed7a2ead2a6f9b63a23055bbe2a5a5642f3b767e209",
+    "mosaic26/a/overlay.py": "43693f86862fc0baacd18cb412debe4255eab5aacb3d40dfee91fb0ef98fe399",
+    "mosaic26/a/policy.py": "b0b6847ee4f8eddceedbd1328eccdd1fd24dcb0e06d28e107d9ad5f6b91f6d90",
+    "mosaic26/a/smoke.py": "d2035d91ea0546f3612600ea6f6f0d2b6e52a96f72b1977a5f91753e3383764a",
+    "mosaic26/b/account.py": "ed7b616da29960936a6ece3b3b995ba76fda4ef668f216c7740ee75e364ce510",
+    "mosaic26/b/check.py": "0d0e7d31e1d6fb07420e78762618eed98feafa40faa972c69b0fcd6f6e78eb21",
+    "mosaic26/b/model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+    "mosaic26/b/smoke.py": "9e58dfd0431106feea2e5290dda04143b75606f84c8b28c6b4e4c4f78bc8bc50",
+    "mosaic26/b/train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+    "mosaic26/c/bank.py": "3d189e2158cc7e4255723e26a2e700b71efdc89092e86a73e1bc6e436c94452e",
+    "mosaic26/e/reuse.py": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95"
+  }
+}

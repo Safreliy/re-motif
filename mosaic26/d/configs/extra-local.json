@@ -1,0 +1,93 @@
+[
+  {
+    "layer": 35,
+    "size": 256,
+    "mode": "guarded",
+    "seed": 2501,
+    "capture": "L35-train-main.pt"
+  },
+  {
+    "layer": 35,
+    "size": 256,
+    "mode": "private",
+    "seed": 2501,
+    "capture": "L35-train-main.pt",
+    "cap_from": "L35-256-shared-2501.pt"
+  },
+  {
+    "layer": 18,
+    "size": 256,
+    "mode": "private",
+    "seed": 2501,
+    "capture": "L35-train-main-L18.pt",
+    "cap_from": "L18-256-shared-2501.pt"
+  },
+  {
+    "layer": 0,
+    "size": 256,
+    "mode": "private",
+    "seed": 2501,
+    "capture": "L00-train.pt",
+    "cap_from": "L00-256-shared-2501.pt"
+  },
+  {
+    "layer": 0,
+    "size": 64,
+    "mode": "shared",
+    "seed": 2502,
+    "capture": "L00-train.pt"
+  },
+  {
+    "layer": 0,
+    "size": 64,
+    "mode": "private",
+    "seed": 2502,
+    "capture": "L00-train.pt",
+    "cap_from": "L00-64-shared-2502.pt"
+  },
+  {
+    "layer": 35,
+    "size": 256,
+    "mode": "q4rvq",
+    "seed": 2502,
+    "capture": "L35-train-main.pt"
+  },
+  {
+    "layer": 35,
+    "size": 256,
+    "mode": "q4rvq-private",
+    "seed": 2502,
+    "capture": "L35-train-main.pt",
+    "cap_from": "L35-256-q4rvq-2502.pt"
+  },
+  {
+    "layer": 0,
+    "size": 64,
+    "mode": "shared",
+    "seed": 2503,
+    "capture": "L00-train.pt"
+  },
+  {
+    "layer": 0,
+    "size": 64,
+    "mode": "private",
+    "seed": 2503,
+    "capture": "L00-train.pt",
+    "cap_from": "L00-64-shared-2503.pt"
+  },
+  {
+    "layer": 35,
+    "size": 256,
+    "mode": "q4rvq",
+    "seed": 2503,
+    "capture": "L35-train-main.pt"
+  },
+  {
+    "layer": 35,
+    "size": 256,
+    "mode": "q4rvq-private",
+    "seed": 2503,
+    "capture": "L35-train-main.pt",
+    "cap_from": "L35-256-q4rvq-2503.pt"
+  }
+]

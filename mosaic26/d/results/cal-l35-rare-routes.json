@@ -1,0 +1,226 @@
+{
+  "patched_experts": 50,
+  "documents": 24,
+  "total_assignments": 18432,
+  "guarded_assignments": 3208,
+  "e218_assignments": 192,
+  "e218_documents": 24,
+  "per_document": [
+    {
+      "doc_id": "ddd7cd6b9556e442342b5ecd1f8b8d87679aca1713c2e31ee4674dae083528a0",
+      "protected_routes": 167,
+      "all_routes": 768,
+      "e218_routes": 11,
+      "native_nll_sum": 326.41508197784424,
+      "guard_nll_sum": 325.98043632507324,
+      "tokens": 127
+    },
+    {
+      "doc_id": "12f248cf778d0db626df253c833105b15334daf69ef76ee00289411d6ec2b1ef",
+      "protected_routes": 139,
+      "all_routes": 768,
+      "e218_routes": 17,
+      "native_nll_sum": 348.56805896759033,
+      "guard_nll_sum": 347.9176359176636,
+      "tokens": 127
+    },
+    {
+      "doc_id": "6f72f61f186730d128c4ec0f5ed2dafe885f8ae085b2d2b93acc8ac77ddcf8bd",
+      "protected_routes": 129,
+      "all_routes": 768,
+      "e218_routes": 4,
+      "native_nll_sum": 383.6738758087158,
+      "guard_nll_sum": 384.2386236190796,
+      "tokens": 127
+    },
+    {
+      "doc_id": "52108f506732be7d891d9eeab227206a5ca62fe1bea50adb1c34864fca7bf544",
+      "protected_routes": 106,
+      "all_routes": 768,
+      "e218_routes": 8,
+      "native_nll_sum": 360.5435438156128,
+      "guard_nll_sum": 360.98919677734375,
+      "tokens": 127
+    },
+    {
+      "doc_id": "b7c34e9e3d8c1a80db53681ac9aeb658cc8c52928996731cc70f49d2854f7d23",
+      "protected_routes": 158,
+      "all_routes": 768,
+      "e218_routes": 12,
+      "native_nll_sum": 360.7510757446289,
+      "guard_nll_sum": 360.3269519805908,
+      "tokens": 127
+    },
+    {
+      "doc_id": "57020f8f53d5c9517d75caa1deaf15b5d7087f2cc6a081753808c1525b036935",
+      "protected_routes": 87,
+      "all_routes": 768,
+      "e218_routes": 2,
+      "native_nll_sum": 317.06080055236816,
+      "guard_nll_sum": 317.39500999450684,
+      "tokens": 127
+    },
+    {
+      "doc_id": "9e5904018002ce9c77f4613fbeca881c957201323aaeb11b46ff557cc10064ce",
+      "protected_routes": 78,
+      "all_routes": 768,
+      "e218_routes": 7,
+      "native_nll_sum": 276.5101480484009,
+      "guard_nll_sum": 276.10488510131836,
+      "tokens": 127
+    },
+    {
+      "doc_id": "988b61069f01e947559f446f87574803f4498c9ed7978fdbe9f4d31e2d5f5e97",
+      "protected_routes": 127,
+      "all_routes": 768,
+      "e218_routes": 10,
+      "native_nll_sum": 496.21534538269043,
+      "guard_nll_sum": 498.0446186065674,
+      "tokens": 127
+    },
+    {
+      "doc_id": "6c3bd3521395e1b9360275d85ef81afc382319fab1e306b46edd8fe3a44c1d19",
+      "protected_routes": 98,
+      "all_routes": 768,
+      "e218_routes": 5,
+      "native_nll_sum": 383.81010341644287,
+      "guard_nll_sum": 383.12106227874756,
+      "tokens": 127
+    },
+    {
+      "doc_id": "55c74d1cf462494fa4437502907613cb3273ab70b24e1872ea4bf74ea2deb26c",
+      "protected_routes": 132,
+      "all_routes": 768,
+      "e218_routes": 10,
+      "native_nll_sum": 308.95575428009033,
+      "guard_nll_sum": 309.87335681915283,
+      "tokens": 127
+    },
+    {
+      "doc_id": "37a48d0df1269d8e8ff395b00dabfa207193a0cabf330ff1802883fa593d081f",
+      "protected_routes": 141,
+      "all_routes": 768,
+      "e218_routes": 30,
+      "native_nll_sum": 228.58375072479248,
+      "guard_nll_sum": 228.9639129638672,
+      "tokens": 127
+    },
+    {
+      "doc_id": "fb2efd3162efa35f3189fe328e08fd458190a3ca60784df540fe7fc91dd3bac0",
+      "protected_routes": 208,
+      "all_routes": 768,
+      "e218_routes": 16,
+      "native_nll_sum": 329.9926586151123,
+      "guard_nll_sum": 329.3931932449341,
+      "tokens": 127
+    },
+    {
+      "doc_id": "c6bafb69df2cecd9fa0e7b8d4cb256f561ca971e52daf3f17b39062bf527a4e3",
+      "protected_routes": 176,
+      "all_routes": 768,
+      "e218_routes": 14,
+      "native_nll_sum": 339.0147771835327,
+      "guard_nll_sum": 339.03643226623535,
+      "tokens": 127
+    },
+    {
+      "doc_id": "f8df077481958e8043f4b14b93918a473b7ff87e30d383c061ed2dc2c5798c89",
+      "protected_routes": 81,
+      "all_routes": 768,
+      "e218_routes": 2,
+      "native_nll_sum": 375.12146282196045,
+      "guard_nll_sum": 375.5024127960205,
+      "tokens": 127
+    },
+    {
+      "doc_id": "68ffa65458235409b778b2c7ec76a93cb11358b797e9f5505b24cff1e4dde505",
+      "protected_routes": 170,
+      "all_routes": 768,
+      "e218_routes": 7,
+      "native_nll_sum": 275.816933631897,
+      "guard_nll_sum": 275.30245304107666,
+      "tokens": 127
+    },
+    {
+      "doc_id": "30cef8f145055ac0a55892c342732225bb3df8d0ac8adc2d85fc31e88546e054",
+      "protected_routes": 160,
+      "all_routes": 768,
+      "e218_routes": 3,
+      "native_nll_sum": 366.86509895324707,
+      "guard_nll_sum": 367.1529884338379,
+      "tokens": 127
+    },
+    {
+      "doc_id": "f51ea8291d26c6082c0c51dc42f8f300bcdb12d08b3b927f9caebb30c05dfb0a",
+      "protected_routes": 132,
+      "all_routes": 768,
+      "e218_routes": 4,
+      "native_nll_sum": 304.2879362106323,
+      "guard_nll_sum": 303.7854814529419,
+      "tokens": 127
+    },
+    {
+      "doc_id": "416bb0aca869751ee5bc5f731b179fbe7df4f373f1171ea76da838038d3a9266",
+      "protected_routes": 122,
+      "all_routes": 768,
+      "e218_routes": 1,
+      "native_nll_sum": 303.90544033050537,
+      "guard_nll_sum": 303.6270589828491,
+      "tokens": 127
+    },
+    {
+      "doc_id": "7f87cabf75c54c315ca26f26c40d6a7670e51dc5cb9a5c17b0dd88825d499f0f",
+      "protected_routes": 130,
+      "all_routes": 768,
+      "e218_routes": 1,
+      "native_nll_sum": 273.8705406188965,
+      "guard_nll_sum": 274.3282299041748,
+      "tokens": 127
+    },
+    {
+      "doc_id": "6d90337020a4f6c182af866dba8cd7d8f19931ebaacc5c6640f7aae3da6d5b96",
+      "protected_routes": 175,
+      "all_routes": 768,
+      "e218_routes": 6,
+      "native_nll_sum": 231.28023719787598,
+      "guard_nll_sum": 231.3702907562256,
+      "tokens": 127
+    },
+    {
+      "doc_id": "9255ba4ef65bcde195ef6dfabb869745c402e6d1a76f506559caca2e6bd87135",
+      "protected_routes": 94,
+      "all_routes": 768,
+      "e218_routes": 5,
+      "native_nll_sum": 438.89140033721924,
+      "guard_nll_sum": 438.9469242095947,
+      "tokens": 127
+    },
+    {
+      "doc_id": "cee1e1525b5dd872a4e664d3688522686d1ab22edffc1169288d37363a6b6c0b",
+      "protected_routes": 100,
+      "all_routes": 768,
+      "e218_routes": 1,
+      "native_nll_sum": 419.2624797821045,
+      "guard_nll_sum": 419.85443115234375,
+      "tokens": 127
+    },
+    {
+      "doc_id": "d96019e5a1e55f0dc1f10dfdbfb9774459cf31affcb332231faa9cb696ecf196",
+      "protected_routes": 166,
+      "all_routes": 768,
+      "e218_routes": 10,
+      "native_nll_sum": 291.4986238479614,
+      "guard_nll_sum": 291.5658645629883,
+      "tokens": 127
+    },
+    {
+      "doc_id": "9516a627e7fa670fd604b1ec11718f55627491d3d58abd2883da93e0dbabed64",
+      "protected_routes": 132,
+      "all_routes": 768,
+      "e218_routes": 6,
+      "native_nll_sum": 235.70144939422607,
+      "guard_nll_sum": 236.2999610900879,
+      "tokens": 127
+    }
+  ]
+}

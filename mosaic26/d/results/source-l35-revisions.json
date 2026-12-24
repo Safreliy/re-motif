@@ -1,0 +1,41 @@
+{
+  "plan_sha256": "77a2f6e6d9ae4da7888f36bd682b31065124549c5a092fa3cfc19d2f9dca76c4",
+  "files": {
+    "docs/compression/olala_probe.py": {
+      "sha256": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+      "archive_source": "docs/compression/olala_probe.py"
+    },
+    "mosaic23/data/collect_olala.py": {
+      "sha256": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+      "archive_source": "mosaic23/data/collect_olala.py"
+    },
+    "mosaic23/data/olala_weights.py": {
+      "sha256": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+      "archive_source": "mosaic23/data/olala_weights.py"
+    },
+    "mosaic23/data/open_pairs.py": {
+      "sha256": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+      "archive_source": "mosaic23/data/open_pairs.py"
+    },
+    "mosaic26/d/codec.py": {
+      "sha256": "f73028cfa72ebe0eefa37b554fd279419db8986892a125be8d1c1975439afd83",
+      "revision": "32c1cce095e1ae208473f43cf7f507c1f7bf8dd0"
+    },
+    "mosaic26/d/evaluate.py": {
+      "sha256": "1c894c84f687f8d2c1a14a53eec6a0b217e5c269dfdab6d5d46f4207183c7610",
+      "revision": "b08499ba0dcde4d6a737ef054284f1e86ee8942f"
+    },
+    "mosaic26/d/packet.py": {
+      "sha256": "6b169d3825249142f1af5c567f4c48289f438da4ac00c0f5fa2f90b759219195",
+      "revision": "973fd81106131e9f4bcc36dc06fa1932d97924f1"
+    },
+    "mosaic26/d/weights.py": {
+      "sha256": "d39dd235c61041dc2337e98ee1b55019fcca220cd1711f7e6c425c5ef3eba036",
+      "revision": "f4266c7396dbea7abc6f91b0733c0e3101642f58"
+    },
+    "mosaic26/d/wire.py": {
+      "sha256": "8f17044e45ad7ec56493e86fe09aeb717a5164374f7adf0163670221ab79ecdd",
+      "revision": "295dd17dc91131698cc865db2116e1e17945cd70"
+    }
+  }
+}

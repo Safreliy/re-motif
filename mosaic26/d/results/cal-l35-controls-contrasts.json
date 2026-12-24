@@ -1,0 +1,59 @@
+{
+  "l35-q4rvq-native": {
+    "pairs": {
+      "2501": [
+        "l35-q4rvq",
+        "native"
+      ]
+    }
+  },
+  "l35-q4rvq-private-native": {
+    "pairs": {
+      "2501": [
+        "l35-q4rvq-private",
+        "native"
+      ]
+    }
+  },
+  "l35-q4-func-native": {
+    "pairs": {
+      "2501": [
+        "l35-q4-func",
+        "native"
+      ]
+    }
+  },
+  "l35-q5-native": {
+    "pairs": {
+      "2501": [
+        "l35-q5",
+        "native"
+      ]
+    }
+  },
+  "l35-guarded-native": {
+    "pairs": {
+      "2501": [
+        "l35-guarded",
+        "native"
+      ]
+    }
+  },
+  "l35-q4rvq-private-matched": {
+    "primary": true,
+    "pairs": {
+      "2501": [
+        "l35-q4rvq",
+        "l35-q4rvq-private"
+      ]
+    }
+  },
+  "l35-q4rvq-q4-func": {
+    "pairs": {
+      "2501": [
+        "l35-q4rvq",
+        "l35-q4-func"
+      ]
+    }
+  }
+}

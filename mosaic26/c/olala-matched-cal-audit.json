@@ -1,0 +1,66 @@
+{
+  "runs": {
+    "cal-native-wire-gpu": {
+      "job": "48fb35c02aa151a8c4cfa2440daed8430ea4094f0bb056c928af92d903f55e04",
+      "receipt": "0bd1fe3bf11a7d77ad81fefff3c8ffc27d92365d15832e81689f795947e3af0f",
+      "plan": "6d14ae0a35a14e53233d4bce22ce88edb26af9d353672e3915fa0f8523fa7ff7"
+    },
+    "cal-private-gpu": {
+      "job": "4f12e9a50d3b7c864c2c3d246d7b8e91d6cc91dcfc0df6119e2bc62279675a1f",
+      "receipt": "c9219b5be80cef1004f3d07592a338f98523b1d23de6c89abe44ca19e4fcd941",
+      "plan": "5c84f54a926221ddb2de0b9b76a65c3addf0dec9f3a7533f01a9dc3e8b69f5de"
+    }
+  },
+  "cal_windows_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "joint": {
+    "delta_nll": -0.003249621766758716,
+    "delta_ppl_percent": -0.3244347460658656,
+    "article_ci95_ppl_percent": [
+      -0.9609409371556404,
+      0.3470514391911688
+    ],
+    "seed_sd_nll": null,
+    "seeds": [
+      2501
+    ],
+    "patch_bytes_by_seed": {
+      "2501": {
+        "shared": 231478611,
+        "private": 231465701,
+        "shared_minus_private": 12910
+      }
+    }
+  },
+  "l00-64": {
+    "delta_nll": 0.0004040389757665333,
+    "delta_ppl_percent": 0.04041206105076714,
+    "article_ci95_ppl_percent": [
+      -0.16521323805177,
+      0.23741386648906768
+    ],
+    "seed_sd_nll": 0.0007819257092509612,
+    "seeds": [
+      2501,
+      2502,
+      2503
+    ],
+    "patch_bytes_by_seed": {
+      "2501": {
+        "shared": 19285843,
+        "private": 19284761,
+        "shared_minus_private": 1082
+      },
+      "2502": {
+        "shared": 19285843,
+        "private": 19284825,
+        "shared_minus_private": 1018
+      },
+      "2503": {
+        "shared": 19285843,
+        "private": 19284697,
+        "shared_minus_private": 1146
+      }
+    }
+  },
+  "native_document_losses_identical": true
+}

@@ -1,0 +1,10 @@
+{
+  "job_id": "main-abc-25",
+  "checkpoint_step": 16000,
+  "checkpoint_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+  "cal_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+  "saved_cal4_evaluator_sha256": "3cabd81f0c47f88308dac0fbb7bd9680c9ed8fd6d85d7093478b7354f479b53d",
+  "repeated_cal4_evaluator_sha256": "5ebee4b0e5a9c12694ce8448b642dd9569508ee54e5c67041bf98e951260bca0",
+  "previous_frozen_test_evaluator_sha256": "7f25f56fd660fbfc9f9b79314d79da9212ff2466ec3c573320c4f5c721e579e7",
+  "comparison_receipt": "direct-evaluator-parity.json"
+}

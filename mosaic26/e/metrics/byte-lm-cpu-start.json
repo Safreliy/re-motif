@@ -1,0 +1,12 @@
+{
+  "freeze_commit": "028f4a85ac6c84bc9358cd2a6bbf107024c05172",
+  "freeze_sha256": "1e828895079e95e4d34304a19d983021f81957e3739bdfb1152a9bfe13e9aa64",
+  "ready_checkpoints": 41,
+  "test_execution": "cpu_fp32",
+  "gpu_closeout_sha256": "e65055fba762e037b58a35d821e53651a47e29d27c3e0ae8cf9a58e342dc59b8",
+  "score_started_utc": "2026-12-23T21:14:03+00:00",
+  "nominal_end_with_20_percent_utc": "2026-12-24T02:05:06.600000+00:00",
+  "reproduction_reserve_until_utc": "2026-12-24T05:05:06.600000+00:00",
+  "deadline_utc": "2026-12-24T06:37:00+00:00",
+  "margin_after_reproduction_seconds": 5513.4
+}

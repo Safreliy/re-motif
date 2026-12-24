@@ -1,0 +1,259 @@
+{
+  "native_selection_sha256": "648f335c2c4525166c25bacc8df27f67ac171398631c789edffba695626b93a9",
+  "a_selection_sha256": "7af198fd855057bb1d422e064111c285e21faaa7cbdcedaba413d6c5c1d0a830",
+  "split_receipt_sha256": "87dc4b6c4730c70bb003ca93cec0aed58cd6bbad443eb46de953c0b3cddb93b8",
+  "scope_grid_sha256": "1ed3a36192bb5105524ae963b17d3a051507e39c3a465debfb9fad1ab08b769b",
+  "native_cal_registered_plan_sha256": "48a0dd8c87114f6732b0b18e182a7bb8e3523e1e30b7ae166fc789c0b49364a2",
+  "cal_windows_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "test": {
+    "sha256": "438949fbb934937a9e4b042d9d3a1c314bea79736515913ddf1289a4215b20c8",
+    "manifest_sha256": "3c7a70a108a61c596a9bbedc3e55372c36553259c28e1c21cbc4ea2e512825be",
+    "documents": 24,
+    "bytes": 98328
+  },
+  "code_sha256": {
+    "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+    "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+    "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+    "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+    "mosaic26/d/codec.py": "f73028cfa72ebe0eefa37b554fd279419db8986892a125be8d1c1975439afd83",
+    "mosaic26/d/evaluate.py": "1c894c84f687f8d2c1a14a53eec6a0b217e5c269dfdab6d5d46f4207183c7610",
+    "mosaic26/d/packet.py": "6b169d3825249142f1af5c567f4c48289f438da4ac00c0f5fa2f90b759219195",
+    "mosaic26/d/weights.py": "d39dd235c61041dc2337e98ee1b55019fcca220cd1711f7e6c425c5ef3eba036",
+    "mosaic26/d/wire.py": "8f17044e45ad7ec56493e86fe09aeb717a5164374f7adf0163670221ab79ecdd"
+  },
+  "packages": {
+    "wire-v1": {
+      "source_plan_sha256": "6c27fe79db4a263b18c82db91a4d1ebaaea69346b5ada6da8fb5c6ac5c399db4",
+      "bound_plan_sha256": "6d14ae0a35a14e53233d4bce22ce88edb26af9d353672e3915fa0f8523fa7ff7",
+      "restore_receipt_sha256": "7ef8ee89dc1beba596bd726c8b7816b3f1e23e1c6a33bbc367935cad44507edc",
+      "job_sha256": "48fb35c02aa151a8c4cfa2440daed8430ea4094f0bb056c928af92d903f55e04",
+      "gpu_receipt_sha256": "0bd1fe3bf11a7d77ad81fefff3c8ffc27d92365d15832e81689f795947e3af0f",
+      "host_root": "D:/MosaicXXVI/d-cal-wire-v1"
+    },
+    "l35-controls": {
+      "source_plan_sha256": "77a2f6e6d9ae4da7888f36bd682b31065124549c5a092fa3cfc19d2f9dca76c4",
+      "bound_plan_sha256": "f188ea2fc94b88ef1be2a95e0673e47ec725f43744145daabff20de5b2f23496",
+      "restore_receipt_sha256": "d28a67d3db3c60b3001cd2819706d6eb87f67530a32534154796a9c220c16965",
+      "job_sha256": "ddda48ce4868d533af5413837b6975428592a0bb8d9bc259ac20c93bae025f3d",
+      "gpu_receipt_sha256": "d8c9fec289a637f371b06a7381be2b618c24f22d38c4b15eb222a76139a9e87a",
+      "host_root": "D:/MosaicXXVI/d-cal-l35-controls"
+    },
+    "private": {
+      "source_plan_sha256": "ee8f91902fa259668057ba605d09f088959064499a28a3772aa42b9fbb22eb5b",
+      "bound_plan_sha256": "5c84f54a926221ddb2de0b9b76a65c3addf0dec9f3a7533f01a9dc3e8b69f5de",
+      "restore_receipt_sha256": "5462ccd4e012343e97c43d5a30f917e1ce6f71ebb027f1c75c35f3d266412392",
+      "job_sha256": "4f12e9a50d3b7c864c2c3d246d7b8e91d6cc91dcfc0df6119e2bc62279675a1f",
+      "gpu_receipt_sha256": "c9219b5be80cef1004f3d07592a338f98523b1d23de6c89abe44ca19e4fcd941",
+      "host_root": "D:/MosaicXXVI/d-cal-private"
+    },
+    "joint-2502": {
+      "source_plan_sha256": "f79590b3aa37c342f0ac101ced8ba9bbd66a668fb501b2e7e172634caf8c21ea",
+      "bound_plan_sha256": "5fd990007cb4543b4fd3359965035aca90f210e03e62cbdc66eea09aa26c9a2e",
+      "restore_receipt_sha256": "71e67abab74f598a18188090ec7f3a0ea0e3ec7c2e103f4e202e9d90d1fea3cb",
+      "job_sha256": "b8f89c4902da9413718dce0b3c08b0bbd2eb7ae2d1e08a18206189f850484ba7",
+      "gpu_receipt_sha256": "86760a74a7195fcef222f57f1e8a9fb93ec93af4a732b4312514a9f7616a30da",
+      "host_root": "D:/MosaicXXVI/d-joint-2502"
+    },
+    "joint-2503": {
+      "source_plan_sha256": "592623130e017508ef4dbadc6a545699e56c1f8d0a4b35ff9b8d8010184d25fd",
+      "bound_plan_sha256": "63114ab1c8778e47899eb75215058bf9cc9f61a02b02a0cc1257c551189f5c29",
+      "restore_receipt_sha256": "0e31cb0ae0c5eaf3c920ca245725cfa9107c66653cf4572605eb625bd930ae48",
+      "job_sha256": "05e8acca4a8bf753f6e3a3faccba9bc8fad6b6bb4a28b9063f0fb3250fc52075",
+      "gpu_receipt_sha256": "1f5bde3e25666a67629c3ae60c19419705e8bfd32b6d6df21330dc21e45a2584",
+      "host_root": "D:/MosaicXXVI/d-joint-2503"
+    }
+  },
+  "cal_evidence_sha256": {
+    "mosaic26/d/results/cal-native-wire-gpu/native.jsonl": "682bc92305bb357cabaee77d8d83484dc4e6351a65fc4fea46437c8d62366207",
+    "mosaic26/d/results/cal-native-wire-gpu/l00-shared64.jsonl": "7302cccf9786f710080e76801cc701345564f974c5683b0c0c9e27ea7ca2180f",
+    "mosaic26/d/results/cal-native-wire-gpu/l00-shared256.jsonl": "2da6f896e02f8be74cde2f4c4846828e76b36f7d05065113111a49b1e682f438",
+    "mosaic26/d/results/cal-native-wire-gpu/l18-shared256.jsonl": "9730529ab70dc27ba25f3f669c395c423b74e2f2cc6c9feea3bedf95fc08411f",
+    "mosaic26/d/results/cal-native-wire-gpu/l35-shared256.jsonl": "e3c0383566ce3619838a7c353db0b2d97ac7a52cd228f0a7595dee6ebb887ff2",
+    "mosaic26/d/results/cal-native-wire-gpu/l00-l18-l35-shared256.jsonl": "8d835f222895d23d84ae4e1de11570bdf6bf987cb62fdbd2583a1d853f832649",
+    "mosaic26/d/results/cal-l35-controls-gpu/native.jsonl": "c5988e2b07806cfbc48f1450672526ca9787c22149cf2a48b76d772802b969a7",
+    "mosaic26/d/results/cal-l35-controls-gpu/l35-q4rvq.jsonl": "b7250828e72ce5725f9783ad8a107a0b966d292bc262149f052de473efd1a107",
+    "mosaic26/d/results/cal-l35-controls-gpu/l35-q4rvq-private.jsonl": "c092eb07704ac7a5d6568fcc0bfe2457c7e07b7b7622ad8500728a3dcbfd3552",
+    "mosaic26/d/results/cal-l35-controls-gpu/l35-q4-func.jsonl": "fba574a2e2d9e731872cacfff862d557956fbc28322252d1b9fb0014f05c35b0",
+    "mosaic26/d/results/cal-l35-controls-gpu/l35-q5.jsonl": "e0e6ccc1f797cf0f87467112425cc392b330c96133d1224fcf2c2120330a09cb",
+    "mosaic26/d/results/cal-l35-controls-gpu/l35-guarded.jsonl": "285156dbf9367743478fa52400c6ff73e9b2c57b7aadce7ceac81bdaeadc8e19",
+    "mosaic26/d/results/cal-private-gpu/native.jsonl": "d2d38900ff7529b0f7606ac26f73f2d90031192090d839a014541069c3f2862d",
+    "mosaic26/d/results/cal-private-gpu/l00-private64.jsonl": "e5a8d6c6e50e7acc1f342a40da608a2f781afc6895961f97dbe7522e4ab820af",
+    "mosaic26/d/results/cal-private-gpu/l00-private256.jsonl": "9783a20be2b5eac9b12e426dffd5420178b17c75a5db5d5432ed0e47e78c5d96",
+    "mosaic26/d/results/cal-private-gpu/l18-private256.jsonl": "ad38aceeb80003abb91f3de6faf45875b126ac3d655a17298cb34b6098c12a24",
+    "mosaic26/d/results/cal-private-gpu/l35-private256.jsonl": "a1fc636ce13fe003618d19e99238e1a4073431a3d4f5b5cc4e3d3bba07a96811",
+    "mosaic26/d/results/cal-private-gpu/l00-l18-l35-private256.jsonl": "d4092e162559d4991ad4f2c7d34f960f7d3e118d879e4f9a890569564093e15c",
+    "mosaic26/d/results/cal-private-gpu/l00-shared64-2502.jsonl": "c0da39f452c04b7a6365cb6e8081e2c337d9cdde5574edd52dcf04e9b38e507a",
+    "mosaic26/d/results/cal-private-gpu/l00-private64-2502.jsonl": "a644d3c6a3f1e1d1e5681878951d07abd1690a20d8ecfbfca2843b33ebcb3c2c",
+    "mosaic26/d/results/cal-private-gpu/l00-shared64-2503.jsonl": "4a2a037424e70ba2140694e3c6683159dec827328fab74bd74f0c248f2b2babb",
+    "mosaic26/d/results/cal-private-gpu/l00-private64-2503.jsonl": "94a3b5f72185bf8cc7f68be6915cb47d2bcf10cb24b983f40f551430744ecb5d",
+    "mosaic26/d/results/cal-joint2502-gpu/native.jsonl": "83e9e7272b19d32b696f6c8fce603a8f079666e8d9d18e4f49a080c6c97a1117",
+    "mosaic26/d/results/cal-joint2502-gpu/l00-l18-l35-shared256-2502.jsonl": "0c1a25f5afc1fb5d34ae1f262793085c07b394a85619260427718a776bf8b82e",
+    "mosaic26/d/results/cal-joint2502-gpu/l00-l18-l35-private256-2502.jsonl": "7d5d71c44b9cc090422ad28724da3bf52cd222c73cd8c98217d7e7816dc6b358",
+    "mosaic26/d/results/cal-joint2503-gpu/native.jsonl": "4050a41b043d1178e8b4f8f165a538542c5df4682b2b19e4726b6bc9d5aa85b9",
+    "mosaic26/d/results/cal-joint2503-gpu/l00-l18-l35-shared256-2503.jsonl": "b7bd48a11ca4d0cb712e97a77b3236f3f6b43de686b555835cc61c418abdf4bd",
+    "mosaic26/d/results/cal-joint2503-gpu/l00-l18-l35-private256-2503.jsonl": "7aa754a5c1d6d425ecc30404d756fc10c6aaf8c73e33fcbf6bc8ef7286f8c487"
+  },
+  "native_duplicate_scores_identical": true,
+  "eligible_scopes": {
+    "joint-rvq": {
+      "experts": 768,
+      "native_delta_nll": -0.015141593606870424,
+      "native_delta_ppl_percent": -1.5027536074971668,
+      "mean_shared_patch_bytes": 231478611.0,
+      "eligible": true
+    },
+    "l00-64-rvq": {
+      "experts": 64,
+      "native_delta_nll": -0.00015899056629037402,
+      "native_delta_ppl_percent": -0.015897792796009,
+      "mean_shared_patch_bytes": 19285843.0,
+      "eligible": true
+    }
+  },
+  "selected": "joint-rvq",
+  "matched_cal": {
+    "weights": {
+      "shared": 1,
+      "private": -1
+    },
+    "docs": 24,
+    "bytes_per_start": 3048,
+    "starts": {
+      "2501": {
+        "left_sha256": "8d835f222895d23d84ae4e1de11570bdf6bf987cb62fdbd2583a1d853f832649",
+        "right_sha256": "d4092e162559d4991ad4f2c7d34f960f7d3e118d879e4f9a890569564093e15c",
+        "delta_nll": -0.003249621766758716,
+        "left_nll": 2.604185715122173,
+        "right_nll": 2.6074353368889316
+      },
+      "2502": {
+        "left_sha256": "0c1a25f5afc1fb5d34ae1f262793085c07b394a85619260427718a776bf8b82e",
+        "right_sha256": "7d5d71c44b9cc090422ad28724da3bf52cd222c73cd8c98217d7e7816dc6b358",
+        "delta_nll": -0.014624988625994505,
+        "left_nll": 2.597406840386979,
+        "right_nll": 2.6120318290129734
+      },
+      "2503": {
+        "left_sha256": "b7bd48a11ca4d0cb712e97a77b3236f3f6b43de686b555835cc61c418abdf4bd",
+        "right_sha256": "7aa754a5c1d6d425ecc30404d756fc10c6aaf8c73e33fcbf6bc8ef7286f8c487",
+        "delta_nll": -0.012180888746667095,
+        "left_nll": 2.6039635471784535,
+        "right_nll": 2.6161444359251207
+      }
+    },
+    "delta_nll": -0.010018499713140106,
+    "article_ci95": [
+      -0.014576310143591746,
+      -0.004862926972089686
+    ],
+    "article_p_two_sided": 9.999000099990002e-05,
+    "seed_sd": 0.005988045385999368,
+    "seed_t_ci95": [
+      -0.02489482965875034,
+      0.004857830232470129
+    ],
+    "pair": [
+      "shared",
+      "private"
+    ],
+    "left_nll": 2.6018520342292017,
+    "right_nll": 2.611870533942342,
+    "delta_byte_ppl_percent": -0.9968481719334737
+  },
+  "approved_arms": {
+    "native": [
+      "l00-l18-l35-private256",
+      "l00-l18-l35-private256-2502",
+      "l00-l18-l35-private256-2503",
+      "l00-l18-l35-shared256",
+      "l00-l18-l35-shared256-2502",
+      "l00-l18-l35-shared256-2503",
+      "l00-shared256",
+      "l18-shared256",
+      "l35-guarded",
+      "l35-q4-func",
+      "l35-q5",
+      "l35-shared256",
+      "native"
+    ],
+    "a": [
+      "a-adaptive-26",
+      "a-adaptive-27",
+      "a-adaptive-28",
+      "a-planned-26",
+      "a-planned-27",
+      "a-planned-28",
+      "a-replay-26",
+      "a-replay-27",
+      "a-replay-28",
+      "native"
+    ]
+  },
+  "cal_executable_manifests": {
+    "cal-joint2502-gpu": {
+      "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+      "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+      "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+      "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+      "mosaic26/d/codec.py": "cf1bff629c682fdbf8198526455288c2647b3789ef668565657a0db447f9521e",
+      "mosaic26/d/evaluate.py": "491fcee382c6a474b875ac28659da1d1cb1583328712a4dc1ae2253c9144af69",
+      "mosaic26/d/packet.py": "e128ee4c1fcab9acb0f43dcfe81563bb549668aff9e70c53d5904110982b179d",
+      "mosaic26/d/weights.py": "e6d97234f2b4b902c2c7dd53e22c676bb0f2f14b362737db0e5ad2f0e9244dfd",
+      "mosaic26/d/wire.py": "5e6781a992b7d7dded7619ab9a42a5eeea55a4b1cd9df516775f6d6a781ed0d1"
+    },
+    "cal-joint2503-gpu": {
+      "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+      "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+      "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+      "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+      "mosaic26/d/codec.py": "cf1bff629c682fdbf8198526455288c2647b3789ef668565657a0db447f9521e",
+      "mosaic26/d/evaluate.py": "491fcee382c6a474b875ac28659da1d1cb1583328712a4dc1ae2253c9144af69",
+      "mosaic26/d/packet.py": "e128ee4c1fcab9acb0f43dcfe81563bb549668aff9e70c53d5904110982b179d",
+      "mosaic26/d/weights.py": "e6d97234f2b4b902c2c7dd53e22c676bb0f2f14b362737db0e5ad2f0e9244dfd",
+      "mosaic26/d/wire.py": "5e6781a992b7d7dded7619ab9a42a5eeea55a4b1cd9df516775f6d6a781ed0d1"
+    },
+    "cal-l35-controls-gpu": {
+      "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+      "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+      "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+      "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+      "mosaic26/d/codec.py": "f73028cfa72ebe0eefa37b554fd279419db8986892a125be8d1c1975439afd83",
+      "mosaic26/d/evaluate.py": "1c894c84f687f8d2c1a14a53eec6a0b217e5c269dfdab6d5d46f4207183c7610",
+      "mosaic26/d/packet.py": "6b169d3825249142f1af5c567f4c48289f438da4ac00c0f5fa2f90b759219195",
+      "mosaic26/d/weights.py": "d39dd235c61041dc2337e98ee1b55019fcca220cd1711f7e6c425c5ef3eba036",
+      "mosaic26/d/wire.py": "8f17044e45ad7ec56493e86fe09aeb717a5164374f7adf0163670221ab79ecdd"
+    },
+    "cal-native-wire-gpu": {
+      "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+      "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+      "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+      "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+      "mosaic26/d/codec.py": "5704fd92d05357f33e9f1f97826c9b3280d12129b5f5ee8ea8f8af389882d1f2",
+      "mosaic26/d/evaluate.py": "098c8d6a9f103437642853c860e1b797fd6392500a3fd709aea1c6c09467b32d",
+      "mosaic26/d/packet.py": "6b169d3825249142f1af5c567f4c48289f438da4ac00c0f5fa2f90b759219195",
+      "mosaic26/d/weights.py": "d39dd235c61041dc2337e98ee1b55019fcca220cd1711f7e6c425c5ef3eba036",
+      "mosaic26/d/wire.py": "c1d6fc2d2017d3d6c096517f12b47e908a0293efbf73d85b7f6faa2e25246e5f"
+    },
+    "cal-private-gpu": {
+      "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+      "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+      "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+      "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+      "mosaic26/d/codec.py": "f73028cfa72ebe0eefa37b554fd279419db8986892a125be8d1c1975439afd83",
+      "mosaic26/d/evaluate.py": "dbb9ac134e60d7bb58457a891ec3838509f06f29086c771b6d70be3c9f8e20ab",
+      "mosaic26/d/packet.py": "e128ee4c1fcab9acb0f43dcfe81563bb549668aff9e70c53d5904110982b179d",
+      "mosaic26/d/weights.py": "e6d97234f2b4b902c2c7dd53e22c676bb0f2f14b362737db0e5ad2f0e9244dfd",
+      "mosaic26/d/wire.py": "8f17044e45ad7ec56493e86fe09aeb717a5164374f7adf0163670221ab79ecdd"
+    }
+  },
+  "native_test_executable_manifest_source": {
+    "cal-l35-controls-gpu": "ddda48ce4868d533af5413837b6975428592a0bb8d9bc259ac20c93bae025f3d"
+  },
+  "tokenizer_script_sha256": "35a359a7b106426c238254fdd93056f8b98219748536341a0f7bf342df519a7c",
+  "matched_cal_ppl_ci95_percent": [
+    -1.4470590027965635,
+    -0.48511220859068904
+  ],
+  "approval": "C independently validated both selections before release"
+}

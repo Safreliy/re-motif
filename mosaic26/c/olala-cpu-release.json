@@ -1,0 +1,90 @@
+{
+  "schema": "mosaic26-olala-cpu-release-v1",
+  "status": "approved_local_cpu",
+  "operator": "C",
+  "execution": {
+    "backend": "cpu",
+    "torch": "2.15.0+cpu",
+    "threads": 2,
+    "interop_threads": 1,
+    "tiled": true,
+    "tile": 64,
+    "metric": "nll_target_tokens_v1",
+    "model_header_sha256": "81df2fdc92cc4faa6c66b9786d2103045c6b466a575b31f97151d64f653882f5"
+  },
+  "selections": {
+    "native_sha256": "648f335c2c4525166c25bacc8df27f67ac171398631c789edffba695626b93a9",
+    "a_sha256": "7af198fd855057bb1d422e064111c285e21faaa7cbdcedaba413d6c5c1d0a830",
+    "c_approval_sha256": "37ee70e47816ac0f792ee1391a6070b9157a2c2c2e69a5c250dcafae948c0515"
+  },
+  "canonical": {
+    "manifest_sha256": "102b5aa05c5ade47294da5269716f48a7d57602beaf4458308b300785109b26f",
+    "windows_receipt_sha256": "4712a3c0e4f21f9386c97211e0e8e3d4e45c36bc5490c70e15ac3909fc372dc7",
+    "local_receipt_sha256": "abcdc01d162c8b9112deea7be44658b1e5e8785cc700abcba295d3c3e3120505"
+  },
+  "test": {
+    "source_sha256": "438949fbb934937a9e4b042d9d3a1c314bea79736515913ddf1289a4215b20c8",
+    "manifest_sha256": "3c7a70a108a61c596a9bbedc3e55372c36553259c28e1c21cbc4ea2e512825be",
+    "split_receipt_sha256": "87dc4b6c4730c70bb003ca93cec0aed58cd6bbad443eb46de953c0b3cddb93b8",
+    "tokenizer_sha256": "286ead4e29f85215a29ffc035c2529c635ed2dc390d101c8738ab7bcf8f984b5",
+    "tokenizer_script_sha256": "35a359a7b106426c238254fdd93056f8b98219748536341a0f7bf342df519a7c",
+    "documents": 24,
+    "prefix_tokens": 128,
+    "score_from": 1,
+    "targets": 3048
+  },
+  "original_cuda_cal_plan_sha256": {
+    "native": "48a0dd8c87114f6732b0b18e182a7bb8e3523e1e30b7ae166fc789c0b49364a2",
+    "a": "2fdc4c136f10b6b15d5e0d032dd04ed40a5628384c0d9705ee4b35eeaa166c35"
+  },
+  "code_sha256": {
+    "a_overlay.py": "43693f86862fc0baacd18cb412debe4255eab5aacb3d40dfee91fb0ef98fe399",
+    "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+    "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+    "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+    "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+    "mosaic26/d/canonical_codec.py": "c657751eccbb65174cc58ed4e2b96ac7642ae78b0d3996488dd443aba904b1cc",
+    "mosaic26/d/codec.py": "f73028cfa72ebe0eefa37b554fd279419db8986892a125be8d1c1975439afd83",
+    "mosaic26/d/cpu_holdout.py": "8ffb5e4188eb7b416929db95fd30fb6c46fcba7b2f76adc391a458e5ec718ce4",
+    "mosaic26/d/cpu_panel.py": "c28aae1b9a6d29d127426cbb6d9890d53f5927f3ced9e0f1e19824ea29e03907",
+    "mosaic26/d/documents.py": "35a359a7b106426c238254fdd93056f8b98219748536341a0f7bf342df519a7c",
+    "mosaic26/d/evaluate.py": "1c894c84f687f8d2c1a14a53eec6a0b217e5c269dfdab6d5d46f4207183c7610",
+    "mosaic26/d/freeze.py": "519fa1bf8493494f580386c954187cbe43a8efab39c4bcf5b2502328d0789e08",
+    "mosaic26/d/onsite_eval.py": "8981384a419354bd5b4f68a39cd26f6f04dedfd3441283310f7d71f229bc70a0",
+    "mosaic26/d/weights.py": "d39dd235c61041dc2337e98ee1b55019fcca220cd1711f7e6c425c5ef3eba036"
+  },
+  "evidence_sha256": {
+    "cpu_grouped_dev": "f7b26c1cb17f4482fb64389fb1664ed3798c2c05027eedb5db5f389feb3d43b6",
+    "cpu_cal_native": "f7c402d5cea367c62529647f801d92294263e0351cc0c5b9bee7fd7ffc705173",
+    "cpu_cal_a": "3999d50844e6bad9eb7c9094bce16e56a76386feab3be7c75b7e3f4836fc46cb",
+    "cpu_head_72": "5d45af05bd701bd591e45719cf8a078aad959a2332ce2e7442c847e7ec7b3354",
+    "cpu_eta": "d30d4b5ce50d311659a216f29bbfdfdba2d0c06a90fb9ec3e15348497e442453",
+    "cpu_slot": "1a3fc1773510bc22e5c319fb663f79c4104c5381090ab8073dc69157631cc078"
+  },
+  "decision_sha256": "4414ce103f2be06cbb0bcea3e99ab61fa7a3ddf8bc8a3f1bbd047f23d70c9b47",
+  "arm_order": [
+    "l00-l18-l35-private256",
+    "l00-l18-l35-private256-2502",
+    "l00-l18-l35-private256-2503",
+    "l00-l18-l35-shared256",
+    "l00-l18-l35-shared256-2502",
+    "l00-l18-l35-shared256-2503",
+    "l00-shared256",
+    "l18-shared256",
+    "l35-guarded",
+    "l35-q4-func",
+    "l35-q5",
+    "l35-shared256",
+    "native",
+    "a-adaptive-26",
+    "a-adaptive-27",
+    "a-adaptive-28",
+    "a-planned-26",
+    "a-planned-27",
+    "a-planned-28",
+    "a-replay-26",
+    "a-replay-27",
+    "a-replay-28"
+  ],
+  "local_inventory_sha256": "06eb89778e76935e6b0dcf8eb3f9ee3fa64eabbbf5504700f0028ce430993af5"
+}

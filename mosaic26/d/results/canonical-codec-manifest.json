@@ -1,0 +1,175 @@
+{
+  "schema": "mosaic26-olala-canonical-codec-v1",
+  "native_selection_sha256": "648f335c2c4525166c25bacc8df27f67ac171398631c789edffba695626b93a9",
+  "approval_sha256": "37ee70e47816ac0f792ee1391a6070b9157a2c2c2e69a5c250dcafae948c0515",
+  "patches": [
+    {
+      "filename": "L00-256-private-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-private/patches/L00-256-private-2501.pt",
+      "windows_sha256": "8db61534451a0b196a18aa4dc46d26a09c3bf0e8ae6a9a1b9c2e116a3c5fdb86",
+      "recipe_sha256": "36519a56cedf20125b47d14bc2990524315b4ee765c889267cbf185fb96a791f",
+      "source_file_sha256": "eecc7401a1cc1f01b08a6cef9fb41d12084fdd66383f9316ca01704acea03591",
+      "wire_restore_receipt_sha256": "5462ccd4e012343e97c43d5a30f917e1ce6f71ebb027f1c75c35f3d266412392"
+    },
+    {
+      "filename": "L00-256-private-2502.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2502/patches/L00-256-private-2502.pt",
+      "windows_sha256": "e7f1a77a58067c162e7e4b6f36635ea5eb28bdc9b3b30452c11a13b1607dd0a2",
+      "recipe_sha256": "42af3ebec2ee100e096b68ee980fbb984948d46f32bdef6ba4774493460d4db3",
+      "source_file_sha256": "934999ceee3f0b5560cc647a35ebaad2ee8d054571459dc3ae0e9167c6671fbf",
+      "wire_restore_receipt_sha256": "71e67abab74f598a18188090ec7f3a0ea0e3ec7c2e103f4e202e9d90d1fea3cb"
+    },
+    {
+      "filename": "L00-256-private-2503.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2503/patches/L00-256-private-2503.pt",
+      "windows_sha256": "e349b945a6a58a645ef2a8dba8013968a9fb01070e70cc1b18d0ade13f01ffe1",
+      "recipe_sha256": "fbcc95a464015d1a7d97990ba6c3caf1f832a9d329ceb662793d1852c30c9b8f",
+      "source_file_sha256": "b56082630f0ad6341b3b63774f635a038636795d3c027eee819aae454f750dec",
+      "wire_restore_receipt_sha256": "0e31cb0ae0c5eaf3c920ca245725cfa9107c66653cf4572605eb625bd930ae48"
+    },
+    {
+      "filename": "L00-256-shared-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-wire-v1/patches/L00-256-shared-2501.pt",
+      "windows_sha256": "76be7bac5ddfe83d67627451c792a9687a35578a92e9d8b9a06680bdffea4beb",
+      "recipe_sha256": "a811d89abdbf749058a5e3dbdf2506ed437d83f15868a49f2dfde61609660f27",
+      "source_file_sha256": "325ba8ba7c6d7d8c38bfd60467de439e82d470a7e35ad104106fcb7ca959d41b",
+      "wire_restore_receipt_sha256": "7ef8ee89dc1beba596bd726c8b7816b3f1e23e1c6a33bbc367935cad44507edc"
+    },
+    {
+      "filename": "L00-256-shared-2502.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2502/patches/L00-256-shared-2502.pt",
+      "windows_sha256": "173c6afd7d73b79bd926ccd9b91d8c3fa33999824a30cedfe49ce8e792e604b3",
+      "recipe_sha256": "8e2d75b31b5d5acaeeff2cd245ae78ab9f3e52e58b29ded1770f79ee0a18f290",
+      "source_file_sha256": "92ab62a04c1f9f89783ab976c200d751292daa3997449f72b89da066ecf3a9de",
+      "wire_restore_receipt_sha256": "71e67abab74f598a18188090ec7f3a0ea0e3ec7c2e103f4e202e9d90d1fea3cb"
+    },
+    {
+      "filename": "L00-256-shared-2503.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2503/patches/L00-256-shared-2503.pt",
+      "windows_sha256": "daa8a546fbf93d358a24f707c4946c64a2f3baba92196447c94d2ee4cce42568",
+      "recipe_sha256": "92a20f4c6a22ff1b6aa300a9f8f4e5919375481516764a499b2f8592f46d60af",
+      "source_file_sha256": "3a6e354732b665a5cee9d19160c4379ffadec5577b9a1e90e1de7542cf397706",
+      "wire_restore_receipt_sha256": "0e31cb0ae0c5eaf3c920ca245725cfa9107c66653cf4572605eb625bd930ae48"
+    },
+    {
+      "filename": "L18-256-private-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-private/patches/L18-256-private-2501.pt",
+      "windows_sha256": "4e98097ccebedb7ff9ed0c210a923dc25a7d4e2cf3a07417b35dd1cf8f36d92e",
+      "recipe_sha256": "80bab86049c2774a10af5c873e43a35c50f2c2fc0698158a5a0b63218c0de2b3",
+      "source_file_sha256": "a280d7b2a5f8924b8ba2de98bb34f70d288f589e59e86969362a9fb51c35db6d",
+      "wire_restore_receipt_sha256": "5462ccd4e012343e97c43d5a30f917e1ce6f71ebb027f1c75c35f3d266412392"
+    },
+    {
+      "filename": "L18-256-private-2502.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2502/patches/L18-256-private-2502.pt",
+      "windows_sha256": "371d909506397e8318db42b2067a99e3e3aa6d4d126c048741708f562f3bcfeb",
+      "recipe_sha256": "9c80a4c918968f808c543a27934dfb8cb2dcae211ff9265e346f5c3314f3dff3",
+      "source_file_sha256": "9af61004fa36378bfc85fcb472d70188abb7dc4434902dc4d43c1f5b4a988295",
+      "wire_restore_receipt_sha256": "71e67abab74f598a18188090ec7f3a0ea0e3ec7c2e103f4e202e9d90d1fea3cb"
+    },
+    {
+      "filename": "L18-256-private-2503.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2503/patches/L18-256-private-2503.pt",
+      "windows_sha256": "0c01fa16126f3f66ba352cfb5e2ef52885373f8e85ccd0399caf2e672fe13501",
+      "recipe_sha256": "8345bd3d30664a69762eb5780247da47dc5ddc0b77820ef83d73315515975792",
+      "source_file_sha256": "82b1923a4c1540a872ba3225ee44106ec94daf6e1631a857c43dab3e277ef7f0",
+      "wire_restore_receipt_sha256": "0e31cb0ae0c5eaf3c920ca245725cfa9107c66653cf4572605eb625bd930ae48"
+    },
+    {
+      "filename": "L18-256-shared-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-wire-v1/patches/L18-256-shared-2501.pt",
+      "windows_sha256": "fc3bff701e33973f56b8a9b59f00703c06d2e193dc59d8cba6f6bc844e2174cf",
+      "recipe_sha256": "55c67416c858a3c0ec4aa653d43a7091d85f7ef9689f04c4c4edb81a91842ce6",
+      "source_file_sha256": "02e247b8621ab73d5aa9cd5967996008c2f2b494d0c005046511326dc754e47a",
+      "wire_restore_receipt_sha256": "7ef8ee89dc1beba596bd726c8b7816b3f1e23e1c6a33bbc367935cad44507edc"
+    },
+    {
+      "filename": "L18-256-shared-2502.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2502/patches/L18-256-shared-2502.pt",
+      "windows_sha256": "2a09c06996e3eb6174fc1ddb343724d12dedf860737f6217d5e45ccc69d11ea8",
+      "recipe_sha256": "f0110c1cd38b816ed716873972fdaf8e18707fc7a23a475be8bd55d3922a4c97",
+      "source_file_sha256": "399e9e7b45f31fd3b3eef30e9857c8c8f1587fce093828707c17a17da352e607",
+      "wire_restore_receipt_sha256": "71e67abab74f598a18188090ec7f3a0ea0e3ec7c2e103f4e202e9d90d1fea3cb"
+    },
+    {
+      "filename": "L18-256-shared-2503.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2503/patches/L18-256-shared-2503.pt",
+      "windows_sha256": "db2fa9ee18858fe534c0d9caf7f5c576caa73223cddfe2e7c50ede021ebd3ea5",
+      "recipe_sha256": "4f8981aa6b12fac9df5d71abc87b23ebd3d396d733eb0873dc9c3dd004993457",
+      "source_file_sha256": "9ec87d9a6b9e658973904eefd760a15062624e1b05ad64e0a9f466f2bcc60e9a",
+      "wire_restore_receipt_sha256": "0e31cb0ae0c5eaf3c920ca245725cfa9107c66653cf4572605eb625bd930ae48"
+    },
+    {
+      "filename": "L35-256-guarded-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-l35-controls/patches/L35-256-guarded-2501.pt",
+      "windows_sha256": "37f461effa0c05d5f152bb1b13ef8bdfd40cabf5e31724055e440ed4a50c34bf",
+      "recipe_sha256": "24de075075b1224bee62232223cec6ab86d6a5a29cb5c1080cf4cdc7803b8d40",
+      "source_file_sha256": "7de2b16e79e1dd9b33c3a8d384c7f24648bf4a2460d9d78092bde386cfc76d32",
+      "wire_restore_receipt_sha256": "d28a67d3db3c60b3001cd2819706d6eb87f67530a32534154796a9c220c16965"
+    },
+    {
+      "filename": "L35-256-private-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-private/patches/L35-256-private-2501.pt",
+      "windows_sha256": "f1b6b73dc0ec6c5b41ec6ff5776b327ade7bd153e95569daf4ec75c7c7421655",
+      "recipe_sha256": "7fe66ea4b4dd50b1b0aab9309b1a3dc5056b41f212520bdbb82c7f553fad5dcb",
+      "source_file_sha256": "b300d2a1fb30768e8edd3dfa5c05225b9765760b8a847dd290697e355fc0c8ef",
+      "wire_restore_receipt_sha256": "5462ccd4e012343e97c43d5a30f917e1ce6f71ebb027f1c75c35f3d266412392"
+    },
+    {
+      "filename": "L35-256-private-2502.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2502/patches/L35-256-private-2502.pt",
+      "windows_sha256": "e02fc7dc2b162d191dee5c88170808d3055fabc786cbefaa16a915f12edc10f1",
+      "recipe_sha256": "38a3ce521f0ced16fe458bc685675e381f5c8c5b9098ed1781be7606aa0340e1",
+      "source_file_sha256": "0665222eedf148ad84c4a1b16191971c9e7c770e86fd8471667fd081c7cef82b",
+      "wire_restore_receipt_sha256": "71e67abab74f598a18188090ec7f3a0ea0e3ec7c2e103f4e202e9d90d1fea3cb"
+    },
+    {
+      "filename": "L35-256-private-2503.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2503/patches/L35-256-private-2503.pt",
+      "windows_sha256": "452aba4c164e40338ad81700d8b6cea10296720ac1051ab0fe1cb2e8b8802140",
+      "recipe_sha256": "33bcf2d48160061aba2851fd2ce17bb19b28ccb357f10f4d59c74d24552ea1a0",
+      "source_file_sha256": "880bf446cb2e43ffb52fe6be33da9c95a97df643956e2b1232feb302d26d8b38",
+      "wire_restore_receipt_sha256": "0e31cb0ae0c5eaf3c920ca245725cfa9107c66653cf4572605eb625bd930ae48"
+    },
+    {
+      "filename": "L35-256-q4-func-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-l35-controls/patches/L35-256-q4-func-2501.pt",
+      "windows_sha256": "b29de6b62c1d6e324ee8a4ff3989705654167e7a0791c0256b1536fd5389ae93",
+      "recipe_sha256": "cfe53b14b1e3821d074d4933752d89bbc90bd5e6faf86096d5be285aa32d6faa",
+      "source_file_sha256": "718f6f09a28b59e35aa1e7ce3a413ea4ff04c2f44247d8059aa17862deab79f4",
+      "wire_restore_receipt_sha256": "d28a67d3db3c60b3001cd2819706d6eb87f67530a32534154796a9c220c16965"
+    },
+    {
+      "filename": "L35-256-q5-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-l35-controls/patches/L35-256-q5-2501.pt",
+      "windows_sha256": "1586eae064febf0b3be2a8e6750d96a2b04159b9318109a387713b95ac544c9c",
+      "recipe_sha256": "eb04ca5ffb4c3e4b5dd60f78c96afe566a658e91a35bbebd5d24e1d7f88ac67c",
+      "source_file_sha256": "db2ed8a6e18a6359226a4df390a571734e1d2621188e58b6dde848e9a23519b6",
+      "wire_restore_receipt_sha256": "d28a67d3db3c60b3001cd2819706d6eb87f67530a32534154796a9c220c16965"
+    },
+    {
+      "filename": "L35-256-shared-2501.pt",
+      "windows_path": "D:/MosaicXXVI/d-cal-wire-v1/patches/L35-256-shared-2501.pt",
+      "windows_sha256": "a1802fef5c195d8150b99b67384dd61fc2a82506a5d89a97db855f396a663394",
+      "recipe_sha256": "704f949aafee350a951e42bc316db38615ac998c89452444ccc3e906062145c8",
+      "source_file_sha256": "450d7b83cff87f2ec1791b63b01824327e1286d3e000948cb5f073cf7a0b402c",
+      "wire_restore_receipt_sha256": "7ef8ee89dc1beba596bd726c8b7816b3f1e23e1c6a33bbc367935cad44507edc"
+    },
+    {
+      "filename": "L35-256-shared-2502.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2502/patches/L35-256-shared-2502.pt",
+      "windows_sha256": "803fd47363de06c1e8a0a74fa023985870ccca051cbbd360a3e6803daed7b23e",
+      "recipe_sha256": "4ed8bcfbc5ef59efa868699020415977008767fc5c4c809fc78a6786f2465b0d",
+      "source_file_sha256": "4ff02823e1ffe047070e5fb876f653e787b2b349e38689f786ce1ab5ed6c9fc4",
+      "wire_restore_receipt_sha256": "71e67abab74f598a18188090ec7f3a0ea0e3ec7c2e103f4e202e9d90d1fea3cb"
+    },
+    {
+      "filename": "L35-256-shared-2503.pt",
+      "windows_path": "D:/MosaicXXVI/d-joint-2503/patches/L35-256-shared-2503.pt",
+      "windows_sha256": "07936400ee5ff7dd1673c63c783d2316d7fd803792266e6d02a40aa8daedc5ab",
+      "recipe_sha256": "832db8d66b2a58ae17ed05cdc4e75342907faadf4015b2e5633a2217e2830628",
+      "source_file_sha256": "d72240e4d67465742ea6e72c4d7d59550eb9f2a74858eee1088e8eadc695b140",
+      "wire_restore_receipt_sha256": "0e31cb0ae0c5eaf3c920ca245725cfa9107c66653cf4572605eb625bd930ae48"
+    }
+  ]
+}

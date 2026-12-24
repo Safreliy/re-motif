@@ -1,0 +1,43 @@
+{
+  "argv": [
+    "-m",
+    "mosaic26.e.probe_after_train",
+    "D:/MosaicXXVI/main-abc-residual-26/out/full-26.pt",
+    "cal",
+    "probe.json",
+    "--training-manifest-sha256",
+    "0bfbf4fd580d67ee1b0f56b9bc79d8b8badaeca04fe5172c25e999f581afdf90",
+    "--docs",
+    "16",
+    "--batch",
+    "8"
+  ],
+  "code_sha": "5ad1bf4+1b30666+42a38cb+B probe residual",
+  "timeout_s": 300,
+  "max_output_gib": 0.1,
+  "outputs": [
+    "probe.json"
+  ],
+  "inputs_sha256": {
+    "cal/cal.bin": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+    "cal/cal.json": "d146d0898ad7862d06e86c01fe0fb062115b490c6b718dc8f2d3d8f52760debf",
+    "gpu_job.py": "1847b365c9602fadba5a86727c14c3c4cf7fa972e72d13ab0bc55e12834a9ccc",
+    "mosaic26/a/halves.py": "8007465981653eb7ac73fbe6f784c73df9607efc03e9c51cadb2a8a8afe881ef",
+    "mosaic26/a/l00.json": "23271781f00044a7fa184643ca261fb653e0a0e443698ad1fa0ce734d091d18c",
+    "mosaic26/a/l00.py": "dabd9e8462f606b9cc1e9ed7a2ead2a6f9b63a23055bbe2a5a5642f3b767e209",
+    "mosaic26/a/overlay.py": "43693f86862fc0baacd18cb412debe4255eab5aacb3d40dfee91fb0ef98fe399",
+    "mosaic26/a/policy.py": "b0b6847ee4f8eddceedbd1328eccdd1fd24dcb0e06d28e107d9ad5f6b91f6d90",
+    "mosaic26/a/smoke.py": "d2035d91ea0546f3612600ea6f6f0d2b6e52a96f72b1977a5f91753e3383764a",
+    "mosaic26/b/account.jsonl": "f76e1eb801168a2a0f6c2242385973b025b800988ed6a90668d6f72d8d9e263b",
+    "mosaic26/b/account.py": "ed7b616da29960936a6ece3b3b995ba76fda4ef668f216c7740ee75e364ce510",
+    "mosaic26/b/check.jsonl": "0a18e4c326fa3f542e2b80e160e939cb3ec2bb633d18e0a55c50d0455267d1b3",
+    "mosaic26/b/check.py": "0d0e7d31e1d6fb07420e78762618eed98feafa40faa972c69b0fcd6f6e78eb21",
+    "mosaic26/b/model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+    "mosaic26/b/probe.py": "89438423936d73e4c75cf3b35267e64a44a61aedda3dc9d5a057b840f891690b",
+    "mosaic26/b/smoke.py": "9e58dfd0431106feea2e5290dda04143b75606f84c8b28c6b4e4c4f78bc8bc50",
+    "mosaic26/b/train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+    "mosaic26/c/bank.py": "3d189e2158cc7e4255723e26a2e700b71efdc89092e86a73e1bc6e436c94452e",
+    "mosaic26/e/probe_after_train.py": "687631892384f919f314a63c762bcfb9c952d1a8133660379c17f42da778f08e",
+    "mosaic26/e/reuse.py": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95"
+  }
+}

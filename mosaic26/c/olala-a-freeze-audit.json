@@ -1,0 +1,71 @@
+{
+  "selection_sha256": "7af198fd855057bb1d422e064111c285e21faaa7cbdcedaba413d6c5c1d0a830",
+  "cal_plan_sha256": "2fdc4c136f10b6b15d5e0d032dd04ed40a5628384c0d9705ee4b35eeaa166c35",
+  "cal_windows_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "test_source_sha256": "438949fbb934937a9e4b042d9d3a1c314bea79736515913ddf1289a4215b20c8",
+  "checked_arms": [
+    "a-adaptive-26",
+    "a-adaptive-27",
+    "a-adaptive-28",
+    "a-planned-26",
+    "a-planned-27",
+    "a-planned-28",
+    "a-replay-26",
+    "a-replay-27",
+    "a-replay-28",
+    "native"
+  ],
+  "documents_per_arm": 24,
+  "scored_tokens_per_arm": 3048,
+  "contrasts": {
+    "adaptive-replay": {
+      "mean_delta_nll": -0.0014557710156980856,
+      "per_seed_delta_nll": {
+        "26": -0.0016976867135118923,
+        "27": -0.002824998590264194,
+        "28": 0.0001553722566818294
+      }
+    },
+    "adaptive-planned": {
+      "mean_delta_nll": -0.00047448791126776985,
+      "per_seed_delta_nll": {
+        "26": 0.000929367510978274,
+        "27": -0.0018022413954645877,
+        "28": -0.0005505898493169958
+      }
+    },
+    "replay-planned": {
+      "mean_delta_nll": 0.0009812831044303156,
+      "per_seed_delta_nll": {
+        "26": 0.0026270542244901662,
+        "27": 0.0010227571947996061,
+        "28": -0.0007059621059988253
+      }
+    },
+    "adaptive-native": {
+      "mean_delta_nll": -0.00023523518002477317,
+      "per_seed_delta_nll": {
+        "26": 0.0015406355144467199,
+        "27": -0.0023418649287987314,
+        "28": 9.552387427769204e-05
+      }
+    },
+    "replay-native": {
+      "mean_delta_nll": 0.0012205358356733125,
+      "per_seed_delta_nll": {
+        "26": 0.003238322227958612,
+        "27": 0.00048313366146546244,
+        "28": -5.984838240413737e-05
+      }
+    },
+    "planned-native": {
+      "mean_delta_nll": 0.0002392527312429967,
+      "per_seed_delta_nll": {
+        "26": 0.0006112680034684459,
+        "27": -0.0005396235333341437,
+        "28": 0.0006461137235946879
+      }
+    }
+  },
+  "release_status": "awaiting native D selection"
+}

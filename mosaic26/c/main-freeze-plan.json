@@ -1,0 +1,359 @@
+{
+  "artifacts": {
+    "attempt_ledger": "scratch/main-cpu-freeze-stage/attempt-ledger.json",
+    "evaluation_environment": "scratch/main-cpu-freeze-stage/evaluation-environment.json",
+    "evaluator": "mosaic26/JOINT/audit_byte_lm.py",
+    "primary_selection": "scratch/main-cpu-freeze-stage/b/selected-25-27.json",
+    "selection_independent": "mosaic26/c/main-cal-choice-25-27.json",
+    "split_builder": "mosaic26/c/split_wikitext.py",
+    "statistics": "mosaic26/JOINT/paired.py",
+    "training_code": "scratch/main-cpu-freeze-stage/b/frozen.json",
+    "training_protocol": "scratch/main-cpu-freeze-stage/b/PROTOCOL.md"
+  },
+  "direct": {
+    "pairs": [
+      {
+        "abc_job_id": "direct-tree-time-25",
+        "control": "tree",
+        "control_job_id": "main-tree-25",
+        "metric": "train_seconds",
+        "plan": "scratch/main-cpu-freeze-stage/plans/tree25.json",
+        "seed": 25
+      },
+      {
+        "abc_job_id": "main-abc-time-25",
+        "control": "dense",
+        "control_job_id": "main-dense-25",
+        "metric": "train_seconds",
+        "plan": "scratch/main-cpu-freeze-stage/plans/dense25.json",
+        "seed": 25
+      },
+      {
+        "abc_job_id": "direct-tree-flop-25",
+        "control": "tree",
+        "control_job_id": "main-tree-25",
+        "metric": "ideal",
+        "plan": "scratch/main-cpu-freeze-stage/plans/tree25.json",
+        "seed": 25
+      },
+      {
+        "abc_job_id": "main-abc-25",
+        "control": "dense",
+        "control_job_id": "main-dense-flop-25",
+        "metric": "ideal",
+        "plan": "scratch/main-cpu-freeze-stage/plans/dense25.json",
+        "seed": 25
+      }
+    ],
+    "runs": [
+      {
+        "candidate": "abc",
+        "job_id": "direct-tree-time-25",
+        "log": "scratch/main-cpu-freeze-stage/logs/direct-tree-time-25/full-25.jsonl",
+        "seed": 25,
+        "steps": 14670
+      },
+      {
+        "candidate": "abc",
+        "job_id": "main-abc-time-25",
+        "log": "scratch/main-cpu-freeze-stage/logs/main-abc-time-25/full-25.jsonl",
+        "seed": 25,
+        "steps": 7993
+      },
+      {
+        "candidate": "abc",
+        "job_id": "direct-tree-flop-25",
+        "log": "scratch/main-cpu-freeze-stage/logs/direct-tree-flop-25/full-25.jsonl",
+        "seed": 25,
+        "steps": 15954
+      },
+      {
+        "candidate": "dense",
+        "job_id": "main-dense-flop-25",
+        "log": "scratch/main-cpu-freeze-stage/logs/main-dense-flop-25/dense-25.jsonl",
+        "seed": 25,
+        "steps": 14708
+      }
+    ]
+  },
+  "extension": {
+    "runs": [
+      {
+        "candidate": "abc",
+        "job_id": "main-abc-28",
+        "log": "scratch/main-cpu-freeze-stage/logs/main-abc-28/full-28.jsonl",
+        "seed": 28
+      },
+      {
+        "candidate": "abc",
+        "job_id": "main-abc-29",
+        "log": "scratch/main-cpu-freeze-stage/logs/main-abc-29/full-29.jsonl",
+        "seed": 29
+      },
+      {
+        "candidate": "tree",
+        "job_id": "main-tree-28",
+        "log": "scratch/main-cpu-freeze-stage/logs/main-tree-28/tree-28.jsonl",
+        "seed": 28
+      },
+      {
+        "candidate": "tree",
+        "job_id": "main-tree-29",
+        "log": "scratch/main-cpu-freeze-stage/logs/main-tree-29/tree-29.jsonl",
+        "seed": 29
+      }
+    ]
+  },
+  "runs": [
+    {
+      "candidate": "ab",
+      "job_id": "main-ab-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-ab-25/full-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "ab",
+      "job_id": "main-ab-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-ab-26/full-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "ab",
+      "job_id": "main-ab-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-ab-27/full-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "ab_aligned",
+      "job_id": "main-ab-aligned-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-ab-aligned-25/full-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "ab_aligned",
+      "job_id": "main-ab-aligned-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-ab-aligned-26/full-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "ab_aligned",
+      "job_id": "main-ab-aligned-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-ab-aligned-27/full-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "abc",
+      "job_id": "main-abc-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-25/full-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "abc",
+      "job_id": "main-abc-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-26/full-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "abc",
+      "job_id": "main-abc-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-27/full-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "abc_unaligned",
+      "job_id": "main-abc-unaligned-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-unaligned-25/full-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "abc_unaligned",
+      "job_id": "main-abc-unaligned-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-unaligned-26/full-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "abc_unaligned",
+      "job_id": "main-abc-unaligned-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-unaligned-27/full-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "dense",
+      "job_id": "main-dense-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-dense-25/dense-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "dense",
+      "job_id": "main-dense-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-dense-26/dense-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "dense",
+      "job_id": "main-dense-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-dense-27/dense-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "mid",
+      "job_id": "main-mid-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-mid-25/mid-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "mid",
+      "job_id": "main-mid-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-mid-26/mid-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "mid",
+      "job_id": "main-mid-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-mid-27/mid-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "moe",
+      "job_id": "main-moe-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-moe-25/moe-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "moe",
+      "job_id": "main-moe-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-moe-26/moe-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "moe",
+      "job_id": "main-moe-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-moe-27/moe-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "spec",
+      "job_id": "main-spec-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-spec-25/spec-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "spec",
+      "job_id": "main-spec-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-spec-26/spec-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "spec",
+      "job_id": "main-spec-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-spec-27/spec-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "tree",
+      "job_id": "main-tree-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-tree-25/tree-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "tree",
+      "job_id": "main-tree-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-tree-26/tree-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "tree",
+      "job_id": "main-tree-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-tree-27/tree-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "wide",
+      "job_id": "main-wide-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-wide-25/wide-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "wide",
+      "job_id": "main-wide-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-wide-26/wide-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "wide",
+      "job_id": "main-wide-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-wide-27/wide-27.jsonl",
+      "seed": 27
+    },
+    {
+      "candidate": "abc_residual",
+      "job_id": "main-abc-residual-25",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-residual-25/full-25.jsonl",
+      "seed": 25
+    },
+    {
+      "candidate": "abc_residual",
+      "job_id": "main-abc-residual-26",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-residual-26/full-26.jsonl",
+      "seed": 26
+    },
+    {
+      "candidate": "abc_residual",
+      "job_id": "main-abc-residual-27",
+      "log": "scratch/main-cpu-freeze-stage/logs/main-abc-residual-27/full-27.jsonl",
+      "seed": 27
+    }
+  ],
+  "secondary": [
+    [
+      "abc",
+      "dense"
+    ],
+    [
+      "abc",
+      "mid"
+    ],
+    [
+      "abc",
+      "moe"
+    ],
+    [
+      "abc",
+      "spec"
+    ],
+    [
+      "tree",
+      "mid"
+    ],
+    [
+      "spec",
+      "mid"
+    ],
+    [
+      "ab",
+      "tree"
+    ],
+    [
+      "abc",
+      "ab_aligned"
+    ],
+    [
+      "ab_aligned",
+      "ab"
+    ],
+    [
+      "abc",
+      "wide"
+    ],
+    [
+      "abc",
+      "abc_unaligned"
+    ],
+    [
+      "abc_residual",
+      "abc"
+    ]
+  ],
+  "test_execution": "cpu_fp32",
+  "tree_specialization_interaction": true
+}

@@ -1,0 +1,121 @@
+{
+  "winner": "tree",
+  "scores": {
+    "dense": 0.9774555315574011,
+    "mid": 0.9740258008241653,
+    "moe": 0.9856513499592742,
+    "spec": 0.9749507919574777,
+    "tree": 0.9700107978036007
+  },
+  "seconds": 13805.641705200193,
+  "inputs": [
+    {
+      "id": "abc",
+      "seed": 25,
+      "weights": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+      "log_sha": "60ffd6e31d38e121b1a591447e32d279a6a0b6d7b0228ba992053e6e9dbbdbac"
+    },
+    {
+      "id": "abc",
+      "seed": 26,
+      "weights": "127c57da3be597cca35804b743d886e715c328c5c8a5179e906fe97b80d896a5",
+      "log_sha": "512e3cfd79ef8fc14632a90bda769317f2a8bddb7f3d9175038b69bac5610b65"
+    },
+    {
+      "id": "abc",
+      "seed": 27,
+      "weights": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+      "log_sha": "1b3df5879c161977b4f6e2d12a6ac433aafc7e5fca06a04421d2ba136cb2ad04"
+    },
+    {
+      "id": "dense",
+      "seed": 25,
+      "weights": "f99189c24b65d0d7c3fe56b8a46830a6f267716a7a7a289e9cb830562d778bfe",
+      "log_sha": "5c98ebb65122ecd8ddef790564a8a218e1448a783575a2846b2ac50476e19625"
+    },
+    {
+      "id": "dense",
+      "seed": 26,
+      "weights": "f207d38141b9872ef1287c6dcaaeb715e8b5cfca009620e3b1e610654b25aee8",
+      "log_sha": "efc0058b088e09d9af1fe67ef698ee62553efa2ee01a61d51c67abc473e9d074"
+    },
+    {
+      "id": "dense",
+      "seed": 27,
+      "weights": "004e6fd02205aa067655af1a3fe012c7283cd950f6e67c52e2bf18ef851cee5d",
+      "log_sha": "98523f8995df16fb452eaf2744b5a51334843f30352d723ec0792b8b1db1ab12"
+    },
+    {
+      "id": "mid",
+      "seed": 25,
+      "weights": "f25fd553f86fee2c3fa40472f334f9ca6a8cb1a89beaa0413b2b2b583c94ce5b",
+      "log_sha": "f864441a8d439603e4dbee275411c8284859db80a9c43cbde841d31e2725fd95"
+    },
+    {
+      "id": "mid",
+      "seed": 26,
+      "weights": "ea065cdb3d534f71f15f5144d9591cda346086c8a31dbd4b0ad37e79375d6907",
+      "log_sha": "65ec092dc2b35dae55836883900472c49702bb533ba661db6d352a78beb95c18"
+    },
+    {
+      "id": "mid",
+      "seed": 27,
+      "weights": "707d0627fcb310141a83353eec0d7e8f9b7781773541f4577dab00731170d8b5",
+      "log_sha": "29417f799bf6ca86fff7110697e1ddb4507aefd441a4707fd5d261da363c4663"
+    },
+    {
+      "id": "moe",
+      "seed": 25,
+      "weights": "293e9ef36d1898e5f8ddbbd84634e9edc4738d4629e25fec8ea93f76fa866dec",
+      "log_sha": "8464ae699c37d63467924f8a031ef077cbd6cc93abbd84af07700fd9fdb1a8c8"
+    },
+    {
+      "id": "moe",
+      "seed": 26,
+      "weights": "7651e5ac778df7c38b7022fea321783ed3f39517b2e20f2abaa9a87852e45c20",
+      "log_sha": "4f4e86d8e3d873193fcb9fafe946b1b1cbca562d8e1eae4f0e314391de136a64"
+    },
+    {
+      "id": "moe",
+      "seed": 27,
+      "weights": "39aa5d2ad9ce9ea908ad7554d65e7cac3b852ac8e329879d5d86b59fcddcf730",
+      "log_sha": "7f887943a2c35a63ee14529af0f9192eeec93b7f961045eb1ad717629df3d8c8"
+    },
+    {
+      "id": "spec",
+      "seed": 25,
+      "weights": "d9615376f5efdd6288427432166c1e5c616be28ead5c2d2d4fe2de0c46b345b6",
+      "log_sha": "25d0932910a576efa9b76b4f31bd975fc318b4f05f794da0815cd44037b50b82"
+    },
+    {
+      "id": "spec",
+      "seed": 26,
+      "weights": "1c95debe4da27cdb6fd29b8f6e5936dd35cc971329299f3afc7f4bb14ccb9f68",
+      "log_sha": "8ff20348a853c8d7dc25726311dc7f35bb8aca17fb99f12879b94a928f11ae67"
+    },
+    {
+      "id": "spec",
+      "seed": 27,
+      "weights": "2a388812d6b5b295db822078d51aafa1649370c627e6ebaf173fb5d2dc49da9a",
+      "log_sha": "2e361c40a6fa5432548688e812aaaad2f192cf9f92ff0109d159b2fb16fa8022"
+    },
+    {
+      "id": "tree",
+      "seed": 25,
+      "weights": "7d576fd9e1a7b0c70cde6530d6094c05e1ed0bf51283c8921ae2b24d3b957107",
+      "log_sha": "e6816d111cc786231a3eb8f84d84712cd73865c248c7774d7546e6f79dede5ec"
+    },
+    {
+      "id": "tree",
+      "seed": 26,
+      "weights": "49c85418bb6bd32d49c7f963327ace0db78ad6f6be34ddb07ea47b0e4a790e83",
+      "log_sha": "0723fab42fcd2a4a8bd9f0f9bf9d00116f3f66ec87ec5e661e1a02eddcb19dfb"
+    },
+    {
+      "id": "tree",
+      "seed": 27,
+      "weights": "8e308373fc31da01a6cfb09b35ec44d38cc61eab54ba2583f72c51ef7d996be8",
+      "log_sha": "533cbd4b2981c9a3da3c61e79d162ab32fde1ff61c58c14265564bb9b8f170ca"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "probe_sha": "d9fd7ea506c323848a3f9a97c0560f66bbf90e45d896b31807f06899dfeb9073",
+  "initial_sha": "c98396e03f4ad69a6e0091857c0da408e8cef1c36f2181be4f83a218a4bfca26",
+  "input_sha": "1bde6ab80c33187c8cb971edc311f0226ab677ecdc20dcf927427a02aa6c184f",
+  "runs": {
+    "default": {
+      "gradient_tensors": [
+        94,
+        88,
+        89
+      ],
+      "checked": 114,
+      "sdpa": [
+        17,
+        24,
+        13
+      ],
+      "max_abs": 1.1641532182693481e-10,
+      "n": 12582912,
+      "graph": "ScaledDotProductEfficientAttentionBackward0"
+    },
+    "deterministic": {
+      "gradient_tensors": [
+        0,
+        0,
+        0
+      ],
+      "checked": 114,
+      "sdpa": [
+        0,
+        0,
+        0
+      ],
+      "max_abs": 0.0,
+      "n": 12582912,
+      "graph": "ScaledDotProductEfficientAttentionBackward0"
+    }
+  }
+}

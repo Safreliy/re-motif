@@ -1,0 +1,9 @@
+{
+  "canonical_manifest_sha256": "102b5aa05c5ade47294da5269716f48a7d57602beaf4458308b300785109b26f",
+  "canonical_windows_sha256": "4712a3c0e4f21f9386c97211e0e8e3d4e45c36bc5490c70e15ac3909fc372dc7",
+  "gpu_receipt_sha256": "8de3294c18d818a81d80c0dc096e9a8b154a41a5dd083afc143cd30339d061a6",
+  "patches": 21,
+  "native_files_bytes": 1660644035,
+  "tensor_count": 50604,
+  "tensor_bytes": 1645155008
+}

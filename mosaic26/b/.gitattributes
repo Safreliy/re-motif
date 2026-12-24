@@ -1,0 +1,7 @@
+main/**/*.jsonl -text
+secondary/**/*.jsonl -text
+scale/**/*.jsonl -text
+time/**/*.jsonl -text
+ideal/**/*.jsonl -text
+executed/**/*.jsonl -text
+extension/**/*.jsonl -text

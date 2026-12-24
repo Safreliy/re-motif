@@ -1,0 +1,250 @@
+{
+  "split": "xxiii-historical-dev",
+  "test_used": false,
+  "layers": 36,
+  "threads": 2,
+  "model_header_sha256": "81df2fdc92cc4faa6c66b9786d2103045c6b466a575b31f97151d64f653882f5",
+  "comparison": {
+    "inputs": {
+      "gpu_dev_receipt": "841d29182b3464f38165c7e8a5a35aad4f0108cf60114e480255ce1adbccfabf",
+      "identical_documents": "067b81fabea360ebe5c3d7355de692d32956c6274fa056af45feb3a575624bf7",
+      "gpu_a_dev_receipt": "e117255c8ecf6670715b0adf16e69e44837aab11f28aa513fc5d53a63be546a0",
+      "adaptive26_patch_sha256": "6572f2bb05edaa92a8d96aae816f301059aea8bae84cdb5c7f888ea10a94ae10"
+    },
+    "arms": {
+      "native": {
+        "docs": [
+          {
+            "doc_id": 11,
+            "target_tokens": 95,
+            "cpu_nll_sum": 289.4474124908447,
+            "gpu_nll_sum": 289.7167263031006,
+            "cpu_minus_gpu_nll_per_target": -0.002834882234272204
+          },
+          {
+            "doc_id": 12,
+            "target_tokens": 95,
+            "cpu_nll_sum": 259.6440372467041,
+            "gpu_nll_sum": 259.86222076416016,
+            "cpu_minus_gpu_nll_per_target": -0.0022966686048005755
+          },
+          {
+            "doc_id": 13,
+            "target_tokens": 95,
+            "cpu_nll_sum": 328.2909917831421,
+            "gpu_nll_sum": 326.85677433013916,
+            "cpu_minus_gpu_nll_per_target": 0.01509702582108347
+          },
+          {
+            "doc_id": 14,
+            "target_tokens": 95,
+            "cpu_nll_sum": 308.79101848602295,
+            "gpu_nll_sum": 309.4458055496216,
+            "cpu_minus_gpu_nll_per_target": -0.006892495406301398
+          }
+        ],
+        "mean_cpu_minus_gpu_nll_per_target": 0.0007682448939273232,
+        "max_abs_cpu_minus_gpu_nll_per_target": 0.01509702582108347,
+        "cpu_peak_rss_kib": 856768,
+        "cpu_layer_load_seconds": 224.92436694600474,
+        "cpu_layer_forward_seconds": 98.73855105499388,
+        "cpu_torch": "2.15.0+cpu",
+        "gpu_outputs_sha256": "53c2aeb592e1e1861d59f42ff7993550f264fd5795b7c241671a7a31d740aee0",
+        "cpu_outputs_sha256": "ded71349a5b3ebe3646b9a76191e6f9f6b44fa31b9dd6cad43fabc1072c31e27",
+        "cpu_calendar_seconds_from_first_chunk": 557
+      },
+      "joint-shared": {
+        "docs": [
+          {
+            "doc_id": 11,
+            "target_tokens": 95,
+            "cpu_nll_sum": 291.9569263458252,
+            "gpu_nll_sum": 289.62533950805664,
+            "cpu_minus_gpu_nll_per_target": 0.024543019344932155
+          },
+          {
+            "doc_id": 12,
+            "target_tokens": 95,
+            "cpu_nll_sum": 261.21595573425293,
+            "gpu_nll_sum": 260.8460302352905,
+            "cpu_minus_gpu_nll_per_target": 0.0038939526206568666
+          },
+          {
+            "doc_id": 13,
+            "target_tokens": 95,
+            "cpu_nll_sum": 327.8966598510742,
+            "gpu_nll_sum": 328.48369884490967,
+            "cpu_minus_gpu_nll_per_target": -0.0061793578298468335
+          },
+          {
+            "doc_id": 14,
+            "target_tokens": 95,
+            "cpu_nll_sum": 308.37049198150635,
+            "gpu_nll_sum": 306.9846887588501,
+            "cpu_minus_gpu_nll_per_target": 0.01458740234375
+          }
+        ],
+        "mean_cpu_minus_gpu_nll_per_target": 0.009211254119873048,
+        "max_abs_cpu_minus_gpu_nll_per_target": 0.024543019344932155,
+        "cpu_peak_rss_kib": 879632,
+        "cpu_layer_load_seconds": 392.9741958119994,
+        "cpu_layer_forward_seconds": 94.48484131299483,
+        "cpu_torch": "2.15.0+cpu",
+        "gpu_outputs_sha256": "70dc160aa569011f23476779ea1972c0b172a0da0342069b53a0192292df7898",
+        "cpu_outputs_sha256": "83e4a93d9dd503f75007c3247a5b39dae8e6b0b299236ddb56b12b4fabda8f25",
+        "cpu_calendar_seconds_from_first_chunk": 633
+      },
+      "a-adaptive-26": {
+        "docs": [
+          {
+            "doc_id": 11,
+            "target_tokens": 95,
+            "cpu_nll_sum": 289.5756254196167,
+            "gpu_nll_sum": 290.0781660079956,
+            "cpu_minus_gpu_nll_per_target": -0.0052899009303042765
+          },
+          {
+            "doc_id": 12,
+            "target_tokens": 95,
+            "cpu_nll_sum": 260.94175243377686,
+            "gpu_nll_sum": 260.09187412261963,
+            "cpu_minus_gpu_nll_per_target": 0.008946087485865542
+          },
+          {
+            "doc_id": 13,
+            "target_tokens": 95,
+            "cpu_nll_sum": 328.2495222091675,
+            "gpu_nll_sum": 327.5606164932251,
+            "cpu_minus_gpu_nll_per_target": 0.007251639115182977
+          },
+          {
+            "doc_id": 14,
+            "target_tokens": 95,
+            "cpu_nll_sum": 307.05877017974854,
+            "gpu_nll_sum": 307.9040584564209,
+            "cpu_minus_gpu_nll_per_target": -0.008897771333393298
+          }
+        ],
+        "mean_cpu_minus_gpu_nll_per_target": 0.0005025135843377362,
+        "max_abs_cpu_minus_gpu_nll_per_target": 0.008946087485865542,
+        "cpu_peak_rss_kib": 867328,
+        "cpu_layer_load_seconds": 85.51927562699711,
+        "cpu_layer_forward_seconds": 89.7584941640016,
+        "cpu_torch": "2.15.0+cpu",
+        "gpu_outputs_sha256": "6f3af2f2e4104abe225fd2cd403aba9631d7bcb61e4943a4ee95c47557b356e5",
+        "cpu_outputs_sha256": "10b051cc626159561ee8ad2f9cf5212011d70e4f1c7f1cc337f94577a17da23e",
+        "cpu_calendar_seconds_from_first_chunk": 247
+      }
+    },
+    "paired_patch_effects": {
+      "joint-shared": {
+        "by_document": [
+          {
+            "doc_id": 11,
+            "cpu_delta_nll": 0.02641593531558388,
+            "gpu_delta_nll": -0.000961966263620477,
+            "cpu_minus_gpu_effect": 0.027377901579204358
+          },
+          {
+            "doc_id": 12,
+            "cpu_delta_nll": 0.016546510395250822,
+            "gpu_delta_nll": 0.010355889169793379,
+            "cpu_minus_gpu_effect": 0.006190621225457443
+          },
+          {
+            "doc_id": 13,
+            "cpu_delta_nll": -0.004150862442819696,
+            "gpu_delta_nll": 0.01712552120811061,
+            "cpu_minus_gpu_effect": -0.021276383650930306
+          },
+          {
+            "doc_id": 14,
+            "cpu_delta_nll": -0.00442659478438528,
+            "gpu_delta_nll": -0.02590649253443668,
+            "cpu_minus_gpu_effect": 0.0214798977500514
+          }
+        ],
+        "mean_cpu_delta_nll": 0.008596247120907431,
+        "mean_gpu_delta_nll": 0.0001532378949617083,
+        "max_abs_difference_in_paired_effect": 0.027377901579204358
+      },
+      "a-adaptive-26": {
+        "by_document": [
+          {
+            "doc_id": 11,
+            "cpu_delta_nll": 0.0013496097765470806,
+            "gpu_delta_nll": 0.003804628472579153,
+            "cpu_minus_gpu_effect": -0.002455018696032072
+          },
+          {
+            "doc_id": 12,
+            "cpu_delta_nll": 0.013660159863923726,
+            "gpu_delta_nll": 0.002417403773257607,
+            "cpu_minus_gpu_effect": 0.011242756090666118
+          },
+          {
+            "doc_id": 13,
+            "cpu_delta_nll": -0.00043652183131167764,
+            "gpu_delta_nll": 0.007408864874588816,
+            "cpu_minus_gpu_effect": -0.007845386705900494
+          },
+          {
+            "doc_id": 14,
+            "cpu_delta_nll": -0.018234192697625412,
+            "gpu_delta_nll": -0.01622891677053351,
+            "cpu_minus_gpu_effect": -0.0020052759270919006
+          }
+        ],
+        "mean_cpu_delta_nll": -0.0009152362221165708,
+        "mean_gpu_delta_nll": -0.000649504912526984,
+        "max_abs_difference_in_paired_effect": 0.011242756090666118
+      }
+    },
+    "linux_reconstructions": [
+      {
+        "layer": 0,
+        "recipe_sha256": "a811d89abdbf749058a5e3dbdf2506ed437d83f15868a49f2dfde61609660f27",
+        "windows_container_sha256": "76be7bac5ddfe83d67627451c792a9687a35578a92e9d8b9a06680bdffea4beb",
+        "linux_container_sha256": "8c0ecfa13904afe4133027c5edce91fadb608626ab84106acefa481a95d6ea6b",
+        "canonical_sha256": "52c764383c755230889e76ca3ec4b7e89e31902ef2a28d4ffa78d0cf9b1da9b4",
+        "tensors": 2112,
+        "tensor_bytes": 76513280,
+        "bytes": 77159537,
+        "restore_seconds": 104.45128567900247,
+        "windows_receipt_sha256": "4712a3c0e4f21f9386c97211e0e8e3d4e45c36bc5490c70e15ac3909fc372dc7"
+      },
+      {
+        "layer": 18,
+        "recipe_sha256": "55c67416c858a3c0ec4aa653d43a7091d85f7ef9689f04c4c4edb81a91842ce6",
+        "windows_container_sha256": "fc3bff701e33973f56b8a9b59f00703c06d2e193dc59d8cba6f6bc844e2174cf",
+        "linux_container_sha256": "78562cf0c7e0a6a1b8b32fd653921ee2d6d97389812d8e4b1fc1adaf376fd05f",
+        "canonical_sha256": "763e9151b78cb300cd243ebd9abdf40f54807d6d6218bcd11e413ac9b22df3d5",
+        "tensors": 2112,
+        "tensor_bytes": 76513280,
+        "bytes": 77159537,
+        "restore_seconds": 132.17806225300592,
+        "windows_receipt_sha256": "4712a3c0e4f21f9386c97211e0e8e3d4e45c36bc5490c70e15ac3909fc372dc7"
+      },
+      {
+        "layer": 35,
+        "recipe_sha256": "704f949aafee350a951e42bc316db38615ac998c89452444ccc3e906062145c8",
+        "windows_container_sha256": "a1802fef5c195d8150b99b67384dd61fc2a82506a5d89a97db855f396a663394",
+        "linux_container_sha256": "471e3810e98bc2fce2b7ab3dcfd8276b2f62089d60dd489eaa887552deee18c5",
+        "canonical_sha256": "8ec23f2f1806b1b60c193699cbe7440c3905178155a97c47154ca3da1899d2bc",
+        "tensors": 2112,
+        "tensor_bytes": 76513280,
+        "bytes": 77159537,
+        "restore_seconds": 140.20682435599883,
+        "windows_receipt_sha256": "4712a3c0e4f21f9386c97211e0e8e3d4e45c36bc5490c70e15ac3909fc372dc7"
+      }
+    ]
+  },
+  "gpu_roundoff": {
+    "scope": "GPU BF16 tiled versus eager on the same historical dev windows",
+    "summary_sha256": "06a75a1fef64986aecd3b6c99c5a1ad9a44161fa766cbcd8a7cd51a5cba31161",
+    "first_route_difference_layer": 19,
+    "route_set_changes": 123,
+    "route_order_changes": 388,
+    "token_layer_positions": 13824
+  }
+}

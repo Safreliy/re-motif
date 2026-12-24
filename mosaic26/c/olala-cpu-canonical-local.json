@@ -1,0 +1,197 @@
+{
+  "schema": "mosaic26-olala-canonical-codec-v1",
+  "manifest_sha256": "102b5aa05c5ade47294da5269716f48a7d57602beaf4458308b300785109b26f",
+  "side": "reconstructed",
+  "windows_receipt_sha256": "4712a3c0e4f21f9386c97211e0e8e3d4e45c36bc5490c70e15ac3909fc372dc7",
+  "results": {
+    "L00-256-private-2501.pt": {
+      "windows_sha256": "8db61534451a0b196a18aa4dc46d26a09c3bf0e8ae6a9a1b9c2e116a3c5fdb86",
+      "physical_sha256": "77f0cd9384a8bfee1a6b7601b00fd6b32da66644b0e87807f1bc86c474244da5",
+      "physical_bytes": 77155255,
+      "recipe_sha256": "36519a56cedf20125b47d14bc2990524315b4ee765c889267cbf185fb96a791f",
+      "canonical_sha256": "7a6712f0b5d793eccbefbfec3a3e7dbb7770750c73b2c8997c6d2d0d7aa492e1",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L00-256-private-2502.pt": {
+      "windows_sha256": "e7f1a77a58067c162e7e4b6f36635ea5eb28bdc9b3b30452c11a13b1607dd0a2",
+      "physical_sha256": "c498ddb5cbd03530f2444ff2fb339a0202249306c612abd751c19eb951b51fc3",
+      "physical_bytes": 77155255,
+      "recipe_sha256": "42af3ebec2ee100e096b68ee980fbb984948d46f32bdef6ba4774493460d4db3",
+      "canonical_sha256": "cfbc9cff74fdaf67e6c959bfcebc8171778976d839fc75cec90c307586242589",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L00-256-private-2503.pt": {
+      "windows_sha256": "e349b945a6a58a645ef2a8dba8013968a9fb01070e70cc1b18d0ade13f01ffe1",
+      "physical_sha256": "6d94e904afc25016a7111faf6d073d07437c5af6d0cb58237aed8e0b6f4bd32c",
+      "physical_bytes": 77155255,
+      "recipe_sha256": "fbcc95a464015d1a7d97990ba6c3caf1f832a9d329ceb662793d1852c30c9b8f",
+      "canonical_sha256": "c2b91d33337a0e2881726feada20f1e0d209fc66b9f7226b8482caaf74b3c48b",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L00-256-shared-2501.pt": {
+      "windows_sha256": "76be7bac5ddfe83d67627451c792a9687a35578a92e9d8b9a06680bdffea4beb",
+      "physical_sha256": "8c0ecfa13904afe4133027c5edce91fadb608626ab84106acefa481a95d6ea6b",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "a811d89abdbf749058a5e3dbdf2506ed437d83f15868a49f2dfde61609660f27",
+      "canonical_sha256": "52c764383c755230889e76ca3ec4b7e89e31902ef2a28d4ffa78d0cf9b1da9b4",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L00-256-shared-2502.pt": {
+      "windows_sha256": "173c6afd7d73b79bd926ccd9b91d8c3fa33999824a30cedfe49ce8e792e604b3",
+      "physical_sha256": "f63be186945e13476caed8ae7d9f5c1a547e54b86a502869bcc7bd4c7184b308",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "8e2d75b31b5d5acaeeff2cd245ae78ab9f3e52e58b29ded1770f79ee0a18f290",
+      "canonical_sha256": "07d56cf066b9c71f26bd0ebf61cbd5fd1f5e2a6e1582cd6abc85fa73aea896d2",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L00-256-shared-2503.pt": {
+      "windows_sha256": "daa8a546fbf93d358a24f707c4946c64a2f3baba92196447c94d2ee4cce42568",
+      "physical_sha256": "1d717e39450e45b6f95f585621216cabb3fcbe5f70bac42f15d0e6cdeb7ddc99",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "92a20f4c6a22ff1b6aa300a9f8f4e5919375481516764a499b2f8592f46d60af",
+      "canonical_sha256": "a7e16c65f9bd84ed3397833e44daeb033c912142858d47ba6a37fad1a1ddf2a4",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L18-256-private-2501.pt": {
+      "windows_sha256": "4e98097ccebedb7ff9ed0c210a923dc25a7d4e2cf3a07417b35dd1cf8f36d92e",
+      "physical_sha256": "b8cbe078a7245a6d3c0d319af38a1a27e7333902407afb6158f101ca5e286469",
+      "physical_bytes": 77155447,
+      "recipe_sha256": "80bab86049c2774a10af5c873e43a35c50f2c2fc0698158a5a0b63218c0de2b3",
+      "canonical_sha256": "30659d38bd52941e0a21c753da70527d7701dc557946fb7c43af07e96f87fcae",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L18-256-private-2502.pt": {
+      "windows_sha256": "371d909506397e8318db42b2067a99e3e3aa6d4d126c048741708f562f3bcfeb",
+      "physical_sha256": "15e5752fba2502c930b2c0c80f1dae77affbc28fb526507934224d07cd32460a",
+      "physical_bytes": 77155575,
+      "recipe_sha256": "9c80a4c918968f808c543a27934dfb8cb2dcae211ff9265e346f5c3314f3dff3",
+      "canonical_sha256": "0950c5590d4193b92350e5cfa97813757f532769ed9cae62f817d8d8972a343c",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L18-256-private-2503.pt": {
+      "windows_sha256": "0c01fa16126f3f66ba352cfb5e2ef52885373f8e85ccd0399caf2e672fe13501",
+      "physical_sha256": "c295aa60516996e85b829a3def0e6f4281cbbd3a99e59f8e575ac9bdfaa84d8b",
+      "physical_bytes": 77155127,
+      "recipe_sha256": "8345bd3d30664a69762eb5780247da47dc5ddc0b77820ef83d73315515975792",
+      "canonical_sha256": "b0ce6a9abbbe735245bd711044d2613edbe871d853f90c4021fc38bd144806dc",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L18-256-shared-2501.pt": {
+      "windows_sha256": "fc3bff701e33973f56b8a9b59f00703c06d2e193dc59d8cba6f6bc844e2174cf",
+      "physical_sha256": "78562cf0c7e0a6a1b8b32fd653921ee2d6d97389812d8e4b1fc1adaf376fd05f",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "55c67416c858a3c0ec4aa653d43a7091d85f7ef9689f04c4c4edb81a91842ce6",
+      "canonical_sha256": "763e9151b78cb300cd243ebd9abdf40f54807d6d6218bcd11e413ac9b22df3d5",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L18-256-shared-2502.pt": {
+      "windows_sha256": "2a09c06996e3eb6174fc1ddb343724d12dedf860737f6217d5e45ccc69d11ea8",
+      "physical_sha256": "5e49b33fc6cc96fab0c091c45bece0430a30fa9933f38784e0538c6e5d9f4fb7",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "f0110c1cd38b816ed716873972fdaf8e18707fc7a23a475be8bd55d3922a4c97",
+      "canonical_sha256": "a56a979b25cb2ab80c9b06356eded27464dcb38b477253041924e91cab92c833",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L18-256-shared-2503.pt": {
+      "windows_sha256": "db2fa9ee18858fe534c0d9caf7f5c576caa73223cddfe2e7c50ede021ebd3ea5",
+      "physical_sha256": "9c209bff15b029b800be993d735cdd3016fb24a8b221f33d01537ff43d27c68f",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "4f8981aa6b12fac9df5d71abc87b23ebd3d396d733eb0873dc9c3dd004993457",
+      "canonical_sha256": "5f44a490a3bfed5541b2e0edbbcbb75d81fea9f29a14a0e42430f27a64ec41e9",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L35-256-guarded-2501.pt": {
+      "windows_sha256": "37f461effa0c05d5f152bb1b13ef8bdfd40cabf5e31724055e440ed4a50c34bf",
+      "physical_sha256": "5a1ea22abe650c2d23b016619cdaa4d85da0ce36e86aebbedc4c19a1487011e8",
+      "physical_bytes": 82431563,
+      "recipe_sha256": "24de075075b1224bee62232223cec6ab86d6a5a29cb5c1080cf4cdc7803b8d40",
+      "canonical_sha256": "cb798416d35834c6945f8f1e8f31bcd3bca42105429a27dba0a4e1d53874669d",
+      "tensors": 1900,
+      "tensor_bytes": 81845504
+    },
+    "L35-256-private-2501.pt": {
+      "windows_sha256": "f1b6b73dc0ec6c5b41ec6ff5776b327ade7bd153e95569daf4ec75c7c7421655",
+      "physical_sha256": "bbcd25313683414ec7cff41e77dbb2577a4ae4b9a57eaeeeec134aec6db1ebd5",
+      "physical_bytes": 77154999,
+      "recipe_sha256": "7fe66ea4b4dd50b1b0aab9309b1a3dc5056b41f212520bdbb82c7f553fad5dcb",
+      "canonical_sha256": "2f0346f285ee208abc578a1d1710c8858205c1b6be34286b2115ef4008cb98e4",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L35-256-private-2502.pt": {
+      "windows_sha256": "e02fc7dc2b162d191dee5c88170808d3055fabc786cbefaa16a915f12edc10f1",
+      "physical_sha256": "0a8f425026c721e360dbbeaef61cb990de27f511c223843865f99bc46109f131",
+      "physical_bytes": 77155127,
+      "recipe_sha256": "38a3ce521f0ced16fe458bc685675e381f5c8c5b9098ed1781be7606aa0340e1",
+      "canonical_sha256": "0f9f7b08bb50bcba162f239cc0c4cb4672bb48562d5d04376fba5f296be8d5ff",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L35-256-private-2503.pt": {
+      "windows_sha256": "452aba4c164e40338ad81700d8b6cea10296720ac1051ab0fe1cb2e8b8802140",
+      "physical_sha256": "ccbeec44557b9b1afc83f4dbebdb973d162cd1cc1f61eee0d32d564a685fb69a",
+      "physical_bytes": 77154999,
+      "recipe_sha256": "33bcf2d48160061aba2851fd2ce17bb19b28ccb357f10f4d59c74d24552ea1a0",
+      "canonical_sha256": "5e005953ed5e1782017d328a6736bc7d96ea23bff0f333bc107985dd4dd82dee",
+      "tensors": 3072,
+      "tensor_bytes": 76216256
+    },
+    "L35-256-q4-func-2501.pt": {
+      "windows_sha256": "b29de6b62c1d6e324ee8a4ff3989705654167e7a0791c0256b1536fd5389ae93",
+      "physical_sha256": "995c4d5e0c794fcd7225b6974d11ab2b699cd7acff89dfd350fb9a5eccfafdfa",
+      "physical_bytes": 85255223,
+      "recipe_sha256": "cfe53b14b1e3821d074d4933752d89bbc90bd5e6faf86096d5be285aa32d6faa",
+      "canonical_sha256": "d3113ef9fbfb4165637c3c41038813cf5fa71c09a46a8703e984d2cea399f374",
+      "tensors": 1024,
+      "tensor_bytes": 84934656
+    },
+    "L35-256-q5-2501.pt": {
+      "windows_sha256": "1586eae064febf0b3be2a8e6750d96a2b04159b9318109a387713b95ac544c9c",
+      "physical_sha256": "d17db2fe8676f78ce401575e6d20a6b276f4d31f718b178da4cadb31cca083f1",
+      "physical_bytes": 104124377,
+      "recipe_sha256": "eb04ca5ffb4c3e4b5dd60f78c96afe566a658e91a35bbebd5d24e1d7f88ac67c",
+      "canonical_sha256": "0e419f9e1488893a43bc59a225bc775cd30b5b0376205343227a39185c84c3e0",
+      "tensors": 1024,
+      "tensor_bytes": 103809024
+    },
+    "L35-256-shared-2501.pt": {
+      "windows_sha256": "a1802fef5c195d8150b99b67384dd61fc2a82506a5d89a97db855f396a663394",
+      "physical_sha256": "471e3810e98bc2fce2b7ab3dcfd8276b2f62089d60dd489eaa887552deee18c5",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "704f949aafee350a951e42bc316db38615ac998c89452444ccc3e906062145c8",
+      "canonical_sha256": "8ec23f2f1806b1b60c193699cbe7440c3905178155a97c47154ca3da1899d2bc",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L35-256-shared-2502.pt": {
+      "windows_sha256": "803fd47363de06c1e8a0a74fa023985870ccca051cbbd360a3e6803daed7b23e",
+      "physical_sha256": "22f27ce2d509704a80bfd85ab4df8d8828eb517862b5ae22844e33d5e99eab2a",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "4ed8bcfbc5ef59efa868699020415977008767fc5c4c809fc78a6786f2465b0d",
+      "canonical_sha256": "6fcf968bcb0cc02ab3503b8754a362bfc39c33bf7dfeec0ab0d376db4c14e456",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    },
+    "L35-256-shared-2503.pt": {
+      "windows_sha256": "07936400ee5ff7dd1673c63c783d2316d7fd803792266e6d02a40aa8daedc5ab",
+      "physical_sha256": "65f125765d3fede11ec69ed9a2a998ca800cd19ea598b17fec16653627649303",
+      "physical_bytes": 77159537,
+      "recipe_sha256": "832db8d66b2a58ae17ed05cdc4e75342907faadf4015b2e5633a2217e2830628",
+      "canonical_sha256": "1831a4729e6e8378bc2eacb638bbfcc48bcc55abc7317ac76c4a3038f1d5be57",
+      "tensors": 2112,
+      "tensor_bytes": 76513280
+    }
+  }
+}

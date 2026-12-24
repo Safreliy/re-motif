@@ -1,0 +1,187 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "missing_outputs": [],
+  "elapsed_s": 25.29700000002049,
+  "preflight": {
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "driver": "WDDM",
+    "total_vram_mib": 16303,
+    "free_vram_mib": 13390,
+    "gpu_utilization_pct": 0,
+    "processes": [
+      {
+        "pid": 2300,
+        "image": "dwm.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 13340,
+        "image": "crossdeviceresume.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 13160,
+        "image": "explorer.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 14612,
+        "image": "startmenuexperiencehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 14604,
+        "image": "searchhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 8988,
+        "image": "msedgewebview2.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 18852,
+        "image": "karing.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 19592,
+        "image": "textinputhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 21004,
+        "image": "chatgpt.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 24220,
+        "image": "codex-computer-use-swift.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 24744,
+        "image": "tailscale-ipn.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 22012,
+        "image": "shellexperiencehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 26560,
+        "image": "applicationframehost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 15628,
+        "image": "systemsettings.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 20560,
+        "image": "chrome.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 21580,
+        "image": "chrome.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 36136,
+        "image": "rtkuwp.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 33544,
+        "image": "msedge.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 25556,
+        "image": "discord.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 34572,
+        "image": "steamwebhelper.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      },
+      {
+        "pid": 16932,
+        "image": "shellhost.exe",
+        "memory": "[N/A]",
+        "desktop": true
+      }
+    ],
+    "unclassified_pids": [],
+    "available_ram_gib": 104.76544570922852,
+    "disks_free_gib": {
+      "C": 20.48,
+      "D": 68.69,
+      "E": 45.98
+    }
+  },
+  "code_sha": "f8995e4+5ad1bf4+1b30666+42a38cb+E learned cal including Wide producer-bound bench 6edbbeb5ac3114ba980c87df3073295cf3711ffe4914082ad76551217c405be6",
+  "manifest_sha256": "cbb2f2962338729bf1b3c0a1565033523b378b2a948f58dd1e61d2fcf1bb292e",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "outputs_sha256": {
+    "bench.jsonl": "96351c5a699572cff6556a2672855754417f9cfb9e9be9c4644f06b73c56756b"
+  },
+  "argv": [
+    "-m",
+    "mosaic26.e.bench",
+    "bench.jsonl",
+    "--cal",
+    "cal/cal.bin",
+    "--cal-sha256",
+    "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+    "--model",
+    "ABC",
+    "D:/MosaicXXVI/main-abc-25/out/full-25.pt",
+    "--model",
+    "Dense",
+    "D:/MosaicXXVI/main-dense-25/out/dense-25.pt",
+    "--model",
+    "MoE",
+    "D:/MosaicXXVI/main-moe-25/out/moe-25.pt",
+    "--model",
+    "Wide",
+    "D:/MosaicXXVI/main-wide-25/out/wide-25.pt",
+    "--train-manifest",
+    "ABC",
+    "970e31c721c5f3f0e28176a80e00b80393e19e6b60145976cd2ec9588fd69716",
+    "--train-manifest",
+    "Dense",
+    "805aa258c270c17c516de31833bdef5c0a9b33f3627f890cfbbd4a18b68e28aa",
+    "--train-manifest",
+    "MoE",
+    "7100c025126facfe2308627dc89a67650625ccdcc2b97673e606d2d134599892",
+    "--train-manifest",
+    "Wide",
+    "b728179bcfae5fee7a41f85f64935a0c5390ed7957ac2026540248b2b14ce1c7"
+  ]
+}

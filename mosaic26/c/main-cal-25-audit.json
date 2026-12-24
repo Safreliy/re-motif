@@ -1,0 +1,248 @@
+{
+  "split": "cal",
+  "seed": 25,
+  "test_used": false,
+  "selection_status": "waiting for paired seeds 26 and 27",
+  "cal_split_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+  "central_runs": [
+    {
+      "candidate": "abc",
+      "seed": 25,
+      "job_id": "main-abc-25",
+      "log_sha256": "60ffd6e31d38e121b1a591447e32d279a6a0b6d7b0228ba992053e6e9dbbdbac",
+      "weight_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+      "trained_bytes": 131072000,
+      "parameters": 37509568,
+      "weight_bytes": 150106947,
+      "train_seconds": 1214.7313478999422,
+      "cal_nll": 0.9735966883599758,
+      "active_recipe_edits": 40
+    },
+    {
+      "candidate": "dense",
+      "seed": 25,
+      "job_id": "main-dense-25",
+      "log_sha256": "5c98ebb65122ecd8ddef790564a8a218e1448a783575a2846b2ac50476e19625",
+      "weight_sha256": "f99189c24b65d0d7c3fe56b8a46830a6f267716a7a7a289e9cb830562d778bfe",
+      "trained_bytes": 131072000,
+      "parameters": 37639168,
+      "weight_bytes": 150586561,
+      "train_seconds": 606.8285332999658,
+      "cal_nll": 0.9768917327746749,
+      "active_recipe_edits": 0
+    },
+    {
+      "candidate": "moe",
+      "seed": 25,
+      "job_id": "main-moe-25",
+      "log_sha256": "8464ae699c37d63467924f8a031ef077cbd6cc93abbd84af07700fd9fdb1a8c8",
+      "weight_sha256": "293e9ef36d1898e5f8ddbbd84634e9edc4738d4629e25fec8ea93f76fa866dec",
+      "trained_bytes": 131072000,
+      "parameters": 37659648,
+      "weight_bytes": 150665893,
+      "train_seconds": 733.3307199001429,
+      "cal_nll": 0.9758773883804679,
+      "active_recipe_edits": 0
+    },
+    {
+      "candidate": "mid",
+      "seed": 25,
+      "job_id": "main-mid-25",
+      "log_sha256": "f864441a8d439603e4dbee275411c8284859db80a9c43cbde841d31e2725fd95",
+      "weight_sha256": "f25fd553f86fee2c3fa40472f334f9ca6a8cb1a89beaa0413b2b2b583c94ce5b",
+      "trained_bytes": 131072000,
+      "parameters": 37660128,
+      "weight_bytes": 150670465,
+      "train_seconds": 1061.2347077001468,
+      "cal_nll": 0.9694972531870008,
+      "active_recipe_edits": 0
+    },
+    {
+      "candidate": "tree",
+      "seed": 25,
+      "job_id": "main-tree-25",
+      "log_sha256": "e6816d111cc786231a3eb8f84d84712cd73865c248c7774d7546e6f79dede5ec",
+      "weight_sha256": "7d576fd9e1a7b0c70cde6530d6094c05e1ed0bf51283c8921ae2b24d3b957107",
+      "trained_bytes": 131072000,
+      "parameters": 37588448,
+      "weight_bytes": 150393243,
+      "train_seconds": 1113.7702740998939,
+      "cal_nll": 0.9731835052371025,
+      "active_recipe_edits": 0
+    },
+    {
+      "candidate": "spec",
+      "seed": 25,
+      "job_id": "main-spec-25",
+      "log_sha256": "25d0932910a576efa9b76b4f31bd975fc318b4f05f794da0815cd44037b50b82",
+      "weight_sha256": "d9615376f5efdd6288427432166c1e5c616be28ead5c2d2d4fe2de0c46b345b6",
+      "trained_bytes": 131072000,
+      "parameters": 37660608,
+      "weight_bytes": 150690035,
+      "train_seconds": 1079.6296741999686,
+      "cal_nll": 0.9700402449816465,
+      "active_recipe_edits": 40
+    },
+    {
+      "candidate": "ab",
+      "seed": 25,
+      "job_id": "main-ab-25",
+      "log_sha256": "b93bfa8bf15e61c7ba41b91807be3f124634c45236c4d56a699a134d7d7bd30e",
+      "weight_sha256": "6a6deff2597ce638fb4bccfa3545340c8a431d3cdba7aa15f055c20610521a11",
+      "trained_bytes": 131072000,
+      "parameters": 37588928,
+      "weight_bytes": 150406815,
+      "train_seconds": 1132.9613224000204,
+      "cal_nll": 0.969318880699575,
+      "active_recipe_edits": 40
+    },
+    {
+      "candidate": "ab_aligned",
+      "seed": 25,
+      "job_id": "main-ab-aligned-25",
+      "log_sha256": "12155044d9654b243f288d129e5b408ba1fd911ccbe7ea93d574fdc09bba78c0",
+      "weight_sha256": "5117ea4fc038e8cf20694a0eab3e1ae09180dbf1b816118aa8d4305aa9c276ef",
+      "trained_bytes": 131072000,
+      "parameters": 37640128,
+      "weight_bytes": 150627151,
+      "train_seconds": 1183.3829634999856,
+      "cal_nll": 0.9761364385485649,
+      "active_recipe_edits": 40
+    },
+    {
+      "candidate": "wide",
+      "seed": 25,
+      "job_id": "main-wide-25",
+      "log_sha256": "32474ab32061183a148dede2098b67891b0c98b719144a55baa130e058ba46d7",
+      "weight_sha256": "eb8a2071ddd7ab8ab2760bf8c1a9e0f074f6bdec05adc1fd3824a2baa17b11d9",
+      "trained_bytes": 131072000,
+      "parameters": 47490048,
+      "weight_bytes": 189993033,
+      "train_seconds": 847.5038797000307,
+      "cal_nll": 0.9671071507036686,
+      "active_recipe_edits": 0
+    }
+  ],
+  "total_train_seconds": 8973.373422700097,
+  "descriptive_selection_order_seed25": [
+    "mid",
+    "spec",
+    "tree",
+    "moe",
+    "dense"
+  ],
+  "paired_cal_contrasts": [
+    {
+      "pair": [
+        "abc",
+        "dense"
+      ],
+      "delta_nll": -0.0032950444146990776,
+      "article_ci95": [
+        -0.004759613424539566,
+        -0.001903017982840538
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "moe"
+      ],
+      "delta_nll": -0.002280700020492077,
+      "article_ci95": [
+        -0.004055236466228962,
+        -0.0005534915253520012
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "mid"
+      ],
+      "delta_nll": 0.004099435172975063,
+      "article_ci95": [
+        0.00224311463534832,
+        0.005961128510534763
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "tree"
+      ],
+      "delta_nll": 0.0004131831228733063,
+      "article_ci95": [
+        -0.001287621445953846,
+        0.0021982919424772263
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "spec"
+      ],
+      "delta_nll": 0.003556443378329277,
+      "article_ci95": [
+        0.0016458900645375252,
+        0.005525083281099796
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "ab"
+      ],
+      "delta_nll": 0.0042778076604008675,
+      "article_ci95": [
+        0.002820628695189953,
+        0.005768504925072193
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "ab_aligned"
+      ],
+      "delta_nll": -0.002539750188589096,
+      "article_ci95": [
+        -0.004425256513059139,
+        -0.0006460743024945259
+      ]
+    },
+    {
+      "pair": [
+        "ab_aligned",
+        "ab"
+      ],
+      "delta_nll": 0.0068175578489899635,
+      "article_ci95": [
+        0.005053095519542694,
+        0.00852308701723814
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "wide"
+      ],
+      "delta_nll": 0.0064895376563072205,
+      "article_ci95": [
+        0.004800852388143539,
+        0.008210250176489353
+      ]
+    }
+  ],
+  "tree_specialization_interaction": {
+    "weights": {
+      "ab": 1,
+      "tree": -1,
+      "spec": -1,
+      "mid": 1
+    },
+    "delta_nll": -0.0044076163321733475,
+    "article_ci95": [
+      -0.007334874011576176,
+      -0.0012680469080805779
+    ]
+  }
+}

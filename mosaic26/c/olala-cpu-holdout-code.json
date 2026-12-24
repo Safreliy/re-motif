@@ -1,0 +1,72 @@
+{
+  "stage": "describe with sealed selection metadata and smoke with synthetic input",
+  "test_data_used": false,
+  "d_cli_commit": "dd30e7d",
+  "smoke_output_sha256": "2bd4e9c87910da2d8ff99e28ff574c03bbeca93d19329b5dbe6ca2318ed7e3ec",
+  "synthetic_exact_resumed_doc_scores": 528,
+  "synthetic_conditions": 22,
+  "synthetic_archives": 30,
+  "describe": {
+    "arm_order": [
+      "l00-l18-l35-private256",
+      "l00-l18-l35-private256-2502",
+      "l00-l18-l35-private256-2503",
+      "l00-l18-l35-shared256",
+      "l00-l18-l35-shared256-2502",
+      "l00-l18-l35-shared256-2503",
+      "l00-shared256",
+      "l18-shared256",
+      "l35-guarded",
+      "l35-q4-func",
+      "l35-q5",
+      "l35-shared256",
+      "native",
+      "a-adaptive-26",
+      "a-adaptive-27",
+      "a-adaptive-28",
+      "a-planned-26",
+      "a-planned-27",
+      "a-planned-28",
+      "a-replay-26",
+      "a-replay-27",
+      "a-replay-28"
+    ],
+    "execution": {
+      "backend": "cpu",
+      "torch": "2.15.0+cpu",
+      "threads": 2,
+      "interop_threads": 1,
+      "tiled": true,
+      "tile": 64,
+      "metric": "nll_target_tokens_v1",
+      "model_header_sha256": "81df2fdc92cc4faa6c66b9786d2103045c6b466a575b31f97151d64f653882f5"
+    },
+    "code_sha256": {
+      "a_overlay.py": "43693f86862fc0baacd18cb412debe4255eab5aacb3d40dfee91fb0ef98fe399",
+      "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+      "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+      "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+      "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+      "mosaic26/d/canonical_codec.py": "c657751eccbb65174cc58ed4e2b96ac7642ae78b0d3996488dd443aba904b1cc",
+      "mosaic26/d/codec.py": "f73028cfa72ebe0eefa37b554fd279419db8986892a125be8d1c1975439afd83",
+      "mosaic26/d/cpu_holdout.py": "8ffb5e4188eb7b416929db95fd30fb6c46fcba7b2f76adc391a458e5ec718ce4",
+      "mosaic26/d/cpu_panel.py": "c28aae1b9a6d29d127426cbb6d9890d53f5927f3ced9e0f1e19824ea29e03907",
+      "mosaic26/d/documents.py": "35a359a7b106426c238254fdd93056f8b98219748536341a0f7bf342df519a7c",
+      "mosaic26/d/evaluate.py": "1c894c84f687f8d2c1a14a53eec6a0b217e5c269dfdab6d5d46f4207183c7610",
+      "mosaic26/d/freeze.py": "519fa1bf8493494f580386c954187cbe43a8efab39c4bcf5b2502328d0789e08",
+      "mosaic26/d/onsite_eval.py": "8981384a419354bd5b4f68a39cd26f6f04dedfd3441283310f7d71f229bc70a0",
+      "mosaic26/d/weights.py": "d39dd235c61041dc2337e98ee1b55019fcca220cd1711f7e6c425c5ef3eba036"
+    }
+  },
+  "synthetic_c_release_to_d_cli": {
+    "output_sha256": "f786488ad5541869e89cbeab325f53429dd2ba451457000dcfcd3809ca776f63",
+    "exact_resumed_document_scores": 528,
+    "conditions": 22,
+    "archives": 30,
+    "rejects_changed_release_sha_plan_sha_windows_sha": true
+  },
+  "original_cuda_cal_plan_sha256": {
+    "native": "48a0dd8c87114f6732b0b18e182a7bb8e3523e1e30b7ae166fc789c0b49364a2",
+    "a": "2fdc4c136f10b6b15d5e0d032dd04ed40a5628384c0d9705ee4b35eeaa166c35"
+  }
+}

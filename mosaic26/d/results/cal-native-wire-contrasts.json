@@ -1,0 +1,53 @@
+{
+  "l00-shared64-native": {
+    "pairs": {
+      "2501": [
+        "l00-shared64",
+        "native"
+      ]
+    }
+  },
+  "l00-shared256-native": {
+    "pairs": {
+      "2501": [
+        "l00-shared256",
+        "native"
+      ]
+    }
+  },
+  "l18-shared256-native": {
+    "pairs": {
+      "2501": [
+        "l18-shared256",
+        "native"
+      ]
+    }
+  },
+  "l35-shared256-native": {
+    "pairs": {
+      "2501": [
+        "l35-shared256",
+        "native"
+      ]
+    }
+  },
+  "l00-l18-l35-shared256-native": {
+    "pairs": {
+      "2501": [
+        "l00-l18-l35-shared256",
+        "native"
+      ]
+    }
+  },
+  "joint-minus-additive-log-ppl": {
+    "coefficients": {
+      "2501": {
+        "l00-l18-l35-shared256": 1,
+        "native": 2,
+        "l00-shared256": -1,
+        "l18-shared256": -1,
+        "l35-shared256": -1
+      }
+    }
+  }
+}

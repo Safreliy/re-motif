@@ -1,0 +1,595 @@
+{
+  "schema": "mosaic26-olala-cpu-test-summary-v1",
+  "split": "test",
+  "backend": "cpu",
+  "tiled": true,
+  "release_sha256": "7e5489cae292d9fc6a73e5f28a08883a503cf79ffc43cb7365d33cc29da15ac1",
+  "binding_sha256": "852866a7bfc2fb9f04e233d4a0a31c8875a1fb836bc4068f49da2b02037be2c9",
+  "plan_sha256": "fac20e6f6d988c7be4a52b34012dcaa6815b87a1acc40ad9a7f6b1c2c338355b",
+  "windows_sha256": "d3d90f2c6aa6f6b9f65353ed4cc2ccdd79e32c33c5e080ff18a95920a7aacece",
+  "panel_receipt_sha256": "1467abaa399948592e8108a032072c47560200d01b97ce2d1fc4e0dbca42bbc9",
+  "analysis_lock_sha256": "2bf080f8ddd85b9d71a3ed0ec067a561855081f02e891057ff9bc014dc52e538",
+  "summarizer_sha256": "1fcea65c2426f4bc5eb751aef29d9e21880ec2a414905e006e59ed61230f3fa4",
+  "selection_sha256": {
+    "native_sha256": "648f335c2c4525166c25bacc8df27f67ac171398631c789edffba695626b93a9",
+    "a_sha256": "7af198fd855057bb1d422e064111c285e21faaa7cbdcedaba413d6c5c1d0a830",
+    "c_approval_sha256": "37ee70e47816ac0f792ee1391a6070b9157a2c2c2e69a5c250dcafae948c0515"
+  },
+  "documents": 24,
+  "targets_per_condition": 3048,
+  "arm_order": [
+    "l00-l18-l35-private256",
+    "l00-l18-l35-private256-2502",
+    "l00-l18-l35-private256-2503",
+    "l00-l18-l35-shared256",
+    "l00-l18-l35-shared256-2502",
+    "l00-l18-l35-shared256-2503",
+    "l00-shared256",
+    "l18-shared256",
+    "l35-guarded",
+    "l35-q4-func",
+    "l35-q5",
+    "l35-shared256",
+    "native",
+    "a-adaptive-26",
+    "a-adaptive-27",
+    "a-adaptive-28",
+    "a-planned-26",
+    "a-planned-27",
+    "a-planned-28",
+    "a-replay-26",
+    "a-replay-27",
+    "a-replay-28"
+  ],
+  "runs": {
+    "l00-l18-l35-private256": {
+      "nll_sum": 7904.689400672913,
+      "tokens": 3048,
+      "ppl": 13.375197169810754,
+      "modeled_file_bytes": 12905173629,
+      "replaced_native_bytes": 905969664,
+      "patch_file_bytes": 231465701
+    },
+    "l00-l18-l35-private256-2502": {
+      "nll_sum": 7881.585893630981,
+      "tokens": 3048,
+      "ppl": 13.274197901629584,
+      "modeled_file_bytes": 12905173885,
+      "replaced_native_bytes": 905969664,
+      "patch_file_bytes": 231465957
+    },
+    "l00-l18-l35-private256-2503": {
+      "nll_sum": 7890.549624443054,
+      "tokens": 3048,
+      "ppl": 13.313292871855628,
+      "modeled_file_bytes": 12905173309,
+      "replaced_native_bytes": 905969664,
+      "patch_file_bytes": 231465381
+    },
+    "l00-l18-l35-shared256": {
+      "nll_sum": 7883.412398338318,
+      "tokens": 3048,
+      "ppl": 13.282154808089965,
+      "modeled_file_bytes": 12905186539,
+      "replaced_native_bytes": 905969664,
+      "patch_file_bytes": 231478611
+    },
+    "l00-l18-l35-shared256-2502": {
+      "nll_sum": 7891.118185997009,
+      "tokens": 3048,
+      "ppl": 13.315776511131363,
+      "modeled_file_bytes": 12905186539,
+      "replaced_native_bytes": 905969664,
+      "patch_file_bytes": 231478611
+    },
+    "l00-l18-l35-shared256-2503": {
+      "nll_sum": 7894.530007362366,
+      "tokens": 3048,
+      "ppl": 13.330690056809695,
+      "modeled_file_bytes": 12905186539,
+      "replaced_native_bytes": 905969664,
+      "patch_file_bytes": 231478611
+    },
+    "l00-shared256": {
+      "nll_sum": 7887.834601402283,
+      "tokens": 3048,
+      "ppl": 13.301439261916439,
+      "modeled_file_bytes": 13354847241,
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 77159537
+    },
+    "l18-shared256": {
+      "nll_sum": 7881.250599861145,
+      "tokens": 3048,
+      "ppl": 13.272737760204608,
+      "modeled_file_bytes": 13354847241,
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 77159537
+    },
+    "l35-guarded": {
+      "nll_sum": 7877.173286437988,
+      "tokens": 3048,
+      "ppl": 13.254994672375842,
+      "modeled_file_bytes": 13360119267,
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 82431563
+    },
+    "l35-q4-func": {
+      "nll_sum": 7872.933395385742,
+      "tokens": 3048,
+      "ppl": 13.236569257881722,
+      "modeled_file_bytes": 13362942927,
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 85255223
+    },
+    "l35-q5": {
+      "nll_sum": 7873.832173347473,
+      "tokens": 3048,
+      "ppl": 13.240472962256208,
+      "modeled_file_bytes": 13381812081,
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 104124377
+    },
+    "l35-shared256": {
+      "nll_sum": 7875.818492889404,
+      "tokens": 3048,
+      "ppl": 13.249104321041173,
+      "modeled_file_bytes": 13354847241,
+      "replaced_native_bytes": 301989888,
+      "patch_file_bytes": 77159537
+    },
+    "native": {
+      "nll_sum": 7874.060754776001,
+      "tokens": 3048,
+      "ppl": 13.24146595428785,
+      "modeled_file_bytes": 13579677592,
+      "replaced_native_bytes": 0,
+      "patch_file_bytes": 0
+    },
+    "a-adaptive-26": {
+      "nll_sum": 7872.888806343079,
+      "tokens": 3048,
+      "ppl": 13.236375622174918,
+      "modeled_file_bytes": 13575750301,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791301
+    },
+    "a-adaptive-27": {
+      "nll_sum": 7870.812514305115,
+      "tokens": 3048,
+      "ppl": 13.227362097601823,
+      "modeled_file_bytes": 13575750301,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791301
+    },
+    "a-adaptive-28": {
+      "nll_sum": 7866.566345214844,
+      "tokens": 3048,
+      "ppl": 13.208947887600903,
+      "modeled_file_bytes": 13575750301,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791301
+    },
+    "a-planned-26": {
+      "nll_sum": 7872.582840919495,
+      "tokens": 3048,
+      "ppl": 13.23504699028094,
+      "modeled_file_bytes": 13575750291,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791291
+    },
+    "a-planned-27": {
+      "nll_sum": 7868.034684181213,
+      "tokens": 3048,
+      "ppl": 13.215312679382013,
+      "modeled_file_bytes": 13575750291,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791291
+    },
+    "a-planned-28": {
+      "nll_sum": 7881.649538040161,
+      "tokens": 3048,
+      "ppl": 13.274475079222482,
+      "modeled_file_bytes": 13575750291,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791291
+    },
+    "a-replay-26": {
+      "nll_sum": 7880.852149009705,
+      "tokens": 3048,
+      "ppl": 13.271002790387064,
+      "modeled_file_bytes": 13575750281,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791281
+    },
+    "a-replay-27": {
+      "nll_sum": 7877.043263435364,
+      "tokens": 3048,
+      "ppl": 13.254429246704044,
+      "modeled_file_bytes": 13575750281,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791281
+    },
+    "a-replay-28": {
+      "nll_sum": 7871.570734024048,
+      "tokens": 3048,
+      "ppl": 13.230652942192302,
+      "modeled_file_bytes": 13575750281,
+      "replaced_native_bytes": 4718592,
+      "patch_file_bytes": 791281
+    }
+  },
+  "families": {
+    "native": {
+      "primary_contrast": "shared-private",
+      "contrasts": {
+        "shared-private": {
+          "delta_nll": -0.000849117131370885,
+          "ci95_documents": [
+            -0.004907305889346573,
+            0.0032745464163085186
+          ],
+          "delta_ppl_percent": -0.08487567334333965,
+          "ci95_ppl_percent": [
+            -0.48952847356655854,
+            0.32799136001900736
+          ],
+          "paired_seed_delta_nll": {
+            "2501": -0.0069806438105625744,
+            "2502": 0.003127392508539315,
+            "2503": 0.001305899907910605
+          },
+          "seed_stdev": 0.005387594397016714,
+          "disagreement_p": 0.6990300969903009,
+          "documents": 24,
+          "tokens": 3048
+        },
+        "shared-native": {
+          "delta_nll": 0.005126676221532146,
+          "ci95_documents": [
+            0.000261568751965086,
+            0.009760418589033792
+          ],
+          "delta_ppl_percent": 0.5139840112126706,
+          "ci95_ppl_percent": [
+            0.026160296405396105,
+            0.9808206825738797
+          ],
+          "paired_seed_delta_nll": {
+            "2501": 0.003068124528319191,
+            "2502": 0.005596270085632645,
+            "2503": 0.006715634050644602
+          },
+          "seed_stdev": 0.0018685476249655146,
+          "disagreement_p": 0.0471952804719528,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 0.47195280471952805
+        },
+        "l00-full-native": {
+          "delta_nll": 0.004518978551929704,
+          "ci95_documents": [
+            -0.0006747693214516627,
+            0.010047427312595638
+          ],
+          "delta_ppl_percent": 0.4529204533367219,
+          "ci95_ppl_percent": [
+            -0.06745417158297187,
+            1.0098072185175755
+          ],
+          "paired_seed_delta_nll": {
+            "2501": 0.004518978551929704
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.1166883311668833,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "l18-full-native": {
+          "delta_nll": 0.00235887305943046,
+          "ci95_documents": [
+            -0.0019033806217624133,
+            0.006222939553849028
+          ],
+          "delta_ppl_percent": 0.23616573893489012,
+          "ci95_ppl_percent": [
+            -0.19015703415996446,
+            0.6242342268621492
+          ],
+          "paired_seed_delta_nll": {
+            "2501": 0.00235887305943046
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.27847215278472154,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "l35-full-native": {
+          "delta_nll": 0.0005766857327438715,
+          "ci95_documents": [
+            -0.001365824321436444,
+            0.0026614296780483617
+          ],
+          "delta_ppl_percent": 0.05768520479300419,
+          "ci95_ppl_percent": [
+            -0.13648920079050694,
+            0.2664974426015534
+          ],
+          "paired_seed_delta_nll": {
+            "2501": 0.0005766857327438715
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.5812418758124187,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "joint-seed2501-interaction": {
+          "delta_nll": -0.004386412815784845,
+          "ci95_documents": [
+            -0.010095880413305728,
+            0.001264224215129542
+          ],
+          "delta_ppl_percent": -0.4376806557893188,
+          "ci95_ppl_percent": [
+            -1.0045088087439904,
+            0.12650236834295003
+          ],
+          "paired_seed_delta_nll": {
+            "2501": -0.004386412815784845
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.1533846615338466,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "l35-q4-fit-native": {
+          "delta_nll": -0.0003698685663578704,
+          "ci95_documents": [
+            -0.001963363231949293,
+            0.0012117677473333563
+          ],
+          "delta_ppl_percent": -0.036980017341207407,
+          "ci95_ppl_percent": [
+            -0.19614370951339613,
+            0.12125022345160937
+          ],
+          "paired_seed_delta_nll": {
+            "2501": -0.0003698685663578704
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.6656334366563343,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "l35-q5-native": {
+          "delta_nll": -7.499390699732022e-05,
+          "ci95_documents": [
+            -0.0012260928867370124,
+            0.0010184118441083612
+          ],
+          "delta_ppl_percent": -0.007499109502457091,
+          "ci95_ppl_percent": [
+            -0.1225341541957761,
+            0.10189306015384286
+          ],
+          "paired_seed_delta_nll": {
+            "2501": -7.499390699732022e-05
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.9006099390060994,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "l35-rvq-q4": {
+          "delta_nll": 0.0009465542991017419,
+          "ci95_documents": [
+            -0.0014117743399512423,
+            0.0033883716803523186
+          ],
+          "delta_ppl_percent": 0.0947002423002364,
+          "ci95_ppl_percent": [
+            -0.14107782553618,
+            0.339411870085502
+          ],
+          "paired_seed_delta_nll": {
+            "2501": 0.0009465542991017419
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.44935506449355067,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "l35-rvq-q5": {
+          "delta_nll": 0.0006516796397411917,
+          "ci95_documents": [
+            -0.0011575882203309867,
+            0.002484685479812422
+          ],
+          "delta_ppl_percent": 0.06518920290517091,
+          "ci95_ppl_percent": [
+            -0.1156918473542321,
+            0.24877748689694548
+          ],
+          "paired_seed_delta_nll": {
+            "2501": 0.0006516796397411917
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.4901509849015098,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "l35-guard-native": {
+          "delta_nll": 0.001021171805113945,
+          "ci95_documents": [
+            -0.00036530638617167637,
+            0.00240366853128268
+          ],
+          "delta_ppl_percent": 0.10216933785653166,
+          "ci95_ppl_percent": [
+            -0.03652396699179926,
+            0.2406559658459888
+          ],
+          "paired_seed_delta_nll": {
+            "2501": 0.001021171805113945
+          },
+          "seed_stdev": null,
+          "disagreement_p": 0.16318368163183683,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        }
+      }
+    },
+    "a": {
+      "primary_contrast": "adaptive-replay",
+      "contrasts": {
+        "adaptive-replay": {
+          "delta_nll": -0.002099571369868668,
+          "ci95_documents": [
+            -0.004777801839906921,
+            0.0007188802003234701
+          ],
+          "delta_ppl_percent": -0.20973688116458092,
+          "ci95_ppl_percent": [
+            -0.4766406300462862,
+            0.07191386566240074
+          ],
+          "paired_seed_delta_nll": {
+            "26": -0.0026126452318326696,
+            "27": -0.0020442090322339316,
+            "28": -0.0016418598455394033
+          },
+          "seed_stdev": 0.0004877548645389695,
+          "disagreement_p": 0.15498450154984503,
+          "documents": 24,
+          "tokens": 3048
+        },
+        "adaptive-planned": {
+          "delta_nll": -0.00131227004350744,
+          "ci95_documents": [
+            -0.0030844086424259374,
+            0.0005345912951705546
+          ],
+          "delta_ppl_percent": -0.13114093936833893,
+          "ci95_ppl_percent": [
+            -0.30796567409467057,
+            0.05347342145636772
+          ],
+          "paired_seed_delta_nll": {
+            "26": 0.00010038235681889251,
+            "27": 0.0009113615892064853,
+            "28": -0.004948554076547698
+          },
+          "seed_stdev": 0.003175113069726594,
+          "disagreement_p": 0.18538146185381463,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 0.9269073092690732
+        },
+        "replay-planned": {
+          "delta_nll": 0.0007873013263612283,
+          "ci95_documents": [
+            -0.0027136585739549585,
+            0.004031000383465517
+          ],
+          "delta_ppl_percent": 0.07876113294004035,
+          "ci95_ppl_percent": [
+            -0.27099799308064776,
+            0.40391357931180905
+          ],
+          "paired_seed_delta_nll": {
+            "26": 0.002713027588651562,
+            "27": 0.0029555706214404167,
+            "28": -0.0033066942310082943
+          },
+          "seed_stdev": 0.003547577553558152,
+          "disagreement_p": 0.6661333866613338,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "adaptive-native": {
+          "delta_nll": -0.0013029963325640662,
+          "ci95_documents": [
+            -0.0044976477026417916,
+            0.0019627863757983696
+          ],
+          "delta_ppl_percent": -0.13021478014270627,
+          "ci95_ppl_percent": [
+            -0.44875484318737746,
+            0.1964713901877888
+          ],
+          "paired_seed_delta_nll": {
+            "26": -0.00038449751736298007,
+            "27": -0.001065695692547976,
+            "28": -0.0024587957877812423
+          },
+          "seed_stdev": 0.0010573135882883011,
+          "disagreement_p": 0.45835416458354167,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "replay-native": {
+          "delta_nll": 0.000796575037304602,
+          "ci95_documents": [
+            -0.0026460555386146954,
+            0.004746647227363219
+          ],
+          "delta_ppl_percent": 0.07968923874584401,
+          "ci95_ppl_percent": [
+            -0.2642557819391235,
+            0.47579304026675007
+          ],
+          "paired_seed_delta_nll": {
+            "26": 0.0022281477144696893,
+            "27": 0.0009785133396859557,
+            "28": -0.0008169359422418389
+          },
+          "seed_stdev": 0.0015306729822199025,
+          "disagreement_p": 0.6934306569343066,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        },
+        "planned-native": {
+          "delta_nll": 9.273710943373844e-06,
+          "ci95_documents": [
+            -0.003758845888306359,
+            0.003927544867481355
+          ],
+          "delta_ppl_percent": 0.0009273753944364101,
+          "ci95_ppl_percent": [
+            -0.3751790270195806,
+            0.39352677792084495
+          ],
+          "paired_seed_delta_nll": {
+            "26": -0.0004848798741818726,
+            "27": -0.0019770572817544613,
+            "28": 0.0024897582887664555
+          },
+          "seed_stdev": 0.0022740385132031353,
+          "disagreement_p": 0.9972002799720028,
+          "documents": 24,
+          "tokens": 3048,
+          "holm_p": 1.0
+        }
+      }
+    }
+  },
+  "timing": {
+    "elapsed_seconds": 13406.84577168501,
+    "head_seconds": 2721.758948183997,
+    "peak_rss_kib": 1054960,
+    "head_executions": 22,
+    "physical_layer_executions": 616
+  }
+}

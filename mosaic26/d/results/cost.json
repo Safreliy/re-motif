@@ -1,0 +1,716 @@
+{
+  "cpu_package_count": 69,
+  "cpu_wall_seconds": 3313.712643569037,
+  "cpu_fit_seconds_where_separated": 3020.8680605370464,
+  "gpu_worker_wall_seconds": 2845.9509999999427,
+  "restore_wall_seconds_in_gpu_workers": 806.0,
+  "gpu_forward_wall_seconds_in_workers": 1176.6050000012037,
+  "cpu": [
+    {
+      "candidate": "L00-16-late-2501",
+      "elapsed_seconds": 8.316869529997348,
+      "fit_seconds": 6.834845336001308
+    },
+    {
+      "candidate": "L00-16-private-2501",
+      "elapsed_seconds": 11.984910563005542,
+      "fit_seconds": 10.781999131002522
+    },
+    {
+      "candidate": "L00-16-q4-fit-2501",
+      "elapsed_seconds": 2.6844004140002653,
+      "fit_seconds": 1.1607177480036626
+    },
+    {
+      "candidate": "L00-16-q4-func-2501",
+      "elapsed_seconds": 4.097074924000481,
+      "fit_seconds": 3.8473892729962245
+    },
+    {
+      "candidate": "L00-16-q4rvq-2501",
+      "elapsed_seconds": 2.918801372994494,
+      "fit_seconds": 1.749751359995571
+    },
+    {
+      "candidate": "L00-16-q4rvq-private-2501",
+      "elapsed_seconds": 10.332062342997233,
+      "fit_seconds": 9.053359635996458
+    },
+    {
+      "candidate": "L00-16-q5-2501",
+      "elapsed_seconds": 2.0519877530023223,
+      "fit_seconds": 0.7811068080045516
+    },
+    {
+      "candidate": "L00-16-shared-2501",
+      "elapsed_seconds": 7.419189140993694,
+      "fit_seconds": 6.308694645995274
+    },
+    {
+      "candidate": "L00-16-shared-id-2501",
+      "elapsed_seconds": 6.062575588999607,
+      "fit_seconds": 5.1460248899966246
+    },
+    {
+      "candidate": "L00-256-private-2501",
+      "elapsed_seconds": 170.21780873500393,
+      "fit_seconds": 164.0181809620044
+    },
+    {
+      "candidate": "L00-256-private-2502",
+      "elapsed_seconds": 173.48984932799794,
+      "fit_seconds": 170.44693287200062
+    },
+    {
+      "candidate": "L00-256-private-2503",
+      "elapsed_seconds": 189.14074747200357,
+      "fit_seconds": 185.5976591350045
+    },
+    {
+      "candidate": "L00-256-q4-func-2501",
+      "elapsed_seconds": 47.482761573999596,
+      "fit_seconds": 45.20707889100595
+    },
+    {
+      "candidate": "L00-256-q4rvq-2501",
+      "elapsed_seconds": 26.435372646999895,
+      "fit_seconds": 23.253540858000633
+    },
+    {
+      "candidate": "L00-256-q4rvq-private-2501",
+      "elapsed_seconds": 83.03571865399863,
+      "fit_seconds": 79.22475609799585
+    },
+    {
+      "candidate": "L00-256-q5-2501",
+      "elapsed_seconds": 12.819842353004788,
+      "fit_seconds": 9.852690660001826
+    },
+    {
+      "candidate": "L00-256-shared-2501",
+      "elapsed_seconds": 73.77688177199889,
+      "fit_seconds": 71.10571762000473
+    },
+    {
+      "candidate": "L00-256-shared-2502",
+      "elapsed_seconds": 50.55979694399866,
+      "fit_seconds": 47.44128572799673
+    },
+    {
+      "candidate": "L00-256-shared-2503",
+      "elapsed_seconds": 68.80037849399378,
+      "fit_seconds": 65.08818561999942
+    },
+    {
+      "candidate": "L00-4-late-2501",
+      "elapsed_seconds": 2.4597535479988437,
+      "fit_seconds": 1.7371019959973637
+    },
+    {
+      "candidate": "L00-4-private-2501",
+      "elapsed_seconds": 7.551079575998301,
+      "fit_seconds": 6.421740644000238
+    },
+    {
+      "candidate": "L00-4-q4-fit-2501",
+      "elapsed_seconds": 1.3512771239984431,
+      "fit_seconds": 0.477118248003535
+    },
+    {
+      "candidate": "L00-4-q4-func-2501",
+      "elapsed_seconds": 2.9590017480004462,
+      "fit_seconds": 2.741026841002167
+    },
+    {
+      "candidate": "L00-4-q4rvq-2501",
+      "elapsed_seconds": 2.5985336099984124,
+      "fit_seconds": 1.641338966001058
+    },
+    {
+      "candidate": "L00-4-q4rvq-private-2501",
+      "elapsed_seconds": 2.5922236629994586,
+      "fit_seconds": 1.5706067249993794
+    },
+    {
+      "candidate": "L00-4-q5-2501",
+      "elapsed_seconds": 1.8250605670036748,
+      "fit_seconds": 0.5799357960058842
+    },
+    {
+      "candidate": "L00-4-shared-2501",
+      "elapsed_seconds": 5.132950906001497,
+      "fit_seconds": 2.1634932670058333
+    },
+    {
+      "candidate": "L00-64-private-2501",
+      "elapsed_seconds": 49.383215050002036,
+      "fit_seconds": 47.83679342800315
+    },
+    {
+      "candidate": "L00-64-private-2502",
+      "elapsed_seconds": 44.10932068600232,
+      "fit_seconds": 42.72215335499641
+    },
+    {
+      "candidate": "L00-64-private-2503",
+      "elapsed_seconds": 47.2706201980036,
+      "fit_seconds": 45.52652802800003
+    },
+    {
+      "candidate": "L00-64-q4-func-2501",
+      "elapsed_seconds": 8.170412938001391,
+      "fit_seconds": 7.592005698999856
+    },
+    {
+      "candidate": "L00-64-q4rvq-2501",
+      "elapsed_seconds": 12.59424334600044,
+      "fit_seconds": 10.375784572999692
+    },
+    {
+      "candidate": "L00-64-q4rvq-private-2501",
+      "elapsed_seconds": 27.841522802998952,
+      "fit_seconds": 26.270657656998083
+    },
+    {
+      "candidate": "L00-64-shared-2501",
+      "elapsed_seconds": 20.478243623998424,
+      "fit_seconds": 18.435509228998853
+    },
+    {
+      "candidate": "L00-64-shared-2502",
+      "elapsed_seconds": 26.03907454,
+      "fit_seconds": 24.346800605999306
+    },
+    {
+      "candidate": "L00-64-shared-2503",
+      "elapsed_seconds": 20.931728349001787,
+      "fit_seconds": 19.652690081005858
+    },
+    {
+      "candidate": "L18-16-q4rvq-2501",
+      "elapsed_seconds": 2.4082898020060384,
+      "fit_seconds": 1.601201913006662
+    },
+    {
+      "candidate": "L18-16-shared-2501",
+      "elapsed_seconds": 4.948281445002067,
+      "fit_seconds": 4.060226604000491
+    },
+    {
+      "candidate": "L18-256-private-2501",
+      "elapsed_seconds": 180.93252471899905,
+      "fit_seconds": 176.83884471799684
+    },
+    {
+      "candidate": "L18-256-private-2502",
+      "elapsed_seconds": 205.71174476899614,
+      "fit_seconds": 201.86987706000218
+    },
+    {
+      "candidate": "L18-256-private-2503",
+      "elapsed_seconds": 125.48946715099737,
+      "fit_seconds": 122.77919155800191
+    },
+    {
+      "candidate": "L18-256-q4-func-2501",
+      "elapsed_seconds": 49.81136149200029,
+      "fit_seconds": 46.327796452002076
+    },
+    {
+      "candidate": "L18-256-q4rvq-2501",
+      "elapsed_seconds": 26.16721888200118,
+      "fit_seconds": 22.745977368998865
+    },
+    {
+      "candidate": "L18-256-q4rvq-private-2501",
+      "elapsed_seconds": 82.19951720400422,
+      "fit_seconds": 78.20473473399761
+    },
+    {
+      "candidate": "L18-256-q5-2501",
+      "elapsed_seconds": 13.950321568998334,
+      "fit_seconds": 10.115186625997012
+    },
+    {
+      "candidate": "L18-256-shared-2501",
+      "elapsed_seconds": 68.93232692500169,
+      "fit_seconds": 59.615266426000744
+    },
+    {
+      "candidate": "L18-256-shared-2502",
+      "elapsed_seconds": 49.984550905996,
+      "fit_seconds": 47.021604948997265
+    },
+    {
+      "candidate": "L18-256-shared-2503",
+      "elapsed_seconds": 50.99816908399953,
+      "fit_seconds": 48.34548240000004
+    },
+    {
+      "candidate": "L35-16-q4rvq-2501",
+      "elapsed_seconds": 2.875504069001181,
+      "fit_seconds": 2.030642068995803
+    },
+    {
+      "candidate": "L35-16-shared-2501",
+      "elapsed_seconds": 5.81530654400558,
+      "fit_seconds": 5.009535584002151
+    },
+    {
+      "candidate": "L35-256-guarded-2501",
+      "elapsed_seconds": 74.00813652600482,
+      "fit_seconds": 69.73044929500611
+    },
+    {
+      "candidate": "L35-256-private-2501",
+      "elapsed_seconds": 155.8854858220002,
+      "fit_seconds": 153.04619456199725
+    },
+    {
+      "candidate": "L35-256-private-2502",
+      "elapsed_seconds": 139.30006255400076,
+      "fit_seconds": 134.3033681090019
+    },
+    {
+      "candidate": "L35-256-private-2503",
+      "elapsed_seconds": 131.3584746609995,
+      "fit_seconds": 127.64404254699912
+    },
+    {
+      "candidate": "L35-256-q4-func-2501",
+      "elapsed_seconds": 29.55076343700057,
+      "fit_seconds": 27.03594384399912
+    },
+    {
+      "candidate": "L35-256-q4rvq-2501",
+      "elapsed_seconds": 30.89182388700283,
+      "fit_seconds": 27.73139430700394
+    },
+    {
+      "candidate": "L35-256-q4rvq-2502",
+      "elapsed_seconds": 24.261278340003628,
+      "fit_seconds": 21.465669791003165
+    },
+    {
+      "candidate": "L35-256-q4rvq-2503",
+      "elapsed_seconds": 63.90332042400405,
+      "fit_seconds": 56.640831828000955
+    },
+    {
+      "candidate": "L35-256-q4rvq-private-2501",
+      "elapsed_seconds": 81.31494396299968,
+      "fit_seconds": 77.35465830100293
+    },
+    {
+      "candidate": "L35-256-q4rvq-private-2502",
+      "elapsed_seconds": 69.22488170699944,
+      "fit_seconds": 66.20400793999579
+    },
+    {
+      "candidate": "L35-256-q4rvq-private-2503",
+      "elapsed_seconds": 85.97167142400576,
+      "fit_seconds": 83.0493448910056
+    },
+    {
+      "candidate": "L35-256-q5-2501",
+      "elapsed_seconds": 9.337800499000878,
+      "fit_seconds": 6.76235205699777
+    },
+    {
+      "candidate": "L35-256-shared-2501",
+      "elapsed_seconds": 88.85905751900282,
+      "fit_seconds": 84.75729477600544
+    },
+    {
+      "candidate": "L35-256-shared-2502",
+      "elapsed_seconds": 51.471100613998715,
+      "fit_seconds": 48.896219128000666
+    },
+    {
+      "candidate": "L35-256-shared-2503",
+      "elapsed_seconds": 44.957041848996596,
+      "fit_seconds": 42.689518288003455
+    },
+    {
+      "candidate": "cross-16-16-2501",
+      "elapsed_seconds": 13.469372883002507,
+      "fit_seconds": null
+    },
+    {
+      "candidate": "cross-16-48-2501",
+      "elapsed_seconds": 13.87869415100431,
+      "fit_seconds": null
+    },
+    {
+      "candidate": "cross-q4-16-48-2501",
+      "elapsed_seconds": 6.221614002999559,
+      "fit_seconds": null
+    },
+    {
+      "candidate": "cross-q4-256-48-2501",
+      "elapsed_seconds": 94.70724286600307,
+      "fit_seconds": null
+    }
+  ],
+  "gpu": {
+    "a-dev-reference-gpu": {
+      "status": "passed",
+      "worker_seconds": 18.56199999997625,
+      "device_restore_seconds": 0.0,
+      "scores": {},
+      "diagnostics": {}
+    },
+    "cal-a-gpu": {
+      "status": "passed",
+      "worker_seconds": 317.375,
+      "device_restore_seconds": 0.0,
+      "scores": {
+        "a-adaptive-26": {
+          "tokens": 3048,
+          "elapsed_seconds": 28.45300000003772,
+          "forward_seconds": 16.323999999964144
+        },
+        "a-adaptive-27": {
+          "tokens": 3048,
+          "elapsed_seconds": 28.59299999999348,
+          "forward_seconds": 16.445999999996275
+        },
+        "a-adaptive-28": {
+          "tokens": 3048,
+          "elapsed_seconds": 28.375,
+          "forward_seconds": 16.230999999854248
+        },
+        "a-planned-26": {
+          "tokens": 3048,
+          "elapsed_seconds": 28.18699999997625,
+          "forward_seconds": 16.0920000000624
+        },
+        "a-planned-27": {
+          "tokens": 3048,
+          "elapsed_seconds": 29.18800000002375,
+          "forward_seconds": 17.143000000098255
+        },
+        "a-planned-28": {
+          "tokens": 3048,
+          "elapsed_seconds": 29.03100000001723,
+          "forward_seconds": 16.9849999997532
+        },
+        "a-replay-26": {
+          "tokens": 3048,
+          "elapsed_seconds": 27.89000000001397,
+          "forward_seconds": 15.847000000008848
+        },
+        "a-replay-27": {
+          "tokens": 3048,
+          "elapsed_seconds": 25.51500000001397,
+          "forward_seconds": 13.64100000000326
+        },
+        "a-replay-28": {
+          "tokens": 3048,
+          "elapsed_seconds": 26.59399999998277,
+          "forward_seconds": 14.782999999937601
+        },
+        "native": {
+          "tokens": 3048,
+          "elapsed_seconds": 30.96899999998277,
+          "forward_seconds": 18.780999999842606
+        }
+      },
+      "diagnostics": {}
+    },
+    "cal-joint2502-gpu": {
+      "status": "passed",
+      "worker_seconds": 371.43799999996554,
+      "device_restore_seconds": 209.73600000009174,
+      "scores": {
+        "l00-l18-l35-private256-2502": {
+          "tokens": 3048,
+          "elapsed_seconds": 72.57800000003772,
+          "forward_seconds": 60.747999999905005
+        },
+        "l00-l18-l35-shared256-2502": {
+          "tokens": 3048,
+          "elapsed_seconds": 49.56199999997625,
+          "forward_seconds": 37.81300000002375
+        },
+        "native": {
+          "tokens": 3048,
+          "elapsed_seconds": 27.18800000002375,
+          "forward_seconds": 15.296999999845866
+        }
+      },
+      "diagnostics": {}
+    },
+    "cal-joint2503-gpu": {
+      "status": "passed",
+      "worker_seconds": 374.8279999999795,
+      "device_restore_seconds": 214.31199999997625,
+      "scores": {
+        "l00-l18-l35-private256-2503": {
+          "tokens": 3048,
+          "elapsed_seconds": 71.40700000000652,
+          "forward_seconds": 59.65000000002328
+        },
+        "l00-l18-l35-shared256-2503": {
+          "tokens": 3048,
+          "elapsed_seconds": 50.26499999995576,
+          "forward_seconds": 38.65900000015972
+        },
+        "native": {
+          "tokens": 3048,
+          "elapsed_seconds": 26.625,
+          "forward_seconds": 14.798999999940861
+        }
+      },
+      "diagnostics": {}
+    },
+    "cal-l35-controls-gpu": {
+      "status": "passed",
+      "worker_seconds": 324.78100000001723,
+      "device_restore_seconds": 63.06199999997625,
+      "scores": {
+        "l35-guarded": {
+          "tokens": 3048,
+          "elapsed_seconds": 33.48399999999674,
+          "forward_seconds": 21.794000000169035
+        },
+        "l35-q4-func": {
+          "tokens": 3048,
+          "elapsed_seconds": 37.18700000003446,
+          "forward_seconds": 25.5910000000149
+        },
+        "l35-q4rvq-private": {
+          "tokens": 3048,
+          "elapsed_seconds": 52.45299999997951,
+          "forward_seconds": 40.684999999939464
+        },
+        "l35-q4rvq": {
+          "tokens": 3048,
+          "elapsed_seconds": 49.51600000000326,
+          "forward_seconds": 37.825999999942724
+        },
+        "l35-q5": {
+          "tokens": 3048,
+          "elapsed_seconds": 39.78099999995902,
+          "forward_seconds": 28.051000000268687
+        },
+        "native": {
+          "tokens": 3048,
+          "elapsed_seconds": 26.67199999996228,
+          "forward_seconds": 14.878000000084285
+        }
+      },
+      "diagnostics": {}
+    },
+    "cal-l35-seeds-gpu": {
+      "status": "passed",
+      "worker_seconds": 295.64100000000326,
+      "device_restore_seconds": 51.96899999998277,
+      "scores": {
+        "l35-q4rvq-2502": {
+          "tokens": 3048,
+          "elapsed_seconds": 49.39100000000326,
+          "forward_seconds": 37.703000000095926
+        },
+        "l35-q4rvq-2503": {
+          "tokens": 3048,
+          "elapsed_seconds": 48.95300000003772,
+          "forward_seconds": 37.23700000002282
+        },
+        "l35-q4rvq-private-2502": {
+          "tokens": 3048,
+          "elapsed_seconds": 49.79699999996228,
+          "forward_seconds": 38.08000000019092
+        },
+        "l35-q4rvq-private-2503": {
+          "tokens": 3048,
+          "elapsed_seconds": 49.25,
+          "forward_seconds": 37.469000000099186
+        },
+        "native": {
+          "tokens": 3048,
+          "elapsed_seconds": 27.18699999997625,
+          "forward_seconds": 15.298000000184402
+        }
+      },
+      "diagnostics": {}
+    },
+    "cal-native-wire-gpu": {
+      "status": "passed",
+      "worker_seconds": 355.7970000000205,
+      "device_restore_seconds": 116.09400000004098,
+      "scores": {
+        "l00-l18-l35-shared256": {
+          "tokens": 3048,
+          "elapsed_seconds": 49.79700000002049,
+          "forward_seconds": 38.04699999978766
+        },
+        "l00-shared256": {
+          "tokens": 3048,
+          "elapsed_seconds": 40.03200000000652,
+          "forward_seconds": 27.839999999967404
+        },
+        "l00-shared64": {
+          "tokens": 3048,
+          "elapsed_seconds": 29.594000000040978,
+          "forward_seconds": 17.68800000025658
+        },
+        "l18-shared256": {
+          "tokens": 3048,
+          "elapsed_seconds": 35.92199999996228,
+          "forward_seconds": 24.151000000012573
+        },
+        "l35-shared256": {
+          "tokens": 3048,
+          "elapsed_seconds": 33.59399999998277,
+          "forward_seconds": 21.90700000000652
+        },
+        "native": {
+          "tokens": 3048,
+          "elapsed_seconds": 27.89000000001397,
+          "forward_seconds": 16.029000000155065
+        }
+      },
+      "diagnostics": {}
+    },
+    "cal-private-gpu": {
+      "status": "passed",
+      "worker_seconds": 585.015000000014,
+      "device_restore_seconds": 150.826999999932,
+      "scores": {
+        "l00-l18-l35-private256": {
+          "tokens": 3048,
+          "elapsed_seconds": 77.29700000002049,
+          "forward_seconds": 65.54799999983516
+        },
+        "l00-private256": {
+          "tokens": 3048,
+          "elapsed_seconds": 47.51600000000326,
+          "forward_seconds": 35.683999999950174
+        },
+        "l00-private64-2502": {
+          "tokens": 3048,
+          "elapsed_seconds": 34.25,
+          "forward_seconds": 22.267000000050757
+        },
+        "l00-private64-2503": {
+          "tokens": 3048,
+          "elapsed_seconds": 34.85999999998603,
+          "forward_seconds": 22.84300000022631
+        },
+        "l00-private64": {
+          "tokens": 3048,
+          "elapsed_seconds": 32.95300000003772,
+          "forward_seconds": 20.79999999993015
+        },
+        "l00-shared64-2502": {
+          "tokens": 3048,
+          "elapsed_seconds": 30.43800000002375,
+          "forward_seconds": 18.51500000001397
+        },
+        "l00-shared64-2503": {
+          "tokens": 3048,
+          "elapsed_seconds": 28.65600000001723,
+          "forward_seconds": 16.81000000005588
+        },
+        "l18-private256": {
+          "tokens": 3048,
+          "elapsed_seconds": 42.125,
+          "forward_seconds": 30.252000000094995
+        },
+        "l35-private256": {
+          "tokens": 3048,
+          "elapsed_seconds": 41.5,
+          "forward_seconds": 29.727999999711756
+        },
+        "native": {
+          "tokens": 3048,
+          "elapsed_seconds": 27.21899999998277,
+          "forward_seconds": 15.28100000025006
+        }
+      },
+      "diagnostics": {}
+    },
+    "canonical-windows-gpu": {
+      "status": "passed",
+      "worker_seconds": 5.670999999972992,
+      "device_restore_seconds": 0.0,
+      "scores": {},
+      "diagnostics": {}
+    },
+    "dev-gpu": {
+      "status": "passed",
+      "worker_seconds": 107.92200000002049,
+      "device_restore_seconds": 0.0,
+      "scores": {
+        "l00-private4": {
+          "tokens": 380,
+          "elapsed_seconds": 14.453000000037719,
+          "forward_seconds": 2.6579999998793937
+        },
+        "l00-q4-fit4": {
+          "tokens": 380,
+          "elapsed_seconds": 14.76600000000326,
+          "forward_seconds": 3.061000000045169
+        },
+        "l00-shared16": {
+          "tokens": 380,
+          "elapsed_seconds": 14.73399999999674,
+          "forward_seconds": 2.967999999935273
+        },
+        "l00-shared4-eager": {
+          "tokens": 380,
+          "elapsed_seconds": 14.85999999998603,
+          "forward_seconds": 2.997000000323169
+        },
+        "l00-shared4": {
+          "tokens": 380,
+          "elapsed_seconds": 14.688000000023749,
+          "forward_seconds": 2.877000000094995
+        },
+        "native": {
+          "tokens": 380,
+          "elapsed_seconds": 14.313000000023749,
+          "forward_seconds": 2.5960000000777654
+        }
+      },
+      "diagnostics": {}
+    },
+    "dev-roundoff-gpu": {
+      "status": "passed",
+      "worker_seconds": 31.26500000001397,
+      "device_restore_seconds": 0.0,
+      "scores": {},
+      "diagnostics": {
+        "roundoff": {
+          "status": "complete",
+          "layers": 36,
+          "documents": 4
+        }
+      }
+    },
+    "joint-profile-gpu": {
+      "status": "passed",
+      "worker_seconds": 57.65599999995902,
+      "device_restore_seconds": 0.0,
+      "scores": {
+        "joint-eager": {
+          "tokens": 380,
+          "elapsed_seconds": 14.76600000000326,
+          "forward_seconds": 3.3589999999967404
+        },
+        "joint-tiled": {
+          "tokens": 380,
+          "elapsed_seconds": 17.78200000000652,
+          "forward_seconds": 6.266000000061467
+        },
+        "native": {
+          "tokens": 380,
+          "elapsed_seconds": 14.329000000027008,
+          "forward_seconds": 2.5820000000530854
+        }
+      },
+      "diagnostics": {}
+    }
+  }
+}

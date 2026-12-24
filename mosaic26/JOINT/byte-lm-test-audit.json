@@ -1,0 +1,36 @@
+{
+  "schema": "mosaic26-byte-lm-aggregate-audit-r1",
+  "freeze_sha256": "1e828895079e95e4d34304a19d983021f81957e3739bdfb1152a9bfe13e9aa64",
+  "summary_sha256": "64b1bf9cbf68bb6ca05377bf1b33d1d1648e9ae0d5ceab6bda00b1eb83e7e032",
+  "statistics_sha256": "1bdf94c981ad0169c7168295eaf3a6403195b037c4271740ed39752f01596110",
+  "test_execution": "cpu_fp32",
+  "execution_receipt_sha256": "60a3dedef0391f5e0bd5dc08fc010b55e045406fe6bdaa6625f601015eed8296",
+  "finished_utc": "2026-12-24T06:31:37+00:00",
+  "split_sha_verified_from_summary": false,
+  "weight_intake_sha256": "f3c49d949473c27b8974aa45be27a84c7608c3a7cecc6d4ba124e6171c7293d0",
+  "frozen_test_split_sha256": "970a22e7914817ba7c0dd0773f73b2059f83baff579a17c752683ff2cbd8bf36",
+  "models_verified_by_weight_sha": 41,
+  "documents": 64,
+  "bootstrap_repeats": 10000,
+  "secondary_holm_tests": 13,
+  "direct_tests": 4,
+  "document_intervals": "shape, finiteness, ordering, cohort and bootstrap settings verified on aggregates",
+  "seed_intervals": "recomputed from per-start aggregates",
+  "primary": {
+    "pair": [
+      "abc",
+      "tree"
+    ],
+    "delta_nll": 0.00013317253977749435,
+    "article_ci95": [
+      -0.0009408887302161378,
+      0.0012026393296933786
+    ],
+    "seed_t_ci95": [
+      -0.004029226623171202,
+      0.00429557170272619
+    ],
+    "article_p_two_sided": 0.8055194480551945
+  },
+  "source_commit": "0f2dbc3577287e9ca774e0ff277186129e680c5d"
+}

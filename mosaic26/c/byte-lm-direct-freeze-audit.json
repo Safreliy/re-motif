@@ -1,0 +1,76 @@
+{
+  "fixture_scope": "actual 16k anchor logs with synthetic short runs; synthetic wrong-horizon scorer input",
+  "test_used": false,
+  "implementation_commit": "31feddd",
+  "previous_evaluator_sha256": "7f25f56fd660fbfc9f9b79314d79da9212ff2466ec3c573320c4f5c721e579e7",
+  "new_evaluator_sha256": "5ebee4b0e5a9c12694ce8448b642dd9569508ee54e5c67041bf98e951260bca0",
+  "evaluator_change": "Reject a checkpoint whose step differs from the target_steps of its frozen job before inference. The calibration scoring path is unchanged.",
+  "synthetic_compact_results": {
+    "dense_winner": {
+      "central_scores": 27,
+      "pairs": 2,
+      "new_scores": 2
+    },
+    "mid_winner": {
+      "central_scores": 27,
+      "pairs": 4,
+      "new_scores": 4
+    },
+    "rejected_wrong_lr": true,
+    "rejected_wrong_anchor": true,
+    "rejected_wrong_horizon_through_statistics": true,
+    "rejected_wrong_horizon_before_evaluator_inference": true,
+    "moe_winner": {
+      "central_scores": 27,
+      "pairs": 4,
+      "new_scores": 4
+    },
+    "spec_winner": {
+      "central_scores": 27,
+      "pairs": 4,
+      "new_scores": 4
+    },
+    "tree_winner": {
+      "central_scores": 27,
+      "pairs": 4,
+      "new_scores": 4
+    }
+  },
+  "real_cal4_reference": {
+    "checkpoint_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+    "cal_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+    "evaluator_sha256": "3cabd81f0c47f88308dac0fbb7bd9680c9ed8fd6d85d7093478b7354f479b53d",
+    "targets": 16384
+  },
+  "real_cal4_reference_receipt_sha256": "ce49b8bfc5b44e438139780b759356366e16678c05468e9a39942c5e35b6ff81",
+  "real_new_cal4_replay": {
+    "source": "776f2db:mosaic26/e/metrics/abc25-local-cpu-cal/direct-evaluator-parity.json",
+    "receipt_sha256": "3758da4aa1a8d945e3186f79ca76aac5cafb41f6696b4976dcfdd36f6ec55d59",
+    "run": "ABC25 cal4",
+    "device": "cpu",
+    "precision": "fp32",
+    "threads": 2,
+    "documents": 4,
+    "targets_per_document": 4096,
+    "delta_nll_new_minus_saved": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wall_seconds": 29.588335402004304,
+    "change": "Validate checkpoint step against the frozen run target_steps before test inference. Calibration branch is unchanged."
+  },
+  "real_cal4_software_binding": {
+    "source": "dc5e75f:mosaic26/e/metrics/abc25-local-cpu-cal/direct-evaluator-parity-manifest.json",
+    "manifest_sha256": "b2284e60153c735479937e50d714bccd96c71337598e38de1865ea54b51c02d9",
+    "job_id": "main-abc-25",
+    "checkpoint_step": 16000,
+    "checkpoint_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+    "cal_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+    "saved_cal4_evaluator_sha256": "3cabd81f0c47f88308dac0fbb7bd9680c9ed8fd6d85d7093478b7354f479b53d",
+    "repeated_cal4_evaluator_sha256": "5ebee4b0e5a9c12694ce8448b642dd9569508ee54e5c67041bf98e951260bca0",
+    "previous_frozen_test_evaluator_sha256": "7f25f56fd660fbfc9f9b79314d79da9212ff2466ec3c573320c4f5c721e579e7",
+    "comparison_receipt": "direct-evaluator-parity.json"
+  }
+}

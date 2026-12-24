@@ -1,0 +1,110 @@
+{
+  "0": {
+    "pairs": [
+      {
+        "seed": 2501,
+        "shared_mix_nmse": 0.014124205360298266,
+        "private_mix_nmse": 0.0001595235106681496,
+        "delta_mix_nmse": 0.013964681849630116,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77155255,
+        "shared_wall_s": 73.77688177199889,
+        "private_wall_s": 170.21780873500393
+      },
+      {
+        "seed": 2502,
+        "shared_mix_nmse": 0.005773948251120033,
+        "private_mix_nmse": 0.00017209058134454974,
+        "delta_mix_nmse": 0.005601857669775483,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77155255,
+        "shared_wall_s": 50.55979694399866,
+        "private_wall_s": 173.48984932799794
+      },
+      {
+        "seed": 2503,
+        "shared_mix_nmse": 0.02105222970360338,
+        "private_mix_nmse": 0.00017966981328096984,
+        "delta_mix_nmse": 0.02087255989032241,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77155255,
+        "shared_wall_s": 68.80037849399378,
+        "private_wall_s": 189.14074747200357
+      }
+    ],
+    "mean_delta_mix_nmse": 0.01347969980324267,
+    "sample_sd_delta_mix_nmse": 0.007646894288934745
+  },
+  "18": {
+    "pairs": [
+      {
+        "seed": 2501,
+        "shared_mix_nmse": 0.021941335331417174,
+        "private_mix_nmse": 0.03109462110438857,
+        "delta_mix_nmse": -0.009153285772971396,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77155447,
+        "shared_wall_s": 68.93232692500169,
+        "private_wall_s": 180.93252471899905
+      },
+      {
+        "seed": 2502,
+        "shared_mix_nmse": 0.02185081902711608,
+        "private_mix_nmse": 0.03158458541396407,
+        "delta_mix_nmse": -0.009733766386847989,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77155575,
+        "shared_wall_s": 49.984550905996,
+        "private_wall_s": 205.71174476899614
+      },
+      {
+        "seed": 2503,
+        "shared_mix_nmse": 0.021837839343325137,
+        "private_mix_nmse": 0.03158775168203625,
+        "delta_mix_nmse": -0.009749912338711114,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77155127,
+        "shared_wall_s": 50.99816908399953,
+        "private_wall_s": 125.48946715099737
+      }
+    ],
+    "mean_delta_mix_nmse": -0.0095456548328435,
+    "sample_sd_delta_mix_nmse": 0.0003398974585063568
+  },
+  "35": {
+    "pairs": [
+      {
+        "seed": 2501,
+        "shared_mix_nmse": 0.03523211226257678,
+        "private_mix_nmse": 0.056689521902504494,
+        "delta_mix_nmse": -0.02145740963992771,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77154999,
+        "shared_wall_s": 88.85905751900282,
+        "private_wall_s": 155.8854858220002
+      },
+      {
+        "seed": 2502,
+        "shared_mix_nmse": 0.03352150918175777,
+        "private_mix_nmse": 0.05748227083239287,
+        "delta_mix_nmse": -0.0239607616506351,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77155127,
+        "shared_wall_s": 51.471100613998715,
+        "private_wall_s": 139.30006255400076
+      },
+      {
+        "seed": 2503,
+        "shared_mix_nmse": 0.03344408278200544,
+        "private_mix_nmse": 0.06344205624968352,
+        "delta_mix_nmse": -0.02999797346767808,
+        "shared_file_bytes": 77159537,
+        "private_file_bytes": 77154999,
+        "shared_wall_s": 44.957041848996596,
+        "private_wall_s": 131.3584746609995
+      }
+    ],
+    "mean_delta_mix_nmse": -0.02513871491941363,
+    "sample_sd_delta_mix_nmse": 0.00439044280813895
+  }
+}

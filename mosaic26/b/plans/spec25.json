@@ -1,0 +1,112 @@
+{
+  "observed": [
+    {
+      "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+      "weights": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+      "steps": 16000,
+      "train_seconds": 1214.7313478999422,
+      "wall_seconds": 1227.8756409999914,
+      "total_seconds": 1228.4129048999748,
+      "tokens": 131072000,
+      "ideal": 9350412238848000,
+      "executed": 10252355371008000,
+      "seed": "25",
+      "train": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+      "cal": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+      "config": {
+        "kind": "full",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": "shared_aligned",
+        "reuse": true
+      }
+    },
+    {
+      "log": "mosaic26/b/main/main-spec-25/spec-25.jsonl",
+      "weights": "d9615376f5efdd6288427432166c1e5c616be28ead5c2d2d4fe2de0c46b345b6",
+      "steps": 16000,
+      "train_seconds": 1079.6296741999686,
+      "wall_seconds": 1091.2166619999916,
+      "total_seconds": 1091.7081078999909,
+      "tokens": 131072000,
+      "ideal": 9489998675968000,
+      "executed": 10177193443328000,
+      "seed": "25",
+      "train": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+      "cal": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+      "config": {
+        "kind": "spec",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      }
+    }
+  ],
+  "plans": [
+    {
+      "metric": "train_seconds",
+      "budget": 1079.6296741999686,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 14220,
+          "reuse": false,
+          "predicted": 1079.5924854460736
+        },
+        {
+          "log": "mosaic26/b/main/main-spec-25/spec-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 1079.6296741999686
+        }
+      ]
+    },
+    {
+      "metric": "ideal",
+      "budget": 9350412238848000,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 9350412238848000.0
+        },
+        {
+          "log": "mosaic26/b/main/main-spec-25/spec-25.jsonl",
+          "steps": 15765,
+          "reuse": false,
+          "predicted": 9350614320414720.0
+        }
+      ]
+    },
+    {
+      "metric": "executed",
+      "budget": 10177193443328000,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 15883,
+          "reuse": false,
+          "predicted": 1.0177385022357504e+16
+        },
+        {
+          "log": "mosaic26/b/main/main-spec-25/spec-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 1.0177193443328e+16
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "split": "cal",
+  "source_sha256": "8c564189400380ae7c8966f7447e1b7bab3da1c0a0ef252180179ea082363c44",
+  "windows": 24,
+  "token_legacy_windows": 88,
+  "prior_document_and_window_hashes": 96,
+  "max_token_5gram_containment": 0.0,
+  "witness_ids": null,
+  "threshold": 0.8
+}

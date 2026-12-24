@@ -1,0 +1,235 @@
+{
+  "candidate_rule": "Maximize matched expert coverage with cal \u0394NLL <= ln(1.005). Use mean NLL over paired starts. Tie-break by NLL, physical bytes and candidate ID. If none passes, freeze largest matched scope as a failed-cal diagnostic.",
+  "primary_contrast": "shared-private",
+  "contrast_table": {
+    "shared-private": {
+      "primary": true,
+      "pairs": {
+        "2501": [
+          "l00-l18-l35-shared256",
+          "l00-l18-l35-private256"
+        ],
+        "2502": [
+          "l00-l18-l35-shared256-2502",
+          "l00-l18-l35-private256-2502"
+        ],
+        "2503": [
+          "l00-l18-l35-shared256-2503",
+          "l00-l18-l35-private256-2503"
+        ]
+      }
+    },
+    "shared-native": {
+      "pairs": {
+        "2501": [
+          "l00-l18-l35-shared256",
+          "native"
+        ],
+        "2502": [
+          "l00-l18-l35-shared256-2502",
+          "native"
+        ],
+        "2503": [
+          "l00-l18-l35-shared256-2503",
+          "native"
+        ]
+      }
+    },
+    "l00-full-native": {
+      "pairs": {
+        "2501": [
+          "l00-shared256",
+          "native"
+        ]
+      }
+    },
+    "l18-full-native": {
+      "pairs": {
+        "2501": [
+          "l18-shared256",
+          "native"
+        ]
+      }
+    },
+    "l35-full-native": {
+      "pairs": {
+        "2501": [
+          "l35-shared256",
+          "native"
+        ]
+      }
+    },
+    "joint-seed2501-interaction": {
+      "coefficients": {
+        "2501": {
+          "l00-l18-l35-shared256": 1,
+          "native": 2,
+          "l00-shared256": -1,
+          "l18-shared256": -1,
+          "l35-shared256": -1
+        }
+      }
+    },
+    "l35-q4-fit-native": {
+      "pairs": {
+        "2501": [
+          "l35-q4-func",
+          "native"
+        ]
+      }
+    },
+    "l35-q5-native": {
+      "pairs": {
+        "2501": [
+          "l35-q5",
+          "native"
+        ]
+      }
+    },
+    "l35-rvq-q4": {
+      "pairs": {
+        "2501": [
+          "l35-shared256",
+          "l35-q4-func"
+        ]
+      }
+    },
+    "l35-rvq-q5": {
+      "pairs": {
+        "2501": [
+          "l35-shared256",
+          "l35-q5"
+        ]
+      }
+    },
+    "l35-guard-native": {
+      "pairs": {
+        "2501": [
+          "l35-guarded",
+          "native"
+        ]
+      }
+    }
+  },
+  "arms": [
+    "l00-l18-l35-private256",
+    "l00-l18-l35-private256-2502",
+    "l00-l18-l35-private256-2503",
+    "l00-l18-l35-shared256",
+    "l00-l18-l35-shared256-2502",
+    "l00-l18-l35-shared256-2503",
+    "l00-shared256",
+    "l18-shared256",
+    "l35-guarded",
+    "l35-q4-func",
+    "l35-q5",
+    "l35-shared256",
+    "native"
+  ],
+  "calibration_table": [
+    {
+      "id": "joint-rvq",
+      "starts": {
+        "2501": {
+          "shared": "l00-l18-l35-shared256",
+          "private": "l00-l18-l35-private256",
+          "cal_delta_nll": -0.012807912713899387,
+          "byte_gap": 5.5771891598226325e-05,
+          "file_bytes": 231478611
+        },
+        "2502": {
+          "shared": "l00-l18-l35-shared256-2502",
+          "private": "l00-l18-l35-private256-2502",
+          "cal_delta_nll": -0.019586787449093316,
+          "byte_gap": 5.466595788411742e-05,
+          "file_bytes": 231478611
+        },
+        "2503": {
+          "shared": "l00-l18-l35-shared256-2503",
+          "private": "l00-l18-l35-private256-2503",
+          "cal_delta_nll": -0.013030080657618565,
+          "byte_gap": 5.7154308740862454e-05,
+          "file_bytes": 231478611
+        }
+      },
+      "experts": 768,
+      "layers": [
+        0,
+        18,
+        35
+      ],
+      "cal_delta_nll": -0.015141593606870424,
+      "file_bytes": 231478611.0,
+      "passed": true
+    },
+    {
+      "id": "l00-64-rvq",
+      "starts": {
+        "2501": {
+          "shared": "l00-shared64",
+          "private": "l00-private64",
+          "cal_delta_nll": -0.0003948508910932566,
+          "byte_gap": 5.610332926592838e-05,
+          "file_bytes": 19285843
+        },
+        "2502": {
+          "shared": "l00-shared64-2502",
+          "private": "l00-private64-2502",
+          "cal_delta_nll": 0.0008157275793120617,
+          "byte_gap": 5.278483289530045e-05,
+          "file_bytes": 19285843
+        },
+        "2503": {
+          "shared": "l00-shared64-2503",
+          "private": "l00-private64-2503",
+          "cal_delta_nll": -0.0008978483870899271,
+          "byte_gap": 5.942182563655631e-05,
+          "file_bytes": 19285843
+        }
+      },
+      "experts": 64,
+      "layers": [
+        0
+      ],
+      "cal_delta_nll": -0.00015899056629037402,
+      "file_bytes": 19285843.0,
+      "passed": true
+    }
+  ],
+  "selected": {
+    "id": "joint-rvq",
+    "starts": {
+      "2501": {
+        "shared": "l00-l18-l35-shared256",
+        "private": "l00-l18-l35-private256",
+        "cal_delta_nll": -0.012807912713899387,
+        "byte_gap": 5.5771891598226325e-05,
+        "file_bytes": 231478611
+      },
+      "2502": {
+        "shared": "l00-l18-l35-shared256-2502",
+        "private": "l00-l18-l35-private256-2502",
+        "cal_delta_nll": -0.019586787449093316,
+        "byte_gap": 5.466595788411742e-05,
+        "file_bytes": 231478611
+      },
+      "2503": {
+        "shared": "l00-l18-l35-shared256-2503",
+        "private": "l00-l18-l35-private256-2503",
+        "cal_delta_nll": -0.013030080657618565,
+        "byte_gap": 5.7154308740862454e-05,
+        "file_bytes": 231478611
+      }
+    },
+    "experts": 768,
+    "layers": [
+      0,
+      18,
+      35
+    ],
+    "cal_delta_nll": -0.015141593606870424,
+    "file_bytes": 231478611.0,
+    "passed": true
+  },
+  "acceptable_cal_scope_found": true
+}

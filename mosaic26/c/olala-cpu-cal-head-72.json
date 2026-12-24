@@ -1,0 +1,10 @@
+{
+  "split": "cal",
+  "arms": 3,
+  "document_pairs": 72,
+  "exact_nll": true,
+  "head_startup_seconds": 1.1029925539914984,
+  "head_node_seconds": [68.56826613598969, 73.55355812198832, 75.81981489899044],
+  "original_receipt_sha256": "199722933068fe81b46ebe8861904c578963cb5b7afe4bdedfdc39b6598ffeba",
+  "panel_sha256": "f7cd7eb510a20c300c3776c7831f37be10a7a6edd6427096360c1bcf8c3138d1"
+}

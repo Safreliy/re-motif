@@ -1,0 +1,112 @@
+{
+  "observed": [
+    {
+      "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+      "weights": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+      "steps": 16000,
+      "train_seconds": 1214.7313478999422,
+      "wall_seconds": 1227.8756409999914,
+      "total_seconds": 1228.4129048999748,
+      "tokens": 131072000,
+      "ideal": 9350412238848000,
+      "executed": 10252355371008000,
+      "seed": "25",
+      "train": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+      "cal": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+      "config": {
+        "kind": "full",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": "shared_aligned",
+        "reuse": true
+      }
+    },
+    {
+      "log": "mosaic26/b/main/main-moe-25/moe-25.jsonl",
+      "weights": "293e9ef36d1898e5f8ddbbd84634e9edc4738d4629e25fec8ea93f76fa866dec",
+      "steps": 16000,
+      "train_seconds": 733.3307199001429,
+      "wall_seconds": 742.2392155000125,
+      "total_seconds": 742.7053954000003,
+      "tokens": 131072000,
+      "ideal": 6655320260608000,
+      "executed": 10177193443328000,
+      "seed": "25",
+      "train": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+      "cal": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+      "config": {
+        "kind": "moe",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": false,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      }
+    }
+  ],
+  "plans": [
+    {
+      "metric": "train_seconds",
+      "budget": 733.3307199001429,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 9659,
+          "reuse": false,
+          "predicted": 733.3181305853464
+        },
+        {
+          "log": "mosaic26/b/main/main-moe-25/moe-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 733.3307199001429
+        }
+      ]
+    },
+    {
+      "metric": "ideal",
+      "budget": 6655320260608000,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 11388,
+          "reuse": false,
+          "predicted": 6655155911000064.0
+        },
+        {
+          "log": "mosaic26/b/main/main-moe-25/moe-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 6655320260608000.0
+        }
+      ]
+    },
+    {
+      "metric": "executed",
+      "budget": 10177193443328000,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 15883,
+          "reuse": false,
+          "predicted": 1.0177385022357504e+16
+        },
+        {
+          "log": "mosaic26/b/main/main-moe-25/moe-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 1.0177193443328e+16
+        }
+      ]
+    }
+  ]
+}

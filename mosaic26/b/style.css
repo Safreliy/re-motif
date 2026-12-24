@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{overflow-wrap:anywhere;margin:0;background:#f5f6f1;color:#182a37;font:17px/1.58 system-ui,sans-serif}
+header{background:#102e36;color:#fff}
+header div,main{max-width:1120px;padding:48px 40px;margin:auto}
+header div{padding-top:68px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.03em}
+h1,h2{font-family:Georgia,serif;font-weight:500}
+h1{font-size:clamp(54px,8vw,96px);margin:30px 0}
+h2{font-size:clamp(32px,5vw,51px);margin:18px 0 24px}
+h3{margin-top:42px}
+p{max-width:82ch}
+header p{font-size:21px;color:#dce8e7;max-width:66ch}
+small{font-size:13px;font-weight:600;letter-spacing:.05em;color:#007469}
+header small{color:#97dbce}
+nav{display:flex;flex-wrap:wrap;gap:12px 25px;margin-top:34px}
+a{color:#fff;font-size:15px;text-underline-offset:6px;text-decoration-color:#7ac4b2}
+a:hover{color:#97dbce}
+aside{padding:20px 26px;background:#e1eeea;border-left:4px solid #007469}
+section{padding:54px 0;border-bottom:1px solid #c5d2cd}
+figure,.scroll,details{margin:26px 0;overflow:auto}
+figure{background:white;padding:22px;border-radius:8px}
+figcaption{font-size:15px;color:#51616d;margin-top:14px;max-width:90ch}
+b{color:#007469}
+.new{color:#b44b20}
+.plot{overflow-x:auto}
+svg{display:block;width:100%;min-width:760px;font-family:system-ui,sans-serif}
+table{width:100%;border-spacing:0;white-space:nowrap;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:10px 14px;border-bottom:1px solid #d5dfda}
+th{background:#183e45;color:white}
+th:first-child,td:first-child{text-align:left}
+tbody tr:nth-child(odd){background:white}
+tbody tr:hover{background:#def1eb}
+summary{cursor:pointer;color:#00665d;font-weight:600}
+details{padding:18px 0;border-top:1px solid #c5d2cd}
+pre{font-size:13px;overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:670px){main,header div{padding:30px 18px}body{font-size:16px}figure{padding:10px}section{padding:38px 0}}
+@media print{body{background:white;font-size:11pt}nav{display:none}header,th,header p,header small{background:white;color:black}
+svg{min-width:0}figure,table{break-inside:avoid}table{font-size:8pt}td,th{padding:5px}}

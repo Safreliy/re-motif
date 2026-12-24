@@ -1,0 +1,13 @@
+{
+  "article_batch_windows": 16,
+  "backend": "cpu",
+  "evaluation_torch": "2.15.0+cpu",
+  "local_operator_sha256": "6da3106c648b66ed458f3fcd43643b0f03f8e0c821cd985cd09762e690ce31da",
+  "parity_source": {
+    "commit": "66601edc1d312f6fa8da917e162858611ead8211",
+    "path": "mosaic26/e/metrics/abc25-local-cpu-cal/cal64-summary.json",
+    "sha256": "a5fe8d9d142a0a4b09d7222410d4b4a3a62cef7e51295cc9e49eb99374017f62"
+  },
+  "precision": "fp32",
+  "worker_threads": 2
+}

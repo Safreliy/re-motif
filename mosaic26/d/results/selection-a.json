@@ -1,0 +1,269 @@
+{
+  "selection_version": 1,
+  "metric": "nll_target_tokens_v1",
+  "header_sha256": "81df2fdc92cc4faa6c66b9786d2103045c6b466a575b31f97151d64f653882f5",
+  "tokenizer_sha256": "286ead4e29f85215a29ffc035c2529c635ed2dc390d101c8738ab7bcf8f984b5",
+  "cal_plan_sha256": "2fdc4c136f10b6b15d5e0d032dd04ed40a5628384c0d9705ee4b35eeaa166c35",
+  "cal_evidence_sha256": {
+    "a-adaptive-26.jsonl": "a3322c5f81e0eda47ef08560ca17eac38b1ed86eed4e3a959648429f66cea634",
+    "a-adaptive-27.jsonl": "4d7282db746285b7f1fddcc0336aa5e0ff376e4d54b118253b787ef199b71e2e",
+    "a-adaptive-28.jsonl": "fb37ceebbe9476cc723e94dbd84c4c6241ad6e2b8c91a55b4fd21c063d19e0b3",
+    "a-planned-26.jsonl": "bff9249a5ef4b23656900cbb4da4e879dde0b442de572b5412b23b375dc92070",
+    "a-planned-27.jsonl": "8ce0c3e7e075482bf57b87da175d7b010c85f3fc43708686a5243d6dcec153a3",
+    "a-planned-28.jsonl": "646923a8fa1e8d77986ef9886363725579732927932d30fe64dc5f8832060f57",
+    "a-replay-26.jsonl": "0f5e0af8b50239bdb22466ef659616711e60bb98b88af8bcacb9e3f441b46c5d",
+    "a-replay-27.jsonl": "123038178d0d600dffbc8d157ceb5bd30afb544f7e21d9b3e60cd6da76536916",
+    "a-replay-28.jsonl": "e6e857ecc4461a3bb6af53b84298ffc8c2093c30e2eb2d5584e9d3af7a17f434",
+    "native.jsonl": "86fa6282765640cc54cb5eebd7a5434017c0265e7d1452309fe3d2cc27b3338f"
+  },
+  "source_split_sha256": "87dc4b6c4730c70bb003ca93cec0aed58cd6bbad443eb46de953c0b3cddb93b8",
+  "test_source_sha256": "438949fbb934937a9e4b042d9d3a1c314bea79736515913ddf1289a4215b20c8",
+  "test_manifest_sha256": "3c7a70a108a61c596a9bbedc3e55372c36553259c28e1c21cbc4ea2e512825be",
+  "test_documents": 24,
+  "arms": {
+    "native": [],
+    "a-adaptive-26": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "6572f2bb05edaa92a8d96aae816f301059aea8bae84cdb5c7f888ea10a94ae10",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-adaptive-27": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "392a39586efa1dd2f4859496e5462a8dfaf08e09343634c599db025686aefd3d",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-adaptive-28": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "ef737a804e92a399ecac6cb372a9b31a524371ba21a72d991c8ba1f7622ddd81",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-planned-26": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "b93d54010281b4c8336df034734c6bb08f2aa71e72730e0b397ff21950757feb",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-planned-27": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "f5408de23d48fa7cb5b4a4a7db6a7f159eaa51b03d18466b5e27f335ea524cb1",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-planned-28": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "47e5d2043c1b305389072b71b59bc4f7574846b0264c93c9a38a37b429dc12e3",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-replay-26": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "1a19aadd1c8133087488aa352ed6f9ad2ac81d7a54a027a334c42c049ba9f2a9",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-replay-27": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "da68a4d580cfb9119724e0a3e3ff9abd0ea3aca70747976898bc322cf2d76b41",
+        "factory": "a_overlay:Overlay"
+      }
+    ],
+    "a-replay-28": [
+      {
+        "layer": 0,
+        "kind": "surrogate",
+        "expert_ids": [
+          143,
+          72,
+          83,
+          64
+        ],
+        "sha256": "cd6ff88ebac8fdc210dbefd34d606d5f89ec42e33d4c527582c37a756d514214",
+        "factory": "a_overlay:Overlay"
+      }
+    ]
+  },
+  "candidate_rule": "Preserve all three preregistered adaptive/replay/planned starts and native.",
+  "primary_contrast": "adaptive-replay",
+  "contrast_table": {
+    "adaptive-replay": {
+      "primary": true,
+      "pairs": {
+        "26": [
+          "a-adaptive-26",
+          "a-replay-26"
+        ],
+        "27": [
+          "a-adaptive-27",
+          "a-replay-27"
+        ],
+        "28": [
+          "a-adaptive-28",
+          "a-replay-28"
+        ]
+      }
+    },
+    "adaptive-planned": {
+      "primary": false,
+      "pairs": {
+        "26": [
+          "a-adaptive-26",
+          "a-planned-26"
+        ],
+        "27": [
+          "a-adaptive-27",
+          "a-planned-27"
+        ],
+        "28": [
+          "a-adaptive-28",
+          "a-planned-28"
+        ]
+      }
+    },
+    "replay-planned": {
+      "primary": false,
+      "pairs": {
+        "26": [
+          "a-replay-26",
+          "a-planned-26"
+        ],
+        "27": [
+          "a-replay-27",
+          "a-planned-27"
+        ],
+        "28": [
+          "a-replay-28",
+          "a-planned-28"
+        ]
+      }
+    },
+    "adaptive-native": {
+      "primary": false,
+      "pairs": {
+        "26": [
+          "a-adaptive-26",
+          "native"
+        ],
+        "27": [
+          "a-adaptive-27",
+          "native"
+        ],
+        "28": [
+          "a-adaptive-28",
+          "native"
+        ]
+      }
+    },
+    "replay-native": {
+      "primary": false,
+      "pairs": {
+        "26": [
+          "a-replay-26",
+          "native"
+        ],
+        "27": [
+          "a-replay-27",
+          "native"
+        ],
+        "28": [
+          "a-replay-28",
+          "native"
+        ]
+      }
+    },
+    "planned-native": {
+      "primary": false,
+      "pairs": {
+        "26": [
+          "a-planned-26",
+          "native"
+        ],
+        "27": [
+          "a-planned-27",
+          "native"
+        ],
+        "28": [
+          "a-planned-28",
+          "native"
+        ]
+      }
+    }
+  },
+  "code_sha256": {
+    "a_overlay.py": "43693f86862fc0baacd18cb412debe4255eab5aacb3d40dfee91fb0ef98fe399",
+    "docs/compression/olala_probe.py": "ee51fd3199ff561b2220472310b22a935795b359788238fa8b49b94c74183abf",
+    "mosaic23/data/collect_olala.py": "1e6a7836e58d22dd54c0d1adddfb64bbe6e37ec71ebcddcf4cc4af596941f0e6",
+    "mosaic23/data/olala_weights.py": "308c265d77a96e98f29922a44e96dffa57757057072f90cde5badfd77ce9054e",
+    "mosaic23/data/open_pairs.py": "710f66db8ae93dd8e337ecf7016b08af4d289129f0c5fc1e2b8e77050f3efbd6",
+    "mosaic26/d/codec.py": "5704fd92d05357f33e9f1f97826c9b3280d12129b5f5ee8ea8f8af389882d1f2",
+    "mosaic26/d/evaluate.py": "098c8d6a9f103437642853c860e1b797fd6392500a3fd709aea1c6c09467b32d",
+    "mosaic26/d/packet.py": "c878a260f8d8715446ed7ea9846fac39b3ae5d6538864de5a9de7fb1c7d77479",
+    "mosaic26/d/weights.py": "d39dd235c61041dc2337e98ee1b55019fcca220cd1711f7e6c425c5ef3eba036"
+  }
+}

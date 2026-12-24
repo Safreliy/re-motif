@@ -1,0 +1,24 @@
+{
+  "measured_split": "cal",
+  "test_used": false,
+  "arms": 22,
+  "physical_layer_executions": 616,
+  "forward_seconds_by_kind_median": {
+    "native": 14.759016413998324,
+    "rvq": 38.776986089502316,
+    "surrogate": 12.522302657002001
+  },
+  "projected_load_seconds": 2433.957837548558,
+  "projected_forward_seconds": 10312.79758460937,
+  "projected_head_seconds": 2304.034106894639,
+  "projected_overhead_seconds": 127.60606420702243,
+  "projected_wall_seconds": 15178.395593259589,
+  "projected_wall_with_20_pct_seconds": 18214.074711911508,
+  "cal_peak_rss_kib": 1200564,
+  "head_watchdog_seconds": 3600,
+  "planned_window_seconds_with_layer_reserve_and_head_watchdog": 19049.233783637937,
+  "cpu_slot_seconds": 21600,
+  "cpu_native_cal_audit_sha256": "f7c402d5cea367c62529647f801d92294263e0351cc0c5b9bee7fd7ffc705173",
+  "cpu_a_cal_audit_sha256": "3999d50844e6bad9eb7c9094bce16e56a76386feab3be7c75b7e3f4836fc46cb",
+  "cpu_slot_sha256": "1a3fc1773510bc22e5c319fb663f79c4104c5381090ab8073dc69157631cc078"
+}

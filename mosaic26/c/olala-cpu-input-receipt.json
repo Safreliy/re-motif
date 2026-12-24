@@ -1,0 +1,59 @@
+{
+  "schema": "mosaic26-olala-cpu-input-receipt-v1",
+  "status": "bound_before_inference",
+  "bound_utc": "2026-12-23T13:00:23+00:00",
+  "release_sha256": "7e5489cae292d9fc6a73e5f28a08883a503cf79ffc43cb7365d33cc29da15ac1",
+  "binding_sha256": "852866a7bfc2fb9f04e233d4a0a31c8875a1fb836bc4068f49da2b02037be2c9",
+  "plan_sha256": "fac20e6f6d988c7be4a52b34012dcaa6815b87a1acc40ad9a7f6b1c2c338355b",
+  "tokenized_windows_sha256": "d3d90f2c6aa6f6b9f65353ed4cc2ccdd79e32c33c5e080ff18a95920a7aacece",
+  "selections": {
+    "native_sha256": "648f335c2c4525166c25bacc8df27f67ac171398631c789edffba695626b93a9",
+    "a_sha256": "7af198fd855057bb1d422e064111c285e21faaa7cbdcedaba413d6c5c1d0a830",
+    "c_approval_sha256": "37ee70e47816ac0f792ee1391a6070b9157a2c2c2e69a5c250dcafae948c0515"
+  },
+  "source_and_scoring": {
+    "source_sha256": "438949fbb934937a9e4b042d9d3a1c314bea79736515913ddf1289a4215b20c8",
+    "manifest_sha256": "3c7a70a108a61c596a9bbedc3e55372c36553259c28e1c21cbc4ea2e512825be",
+    "split_receipt_sha256": "87dc4b6c4730c70bb003ca93cec0aed58cd6bbad443eb46de953c0b3cddb93b8",
+    "tokenizer_sha256": "286ead4e29f85215a29ffc035c2529c635ed2dc390d101c8738ab7bcf8f984b5",
+    "tokenizer_script_sha256": "35a359a7b106426c238254fdd93056f8b98219748536341a0f7bf342df519a7c",
+    "documents": 24,
+    "prefix_tokens": 128,
+    "score_from": 1,
+    "targets": 3048
+  },
+  "execution": {
+    "backend": "cpu",
+    "torch": "2.15.0+cpu",
+    "threads": 2,
+    "interop_threads": 1,
+    "tiled": true,
+    "tile": 64,
+    "metric": "nll_target_tokens_v1",
+    "model_header_sha256": "81df2fdc92cc4faa6c66b9786d2103045c6b466a575b31f97151d64f653882f5"
+  },
+  "arm_order": [
+    "l00-l18-l35-private256",
+    "l00-l18-l35-private256-2502",
+    "l00-l18-l35-private256-2503",
+    "l00-l18-l35-shared256",
+    "l00-l18-l35-shared256-2502",
+    "l00-l18-l35-shared256-2503",
+    "l00-shared256",
+    "l18-shared256",
+    "l35-guarded",
+    "l35-q4-func",
+    "l35-q5",
+    "l35-shared256",
+    "native",
+    "a-adaptive-26",
+    "a-adaptive-27",
+    "a-adaptive-28",
+    "a-planned-26",
+    "a-planned-27",
+    "a-planned-28",
+    "a-replay-26",
+    "a-replay-27",
+    "a-replay-28"
+  ]
+}

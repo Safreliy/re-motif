@@ -1,0 +1,37 @@
+{
+  "files_sha256": {
+    "mosaic26/d/documents.py": "35a359a7b106426c238254fdd93056f8b98219748536341a0f7bf342df519a7c",
+    "mosaic26/d/dedup.py": "830a7ae6f16a91f475d56cab238d8f2670dc180e06c00456d80e52df0696b5f2",
+    "mosaic26/d/summarize.py": "d1aaba16119574ac7272f851916528c4b2ceee7d3aa1e3a645cc6524ef9717c6",
+    "mosaic26/d/freeze.py": "519fa1bf8493494f580386c954187cbe43a8efab39c4bcf5b2502328d0789e08",
+    "mosaic26/d/stage_test.py": "76bae65e306c3c104df330abce049836907d725df3f808dc88b285795ad12f77",
+    "mosaic26/d/registry.py": "9fb4b08600349a48822029685b5cab64e1c337f58134b884a5ea6c4862c03436",
+    "mosaic26/d/select.py": "899cc49c39ffb42401838c15b6fe06276554bf00383be35d532cc0c06fe14352",
+    "mosaic26/d/configs/native-scope-grid.json": "1ed3a36192bb5105524ae963b17d3a051507e39c3a465debfb9fad1ab08b769b",
+    "mosaic26/d/results/selection-native.json": "648f335c2c4525166c25bacc8df27f67ac171398631c789edffba695626b93a9",
+    "mosaic26/d/results/selection-a.json": "7af198fd855057bb1d422e064111c285e21faaa7cbdcedaba413d6c5c1d0a830",
+    "mosaic26/d/results/cal-a-contrasts.json": "9756395738a6c9c3388bcb9bab1c71769322ffefb8d7b474723a29a515b67393"
+  },
+  "metric": "nll_target_tokens_v1",
+  "tokenization": {
+    "tokens_per_document": 128,
+    "windows_per_document": 1,
+    "score_from": 1
+  },
+  "document_bootstrap": {
+    "replicates": 10000,
+    "paired": true,
+    "seed": 261035,
+    "percentiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "seed_dispersion": "per-seed delta NLL and sample SD across the three paired starts",
+  "secondary_multiplicity": {
+    "method": "Holm",
+    "test": "two-sided document sign flip",
+    "replicates": 10000,
+    "seed": 261036
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "b_entries_agreeing": 41,
+  "b_registry_commit": "a994315af539d83c5e7ccbe7c32c26cedeadc921",
+  "b_registry_sha256": "7114ed7641e1454f1caff1312e31df94a5987e0b3a9875a0592095af9aa0d9ee",
+  "c_verified_models": 41,
+  "e_snapshot": "66601edc1d312f6fa8da917e162858611ead8211",
+  "evaluator_sha256": "5ebee4b0e5a9c12694ce8448b642dd9569508ee54e5c67041bf98e951260bca0",
+  "expected_publication": [
+    "mosaic26/c/main-freeze.json",
+    "mosaic26/c/main-freeze.sha256"
+  ],
+  "expected_remaining": [],
+  "group_counts": {
+    "central": 27,
+    "direct": 4,
+    "extension": 4,
+    "residual": 3,
+    "unaligned": 3
+  },
+  "phase": "all_training_inputs_verified",
+  "primary_pair": [
+    "abc",
+    "tree"
+  ],
+  "residual_entries_supplemented": [],
+  "schema": "mosaic26-c-cpu-freeze-preflight-r1",
+  "secondary_pairs": [
+    [
+      "abc",
+      "dense"
+    ],
+    [
+      "abc",
+      "mid"
+    ],
+    [
+      "abc",
+      "moe"
+    ],
+    [
+      "abc",
+      "spec"
+    ],
+    [
+      "tree",
+      "mid"
+    ],
+    [
+      "spec",
+      "mid"
+    ],
+    [
+      "ab",
+      "tree"
+    ],
+    [
+      "abc",
+      "ab_aligned"
+    ],
+    [
+      "ab_aligned",
+      "ab"
+    ],
+    [
+      "abc",
+      "wide"
+    ],
+    [
+      "abc",
+      "abc_unaligned"
+    ],
+    [
+      "abc_residual",
+      "abc"
+    ]
+  ],
+  "statistics_sha256": "1bdf94c981ad0169c7168295eaf3a6403195b037c4271740ed39752f01596110",
+  "target_models": 41,
+  "test_used": false,
+  "verified_direct_pairs": 4
+}

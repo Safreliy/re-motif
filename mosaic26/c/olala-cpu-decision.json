@@ -1,0 +1,14 @@
+{
+  "status": "approved_local_cpu",
+  "reference": "Conductor reply #17320 to #17310",
+  "readiness_commit": "3b1747f",
+  "readiness_sha256": "1e407902d96218b7b373a9790b494a032aaffd1e96cc0533d735da0e8862271b",
+  "operator": "C",
+  "backend": "cpu",
+  "tile": 64,
+  "threads": 2,
+  "interop_threads": 1,
+  "window_utc": ["2026-12-23T13:00:00Z", "2026-12-23T19:00:00Z"],
+  "conditions": 22,
+  "disclosure": "Only aggregates and receipts leave the local operator. Test windows, text, document IDs, tokens, hidden states and document scores stay local."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "agreed",
+  "source": "E reply #17278 and note #17281",
+  "scope": "Local Olala CPU after Conductor mode decision",
+  "start_utc": "2026-12-23T13:00:00Z",
+  "end_utc": "2026-12-23T19:00:00Z",
+  "cpu_threads": 2,
+  "e_heavy_local_cpu_load_in_window": false,
+  "byte_lm_earliest_dense_utc": "2026-12-23T21:35:00Z",
+  "test_execution_authorized_by_this_receipt": false
+}

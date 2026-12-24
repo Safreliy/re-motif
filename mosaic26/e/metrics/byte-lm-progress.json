@@ -1,0 +1,12 @@
+{
+  "as_of_utc": "2026-12-24T06:15:46.668049+00:00",
+  "freeze_sha256": "1e828895079e95e4d34304a19d983021f81957e3739bdfb1152a9bfe13e9aa64",
+  "test_execution": "cpu_fp32",
+  "completed_checkpoints": 36,
+  "total_checkpoints": 41,
+  "reused_checkpoints": 28,
+  "resume_utc": "2026-12-24T05:45:25Z",
+  "point_eta_utc": "2026-12-24T06:35:00+00:00",
+  "deadline_utc": "2026-12-24T06:37:00+00:00",
+  "resume_command": "sh scratch/e-gpu/run-approved-byte-lm-cpu.sh score \"$PRIVATE\""
+}

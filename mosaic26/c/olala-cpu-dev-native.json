@@ -1,0 +1,444 @@
+{
+  "split": "historical_dev",
+  "threads": 2,
+  "test_used": false,
+  "windows": [
+    {
+      "doc_id": 11,
+      "window_id": "D23-08.w00",
+      "tokens": 96,
+      "score_from": 1,
+      "token_sha256": "f9261fcdfa8b312da28fb5e04b06232318e9753116785c4d751641087205bad6"
+    },
+    {
+      "doc_id": 12,
+      "window_id": "D23-09.w00",
+      "tokens": 96,
+      "score_from": 1,
+      "token_sha256": "72ac0bafaad71c7d4838acc83a13866df9fd59e9a471db84ec4140c238f4bda6"
+    },
+    {
+      "doc_id": 13,
+      "window_id": "D23-10.w00",
+      "tokens": 96,
+      "score_from": 1,
+      "token_sha256": "bf236cf336507fe57d323ca2c277a6030520bf09e813f4ee5025e048edfc7fea"
+    },
+    {
+      "doc_id": 14,
+      "window_id": "D23-11.w00",
+      "tokens": 96,
+      "score_from": 1,
+      "token_sha256": "7e353839211f370b3a75cfb0597bc018bfcb2944e0a6c5141a496adf97473319"
+    }
+  ],
+  "comparison": {
+    "inputs": {
+      "gpu_dev_receipt": "841d29182b3464f38165c7e8a5a35aad4f0108cf60114e480255ce1adbccfabf",
+      "identical_documents": "067b81fabea360ebe5c3d7355de692d32956c6274fa056af45feb3a575624bf7"
+    },
+    "arms": {
+      "native": {
+        "docs": [
+          {
+            "doc_id": 11,
+            "target_tokens": 95,
+            "cpu_nll_sum": 289.4474124908447,
+            "gpu_nll_sum": 289.7167263031006,
+            "cpu_minus_gpu_nll_per_target": -0.002834882234272204
+          },
+          {
+            "doc_id": 12,
+            "target_tokens": 95,
+            "cpu_nll_sum": 259.6440372467041,
+            "gpu_nll_sum": 259.86222076416016,
+            "cpu_minus_gpu_nll_per_target": -0.0022966686048005755
+          },
+          {
+            "doc_id": 13,
+            "target_tokens": 95,
+            "cpu_nll_sum": 328.2909917831421,
+            "gpu_nll_sum": 326.85677433013916,
+            "cpu_minus_gpu_nll_per_target": 0.01509702582108347
+          },
+          {
+            "doc_id": 14,
+            "target_tokens": 95,
+            "cpu_nll_sum": 308.79101848602295,
+            "gpu_nll_sum": 309.4458055496216,
+            "cpu_minus_gpu_nll_per_target": -0.006892495406301398
+          }
+        ],
+        "mean_cpu_minus_gpu_nll_per_target": 0.0007682448939273232,
+        "max_abs_cpu_minus_gpu_nll_per_target": 0.01509702582108347,
+        "cpu_peak_rss_kib": 856768,
+        "cpu_layer_load_seconds": 224.92436694600474,
+        "cpu_layer_forward_seconds": 98.73855105499388,
+        "cpu_torch": "2.15.0+cpu",
+        "gpu_outputs_sha256": "53c2aeb592e1e1861d59f42ff7993550f264fd5795b7c241671a7a31d740aee0",
+        "cpu_outputs_sha256": "ded71349a5b3ebe3646b9a76191e6f9f6b44fa31b9dd6cad43fabc1072c31e27"
+      }
+    },
+    "linux_reconstructions": []
+  },
+  "native": {
+    "arm": "native",
+    "hashes": [
+      "97ef4c2ae4bd6c97729473a6fdb28d188490565f8511f5759ed858e346e7fae6",
+      "067b81fabea360ebe5c3d7355de692d32956c6274fa056af45feb3a575624bf7",
+      "1c894c84f687f8d2c1a14a53eec6a0b217e5c269dfdab6d5d46f4207183c7610"
+    ],
+    "device": "cpu",
+    "torch_version": "2.15.0+cpu",
+    "windows": {
+      "11": {
+        "targets": 95,
+        "nll": 289.4474124908447
+      },
+      "12": {
+        "targets": 95,
+        "nll": 259.6440372467041
+      },
+      "13": {
+        "targets": 95,
+        "nll": 328.2909917831421
+      },
+      "14": {
+        "targets": 95,
+        "nll": 308.79101848602295
+      }
+    },
+    "layers": [
+      {
+        "layer": 0,
+        "load_s": 0.46319008900172776,
+        "forward_s": 2.4197514510015026,
+        "peak_rss_kib": 793336,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 1,
+        "load_s": 0.6515257600040059,
+        "forward_s": 2.3994517469982384,
+        "peak_rss_kib": 793392,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 2,
+        "load_s": 2.8326637930003926,
+        "forward_s": 2.2171840549999615,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 3,
+        "load_s": 3.370743890001904,
+        "forward_s": 1.5265824960006285,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 4,
+        "load_s": 4.989332709999871,
+        "forward_s": 1.5035836399983964,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 5,
+        "load_s": 3.108312924996426,
+        "forward_s": 1.524228132002463,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 6,
+        "load_s": 2.98913384500338,
+        "forward_s": 2.106962116995419,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 7,
+        "load_s": 4.432805692005786,
+        "forward_s": 1.6514944119990105,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 8,
+        "load_s": 3.421857164001267,
+        "forward_s": 1.3015211849997286,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 9,
+        "load_s": 0.5330227430022205,
+        "forward_s": 1.43238266499975,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 10,
+        "load_s": 0.4825024050005595,
+        "forward_s": 1.309302674002538,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 11,
+        "load_s": 13.784095525996236,
+        "forward_s": 4.100035511000897,
+        "peak_rss_kib": 795808,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 12,
+        "load_s": 13.285140144995239,
+        "forward_s": 8.059730963002949,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 13,
+        "load_s": 13.834263612996438,
+        "forward_s": 4.163040960003855,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 14,
+        "load_s": 8.341727179998998,
+        "forward_s": 1.840407169998798,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 15,
+        "load_s": 10.667259168003511,
+        "forward_s": 2.4291461749962764,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 16,
+        "load_s": 3.102420451999933,
+        "forward_s": 2.417186152000795,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 17,
+        "load_s": 12.012503101999755,
+        "forward_s": 6.082880734000355,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 18,
+        "load_s": 0.7893739810024272,
+        "forward_s": 4.0322629029979,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 19,
+        "load_s": 8.789136676998169,
+        "forward_s": 2.0701200399998925,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 20,
+        "load_s": 8.468680998994387,
+        "forward_s": 3.017648751003435,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 21,
+        "load_s": 6.060096215995145,
+        "forward_s": 3.4172959650022676,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 22,
+        "load_s": 3.6139509589993395,
+        "forward_s": 3.155896759002644,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 23,
+        "load_s": 5.961857931004488,
+        "forward_s": 3.856335695993039,
+        "peak_rss_kib": 789916,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 24,
+        "load_s": 4.8089492750004865,
+        "forward_s": 3.4879752169945277,
+        "peak_rss_kib": 665408,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 25,
+        "load_s": 3.7599651150012505,
+        "forward_s": 2.3493841320014326,
+        "peak_rss_kib": 764560,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 26,
+        "load_s": 6.038662309001666,
+        "forward_s": 2.7710539449981297,
+        "peak_rss_kib": 764560,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 27,
+        "load_s": 6.121663174002606,
+        "forward_s": 1.7584680630025105,
+        "peak_rss_kib": 764560,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 28,
+        "load_s": 8.969550884001364,
+        "forward_s": 2.919406851004169,
+        "peak_rss_kib": 764560,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 29,
+        "load_s": 2.901767335999466,
+        "forward_s": 1.6322979679971468,
+        "peak_rss_kib": 764560,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 30,
+        "load_s": 7.82687741999689,
+        "forward_s": 3.327421838999726,
+        "peak_rss_kib": 769220,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 31,
+        "load_s": 7.26513130699459,
+        "forward_s": 2.8646499950045836,
+        "peak_rss_kib": 774708,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 32,
+        "load_s": 7.394641162994958,
+        "forward_s": 2.4174633600050583,
+        "peak_rss_kib": 774708,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 33,
+        "load_s": 7.145285991005949,
+        "forward_s": 3.9467311079934007,
+        "peak_rss_kib": 774892,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 34,
+        "load_s": 7.471301067002059,
+        "forward_s": 1.3954808799971943,
+        "peak_rss_kib": 774892,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      },
+      {
+        "layer": 35,
+        "load_s": 19.234974940001848,
+        "forward_s": 1.8337853439952596,
+        "peak_rss_kib": 774892,
+        "slots": 2304,
+        "native_weight_bytes": 301989888,
+        "patch_file_bytes": 0
+      }
+    ],
+    "peak_rss_kib": 856768,
+    "total_load_seconds": 224.92436694600474,
+    "total_forward_seconds": 98.73855105499388,
+    "terminal_chunk_s": 147.3860369450049
+  },
+  "model_header_sha256": "81df2fdc92cc4faa6c66b9786d2103045c6b466a575b31f97151d64f653882f5",
+  "estimated_seconds_per_24x128_arm": 1014.8327753859558
+}

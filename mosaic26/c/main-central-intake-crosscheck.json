@@ -1,0 +1,15 @@
+{
+  "schema": "mosaic26-central-intake-crosscheck-v1",
+  "intakes_sha256": "de8850e441081a43d86260844dc931eff10d49092b479fd17bb634e31ebee3a0",
+  "all_log_and_weight_shas_agree": true,
+  "jobs": 27,
+  "job_and_gpu_receipt_sha_verified_locally": 27,
+  "receipt_metadata_only": [],
+  "max_abs_difference": {
+    "cal_nll": 0.0,
+    "train_seconds": 0.0
+  },
+  "train_seconds_total": 26861.44532760087,
+  "train_sha256": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+  "cal_sha256": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c"
+}

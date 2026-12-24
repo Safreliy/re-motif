@@ -1,0 +1,189 @@
+{
+  "split": "cal",
+  "test_used": false,
+  "documents_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "documents": 24,
+  "targets_per_condition": 3048,
+  "native_panel_receipt_sha256": "199722933068fe81b46ebe8861904c578963cb5b7afe4bdedfdc39b6598ffeba",
+  "timing": {
+    "restart_wall_to_receipt_s": 325.69803524017334,
+    "head_s": 314.1864691219962,
+    "non_head_restart_to_receipt_s": 11.511566118177143,
+    "physical_layer_calls": 108,
+    "load_s": 186.27503585605155,
+    "forward_s": 1816.4849061510322,
+    "receipt_wall_s": 2408.3749637849833,
+    "peak_rss_kib": 986856,
+    "calendar_seconds_including_watchdog_and_cpu_slot_handoff": 2722.9507455825806
+  },
+  "contrasts": {
+    "l00-l18-l35-shared256-native": {
+      "cpu": {
+        "delta_nll": 0.006479373441280655,
+        "article_ci95_nll": [
+          0.0006110136277406547,
+          0.012399219778266166
+        ],
+        "ppl_delta_pct": 0.6500409991388252,
+        "article_ci95_ppl_pct": [
+          0.061120033459217106,
+          1.2476408801796501
+        ]
+      },
+      "gpu": {
+        "delta_nll": -0.012807912713899387,
+        "article_ci95_nll": [
+          -0.01785237613938299,
+          -0.008054725454235327
+        ],
+        "ppl_delta_pct": -1.2726240455416329,
+        "article_ci95_ppl_pct": [
+          -1.7693966535806773,
+          -0.8022373074615906
+        ]
+      },
+      "cpu_minus_gpu_effect": 0.019287286155180043,
+      "cpu_minus_gpu_article_ci95_nll": [
+        0.012376622265092344,
+        0.02607242766953516
+      ],
+      "max_abs_article_difference_in_effect": 0.051572364146315205
+    },
+    "l00-l18-l35-private256-native": {
+      "cpu": {
+        "delta_nll": 0.005896936251422551,
+        "article_ci95_nll": [
+          -0.0014701308853670055,
+          0.013286512354853272
+        ],
+        "ppl_delta_pct": 0.5914357406979392,
+        "article_ci95_ppl_pct": [
+          -0.1469050772324304,
+          1.3375170276522879
+        ]
+      },
+      "gpu": {
+        "delta_nll": -0.009558290947140672,
+        "article_ci95_nll": [
+          -0.015363752059736276,
+          -0.003956507510087621
+        ],
+        "ppl_delta_pct": -0.9512755679490295,
+        "article_ci95_ppl_pct": [
+          -1.5246331729120832,
+          -0.3948690846542976
+        ]
+      },
+      "cpu_minus_gpu_effect": 0.015455227198563223,
+      "cpu_minus_gpu_article_ci95_nll": [
+        0.009431012659248091,
+        0.021067562378610526
+      ],
+      "max_abs_article_difference_in_effect": 0.03754606021670845
+    },
+    "l00-l18-l35-shared256-l00-l18-l35-private256": {
+      "cpu": {
+        "delta_nll": 0.0005824371898581036,
+        "article_ci95_nll": [
+          -0.006607052535209756,
+          0.007990613384196765
+        ],
+        "ppl_delta_pct": 0.05826068393332911,
+        "article_ci95_ppl_pct": [
+          -0.658527395408159,
+          0.8022623538777456
+        ]
+      },
+      "gpu": {
+        "delta_nll": -0.003249621766758716,
+        "article_ci95_nll": [
+          -0.009655877674032696,
+          0.0034645060541748686
+        ],
+        "ppl_delta_pct": -0.3244347460658656,
+        "article_ci95_ppl_pct": [
+          -0.9609409371556404,
+          0.3470514391911688
+        ]
+      },
+      "cpu_minus_gpu_effect": 0.0038320589566168198,
+      "cpu_minus_gpu_article_ci95_nll": [
+        -0.0021520233529759205,
+        0.01006931926947566
+      ],
+      "max_abs_article_difference_in_effect": 0.0401810698621855
+    }
+  },
+  "joint2501_paired_integrity": {
+    "documents_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+    "documents": 24,
+    "ordered_ids_matched": true,
+    "score_from": 1,
+    "inputs_per_document": 128,
+    "targets_per_document": 127,
+    "cuda_job_sha256": "48fb35c02aa151a8c4cfa2440daed8430ea4094f0bb056c928af92d903f55e04",
+    "cuda_receipt_sha256": "0bd1fe3bf11a7d77ad81fefff3c8ffc27d92365d15832e81689f795947e3af0f",
+    "cpu_receipt_sha256": "199722933068fe81b46ebe8861904c578963cb5b7afe4bdedfdc39b6598ffeba",
+    "joint2501_artifacts": [
+      {
+        "layer": 0,
+        "recipe_sha256": "a811d89abdbf749058a5e3dbdf2506ed437d83f15868a49f2dfde61609660f27",
+        "canonical_sha256": "52c764383c755230889e76ca3ec4b7e89e31902ef2a28d4ffa78d0cf9b1da9b4",
+        "cpu_archive_sha256": "8c0ecfa13904afe4133027c5edce91fadb608626ab84106acefa481a95d6ea6b",
+        "cuda_archive_sha256": "76be7bac5ddfe83d67627451c792a9687a35578a92e9d8b9a06680bdffea4beb"
+      },
+      {
+        "layer": 18,
+        "recipe_sha256": "55c67416c858a3c0ec4aa653d43a7091d85f7ef9689f04c4c4edb81a91842ce6",
+        "canonical_sha256": "763e9151b78cb300cd243ebd9abdf40f54807d6d6218bcd11e413ac9b22df3d5",
+        "cpu_archive_sha256": "78562cf0c7e0a6a1b8b32fd653921ee2d6d97389812d8e4b1fc1adaf376fd05f",
+        "cuda_archive_sha256": "fc3bff701e33973f56b8a9b59f00703c06d2e193dc59d8cba6f6bc844e2174cf"
+      },
+      {
+        "layer": 35,
+        "recipe_sha256": "704f949aafee350a951e42bc316db38615ac998c89452444ccc3e906062145c8",
+        "canonical_sha256": "8ec23f2f1806b1b60c193699cbe7440c3905178155a97c47154ca3da1899d2bc",
+        "cpu_archive_sha256": "471e3810e98bc2fce2b7ab3dcfd8276b2f62089d60dd489eaa887552deee18c5",
+        "cuda_archive_sha256": "a1802fef5c195d8150b99b67384dd61fc2a82506a5d89a97db855f396a663394"
+      }
+    ],
+    "bootstrap_seed": 26026,
+    "bootstrap_repeats": 10000,
+    "cpu_minus_cuda_delta_nll_per_target": 0.019287286155180043,
+    "article_ci95_nll_per_target": [
+      0.012376622265092344,
+      0.02607242766953516
+    ],
+    "independent_d_cuda_binding_sha256": "ac3e4b1c4bfa6d5ceb734e7e9773f92d0b2aa8f92ad2066869dd9eacf1a3ff88",
+    "cuda_private_receipt_sha256": "c9219b5be80cef1004f3d07592a338f98523b1d23de6c89abe44ca19e4fcd941",
+    "backend_nll_by_arm": {
+      "native": {
+        "cpu_mean_nll_per_target": 2.6019010778487197,
+        "cuda_mean_nll_per_target": 2.6169936278360724,
+        "cpu_minus_cuda_nll_per_target": -0.015092549987352426,
+        "article_ci95_nll_per_target": [
+          -0.019123904661243668,
+          -0.010797026276275554
+        ]
+      },
+      "shared": {
+        "cpu_mean_nll_per_target": 2.6083804512900004,
+        "cuda_mean_nll_per_target": 2.604185715122173,
+        "cpu_minus_cuda_nll_per_target": 0.0041947361678276165,
+        "article_ci95_nll_per_target": [
+          -0.0008296037283469373,
+          0.009671441213352474
+        ]
+      },
+      "private": {
+        "cpu_mean_nll_per_target": 2.6077980141001422,
+        "cuda_mean_nll_per_target": 2.6074353368889316,
+        "cpu_minus_cuda_nll_per_target": 0.0003626772112107965,
+        "article_ci95_nll_per_target": [
+          -0.003770550092061361,
+          0.004207023798324305
+        ]
+      }
+    }
+  }
+}

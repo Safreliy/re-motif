@@ -1,0 +1,129 @@
+{
+  "schema": "mosaic26-c-residual-cal-audit-r1",
+  "split": "cal",
+  "test_used": false,
+  "source": {
+    "commit": "d91c6e3",
+    "path": "mosaic26/e/metrics/residual-25-27-cal-intake.json",
+    "sha256": "60465f71952750e54600cf152f245b45418069f3278e34eb8bf6572b4dfc32e7"
+  },
+  "runs": [
+    {
+      "cal_nll": 0.9716564742848277,
+      "weight_bytes": 150106947,
+      "parameters": 37509568,
+      "train_seconds": 1197.6748416000628,
+      "log_sha256": "09fe713b082ddf8ffda8f6b9a02f51e654443c437fb037fffdedf470474878ad",
+      "weight_sha256": "8006b6e9639dbd0b72cb1d4346324ca29a1e7fa20cd0c2d3f24053f3273f71a7",
+      "trained_bytes": 131072000,
+      "target_steps": 16000,
+      "candidate": "abc_residual",
+      "seed": 25,
+      "job_id": "main-abc-residual-25",
+      "gpu_receipt_sha256": "c7930c0b1d5b91c8428b9fc9746f52ffa7e2d510df9905e4e42853dbb9ce5047",
+      "e_job_sha256": "a76ec2b932012a2e7a52c0c6f2121f487460c4a0bd4d04b18dbab2ccc7d7f0be",
+      "e_source_commit": "d91c6e3d9f725a6abdc2a288ea6c1532cb261803"
+    },
+    {
+      "cal_nll": 0.9700904497876763,
+      "weight_bytes": 150106947,
+      "parameters": 37509568,
+      "train_seconds": 1274.2648281000438,
+      "log_sha256": "defa60fd1518d624444aced2b2f84fbcdf45d74ba2c1f24fc05e7d177ddf7272",
+      "weight_sha256": "b68d35d2bd1bea647abe8245caefb30601e3a1d6fb399bce44ac678b2087b6a2",
+      "trained_bytes": 131072000,
+      "target_steps": 16000,
+      "candidate": "abc_residual",
+      "seed": 26,
+      "job_id": "main-abc-residual-26",
+      "gpu_receipt_sha256": "996063326a8faf3070c4fbe0cdc05a2f5708b3354a7cab9fe4289adf8f29258c",
+      "e_job_sha256": "0bfbf4fd580d67ee1b0f56b9bc79d8b8badaeca04fe5172c25e999f581afdf90",
+      "e_source_commit": "d91c6e3d9f725a6abdc2a288ea6c1532cb261803"
+    },
+    {
+      "cal_nll": 0.9731836365535855,
+      "weight_bytes": 150106947,
+      "parameters": 37509568,
+      "train_seconds": 1258.716800000111,
+      "log_sha256": "6e363d8922a64923380e5f8c2091789ef5b53cd30e406f8c810cbc6b7331c8ae",
+      "weight_sha256": "b1ab4642b8e642634fc5f9badfc333ede92e593af8f7632ebbde62177b96f73f",
+      "trained_bytes": 131072000,
+      "target_steps": 16000,
+      "candidate": "abc_residual",
+      "seed": 27,
+      "job_id": "main-abc-residual-27",
+      "gpu_receipt_sha256": "dbae6d029aba6b752554b1185b67f92bf05a8800fabe2c3ddc4b63070814ed7b",
+      "e_job_sha256": "b35df6651bd829a241b89834d3152c2c79e598cd3c9107e3caff6a8441c9d513",
+      "e_source_commit": "d91c6e3d9f725a6abdc2a288ea6c1532cb261803"
+    }
+  ],
+  "residual_minus_sum": {
+    "pair": [
+      "abc_residual",
+      "abc"
+    ],
+    "delta_nll": 0.0005210991948843002,
+    "article_ci95": [
+      -0.0007722626129786174,
+      0.0017831611136595409
+    ],
+    "seed_sd": 0.0029474419797180015,
+    "seed_t_ci95": [
+      -0.006801343532144197,
+      0.007843541921912799
+    ],
+    "article_p_two_sided": 0.4256574342565743,
+    "starts": {
+      "25": {
+        "left_sha256": "8006b6e9639dbd0b72cb1d4346324ca29a1e7fa20cd0c2d3f24053f3273f71a7",
+        "right_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+        "delta_nll": -0.0019402140751481056,
+        "left_nll": 0.9716564742848277,
+        "right_nll": 0.9735966883599758
+      },
+      "26": {
+        "left_sha256": "b68d35d2bd1bea647abe8245caefb30601e3a1d6fb399bce44ac678b2087b6a2",
+        "right_sha256": "127c57da3be597cca35804b743d886e715c328c5c8a5179e906fe97b80d896a5",
+        "delta_nll": -0.0002838931977748871,
+        "left_nll": 0.9700904497876763,
+        "right_nll": 0.9703743429854512
+      },
+      "27": {
+        "left_sha256": "b1ab4642b8e642634fc5f9badfc333ede92e593af8f7632ebbde62177b96f73f",
+        "right_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+        "delta_nll": 0.0037874048575758934,
+        "left_nll": 0.9731836365535855,
+        "right_nll": 0.9693962316960096
+      }
+    }
+  },
+  "auxiliary_fp32_probes": [
+    {
+      "job": "b-probe-residual-25",
+      "training_job": "main-abc-residual-25",
+      "docs": 16,
+      "precision": "fp32",
+      "base_nll": 0.9679691381752491,
+      "probe_sha256": "235e9e7c8d1fd312486800799299a3bd5d97b3d76293e5621a0281e734924351",
+      "receipt_sha256": "875bacb051eeb2d50de12248ffccad68d41b9c70f06ec408b57d79b9d4f6bdbc"
+    },
+    {
+      "job": "b-probe-residual-26",
+      "training_job": "main-abc-residual-26",
+      "docs": 16,
+      "precision": "fp32",
+      "base_nll": 0.9659706205129623,
+      "probe_sha256": "44f1fac5639ad02581595892687680111dc66fe548569c41d0bc74ca69b0e19c",
+      "receipt_sha256": "9590e3e2bb78c9ffa0d41c5b7484e9a2a30f2e7daf7a18d25b355498764bc5b3"
+    },
+    {
+      "job": "b-probe-residual-27",
+      "training_job": "main-abc-residual-27",
+      "docs": 16,
+      "precision": "fp32",
+      "base_nll": 0.968381654471159,
+      "probe_sha256": "9885df97ffdacde423753c1646124130aaeccb437f2682697ba53cd5c1979f44",
+      "receipt_sha256": "d8009373c66c7eed29aa33375e54c5be93f082faf818705c7ee3ed5cb516829b"
+    }
+  ]
+}

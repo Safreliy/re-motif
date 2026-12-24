@@ -1,0 +1,43 @@
+{
+  "split": "historical_dev",
+  "cal_requested": true,
+  "arms": [
+    "native",
+    "joint-shared",
+    "a-adaptive-26"
+  ],
+  "exact_hidden_nll_and_route_totals": true,
+  "peak_rss_kib": 1109492,
+  "panel_receipt_sha256": "ee8d0f01667091a2cffaa0a6b06b0d0acc2a139d6eb2ebb09c5a3c5a1c70878c",
+  "route_checks": [
+    {
+      "layer": 0,
+      "exact_routes_and_outputs": true
+    },
+    {
+      "layer": 18,
+      "exact_routes_and_outputs": true
+    },
+    {
+      "layer": 19,
+      "exact_routes_and_outputs": true
+    },
+    {
+      "layer": 35,
+      "exact_routes_and_outputs": true
+    }
+  ],
+  "elapsed_seconds": 400.83262904000003,
+  "head_executions": 3,
+  "physical_layer_executions": 108,
+  "runner_sha256": "b6bc0d667cb1600f3fd797fc70b7665c3c1de8c6d5a90a6150f30921cb4829cc",
+  "documents_sha256": "067b81fabea360ebe5c3d7355de692d32956c6274fa056af45feb3a575624bf7",
+  "runtime": "2.15.0+cpu",
+  "threads": 2,
+  "test_used": false,
+  "full_panel_execution_counts": {
+    "unique_arms": 22,
+    "grouped_layers": 616,
+    "isolated_layers": 792
+  }
+}

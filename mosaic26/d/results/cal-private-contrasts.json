@@ -1,0 +1,63 @@
+{
+  "joint-rvq": {
+    "primary": true,
+    "pairs": {
+      "2501": [
+        "l00-l18-l35-shared256",
+        "l00-l18-l35-private256"
+      ]
+    }
+  },
+  "l00-full-rvq": {
+    "primary": false,
+    "pairs": {
+      "2501": [
+        "l00-shared256",
+        "l00-private256"
+      ]
+    }
+  },
+  "l18-full-rvq": {
+    "primary": false,
+    "pairs": {
+      "2501": [
+        "l18-shared256",
+        "l18-private256"
+      ]
+    }
+  },
+  "l35-full-rvq": {
+    "primary": false,
+    "pairs": {
+      "2501": [
+        "l35-shared256",
+        "l35-private256"
+      ]
+    }
+  },
+  "joint-private-native": {
+    "primary": false,
+    "pairs": {
+      "2501": [
+        "l00-l18-l35-private256",
+        "native"
+      ]
+    }
+  },
+  "l00-64-rvq": {
+    "pairs": {
+      "2501": [
+        "l00-shared64",
+        "l00-private64"
+      ],
+      "2502": [
+        "l00-shared64-2502",
+        "l00-private64-2502"
+      ],
+      "2503": [
+        "l00-shared64-2503",
+        "l00-private64-2503"
+      ]
+    }
+  }
+}

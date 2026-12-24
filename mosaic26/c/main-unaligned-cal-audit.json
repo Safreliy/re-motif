@@ -1,0 +1,170 @@
+{
+  "schema": "mosaic26-c-unaligned-cal-intake-r1",
+  "split": "cal",
+  "test_used": false,
+  "planned_starts": [
+    25,
+    26,
+    27
+  ],
+  "runs": [
+    {
+      "candidate": "abc_unaligned",
+      "seed": 25,
+      "job_id": "main-abc-unaligned-25",
+      "target_steps": 16000,
+      "trained_bytes": 131072000,
+      "cal_nll": 0.9733257638290524,
+      "train_seconds": 1136.10121719999,
+      "weight_bytes": 149887507,
+      "parameters": 37458368,
+      "weight_sha256": "fdf07fc761a3de7882e50068f906422500b971c6c8ce2f6eb460053f239ceb72",
+      "log_sha256": "63f7fa0168844847a8460032409d6485fa5f2fd39b009e710b3d8a07604f4234",
+      "gpu_receipt_sha256": "10f08d5b19acc0c2aa9f4dc98170111d2436eb0f37f44c7fe6a6787912dbec69",
+      "e_source_commit": "b93ede8502fadb3b0a2a5371750c641ef29b114f",
+      "e_job_sha256": "3d480e80c699ee83a439905af1b2a463233dc2651bc42e03896fb994d4de537f"
+    },
+    {
+      "candidate": "abc_unaligned",
+      "seed": 26,
+      "job_id": "main-abc-unaligned-26",
+      "target_steps": 16000,
+      "trained_bytes": 131072000,
+      "cal_nll": 0.972773433662951,
+      "train_seconds": 1134.4395416998304,
+      "weight_bytes": 149887507,
+      "parameters": 37458368,
+      "weight_sha256": "8d73d3cc23888579176253ff2d7df106a1383e4663ad92907887c09e70eea78c",
+      "log_sha256": "704d7ad66c9fbc81d6e4328fbc26c19adbd9b919cc3ada6190b6ecf0192a883d",
+      "gpu_receipt_sha256": "82e43beeeb83f0cfadcc4bc27cbc83802df6dbe9c8c582b4efc2f8e44ef8f187",
+      "e_source_commit": "a4d264ab8aed753a373d4c60603a934bb748d62f",
+      "e_job_sha256": "e124b27f92c95763d074b40da91466d464cb9c1aced9b8b943ae54aaf86e8d6e"
+    },
+    {
+      "candidate": "abc_unaligned",
+      "seed": 27,
+      "job_id": "main-abc-unaligned-27",
+      "target_steps": 16000,
+      "trained_bytes": 131072000,
+      "cal_nll": 0.9715108843520284,
+      "train_seconds": 1127.9903220999986,
+      "weight_bytes": 149887507,
+      "parameters": 37458368,
+      "weight_sha256": "af022893852bd29f33299ddbe0484847b9cb8f17937329258b3c2a476eda7385",
+      "log_sha256": "3edaea512dc036f339b140511f3aa41b87c03b594a2ee7f3aa13391dd355d68a",
+      "gpu_receipt_sha256": "9a12a9378aa1663a980f3f7cdcc575abf4e78900a6f37467ea0278c199d9f230",
+      "e_source_commit": "8fab5cb9e7d203c27c05d6d87dc5f4670f3ca14d",
+      "e_job_sha256": "4227d5ed4c8f09a9ea93a68c40f983ea192e241945964a14eae8b215265e901e"
+    }
+  ],
+  "paired_cal": [
+    {
+      "pair": [
+        "abc",
+        "abc_unaligned"
+      ],
+      "starts": {
+        "25": {
+          "left_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+          "right_sha256": "fdf07fc761a3de7882e50068f906422500b971c6c8ce2f6eb460053f239ceb72",
+          "delta_nll": 0.00027092453092336655,
+          "left_nll": 0.9735966883599758,
+          "right_nll": 0.9733257638290524
+        }
+      },
+      "delta_nll": 0.00027092453092336655,
+      "article_ci95": [
+        -0.0013956213369965553,
+        0.0017967959865927696
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "abc_unaligned"
+      ],
+      "starts": {
+        "26": {
+          "left_sha256": "127c57da3be597cca35804b743d886e715c328c5c8a5179e906fe97b80d896a5",
+          "right_sha256": "8d73d3cc23888579176253ff2d7df106a1383e4663ad92907887c09e70eea78c",
+          "delta_nll": -0.002399090677499771,
+          "left_nll": 0.9703743429854512,
+          "right_nll": 0.972773433662951
+        }
+      },
+      "delta_nll": -0.002399090677499771,
+      "article_ci95": [
+        -0.004006359726190567,
+        -0.0008314196020364761
+      ]
+    },
+    {
+      "pair": [
+        "abc",
+        "abc_unaligned"
+      ],
+      "starts": {
+        "27": {
+          "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+          "right_sha256": "af022893852bd29f33299ddbe0484847b9cb8f17937329258b3c2a476eda7385",
+          "delta_nll": -0.002114652656018734,
+          "left_nll": 0.9693962316960096,
+          "right_nll": 0.9715108843520284
+        }
+      },
+      "delta_nll": -0.002114652656018734,
+      "article_ci95": [
+        -0.0040918560698628426,
+        -8.586514741182327e-05
+      ]
+    }
+  ],
+  "paired_available_starts": {
+    "pair": [
+      "abc",
+      "abc_unaligned"
+    ],
+    "starts": {
+      "25": {
+        "left_sha256": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+        "right_sha256": "fdf07fc761a3de7882e50068f906422500b971c6c8ce2f6eb460053f239ceb72",
+        "delta_nll": 0.00027092453092336655,
+        "left_nll": 0.9735966883599758,
+        "right_nll": 0.9733257638290524
+      },
+      "26": {
+        "left_sha256": "127c57da3be597cca35804b743d886e715c328c5c8a5179e906fe97b80d896a5",
+        "right_sha256": "8d73d3cc23888579176253ff2d7df106a1383e4663ad92907887c09e70eea78c",
+        "delta_nll": -0.002399090677499771,
+        "left_nll": 0.9703743429854512,
+        "right_nll": 0.972773433662951
+      },
+      "27": {
+        "left_sha256": "984797ebe1ce89973653f7371fca7a00909c367b078d2ffa147c9544cc1c38d4",
+        "right_sha256": "af022893852bd29f33299ddbe0484847b9cb8f17937329258b3c2a476eda7385",
+        "delta_nll": -0.002114652656018734,
+        "left_nll": 0.9693962316960096,
+        "right_nll": 0.9715108843520284
+      }
+    },
+    "delta_nll": -0.0014142729341983795,
+    "article_ci95": [
+      -0.0024239051466186843,
+      -0.0003978970150152842
+    ],
+    "seed_sd": 0.0014663369733303394,
+    "seed_t_ci95": [
+      -0.005057149903319586,
+      0.0022286040349228276
+    ],
+    "delta_byte_ppl_percent": -0.1413273321529424
+  },
+  "status": "complete_calibration_series",
+  "e_crosscheck": {
+    "commit": "8fab5cb9e7d203c27c05d6d87dc5f4670f3ca14d",
+    "path": "mosaic26/e/metrics/unaligned-25-27-cal-intake.json",
+    "sha256": "4668caf6b8f76d76ce4cd265115032cf8f796262003f7f3edc1afad595ab9798",
+    "statistics_sha256": "1bdf94c981ad0169c7168295eaf3a6403195b037c4271740ed39752f01596110",
+    "source_and_aggregate_exact": true
+  }
+}

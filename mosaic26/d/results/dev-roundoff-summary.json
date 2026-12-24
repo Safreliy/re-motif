@@ -1,0 +1,247 @@
+{
+  "document_windows_sha256": "067b81fabea360ebe5c3d7355de692d32956c6274fa056af45feb3a575624bf7",
+  "first_output_difference": {
+    "layer": 18,
+    "document": 11,
+    "block_input": {
+      "different_elements": 0,
+      "elements": 147456,
+      "max_abs": 0.0,
+      "squared_error": 0.0
+    },
+    "block_output": {
+      "different_elements": 7793,
+      "elements": 147456,
+      "max_abs": 0.001953125,
+      "squared_error": 8.297783642774448e-05
+    },
+    "expert_input": {
+      "different_elements": 0,
+      "elements": 36864,
+      "max_abs": 0.0,
+      "squared_error": 0.0
+    },
+    "route_weights": {
+      "different_elements": 0,
+      "elements": 576,
+      "max_abs": 0.0,
+      "squared_error": 0.0
+    },
+    "tokens": 96,
+    "route_order_mismatch_tokens": 0,
+    "route_set_mismatch_tokens": 0,
+    "same_input_experts": {
+      "49": {
+        "tokens": 50,
+        "up": {
+          "different_elements": 0,
+          "elements": 38400,
+          "max_abs": 0.0,
+          "squared_error": 0.0
+        },
+        "down_on_same_hidden": {
+          "different_elements": 8371,
+          "elements": 19200,
+          "max_abs": 0.0001220703125,
+          "squared_error": 3.3463097679486964e-06
+        },
+        "fp32_full": {
+          "different_elements": 17615,
+          "elements": 19200,
+          "max_abs": 9.313225746154785e-09,
+          "squared_error": 5.643014809771085e-14
+        }
+      }
+    }
+  },
+  "first_route_difference_layer": 19,
+  "route_by_layer": {
+    "0": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "1": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "2": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "3": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "4": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "5": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "6": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "7": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "8": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "9": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "10": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "11": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "12": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "13": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "14": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "15": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "16": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "17": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "18": {
+      "tokens": 384,
+      "order": 0,
+      "set": 0
+    },
+    "19": {
+      "tokens": 384,
+      "order": 6,
+      "set": 1
+    },
+    "20": {
+      "tokens": 384,
+      "order": 11,
+      "set": 4
+    },
+    "21": {
+      "tokens": 384,
+      "order": 8,
+      "set": 2
+    },
+    "22": {
+      "tokens": 384,
+      "order": 13,
+      "set": 6
+    },
+    "23": {
+      "tokens": 384,
+      "order": 10,
+      "set": 3
+    },
+    "24": {
+      "tokens": 384,
+      "order": 20,
+      "set": 4
+    },
+    "25": {
+      "tokens": 384,
+      "order": 17,
+      "set": 7
+    },
+    "26": {
+      "tokens": 384,
+      "order": 20,
+      "set": 2
+    },
+    "27": {
+      "tokens": 384,
+      "order": 25,
+      "set": 6
+    },
+    "28": {
+      "tokens": 384,
+      "order": 17,
+      "set": 8
+    },
+    "29": {
+      "tokens": 384,
+      "order": 28,
+      "set": 6
+    },
+    "30": {
+      "tokens": 384,
+      "order": 31,
+      "set": 7
+    },
+    "31": {
+      "tokens": 384,
+      "order": 38,
+      "set": 15
+    },
+    "32": {
+      "tokens": 384,
+      "order": 32,
+      "set": 13
+    },
+    "33": {
+      "tokens": 384,
+      "order": 36,
+      "set": 15
+    },
+    "34": {
+      "tokens": 384,
+      "order": 43,
+      "set": 15
+    },
+    "35": {
+      "tokens": 384,
+      "order": 33,
+      "set": 9
+    }
+  },
+  "route_set_changes": 123,
+  "route_order_changes": 388,
+  "token_layer_positions": 13824,
+  "affected_documents": [
+    11
+  ],
+  "a_ppl": 22.648448608434713
+}

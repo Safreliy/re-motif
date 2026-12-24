@@ -1,0 +1,117 @@
+{
+  "matched_candidates": [
+    {
+      "id": "joint-rvq",
+      "seed": 2501,
+      "shared": "l00-l18-l35-shared256",
+      "private": "l00-l18-l35-private256"
+    },
+    {
+      "id": "l00-64-rvq",
+      "seed": 2501,
+      "shared": "l00-shared64",
+      "private": "l00-private64"
+    },
+    {
+      "id": "joint-rvq",
+      "seed": 2502,
+      "shared": "l00-l18-l35-shared256-2502",
+      "private": "l00-l18-l35-private256-2502"
+    },
+    {
+      "id": "l00-64-rvq",
+      "seed": 2502,
+      "shared": "l00-shared64-2502",
+      "private": "l00-private64-2502"
+    },
+    {
+      "id": "joint-rvq",
+      "seed": 2503,
+      "shared": "l00-l18-l35-shared256-2503",
+      "private": "l00-l18-l35-private256-2503"
+    },
+    {
+      "id": "l00-64-rvq",
+      "seed": 2503,
+      "shared": "l00-shared64-2503",
+      "private": "l00-private64-2503"
+    }
+  ],
+  "secondary_contrasts": {
+    "l00-full-native": {
+      "pairs": {
+        "2501": [
+          "l00-shared256",
+          "native"
+        ]
+      }
+    },
+    "l18-full-native": {
+      "pairs": {
+        "2501": [
+          "l18-shared256",
+          "native"
+        ]
+      }
+    },
+    "l35-full-native": {
+      "pairs": {
+        "2501": [
+          "l35-shared256",
+          "native"
+        ]
+      }
+    },
+    "joint-seed2501-interaction": {
+      "coefficients": {
+        "2501": {
+          "l00-l18-l35-shared256": 1,
+          "native": 2,
+          "l00-shared256": -1,
+          "l18-shared256": -1,
+          "l35-shared256": -1
+        }
+      }
+    },
+    "l35-q4-fit-native": {
+      "pairs": {
+        "2501": [
+          "l35-q4-func",
+          "native"
+        ]
+      }
+    },
+    "l35-q5-native": {
+      "pairs": {
+        "2501": [
+          "l35-q5",
+          "native"
+        ]
+      }
+    },
+    "l35-rvq-q4": {
+      "pairs": {
+        "2501": [
+          "l35-shared256",
+          "l35-q4-func"
+        ]
+      }
+    },
+    "l35-rvq-q5": {
+      "pairs": {
+        "2501": [
+          "l35-shared256",
+          "l35-q5"
+        ]
+      }
+    },
+    "l35-guard-native": {
+      "pairs": {
+        "2501": [
+          "l35-guarded",
+          "native"
+        ]
+      }
+    }
+  }
+}

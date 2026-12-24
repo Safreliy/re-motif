@@ -1,0 +1,200 @@
+{
+  "probe_sha": "d9fd7ea506c323848a3f9a97c0560f66bbf90e45d896b31807f06899dfeb9073",
+  "initial": {
+    "before": [
+      "07d83617f8aa577b03d9b8fcf31ad3899376e3b7851294c7491b91a180226cec",
+      "464b06dcf2c809528198f6b1ce88382804107e7451dcb0cc5fad7370967f0613"
+    ],
+    "after": [
+      "8fdae6503ae5f5512d00910450a143d1481fcc7ccba8653c845614d8f06113a6",
+      "464b06dcf2c809528198f6b1ce88382804107e7451dcb0cc5fad7370967f0613"
+    ],
+    "state": "c98396e03f4ad69a6e0091857c0da408e8cef1c36f2181be4f83a218a4bfca26"
+  },
+  "input_sha": "1bde6ab80c33187c8cb971edc311f0226ab677ecdc20dcf927427a02aa6c184f",
+  "default": {
+    "backend": {
+      "input_stride": [
+        257,
+        1
+      ],
+      "graph": "ScaledDotProductEfficientAttentionBackward0",
+      "dtype": "torch.bfloat16",
+      "torch_cuda": "12.8",
+      "env": null,
+      "device": "NVIDIA GeForce RTX 5070 Ti",
+      "flash": true,
+      "efficient": true,
+      "math": true,
+      "cudnn": true
+    },
+    "total": 114,
+    "different": 94,
+    "fresh_spec": 88,
+    "fresh_control": 89,
+    "max_abs": 0.00048828125,
+    "recipe": {
+      "blocks.0.ff.recipe": {
+        "n": 48,
+        "changed": 48,
+        "max_abs": 4.168599843978882e-06,
+        "rel_norm": 0.000182703894097358
+      },
+      "blocks.1.ff.recipe": {
+        "n": 48,
+        "changed": 36,
+        "max_abs": 1.3085082173347473e-06,
+        "rel_norm": 0.00010325597395421937
+      },
+      "blocks.2.ff.recipe": {
+        "n": 48,
+        "changed": 48,
+        "max_abs": 7.526250556111336e-07,
+        "rel_norm": 0.00011608211207203567
+      },
+      "blocks.3.ff.recipe": {
+        "n": 48,
+        "changed": 48,
+        "max_abs": 6.07222318649292e-07,
+        "rel_norm": 0.00011098534741904587
+      },
+      "blocks.4.ff.recipe": {
+        "n": 48,
+        "changed": 48,
+        "max_abs": 4.6798959374427795e-07,
+        "rel_norm": 8.611673547420651e-05
+      },
+      "blocks.5.ff.recipe": {
+        "n": 48,
+        "changed": 48,
+        "max_abs": 3.8533471524715424e-07,
+        "rel_norm": 3.60419180651661e-05
+      },
+      "blocks.6.ff.recipe": {
+        "n": 48,
+        "changed": 48,
+        "max_abs": 1.208973117172718e-07,
+        "rel_norm": 2.4250717615359463e-05
+      },
+      "blocks.7.ff.recipe": {
+        "n": 48,
+        "changed": 48,
+        "max_abs": 5.541369318962097e-08,
+        "rel_norm": 1.8778740923153237e-05
+      },
+      "blocks.8.ff.recipe": {
+        "n": 48,
+        "changed": 22,
+        "max_abs": 3.026798367500305e-09,
+        "rel_norm": 4.2942417621816276e-07
+      }
+    },
+    "isolated": {
+      "gather": [
+        {
+          "n": 96,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        },
+        {
+          "n": 96,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        },
+        {
+          "n": 96,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        }
+      ],
+      "sdpa": [
+        {
+          "n": 12582912,
+          "changed": 17,
+          "max_abs": 1.1641532182693481e-10,
+          "rel_norm": 2.1593886856408062e-07
+        },
+        {
+          "n": 12582912,
+          "changed": 24,
+          "max_abs": 1.1641532182693481e-10,
+          "rel_norm": 1.8853945960017882e-07
+        },
+        {
+          "n": 12582912,
+          "changed": 13,
+          "max_abs": 1.1641532182693481e-10,
+          "rel_norm": 2.1583521458978794e-07
+        }
+      ]
+    }
+  },
+  "deterministic": {
+    "backend": {
+      "input_stride": [
+        257,
+        1
+      ],
+      "graph": "ScaledDotProductEfficientAttentionBackward0",
+      "dtype": "torch.bfloat16",
+      "torch_cuda": "12.8",
+      "env": ":4096:8",
+      "device": "NVIDIA GeForce RTX 5070 Ti",
+      "flash": true,
+      "efficient": true,
+      "math": true,
+      "cudnn": true
+    },
+    "total": 114,
+    "different": 0,
+    "fresh_spec": 0,
+    "fresh_control": 0,
+    "max_abs": 0,
+    "recipe": {},
+    "isolated": {
+      "gather": [
+        {
+          "n": 96,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        },
+        {
+          "n": 96,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        },
+        {
+          "n": 96,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        }
+      ],
+      "sdpa": [
+        {
+          "n": 12582912,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        },
+        {
+          "n": 12582912,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        },
+        {
+          "n": 12582912,
+          "changed": 0,
+          "max_abs": 0.0,
+          "rel_norm": 0.0
+        }
+      ]
+    }
+  }
+}

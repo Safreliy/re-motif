@@ -1,0 +1,11 @@
+{
+  "initial_d512_sha": "3660da77759075b1b75b397aa2b6ffcc95323f4dd02227b7048a1b9b192f1de0",
+  "seed": 25,
+  "small_steps": 48,
+  "first_edit": 8,
+  "reload": 20,
+  "edits": 8,
+  "final_d64_sha": "ee724a3f3b412b75a6ace23574ffedeb583f914eeb8074b1f1458af740481929",
+  "torch": "2.15.0+cpu",
+  "control_code": "767ba73d4cd2b307cdd54dca5a2c95fb5a26e9d38a00f46afb04d6eedceeb512"
+}

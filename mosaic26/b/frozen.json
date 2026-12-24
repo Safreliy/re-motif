@@ -1,0 +1,12 @@
+{
+  "train_sha": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+  "cal_sha": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+  "code": {
+    "train.py": "92562a5f8f7a27f4817e3055569cd3c0c2e22f4a2ea8bbabd72c5bd7fdd74a69",
+    "model.py": "7c51fe1e352c497b4caa98ca82cafb4bef07690138b473f16ed05c623e491ee0",
+    "mosaic26.a.halves": "8007465981653eb7ac73fbe6f784c73df9607efc03e9c51cadb2a8a8afe881ef",
+    "mosaic26.e.reuse": "739de25bb06b59a60744fa4aba9acc15652d6cc2344b7566f5bc52c5210c9f95",
+    "mosaic26.a.policy": "b0b6847ee4f8eddceedbd1328eccdd1fd24dcb0e06d28e107d9ad5f6b91f6d90",
+    "mosaic26.c.bank": "3d189e2158cc7e4255723e26a2e700b71efdc89092e86a73e1bc6e436c94452e"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "config": {
+    "kind": "full",
+    "d": 128,
+    "layers": 2,
+    "length": 256,
+    "depth": 2,
+    "link": "sum",
+    "transfer": false,
+    "reuse": true
+  },
+  "seed": 25,
+  "step": 6,
+  "device": "cpu",
+  "precision": "fp32",
+  "unique_parameters": 534080,
+  "weight_sha256": "4274b3350afc6dda9f3e57cbbec12707d858b54230532c79d17cf2a795219320",
+  "log_sha256": "059841338e3bb58feb9409879c2b57c83ee6f1bf9342034f36ff0a3f524d3afa",
+  "split_sha256": "4108450c2a82244ca85de6b44f73d501cc7b98dd9b640bd11be33eda3c0a06b8",
+  "max_producer_nll_delta": 4.76837158203125e-07,
+  "docs": [
+    {
+      "sha256": "f11665a682e0ef55666d81b009f0df4895d4a2d6217346902ac483c20909bc0d",
+      "bytes": 4096,
+      "nll_sum": 19867.78515625
+    }
+  ],
+  "disabled_first_document": {
+    "mid": [
+      {
+        "max_logit_delta": 0.8150856494903564,
+        "delta_nll": 0.2556114196777344
+      }
+    ],
+    "tree": [
+      {
+        "max_logit_delta": 0.10949099063873291,
+        "delta_nll": 0.0043621063232421875
+      }
+    ],
+    "specialization": [
+      {
+        "max_logit_delta": 0.0001291036605834961,
+        "delta_nll": 4.76837158203125e-06
+      }
+    ]
+  },
+  "consumers": {},
+  "bank_gradients": {}
+}

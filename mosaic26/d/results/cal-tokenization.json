@@ -1,0 +1,17 @@
+{
+  "protocol": "mosaic26-d-wt103-r1",
+  "split": "cal",
+  "source_sha256": "8c564189400380ae7c8966f7447e1b7bab3da1c0a0ef252180179ea082363c44",
+  "manifest_sha256": "2bc3ffe04e881e3cac83bf456f805e2554c69e8abdde6b880a550da763eb68bf",
+  "tokenizer_sha256": "286ead4e29f85215a29ffc035c2529c635ed2dc390d101c8738ab7bcf8f984b5",
+  "windows_sha256": "af95bacdf5c8b8af00f9db7231c8bea765dee8e8bfc1acf79321773c84cae23b",
+  "documents": 24,
+  "windows": 24,
+  "scored_tokens": 3048,
+  "geometry": {
+    "windows_per_document": 1,
+    "prefix_tokens": 128,
+    "score_from": 1
+  },
+  "tokenizer_script_sha256": "35a359a7b106426c238254fdd93056f8b98219748536341a0f7bf342df519a7c"
+}

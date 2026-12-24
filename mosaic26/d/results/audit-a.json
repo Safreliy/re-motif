@@ -1,0 +1,80 @@
+[
+  {
+    "name": "L00-16-shared-2501.pt",
+    "sha": "5036068eb2e2a4e969016e7f2212b232520bbf22a56acf9922962d01276cf618",
+    "receipt": "7f51917a7a891812d8ebe5325804315081898dc72a62a41d5d08922914edeb7d",
+    "bytes": 4822019,
+    "tensors": 4782080,
+    "dropped": 0,
+    "routes": 979,
+    "weight_nmse": 0.0064813704592301576,
+    "cal_mix_nmse": 0.004005814271346955,
+    "reported": 0.0040058144164193035,
+    "diff": -1.4507234823157855e-10
+  },
+  {
+    "name": "L00-4-late-2501.pt",
+    "sha": "0ff39faa4ddd9b43abd190ccf6b32f72660638cbc95c79e867dbef1c63a0a4b0",
+    "receipt": "211dad21aed9942359338b7b887b11ac08329348a9430f6e1014ff837a98fb02",
+    "bytes": 1213141,
+    "tensors": 1201152,
+    "dropped": 48,
+    "routes": 362,
+    "weight_nmse": 0.006248440874682123,
+    "cal_mix_nmse": 0.001395069539100681,
+    "reported": 0.001395069536703739,
+    "diff": 2.3969420198666214e-12
+  },
+  {
+    "name": "L00-4-private-2501.pt",
+    "sha": "b44dfb1cc73e59d0acafd12b196a535bec8da6a99b64b0c62712cb2bf60ff318",
+    "receipt": "a9a59928f6b3f8ea459e698252204915257bdf4b259c525649fc179a8e6dd388",
+    "bytes": 1213063,
+    "tensors": 1198016,
+    "dropped": 294,
+    "routes": 362,
+    "weight_nmse": 0.00654402130539702,
+    "cal_mix_nmse": 0.0013776962080803308,
+    "reported": 0.0013776962859500417,
+    "diff": -7.786971089641936e-11
+  },
+  {
+    "name": "L00-4-q4-fit-2501.pt",
+    "sha": "a5e6bde505b4b245cbdc47e11ad216484589cba0f1dbb755cc1ec8b59166ea13",
+    "receipt": "8441da8af6a595f32ebf30667f76ef0164c12addd13c207f53f8f08b36603dbb",
+    "bytes": 1333135,
+    "tensors": 1327104,
+    "dropped": 0,
+    "routes": 362,
+    "weight_nmse": 0.0019526377462187059,
+    "cal_mix_nmse": 4.49361054522361e-05,
+    "reported": 4.493610656190561e-05,
+    "diff": -1.1096695123110484e-12
+  },
+  {
+    "name": "L00-4-q5-2501.pt",
+    "sha": "cfca562b3a2e862f06e940d2db9eb3969c6bf439d850736b9393a5f5533e9e5d",
+    "receipt": "8968af2f676030175c28e2530d5426ad5d4a8582493bf659e9a14f3ca76b9434",
+    "bytes": 1627959,
+    "tensors": 1622016,
+    "dropped": 0,
+    "routes": 362,
+    "weight_nmse": 0.0005826232254405886,
+    "cal_mix_nmse": 3.0277882797347903e-05,
+    "reported": 3.0277882723443614e-05,
+    "diff": 7.390428872176835e-14
+  },
+  {
+    "name": "L00-4-shared-2501.pt",
+    "sha": "4e110e7c1e4d2a7c7c88834caedd876a1c7f4cb03a8606bcfbaabdfdb85ca237",
+    "receipt": "6f80cbdf3ad2e3288ff7649c96f0415a80d831752145e65ff2affb97350d8974",
+    "bytes": 1213209,
+    "tensors": 1201664,
+    "dropped": 0,
+    "routes": 362,
+    "weight_nmse": 0.005993944840879807,
+    "cal_mix_nmse": 0.0014546867123451193,
+    "reported": 0.0014546868001320068,
+    "diff": -8.7786887568303e-11
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "observed": [
+    {
+      "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+      "weights": "5144a8d2fff14580b1376fd3c563dbea262417df733613a40aa6903108eb6c0d",
+      "steps": 16000,
+      "train_seconds": 1214.7313478999422,
+      "wall_seconds": 1227.8756409999914,
+      "total_seconds": 1228.4129048999748,
+      "tokens": 131072000,
+      "ideal": 9350412238848000,
+      "executed": 10252355371008000,
+      "seed": "25",
+      "train": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+      "cal": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+      "config": {
+        "kind": "full",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": true,
+        "depth": 2,
+        "link": "sum",
+        "transfer": "shared_aligned",
+        "reuse": true
+      }
+    },
+    {
+      "log": "mosaic26/b/main/main-tree-25/tree-25.jsonl",
+      "weights": "7d576fd9e1a7b0c70cde6530d6094c05e1ed0bf51283c8921ae2b24d3b957107",
+      "steps": 16000,
+      "train_seconds": 1113.7702740998939,
+      "wall_seconds": 1125.9450439999928,
+      "total_seconds": 1126.4298489000066,
+      "tokens": 131072000,
+      "ideal": 9323568693248000,
+      "executed": 10225511825408000,
+      "seed": "25",
+      "train": "b9beb9664dc7789e51849d8e2a7a015228ee55a7f341c3eeb7829181ebe54b26",
+      "cal": "c81394a5284f80a0e55bf17d80cb797e46a514c2222314885d0bcb9ba1fe850c",
+      "config": {
+        "kind": "tree",
+        "d": 512,
+        "layers": 10,
+        "length": 256,
+        "scale": 38,
+        "halves": false,
+        "depth": 2,
+        "link": "sum",
+        "transfer": false,
+        "reuse": true
+      }
+    }
+  ],
+  "plans": [
+    {
+      "metric": "train_seconds",
+      "budget": 1113.7702740998939,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 14670,
+          "reuse": false,
+          "predicted": 1113.7568046057595
+        },
+        {
+          "log": "mosaic26/b/main/main-tree-25/tree-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 1113.7702740998939
+        }
+      ]
+    },
+    {
+      "metric": "ideal",
+      "budget": 9323568693248000,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 15954,
+          "reuse": false,
+          "predicted": 9323529803661312.0
+        },
+        {
+          "log": "mosaic26/b/main/main-tree-25/tree-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 9323568693248000.0
+        }
+      ]
+    },
+    {
+      "metric": "executed",
+      "budget": 10225511825408000,
+      "runs": [
+        {
+          "log": "mosaic26/b/main/main-abc-25/full-25.jsonl",
+          "steps": 15958,
+          "reuse": false,
+          "predicted": 1.0225442938159104e+16
+        },
+        {
+          "log": "mosaic26/b/main/main-tree-25/tree-25.jsonl",
+          "steps": 16000,
+          "reuse": true,
+          "predicted": 1.0225511825408e+16
+        }
+      ]
+    }
+  ]
+}

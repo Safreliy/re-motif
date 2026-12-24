@@ -1,0 +1,7 @@
+{
+  "shared4-private4": {"primary": true, "pairs": {"2501": ["l00-shared4", "l00-private4"]}},
+  "shared4-native": {"pairs": {"2501": ["l00-shared4", "native"]}},
+  "shared4-tiled-eager": {"pairs": {"2501": ["l00-shared4", "l00-shared4-eager"]}},
+  "shared4-q4": {"pairs": {"2501": ["l00-shared4", "l00-q4-fit4"]}},
+  "shared16-native": {"pairs": {"2501": ["l00-shared16", "native"]}}
+}
