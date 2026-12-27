@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "weight_group": 64,
+  "quantized_projections": ["gate", "up"],
+  "q4": {
+    "quality_split": "held_out",
+    "documents": 832,
+    "fits": 3,
+    "paired_targets_per_arm_fit": 425984,
+    "arms": {
+      "fixed_shared": {"mean_nll": 2.8768416, "ppl": 17.758097, "repair_bytes": 1115684, "repair_mac_per_token": 518400},
+      "fixed_private": {"mean_nll": 2.8773030, "ppl": 17.766293, "repair_bytes": 1117844, "repair_mac_per_token": 518400},
+      "learned_shared": {"mean_nll": 2.8739824, "ppl": 17.707395, "repair_bytes": 1115684, "repair_mac_per_token": 518400},
+      "learned_private": {"mean_nll": 2.8742388, "ppl": 17.711936, "repair_bytes": 1117844, "repair_mac_per_token": 518400},
+      "adaptive_private": {"mean_nll": 2.8738944, "ppl": 17.705838, "repair_bytes": 1117844, "repair_mac_per_token": 518400},
+      "qera_small": {"mean_nll": 2.8541575, "ppl": 17.359805, "repair_bytes": 781760, "repair_mac_per_token": 388608}
+    },
+    "effects_pct": {
+      "learned_placement_shared": -0.28551,
+      "learned_placement_private": -0.30595,
+      "binding_interaction": 0.02050,
+      "binding_interaction_familywise_95_ci": [0.00266, 0.03833],
+      "learned_shared_vs_qera_small": 2.00227
+    },
+    "dev_gate": {
+      "contrast": "evolving repair vs trained QERA",
+      "ppl_delta_pct": 0.45825,
+      "familywise_95_ci_pct": [0.40781, 0.50838],
+      "max_upper_penalty_pct": 0.5,
+      "repair_byte_reduction_pct_range": [47.57, 48.40],
+      "static_fraction_of_aggregate_savings_pct": 99.13,
+      "eligible_for_held_out": false
+    }
+  },
+  "s4": {
+    "quality_split": "held_out",
+    "corpus": "PG-19",
+    "books": 64,
+    "targets_per_book": 256,
+    "arms": {
+      "native": {"ppl": 22.7451},
+      "q4": {"ppl": 24.1816},
+      "h4_shared_joint16": {"ppl": 24.0276, "repair_bytes": 1038120, "repair_mac_per_token": 518400},
+      "h4_private_joint16": {"ppl": 24.0889, "repair_bytes": 1038120, "repair_mac_per_token": 518400},
+      "functional12_private_fixed": {"ppl": 24.1038, "repair_bytes": 692160, "repair_mac_per_token": 345600, "full_model_bytes": 193431442},
+      "h4_12_private_fixed": {"ppl": 24.1637, "repair_bytes": 692160, "repair_mac_per_token": 345600},
+      "energy12_private_fixed": {"ppl": 24.3774, "repair_bytes": 692160, "repair_mac_per_token": 345600},
+      "h4_private_fixed": {"ppl": 24.1543, "repair_bytes": 1038120, "repair_mac_per_token": 518400, "full_model_bytes": 193777402},
+      "h4_shared_fixed": {"ppl": 24.1493, "repair_bytes": 1038120, "repair_mac_per_token": 518400, "full_model_bytes": 193777402}
+    },
+    "held_out_contrasts": [
+      {"candidate": "h4_shared_joint16", "control": "h4_private_joint16", "delta_pct": -0.254, "ci95_pct": [-0.488, -0.012], "books_improved": 42},
+      {"candidate": "functional12_private_fixed", "control": "h4_12_private_fixed", "delta_pct": -0.248, "ci95_pct": [-0.414, -0.083], "books_improved": 41},
+      {"candidate": "functional12_private_fixed", "control": "energy12_private_fixed", "delta_pct": -1.122, "ci95_pct": [-1.460, -0.793], "books_improved": 50},
+      {"candidate": "functional12_private_fixed", "control": "h4_private_fixed", "delta_pct": -0.209, "ci95_pct": [-0.381, -0.039], "books_improved": 38},
+      {"candidate": "functional12_private_fixed", "control": "h4_shared_fixed", "delta_pct": -0.189, "ci95_pct": [-0.361, -0.015], "books_improved": 42}
+    ],
+    "fanout_exploration": {
+      "sites": 192,
+      "layers": 6,
+      "rank": 3,
+      "input_width": 64,
+      "output_height": 128,
+      "metadata_bytes": 444,
+      "levels": [
+        {"fanout": 2, "projections_same_input": 96, "projections_distinct_input": 192, "repair_bytes": 184764, "mac_same_input": 92160, "mac_distinct_input": 110592},
+        {"fanout": 4, "projections_same_input": 48, "projections_distinct_input": 192, "repair_bytes": 166332, "mac_same_input": 82944, "mac_distinct_input": 110592},
+        {"fanout": 8, "projections_same_input": 24, "projections_distinct_input": 192, "repair_bytes": 157116, "mac_same_input": 78336, "mac_distinct_input": 110592},
+        {"fanout": 16, "projections_same_input": 12, "projections_distinct_input": 192, "repair_bytes": 152508, "mac_same_input": 76032, "mac_distinct_input": 110592}
+      ],
+      "avx2_fanout_16_batch_8": {
+        "same_input_latency_ratio": 1.187,
+        "same_input_ci95": [1.180, 1.216],
+        "distinct_input_latency_ratio": 0.996,
+        "distinct_input_ci95": [0.968, 1.036]
+      }
+    }
+  },
+  "s5": {
+    "status": "confirmation_running",
+    "quality_split": "exploration",
+    "same_mask": {
+      "name": "Functional-12, both arms joint16",
+      "repair_bytes_each": 692160,
+      "repair_mac_per_token_each": 345600,
+      "brown": {"books": 80, "private_ppl": 39.29025, "shared_ppl": 39.31552, "delta_pct": 0.0643, "simultaneous_upper_pct": 0.6231},
+      "pg19": {"books": 32, "private_ppl": 25.63134, "shared_ppl": 25.57919, "delta_pct": -0.2035, "simultaneous_upper_pct": 0.5298}
+    },
+    "placement_fixed": {
+      "contrast": "Functional-12 private vs H4-18 private",
+      "brown_delta_pct": -0.4326,
+      "pg19_delta_pct": -0.2805,
+      "brown_simultaneous_upper_pct": -0.2313,
+      "pg19_simultaneous_upper_pct": 0.0668,
+      "repair_bytes": [692160, 1038120],
+      "repair_mac_per_token": [345600, 518400],
+      "full_model_bytes": [193444241, 193790201]
+    },
+    "reinvestment_fixed18": {
+      "brown_delta_pct": 0.033,
+      "brown_simultaneous_upper_pct": 0.168,
+      "pg19_delta_pct": -0.229,
+      "pg19_simultaneous_upper_pct": -0.010,
+      "full_model_bytes_reuse": 193657566,
+      "full_model_bytes_private": 193680099,
+      "eligible_for_held_out": false
+    }
+  },
+  "kaggle_t4": {
+    "scope": "synthetic gated FFN; input width 576, inner width 1536, 16 repaired tiles of 128x64; no Q4 decode or full model",
+    "cases": 32,
+    "samples_per_case": 21,
+    "summary": "median of per-case median latency ratios, control / method",
+    "reuse_vs_independent": {"median_ratio": 0.9673889365912904, "wins": 1},
+    "fused_vs_independent": {"median_ratio": 1.1096675466221555, "wins": 32},
+    "folded_vs_fused": {"median_ratio": 3.034717727803805, "wins": 32},
+    "max_relative_l2": 0.0006007397314533591
+  }
+}
