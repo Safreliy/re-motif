@@ -78,7 +78,7 @@
     }
   },
   "s5": {
-    "status": "confirmation_running",
+    "status": "baseline_confirmation_complete_report_pending",
     "quality_split": "exploration",
     "same_mask": {
       "name": "Functional-12, both arms joint16",
@@ -105,6 +105,42 @@
       "full_model_bytes_reuse": 193657566,
       "full_model_bytes_private": 193680099,
       "eligible_for_held_out": false
+    },
+    "held_out_baseline": {
+      "corpus": "PG-19",
+      "books": 128,
+      "targets_per_book": 256,
+      "fits_per_arm": 1,
+      "family_alpha_per_comparison": 0.025,
+      "arms": {
+        "native": {"ppl": 22.89401},
+        "q4": {"ppl": 24.47716},
+        "h4_private_joint16": {"ppl": 24.34882, "repair_bytes": 1038120, "full_model_bytes": 193790201, "repair_mac_per_token": 518400},
+        "h4_shared_joint16": {"ppl": 24.36225, "repair_bytes": 1038120, "full_model_bytes": 193790201, "repair_mac_per_token": 518400},
+        "h4_private_fixed": {"ppl": 24.43616, "repair_bytes": 1038120, "full_model_bytes": 193790201, "repair_mac_per_token": 518400},
+        "functional12_private_fixed": {"ppl": 24.35392, "repair_bytes": 692160, "full_model_bytes": 193444241, "repair_mac_per_token": 345600},
+        "functional12_private_joint16": {"ppl": 24.26999, "repair_bytes": 692160, "full_model_bytes": 193444241, "repair_mac_per_token": 345600}
+      },
+      "contrasts": {
+        "shared_h4": {
+          "candidate": "h4_shared_joint16",
+          "control": "h4_private_joint16",
+          "delta_pct": 0.0551,
+          "paired_ci95_pct": [-0.1094, 0.2172],
+          "simultaneous_upper_pct": 0.2172,
+          "max_upper_pct": 0,
+          "passes_gate": false
+        },
+        "compact_functional12": {
+          "candidate": "functional12_private_fixed",
+          "control": "h4_private_fixed",
+          "delta_pct": -0.3365,
+          "paired_ci95_pct": [-0.4418, -0.2311],
+          "simultaneous_upper_pct": -0.2311,
+          "max_upper_pct": 0.5,
+          "passes_gate": true
+        }
+      }
     }
   },
   "kaggle_t4": {

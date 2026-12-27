@@ -112,6 +112,36 @@ def verify_s5(s5: dict) -> None:
     print("S5 matched-mask exploration and reported cost reductions verified.")
 
 
+def verify_s5_confirmation(confirmation: dict) -> None:
+    contrasts = confirmation["contrasts"]
+    arms = confirmation["arms"]
+    require(len(contrasts) == 2, "S5 has two frozen primary comparisons")
+    close(len(contrasts) * confirmation["family_alpha_per_comparison"], 0.05,
+          0.000001, "S5 family error rate")
+    for label, contrast in contrasts.items():
+        candidate, control = arms[contrast["candidate"]], arms[contrast["control"]]
+        delta = percent_change(candidate["ppl"], control["ppl"])
+        close(delta, contrast["delta_pct"], 0.0001, f"S5 confirmation {label}")
+        require(contrast["paired_ci95_pct"][0] <= contrast["delta_pct"] <= contrast["paired_ci95_pct"][1],
+                f"S5 confirmation {label} interval")
+        upper = contrast["simultaneous_upper_pct"]
+        limit = contrast["max_upper_pct"]
+        if label == "shared_h4":
+            gate = upper < limit
+            for key in ("repair_bytes", "repair_mac_per_token", "full_model_bytes"):
+                require(candidate[key] == control[key], f"S5 H4 had unequal {key}")
+        else:
+            saving = reduction(candidate["repair_bytes"], control["repair_bytes"])
+            gate = upper <= limit and saving >= 25 and (
+                candidate["repair_mac_per_token"] <= control["repair_mac_per_token"]
+            )
+            close(saving, 33.326, 0.001, "S5 confirmed repair byte saving")
+            close(reduction(candidate["full_model_bytes"], control["full_model_bytes"]),
+                  0.179, 0.001, "S5 confirmed full-model byte saving")
+        require(gate == contrast["passes_gate"], f"S5 confirmation {label} gate")
+    print("S5 held-out baseline comparisons and reported admission decisions verified.")
+
+
 def verify_microbenchmark(kaggle: dict) -> None:
     cases = kaggle["cases"]
     for name, printed in (
@@ -131,6 +161,7 @@ def main() -> None:
     verify_q4(evidence["q4"])
     verify_s4(evidence["s4"])
     verify_s5(evidence["s5"])
+    verify_s5_confirmation(evidence["s5"]["held_out_baseline"])
     verify_microbenchmark(evidence["kaggle_t4"])
 
 
