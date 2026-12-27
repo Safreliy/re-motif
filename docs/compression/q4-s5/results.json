@@ -78,7 +78,11 @@
     }
   },
   "s5": {
-    "status": "baseline_confirmation_complete_report_pending",
+    "status": "complete",
+    "final_report_verification": {
+      "results_sha256": "115581e15423c47abad2c570bda27b993053e676962eb7ee178cc221f097d18f",
+      "verified_files": 196, "variants": 7, "paired_comparisons": 2, "books": 128
+    },
     "quality_split": "exploration",
     "same_mask": {
       "name": "Functional-12, both arms joint16",
