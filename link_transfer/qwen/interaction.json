@@ -1,0 +1,18 @@
+{
+  "2/3": {
+    "oracle_relative_sse": 0.03683381420711591,
+    "identity_max_abs": 1.4560574967958928e-13
+  },
+  "3/4": {
+    "oracle_relative_sse": 0.05071957709906646,
+    "identity_max_abs": 1.1465828286816304e-13
+  },
+  "4/5": {
+    "oracle_relative_sse": 0.2246548672205137,
+    "identity_max_abs": 1.0022538354803601e-13
+  },
+  "5/2": {
+    "oracle_relative_sse": 0.03527776829292709,
+    "identity_max_abs": 1.389999226830696e-13
+  }
+}

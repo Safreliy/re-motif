@@ -1,0 +1,1523 @@
+{
+  "active_s": 47.9895,
+  "completed": 72,
+  "records": [
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.3416198994964361,
+        "match_ratio": 0.36049656197428703
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.09818068891763687,
+        "hazard_unrelated": 0.017433809116482735,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.022728005424141884,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.3631780743598938,
+        "transfer_factor_seen": 0.1344786137342453,
+        "transfer_override_query": 0.3622828722000122,
+        "transfer_override_seen": 0.09267886728048325,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.3837205767631531,
+      "seed": 24109,
+      "seen_mse": 0.09267886728048325,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.3837205767631531,
+        "16": 0.3622828722000122,
+        "4": 0.37130510807037354
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.4200878292322159,
+        "match_ratio": 0.43348290026187897
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.09548123925924301,
+        "hazard_unrelated": 0.016064884141087532,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.02396581508219242,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.3624595105648041,
+        "transfer_factor_seen": 0.15848813951015472,
+        "transfer_override_query": 0.35372138023376465,
+        "transfer_override_seen": 0.11620181798934937,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.37751302123069763,
+      "seed": 24109,
+      "seen_mse": 0.11620181798934937,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.37751302123069763,
+        "16": 0.35372138023376465,
+        "4": 0.37396588921546936
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.4302257001399994,
+      "seed": 24109,
+      "seen_mse": 0.23815472424030304,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.341661661863327,
+      "seed": 24109,
+      "seen_mse": 0.28119832277297974,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.33738544024527073,
+        "match_ratio": 0.35607672668993473
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.09130942821502686,
+        "hazard_unrelated": 0.015454066917300224,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.02150704339146614,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.3642178475856781,
+        "transfer_factor_seen": 0.13358502089977264,
+        "transfer_override_query": 0.3581184446811676,
+        "transfer_override_seen": 0.09378260374069214,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.3819788992404938,
+      "seed": 24109,
+      "seen_mse": 0.09378260374069214,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.3819788992404938,
+        "16": 0.3581184446811676,
+        "4": 0.3759397566318512
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.4213563483208418,
+        "match_ratio": 0.4414474703371525
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.08720406144857407,
+        "hazard_unrelated": 0.01379307545721531,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.02262101136147976,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.3557617664337158,
+        "transfer_factor_seen": 0.16046063601970673,
+        "transfer_override_query": 0.3448331952095032,
+        "transfer_override_seen": 0.11722619086503983,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.37089675664901733,
+      "seed": 24109,
+      "seen_mse": 0.11722619086503983,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.37089675664901733,
+        "16": 0.3448331952095032,
+        "4": 0.3740096986293793
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.4302257001399994,
+      "seed": 24109,
+      "seen_mse": 0.23815472424030304,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.341661661863327,
+      "seed": 24109,
+      "seen_mse": 0.28119832277297974,
+      "share": 1.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6384108290076256,
+        "match_ratio": 0.6329806223511696
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.054117001593112946,
+        "hazard_unrelated": 0.01330499816685915,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.025606388226151466,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.3687865138053894,
+        "transfer_factor_seen": 0.33595800399780273,
+        "transfer_override_query": 0.3514131009578705,
+        "transfer_override_seen": 0.12296397238969803,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.4052335321903229,
+      "seed": 24109,
+      "seen_mse": 0.12296397238969803,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.4052335321903229,
+        "16": 0.3514131009578705,
+        "4": 0.36359474062919617
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6867679134011269,
+        "match_ratio": 0.6758615672588348
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.0554998405277729,
+        "hazard_unrelated": 0.006934470497071743,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.018937066197395325,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.3839004337787628,
+        "transfer_factor_seen": 0.3079396188259125,
+        "transfer_override_query": 0.3741150200366974,
+        "transfer_override_seen": 0.13223035633563995,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.41528940200805664,
+      "seed": 24109,
+      "seen_mse": 0.13223035633563995,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.41528940200805664,
+        "16": 0.3741150200366974,
+        "4": 0.38972631096839905
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.3125229477882385,
+      "seed": 24109,
+      "seen_mse": 0.18246771395206451,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.2948591113090515,
+      "seed": 24109,
+      "seen_mse": 0.26331496238708496,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6555365771055222,
+        "match_ratio": 0.6497848778963089
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.05603998154401779,
+        "hazard_unrelated": 0.012204162776470184,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.023984426632523537,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.37839624285697937,
+        "transfer_factor_seen": 0.32788923382759094,
+        "transfer_override_query": 0.3758629560470581,
+        "transfer_override_seen": 0.12359646707773209,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.4004787802696228,
+      "seed": 24109,
+      "seen_mse": 0.12359646707773209,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.4004787802696228,
+        "16": 0.3758629560470581,
+        "4": 0.37208878993988037
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6981353461742401,
+        "match_ratio": 0.685811921954155
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.05443262308835983,
+        "hazard_unrelated": 0.00653682230040431,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.014008539728820324,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.38054442405700684,
+        "transfer_factor_seen": 0.29579105973243713,
+        "transfer_override_query": 0.3611375689506531,
+        "transfer_override_seen": 0.1330229490995407,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.4128566384315491,
+      "seed": 24109,
+      "seen_mse": 0.1330229490995407,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.4128566384315491,
+        "16": 0.3611375689506531,
+        "4": 0.38336896896362305
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.3125229477882385,
+      "seed": 24109,
+      "seen_mse": 0.18246771395206451,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.2948591113090515,
+      "seed": 24109,
+      "seen_mse": 0.26331496238708496,
+      "share": 0.5,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.5775669813156128,
+      "seed": 24109,
+      "seen_mse": 0.19186212122440338,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.5775669813156128,
+        "16": 0.45544177293777466,
+        "4": 0.5006332993507385
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.5190683603286743,
+      "seed": 24109,
+      "seen_mse": 0.1938958317041397,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.5190683603286743,
+        "16": 0.4350919723510742,
+        "4": 0.4805152118206024
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.32327908277511597,
+      "seed": 24109,
+      "seen_mse": 0.2172669768333435,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.3645452857017517,
+      "seed": 24109,
+      "seen_mse": 0.3134617507457733,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.5737829208374023,
+      "seed": 24109,
+      "seen_mse": 0.19144193828105927,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.5737829208374023,
+        "16": 0.4430537223815918,
+        "4": 0.48978763818740845
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.5097048282623291,
+      "seed": 24109,
+      "seen_mse": 0.19317905604839325,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {
+        "0": 0.5097048282623291,
+        "16": 0.4313676059246063,
+        "4": 0.4691334664821625
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.32327908277511597,
+      "seed": 24109,
+      "seen_mse": 0.2172669768333435,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.3645452857017517,
+      "seed": 24109,
+      "seen_mse": 0.3134617507457733,
+      "share": 0.0,
+      "shift": 0,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.47260456532239914,
+        "match_ratio": 0.4665897451341152
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.11050698906183243,
+        "hazard_unrelated": 0.0,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.014226398430764675,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.202814981341362,
+        "transfer_factor_seen": 0.16654346883296967,
+        "transfer_override_query": 0.204488605260849,
+        "transfer_override_seen": 0.10574642568826675,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.29007697105407715,
+      "seed": 31481,
+      "seen_mse": 0.10574642568826675,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.29007697105407715,
+        "16": 0.204488605260849,
+        "4": 0.2038440704345703
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6046179533004761,
+        "match_ratio": 0.6112353801727295
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.0484500415623188,
+        "hazard_unrelated": 0.02101285196840763,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.01840742491185665,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.25592249631881714,
+        "transfer_factor_seen": 0.21710695326328278,
+        "transfer_override_query": 0.2544039487838745,
+        "transfer_override_seen": 0.13112872838974,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.3101665675640106,
+      "seed": 31481,
+      "seen_mse": 0.13112872838974,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.3101665675640106,
+        "16": 0.2544039487838745,
+        "4": 0.2687016725540161
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.28295931220054626,
+      "seed": 31481,
+      "seen_mse": 0.22993344068527222,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.23048709332942963,
+      "seed": 31481,
+      "seen_mse": 0.2793826162815094,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.5220729392021894,
+        "match_ratio": 0.5149714332073927
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.10635720938444138,
+        "hazard_unrelated": 0.0,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.01419841032475233,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.2123526781797409,
+        "transfer_factor_seen": 0.18763810396194458,
+        "transfer_override_query": 0.20497077703475952,
+        "transfer_override_seen": 0.10581042617559433,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.29025202989578247,
+      "seed": 31481,
+      "seen_mse": 0.10581042617559433,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.29025202989578247,
+        "16": 0.20497077703475952,
+        "4": 0.20497077703475952
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6644947081804276,
+        "match_ratio": 0.675255537033081
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.05120714381337166,
+        "hazard_unrelated": 0.021109310910105705,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.018218442797660828,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.26092082262039185,
+        "transfer_factor_seen": 0.22624830901622772,
+        "transfer_override_query": 0.25220245122909546,
+        "transfer_override_seen": 0.13089489936828613,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.3077898621559143,
+      "seed": 31481,
+      "seen_mse": 0.13089489936828613,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.3077898621559143,
+        "16": 0.25220245122909546,
+        "4": 0.2574113607406616
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.28295931220054626,
+      "seed": 31481,
+      "seen_mse": 0.22993344068527222,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.23048709332942963,
+      "seed": 31481,
+      "seen_mse": 0.2793826162815094,
+      "share": 1.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.640559084713459,
+        "match_ratio": 0.6420185193419456
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.07037872076034546,
+        "hazard_unrelated": 0.0,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.012516169808804989,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.25960278511047363,
+        "transfer_factor_seen": 0.23700495064258575,
+        "transfer_override_query": 0.24753975868225098,
+        "transfer_override_seen": 0.10985773056745529,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.28586506843566895,
+      "seed": 31481,
+      "seen_mse": 0.10985773056745529,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.28586506843566895,
+        "16": 0.24753975868225098,
+        "4": 0.24407538771629333
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.755868524312973,
+        "match_ratio": 0.7567636370658875
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.044795405119657516,
+        "hazard_unrelated": 0.009572737850248814,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.014850799925625324,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.2589465379714966,
+        "transfer_factor_seen": 0.21944551169872284,
+        "transfer_override_query": 0.25701260566711426,
+        "transfer_override_seen": 0.11954808980226517,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.2875601053237915,
+      "seed": 31481,
+      "seen_mse": 0.11954808980226517,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.2875601053237915,
+        "16": 0.25701260566711426,
+        "4": 0.26571738719940186
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.22079792618751526,
+      "seed": 31481,
+      "seen_mse": 0.1659826934337616,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.21847233176231384,
+      "seed": 31481,
+      "seen_mse": 0.24042101204395294,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6717885732650757,
+        "match_ratio": 0.6738834232091904
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.0691618099808693,
+        "hazard_unrelated": 0.0,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.010674078948795795,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.25492584705352783,
+        "transfer_factor_seen": 0.23653846979141235,
+        "transfer_override_query": 0.23927921056747437,
+        "transfer_override_seen": 0.11000421643257141,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.2826983332633972,
+      "seed": 31481,
+      "seen_mse": 0.11000421643257141,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.2826983332633972,
+        "16": 0.23927921056747437,
+        "4": 0.2374401092529297
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.7927844226360321,
+        "match_ratio": 0.7937404215335846
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.04511214420199394,
+        "hazard_unrelated": 0.008035682141780853,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.011321569792926311,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 6,
+        "transfer_factor_query": 0.2617216110229492,
+        "transfer_factor_seen": 0.3063085079193115,
+        "transfer_override_query": 0.254031777381897,
+        "transfer_override_seen": 0.11945689469575882,
+        "unrelated_tasks": 6
+      },
+      "query_mse": 0.28397348523139954,
+      "seed": 31481,
+      "seen_mse": 0.11945689469575882,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.28397348523139954,
+        "16": 0.254031777381897,
+        "4": 0.26336613297462463
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.22079792618751526,
+      "seed": 31481,
+      "seen_mse": 0.1659826934337616,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.21847233176231384,
+      "seed": 31481,
+      "seen_mse": 0.24042101204395294,
+      "share": 0.5,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.5061308145523071,
+      "seed": 31481,
+      "seen_mse": 0.17187368869781494,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.5061308145523071,
+        "16": 0.39925193786621094,
+        "4": 0.40238919854164124
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.4463518261909485,
+      "seed": 31481,
+      "seen_mse": 0.1709812432527542,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.4463518261909485,
+        "16": 0.39676859974861145,
+        "4": 0.4203933775424957
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.2890487313270569,
+      "seed": 31481,
+      "seen_mse": 0.20224209129810333,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.3183877766132355,
+      "seed": 31481,
+      "seen_mse": 0.3032148778438568,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.4969745874404907,
+      "seed": 31481,
+      "seen_mse": 0.17227379977703094,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.4969745874404907,
+        "16": 0.3823041021823883,
+        "4": 0.38431885838508606
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.44237351417541504,
+      "seed": 31481,
+      "seen_mse": 0.1707756370306015,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {
+        "0": 0.44237351417541504,
+        "16": 0.3909062147140503,
+        "4": 0.3949816823005676
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.2890487313270569,
+      "seed": 31481,
+      "seen_mse": 0.20224209129810333,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.3183877766132355,
+      "seed": 31481,
+      "seen_mse": 0.3032148778438568,
+      "share": 0.0,
+      "shift": 1,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.36234758980572224,
+        "match_ratio": 0.37766841519623995
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.1774500012397766,
+        "hazard_unrelated": 0.0,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.028948426246643066,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.2609674334526062,
+        "transfer_factor_seen": 0.1228659451007843,
+        "transfer_override_query": 0.2609674334526062,
+        "transfer_override_seen": 0.1228659451007843,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.2609674334526062,
+      "seed": 48121,
+      "seen_mse": 0.1228659451007843,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.2609674334526062,
+        "16": 0.2609674334526062,
+        "4": 0.2609674334526062
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.45423530600965023,
+        "match_ratio": 0.467139495536685
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.08244110643863678,
+        "hazard_unrelated": 0.014964142814278603,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.029212068766355515,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.28024816513061523,
+        "transfer_factor_seen": 0.22196322679519653,
+        "transfer_override_query": 0.2677290439605713,
+        "transfer_override_seen": 0.15088407695293427,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.2632291913032532,
+      "seed": 48121,
+      "seen_mse": 0.15088407695293427,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.2632291913032532,
+        "16": 0.2677290439605713,
+        "4": 0.2569451332092285
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.4244540333747864,
+      "seed": 48121,
+      "seen_mse": 0.2343583106994629,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.33673524856567383,
+      "seed": 48121,
+      "seen_mse": 0.3018355667591095,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.3601434789597988,
+        "match_ratio": 0.37517580948770046
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.17857570946216583,
+        "hazard_unrelated": 0.0,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.02318357490003109,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.2578016519546509,
+        "transfer_factor_seen": 0.12301308661699295,
+        "transfer_override_query": 0.2578016519546509,
+        "transfer_override_seen": 0.12301308661699295,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.2578016519546509,
+      "seed": 48121,
+      "seen_mse": 0.12301308661699295,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.2578016519546509,
+        "16": 0.2578016519546509,
+        "4": 0.26994588971138
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.4466463290154934,
+        "match_ratio": 0.44962444715201855
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.07919465005397797,
+        "hazard_unrelated": 0.012008153833448887,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.023272473365068436,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.2659619152545929,
+        "transfer_factor_seen": 0.15118201076984406,
+        "transfer_override_query": 0.27386438846588135,
+        "transfer_override_seen": 0.15118201076984406,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.2659619152545929,
+      "seed": 48121,
+      "seen_mse": 0.15118201076984406,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.2659619152545929,
+        "16": 0.27386438846588135,
+        "4": 0.2611232399940491
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.4244540333747864,
+      "seed": 48121,
+      "seen_mse": 0.2343583106994629,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.33673524856567383,
+      "seed": 48121,
+      "seen_mse": 0.3018355667591095,
+      "share": 1.0,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.5418844074010849,
+        "match_ratio": 0.5394628867506981
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.049811020493507385,
+        "hazard_unrelated": 0.0063551790080964565,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.03077591583132744,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.3015344738960266,
+        "transfer_factor_seen": 0.35475972294807434,
+        "transfer_override_query": 0.2846285104751587,
+        "transfer_override_seen": 0.1282685548067093,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.30403590202331543,
+      "seed": 48121,
+      "seen_mse": 0.1282685548067093,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.30403590202331543,
+        "16": 0.2846285104751587,
+        "4": 0.2815990447998047
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6522973105311394,
+        "match_ratio": 0.6554899588227272
+      },
+      "init": "small",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.04725653678178787,
+        "hazard_unrelated": 0.015172400511801243,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.024659302085638046,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.2925514578819275,
+        "transfer_factor_seen": 0.3351142108440399,
+        "transfer_override_query": 0.28358328342437744,
+        "transfer_override_seen": 0.13298940658569336,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.30559149384498596,
+      "seed": 48121,
+      "seen_mse": 0.13298940658569336,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.30559149384498596,
+        "16": 0.28358328342437744,
+        "4": 0.3031913936138153
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.32440251111984253,
+      "seed": 48121,
+      "seen_mse": 0.17967797815799713,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.28285253047943115,
+      "seed": 48121,
+      "seen_mse": 0.24991635978221893,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.5355525463819504,
+        "match_ratio": 0.5321885868906975
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.04911726340651512,
+        "hazard_unrelated": 0.004135251045227051,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.029817327857017517,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.28646349906921387,
+        "transfer_factor_seen": 0.28969597816467285,
+        "transfer_override_query": 0.2939556837081909,
+        "transfer_override_seen": 0.12798979878425598,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.30081185698509216,
+      "seed": 48121,
+      "seen_mse": 0.12798979878425598,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.30081185698509216,
+        "16": 0.2939556837081909,
+        "4": 0.2946382761001587
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {
+        "fresh_ratio": 0.6521484926342964,
+        "match_ratio": 0.648930050432682
+      },
+      "init": "random",
+      "intervention": {
+        "factor_link_candidates": 576,
+        "hazard_dependent": 0.04041338339447975,
+        "hazard_unrelated": 0.013791090808808804,
+        "lesion_id": 0,
+        "matched_lesion_dependent": 0.019146258011460304,
+        "support_examples_per_task": 16,
+        "task_override_candidates": 64,
+        "task_override_incremental_bytes": 12,
+        "teacher_dependent_tasks": 5,
+        "transfer_factor_query": 0.29519397020339966,
+        "transfer_factor_seen": 0.32425734400749207,
+        "transfer_override_query": 0.30417242646217346,
+        "transfer_override_seen": 0.13384577631950378,
+        "unrelated_tasks": 7
+      },
+      "query_mse": 0.30737829208374023,
+      "seed": 48121,
+      "seen_mse": 0.13384577631950378,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.30737829208374023,
+        "16": 0.30417242646217346,
+        "4": 0.3048601746559143
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.32440251111984253,
+      "seed": 48121,
+      "seen_mse": 0.17967797815799713,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.28285253047943115,
+      "seed": 48121,
+      "seen_mse": 0.24991635978221893,
+      "share": 0.5,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.44923803210258484,
+      "seed": 48121,
+      "seen_mse": 0.1937197595834732,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.44923803210258484,
+        "16": 0.3964851498603821,
+        "4": 0.43426239490509033
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.48414450883865356,
+      "seed": 48121,
+      "seen_mse": 0.19887401163578033,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.48414450883865356,
+        "16": 0.4003271460533142,
+        "4": 0.43290120363235474
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.34774935245513916,
+      "seed": 48121,
+      "seen_mse": 0.1978548914194107,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "small",
+      "intervention": {},
+      "query_mse": 0.3530068099498749,
+      "seed": 48121,
+      "seen_mse": 0.30326220393180847,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "evolving",
+      "bytes": 956,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.4471900165081024,
+      "seed": 48121,
+      "seen_mse": 0.1939132809638977,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.4471900165081024,
+        "16": 0.39850568771362305,
+        "4": 0.426422119140625
+      }
+    },
+    {
+      "arm": "static",
+      "bytes": 956,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.4820307195186615,
+      "seed": 48121,
+      "seen_mse": 0.19907808303833008,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {
+        "0": 0.4820307195186615,
+        "16": 0.407697856426239,
+        "4": 0.4284513592720032
+      }
+    },
+    {
+      "arm": "private",
+      "bytes": 838,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.34774935245513916,
+      "seed": 48121,
+      "seen_mse": 0.1978548914194107,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {}
+    },
+    {
+      "arm": "dense",
+      "bytes": 918,
+      "function_match": {},
+      "init": "random",
+      "intervention": {},
+      "query_mse": 0.3530068099498749,
+      "seed": 48121,
+      "seen_mse": 0.30326220393180847,
+      "share": 0.0,
+      "shift": 2,
+      "support_query_mse": {}
+    }
+  ],
+  "script_sha256": "35bb44936e887dda2c6940d687f54fbd020a85cbdde540b5dd6355aeda178e9a",
+  "source_git": "fecc8845a1f3c8b25fa2994c1d9d42d2b9b85151",
+  "source_script": "live/E/hidden_transfer.py",
+  "source_sha256": "14c302aa53972bf0b029204d8c100c31cf38df2a572ffebec389f54e6552bbe0",
+  "steps": 240
+}
