@@ -1,0 +1,341 @@
+{
+  "sources_sha256": {
+    "Q1": "111d982352c830a54cc792298b675b764656a94c712d28cf5cc276f42baae805",
+    "S1": "e1f2f879476de1b0781d377b2d9333a24802a0a862f5253900da609c6b57caa0",
+    "Q3": "1f6f08e2fd4b4c783a1f090b8762fd32a75a3e21e572e1dda4dbc7ab821ad440",
+    "S3": "8d62d4a4f77a1acf0b1060845f984b8fe672956e1072852ecbbcbbb454ed4dfb",
+    "Q5": "b3883dc7a664911bae2a92ce5b97136eb78b8a365768f4a5a42c82f2a110aa96",
+    "Q6": "960f0391e916b5a14bcdcee1fc710ae0242f32d7919ad4e3839a5fd10402df55"
+  },
+  "Q1": {
+    "smollm2_ffn_bytes": 47178840,
+    "sse_delta_pct_vs_energy": -20.991,
+    "sse_delta_pct_vs_activity": -17.472,
+    "sse_extra_swaps_pct": -1.735
+  },
+  "S1": {
+    "fresh_pairs": 12,
+    "relative_energy_gain_pct": 4.53,
+    "additional_mac_pct": 49.48
+  },
+  "Q3": {
+    "costs": {
+      "private": {
+        "repair_bytes": 1044570,
+        "total_bytes": 193768337,
+        "macs": 518400,
+        "adds": 128640,
+        "gathers": 64320,
+        "metadata_bytes": 7770,
+        "nominal": 8847360,
+        "effective": 8232945
+      },
+      "shared": {
+        "repair_bytes": 1044570,
+        "total_bytes": 193768337,
+        "macs": 518400,
+        "adds": 138240,
+        "gathers": 34560,
+        "metadata_bytes": 7770,
+        "nominal": 8847360,
+        "effective": 8847354
+      }
+    },
+    "panels": {
+      "select": {
+        "docs": 512,
+        "candidate_nll": 2.863309300955364,
+        "baseline_nll": 2.8659764034491433,
+        "candidate_ppl": 17.51940810463203,
+        "baseline_ppl": 17.566196528703163,
+        "ppl_delta_pct": -0.2663548935859715,
+        "paired_pct_interval": [
+          -0.35298445426889274,
+          -0.1834377605819704
+        ],
+        "fit_count": 1
+      },
+      "dev": {
+        "docs": 640,
+        "candidate_nll": 2.870932454206787,
+        "baseline_nll": 2.8742398677675984,
+        "candidate_ppl": 17.653471581473255,
+        "baseline_ppl": 17.711955574840648,
+        "ppl_delta_pct": -0.3301950093555201,
+        "paired_pct_interval": [
+          -0.393528479697947,
+          -0.2670265732370065
+        ],
+        "fit_count": 1
+      },
+      "test": {
+        "docs": 800,
+        "candidate_nll": 2.858858368543001,
+        "baseline_nll": 2.8616510200278067,
+        "candidate_ppl": 17.44160368281244,
+        "baseline_ppl": 17.49038007927244,
+        "ppl_delta_pct": -0.27887556610509207,
+        "paired_pct_interval": [
+          -0.33454419328100676,
+          -0.2233706340991133
+        ],
+        "fit_count": 1
+      }
+    }
+  },
+  "S3": {
+    "arms": {
+      "native": {
+        "ppl": 39.06881151682817,
+        "mean_nll": 3.6653244892756143,
+        "cost": {
+          "correction_macs_per_token": 0,
+          "corrective_bytes": 0,
+          "full_serialized_weight_payload_bytes": 269030016
+        }
+      },
+      "private": {
+        "ppl": 41.08210884329887,
+        "mean_nll": 3.715572718779246,
+        "cost": {
+          "correction_macs_per_token": 518400,
+          "corrective_bytes": 1037588,
+          "full_serialized_weight_payload_bytes": 193759124
+        }
+      },
+      "q4": {
+        "ppl": 41.28059296199878,
+        "mean_nll": 3.7203924854596457,
+        "cost": {
+          "correction_macs_per_token": 0,
+          "corrective_bytes": 0,
+          "full_serialized_weight_payload_bytes": 192721536
+        }
+      },
+      "shared": {
+        "ppl": 40.88337899030079,
+        "mean_nll": 3.710723598798116,
+        "cost": {
+          "correction_macs_per_token": 518400,
+          "corrective_bytes": 1037048,
+          "full_serialized_weight_payload_bytes": 193758584
+        }
+      }
+    },
+    "primary": {
+      "absolute_delta_ppl": -0.19872985299807766,
+      "candidate": "shared",
+      "control": "private",
+      "delta_nll": -0.004849119981129964,
+      "delta_ppl_percent": -0.4837381979491409,
+      "documents": 60,
+      "documents_lower_nll": 42,
+      "interval_ppl_percent_recorded": [
+        -0.7567104141518263,
+        -0.2087199385627233
+      ]
+    }
+  },
+  "Q5": {
+    "m-dev": {
+      "arms": {
+        "frozen": {
+          "bytes": [
+            152497504,
+            152497504,
+            152497504
+          ],
+          "nll": 2.9155717620213366,
+          "nll_per_fit": [
+            2.922011195550817,
+            2.915282344586882,
+            2.9094217459263114
+          ],
+          "ppl": 18.459363749159706,
+          "ppl_per_fit": [
+            18.578615138640934,
+            18.454022060487965,
+            18.346186741927905
+          ]
+        },
+        "shared": {
+          "bytes": [
+            152497504,
+            152497504,
+            152497504
+          ],
+          "nll": 2.8789021437507043,
+          "nll_per_fit": [
+            2.883288193176264,
+            2.8753218081500953,
+            2.878096429925754
+          ],
+          "ppl": 17.79472640021555,
+          "ppl_per_fit": [
+            17.872946362635954,
+            17.73112922533305,
+            17.780394717536435
+          ]
+        }
+      },
+      "effect": {
+        "byte_ratio": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ci": [
+          -0.03774537223726522,
+          -0.03562825428391383
+        ],
+        "exact": true,
+        "fit_sd": 0.004669480453352614,
+        "kind": "mechanism",
+        "nll": -0.03666961827063231,
+        "passes": true,
+        "per_fit": [
+          -0.03872300237455262,
+          -0.039960536436786764,
+          -0.031325316000557546
+        ],
+        "ppl_ci_pct": [
+          -3.704189445496648,
+          -3.500103895777672
+        ],
+        "ppl_pct": -3.600543106337635,
+        "quality_threshold": true,
+        "size_threshold": false
+      },
+      "articles": 640
+    },
+    "m-test": {
+      "arms": {
+        "frozen": {
+          "bytes": [
+            152497504,
+            152497504,
+            152497504
+          ],
+          "nll": 2.9201268951378925,
+          "nll_per_fit": [
+            2.926781360701656,
+            2.9200674107360114,
+            2.9135319139760103
+          ],
+          "ppl": 18.543640408261485,
+          "ppl_per_fit": [
+            18.667449910944658,
+            18.542537383709803,
+            18.421747830520328
+          ]
+        },
+        "shared": {
+          "bytes": [
+            152497504,
+            152497504,
+            152497504
+          ],
+          "nll": 2.882874847923228,
+          "nll_per_fit": [
+            2.8865764936747733,
+            2.8807732062889153,
+            2.881274843805995
+          ],
+          "ppl": 17.865560191723688,
+          "ppl_per_fit": [
+            17.931814716443732,
+            17.828052614153354,
+            17.836998077703562
+          ]
+        }
+      },
+      "effect": {
+        "byte_ratio": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ci": [
+          -0.03808612649749602,
+          -0.036398045647946256
+        ],
+        "exact": true,
+        "fit_sd": 0.004349675084530811,
+        "kind": "mechanism",
+        "nll": -0.037252047214664685,
+        "passes": true,
+        "per_fit": [
+          -0.04020486702688286,
+          -0.03929420444709608,
+          -0.03225707017001511
+        ],
+        "ppl_ci_pct": [
+          -3.736997063200273,
+          -3.574360097870293
+        ],
+        "ppl_pct": -3.656672592916004,
+        "quality_threshold": true,
+        "size_threshold": false
+      },
+      "articles": 1024
+    }
+  },
+  "Q5_usage": {
+    "d-full-17/shared": {
+      "covered_weights": 79626240,
+      "distinct_sites_per_atom_hist": {
+        "90": 512
+      },
+      "useful_weights": 79432832,
+      "escape_weights": 193408
+    },
+    "m-full-29/shared": {
+      "covered_weights": 79626240,
+      "distinct_sites_per_atom_hist": {
+        "85": 1,
+        "90": 511
+      },
+      "useful_weights": 79432832,
+      "escape_weights": 193408
+    },
+    "m-full-43/shared": {
+      "covered_weights": 79626240,
+      "distinct_sites_per_atom_hist": {
+        "90": 512
+      },
+      "useful_weights": 79432832,
+      "escape_weights": 193408
+    }
+  },
+  "Q7_A2": {
+    "source_sha256": "04cd0136e7f20090b2bb1b3c1c5e5005e72099cdeb1b8cf95c8f59630a3b091d",
+    "shared": 28.3812216795,
+    "untied": 28.3768853621,
+    "mixed_full": 28.4030619239,
+    "mixed_reduced": 28.4001166767,
+    "drop_cross": 28.3818104312
+  },
+  "Q6": {
+    "g13": {
+      "matrix_count": 9,
+      "bytes": 256051568,
+      "documents": 32,
+      "targets_each": 512,
+      "seeds": [
+        17,
+        29,
+        43
+      ],
+      "delta_ppl_pct_vs_ffn": [
+        -4.97,
+        -5.59,
+        -4.38
+      ],
+      "delta_ppl_pct_vs_shift": [
+        -6.86,
+        -7.35,
+        -6.38
+      ]
+    }
+  }
+}
