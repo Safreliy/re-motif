@@ -1,0 +1,128 @@
+{
+  "attempts": 159,
+  "counts": {
+    "succeeded": 159
+  },
+  "release": "2026-12-30T11:21:23.947188+00:00",
+  "flags": {
+    "archives_match_sqlite": true,
+    "deadline_met": true,
+    "original_lock_released": true
+  },
+  "final": [
+    {
+      "seed": 190081,
+      "arm": "private",
+      "source_sha256": "f6c1f7acef08c68dda8aa95d3187326b9de1cad577b8b6b30dd5607eadee9a09",
+      "replay_abs": 0.0,
+      "trainable": 2654208,
+      "decoded_tensor_bytes": 1192099840,
+      "labels_per_s": 34193.22002695265,
+      "n_tokens": 15246,
+      "panel": "inner",
+      "peak_above_resident": 626558976,
+      "resident_allocated": 1217411072,
+      "seconds": [
+        0.4463525000028312,
+        0.4456147999735549,
+        0.44566630001645535
+      ],
+      "teacher_resident": false
+    },
+    {
+      "seed": 190081,
+      "arm": "norm",
+      "source_sha256": "e579df19442f56e7f4f4cb06eb4116efee8cfee4858773dfe1939afa0e261b92",
+      "replay_abs": 0.0,
+      "trainable": 2359296,
+      "decoded_tensor_bytes": 1192099840,
+      "labels_per_s": 33992.51522532444,
+      "n_tokens": 15246,
+      "panel": "inner",
+      "peak_above_resident": 626558976,
+      "resident_allocated": 1211381760,
+      "seconds": [
+        0.4489049999974668,
+        0.44992159999674186,
+        0.4467049000086263
+      ],
+      "teacher_resident": false
+    },
+    {
+      "seed": 190087,
+      "arm": "private",
+      "source_sha256": "25e6e500a7ae0ac7cfb4a6cf60132752d5d1a2cf4cbc2344e24563f08295f917",
+      "replay_abs": 0.0,
+      "trainable": 2654208,
+      "decoded_tensor_bytes": 1192099840,
+      "labels_per_s": 34153.845532584375,
+      "n_tokens": 15246,
+      "panel": "inner",
+      "peak_above_resident": 626558976,
+      "resident_allocated": 1217411072,
+      "seconds": [
+        0.44626810000045225,
+        0.44636340002762154,
+        0.4465442000073381
+      ],
+      "teacher_resident": false
+    },
+    {
+      "seed": 190087,
+      "arm": "norm",
+      "source_sha256": "d5247371817c3859ee87e36a87a811ef50ffd8b126e57d54cb253239a7e83108",
+      "replay_abs": 0.0,
+      "trainable": 2359296,
+      "decoded_tensor_bytes": 1192099840,
+      "labels_per_s": 34149.99237022886,
+      "n_tokens": 15246,
+      "panel": "inner",
+      "peak_above_resident": 626558976,
+      "resident_allocated": 1211381760,
+      "seconds": [
+        0.44631339999614283,
+        0.4466996999690309,
+        0.4463136999984272
+      ],
+      "teacher_resident": false
+    },
+    {
+      "seed": 190093,
+      "arm": "private",
+      "source_sha256": "86729e2810bd58bd1c29a2fe0dbec817baa6de7162c25ca1d7899ac6230afadc",
+      "replay_abs": 0.0,
+      "trainable": 2654208,
+      "decoded_tensor_bytes": 1192099840,
+      "labels_per_s": 34146.496967469415,
+      "n_tokens": 15246,
+      "panel": "inner",
+      "peak_above_resident": 626558976,
+      "resident_allocated": 1217411072,
+      "seconds": [
+        0.44647209998220205,
+        0.4461864000186324,
+        0.4468054000171833
+      ],
+      "teacher_resident": false
+    },
+    {
+      "seed": 190093,
+      "arm": "norm",
+      "source_sha256": "26dc837a7ddcfbcd4bc11af54b6ac3d04549a7a7489a7d818f05485417c13b1a",
+      "replay_abs": 0.0,
+      "trainable": 2359296,
+      "decoded_tensor_bytes": 1192099840,
+      "labels_per_s": 34144.14415850903,
+      "n_tokens": 15246,
+      "panel": "inner",
+      "peak_above_resident": 626558976,
+      "resident_allocated": 1211381760,
+      "seconds": [
+        0.44672039995202795,
+        0.44653289997950196,
+        0.446302900032606
+      ],
+      "teacher_resident": false
+    }
+  ]
+}

@@ -16,3 +16,8 @@ mosaic18/** -text whitespace=cr-at-eol
 mosaic19/** -text whitespace=cr-at-eol
 
 mosaic26/** -text whitespace=cr-at-eol
+
+# Published digests refer to the exact bytes of the portable Q9 scripts and receipts.
+link_transfer/q9/v10/*.py text eol=lf
+link_transfer/q9/evidence/*.csv -text
+link_transfer/q9/**/*.json text eol=lf
