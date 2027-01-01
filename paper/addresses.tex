@@ -1,0 +1,249 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=26mm,top=24mm,bottom=24mm,headheight=21pt,headsep=13pt]{geometry}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage{booktabs,array,xcolor,tikz,fancyhdr,microtype}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{162638}
+\definecolor{teal}{HTML}{00665E}
+\definecolor{slate}{HTML}{496178}
+\definecolor{rust}{HTML}{97542C}
+\definecolor{rulegray}{HTML}{C5CED6}
+\usepackage[colorlinks=true,allcolors=teal,pdftitle={Local weight composition for pretraining and address-only adaptation},pdfauthor={re-motif research draft}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{teal}\textbf{re-motif}\quad\color{slate}Local weight composition}
+\fancyhead[R]{\sffamily\small\color{slate}Research draft \enspace / \enspace Q11 and S19}
+\fancyfoot[L]{\sffamily\footnotesize\color{slate}Neural Mosaic \enspace / \enspace Working paper 0.1}
+\fancyfoot[R]{\sffamily\footnotesize\color{slate}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .5pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.2pt}
+\renewcommand{\baselinestretch}{1.08}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\sect}[2]{\par\noindent{\sffamily\bfseries\fontsize{17}{20}\selectfont\textcolor{teal}{#1}\enspace #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\addvspace{7pt}{\sffamily\bfseries\large #1\par}\nobreak}
+\newcommand{\note}[1]{\par{\small\color{slate}#1\par}}
+\newcommand{\pos}[1]{\textcolor{teal}{\textbf{#1}}}
+\newcommand{\mb}[1]{\mathbf{#1}}
+\newcommand{\Laddr}{L_{\mathrm{addr}}}
+\newcommand{\Lrank}{L_{\mathrm{rank}}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\bp}{bits per byte}
+\newcommand{\thinrule}{\par\noindent\textcolor{rulegray}{\rule{\linewidth}{.6pt}}\par}
+\raggedbottom
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\fontsize{23}{26}\selectfont Local weight composition for\\pretraining and address-only adaptation\par}
+{\sffamily\large\color{slate}Two controlled studies of discrete weight representations in language models\par}
+\thinrule
+\textbf{Abstract.}
+Can the same discrete choices serve both as a training representation and as a compact way to adapt a language model? We examine two parts of this question. In a six-block Transformer trained from scratch, composing pairs of weights from local vector tables throughout training reduces perplexity by 3.48\% relative to converting a dense model to the same format late in training. At a budget of 1,200 seconds and 5,479,167 serialized bytes, the improvement holds in five of five paired runs but misses the prespecified corrected significance threshold. A shorter equal-token diagnostic gives mixed results. In a separate byte-level Transformer, a reversible address patch costing 3.96\% of the base recovers 68.36\% of the improvement from full fine-tuning on PostgreSQL administration text. It beats an equally sized low-rank patch on that domain and loses on prose. The open question is whether early composition itself improves the usefulness of address-only adaptation. We specify a paired experiment to test that interaction.
+
+\sub{1\quad The same representation supports two interventions}
+Consider a model whose feed-forward weights are assembled from a dictionary of short vectors. One intervention changes \emph{when} the model starts choosing its vectors. Another changes \emph{which} vectors a frozen model uses for a new domain. Separating these interventions matters because a compact model can be easy to train and still be difficult to adapt.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small,>=Stealth,line width=.55pt]
+\node[anchor=west,font=\sffamily\bfseries\small] at (0,2.46) {Q11 \quad When does composition begin?};
+\node[anchor=west] at (0,1.78) {Early};
+\node[anchor=west] at (0,1.03) {Late};
+\draw[teal] (1.17,1.5) rectangle (6.47,2.06);
+\node[teal] at (3.82,1.78) {Tables, maps and addresses};
+\draw[slate] (1.17,.75) rectangle (5.145,1.31);
+\node at (3.16,1.03) {Dense weights};
+\draw[teal] (5.145,.75) rectangle (6.47,1.31);
+\node[teal] at (5.81,1.03) {VQ};
+\node[slate,font=\sffamily\footnotesize] at (5.145,.45) {75\%};
+\node[slate,font=\sffamily\footnotesize] at (6.47,.45) {100\%};
+\draw[rulegray] (7.04,.20)--(7.04,2.74);
+\node[anchor=west,font=\sffamily\bfseries\small] at (7.47,2.46) {S19 \quad What changes at deployment?};
+\draw[slate] (7.60,.77) rectangle (10.17,2.03);
+\node[align=center] at (8.885,1.40) {Frozen model\\and tables};
+\foreach \y/\lab in {1.98/SQL,1.40/Administration,.82/Prose}{
+\draw[->,teal] (10.17,1.4)--(10.95,\y);
+\node[anchor=west,teal] at (11.00,\y) {\lab};
+}
+\node[anchor=west,font=\sffamily\footnotesize,slate] at (7.50,.35) {One address file per domain};
+\end{tikzpicture}
+\end{center}
+\note{\textbf{Figure 1.} Q11 varies the training path at a fixed final format. S19 changes addresses on a different frozen backbone. The two studies establish separate observations.}
+
+\sub{Scope and relation to prior work}
+Additive quantization already represents weight groups as sums of codewords \cite{aqlm}. PV-Tuning studies optimization of discrete assignments and continuous values \cite{pv}. Trainable vector quantization also uses latent weights and surrogate gradients \cite{tvq}. Methods such as SketchTune adapt compressed representations directly \cite{sketch}, while LoRA learns low-rank updates \cite{lora}.
+
+We focus on a narrower empirical question. At fixed \emph{serialized} cost, how much of the benefit survives changes in training time, target count and domain? Our results concern language-model loss. We count serialized tables, maps, scale factors, indices and headers. The implementations materialize weights for dense linear operators, so these measurements establish no speedup in native compressed inference.
+
+\newpage
+\sect{2}{Two ways to learn an address}
+\sub{2.1\quad Local assembly from the first update}
+In Q11, each group $g$ of four rows of a feed-forward matrix has two codebooks $B_g^{(1)},B_g^{(2)}\in\R^{16\times 2}$ and a learned linear map $M_g\in\R^{2\times 2}$. Each adjacent pair of scalar weights at position $k$ uses two four-bit addresses. The decoded row vector is
+\begin{equation}
+ w_{gk}=\big(B_g^{(1)}[i_{gk}]+B_g^{(2)}[j_{gk}]\big)M_g .
+\end{equation}
+The two addresses allow up to 256 sums from 32 vectors. Positions in the same group reuse the tables and the map. The main comparison uses separate tables in different groups. We examine sharing across groups in a separate ablation.
+
+Let $z\in\R^2$ be a trainable coordinate pair and $u_g$ the positive initialization scale. The forward pass sets $(x,y)=\lfloor\operatorname{clip}(z/u_g+8,0,15)\rfloor$ componentwise. It splits each integer into high and low base-four digits,
+\begin{equation}
+ i=\lfloor x/4\rfloor+4\lfloor y/4\rfloor,\qquad
+ j=(x\bmod 4)+4(y\bmod 4).
+\end{equation}
+We initialize the tables with the coarse and fine parts of the same square grid. During training, a straight-through gradient passes through $z$ before multiplication by $M_g$. Both tables and the map also receive gradients. The deployment file stores the two indices in one byte per pair and the tables and maps in half precision.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line width=.5pt,font=\sffamily\small]
+\foreach \y/\b/\sel/\clr in {1.15/1/4/teal,.48/2/9/slate}{
+  \node at (.3,\y) {$B_g^{(\b)}$};
+  \foreach \n in {0,...,15}{
+    \draw[rulegray] (1+.24*\n,\y-.21) rectangle ++(.24,.42);
+  }
+  \filldraw[fill=\clr!13,draw=\clr] (1+.24*\sel,\y-.21) rectangle ++(.24,.42);
+  \node[font=\sffamily\footnotesize,\clr] at (1.12+.24*\sel,\y) {\sel};
+  \draw[->,\clr] (4.95,\y) -- (5.87,.82);
+}
+\node[draw=ink,circle,inner sep=1.6pt] at (6.13,.82) {$+$};
+\draw[->] (6.42,.82) -- (7.15,.82);
+\node[draw=slate,minimum width=17mm,minimum height=7mm] at (8.1,.82) {$M_g$};
+\draw[->] (9.04,.82) -- (9.75,.82);
+\node[anchor=west] at (9.89,.82) {$(w_1,w_2)$};
+\node[anchor=west,slate] at (11.5,.82) {one pair};
+\node[slate,font=\sffamily\footnotesize] at (2.92,-.05) {16 vectors per table};
+\node[slate,font=\sffamily\footnotesize] at (8.1,-.05) {group map};
+\end{tikzpicture}
+\end{center}
+\note{\textbf{Figure 2.} One pair reads entries 4 and 9. Changing either index changes the pair while leaving its neighbors' addresses intact. Updating an entry changes all pairs that read it.}
+
+\sub{2.2\quad Reversible adaptation of a frozen bank}
+S19 uses a separate two-block Transformer. Each gate and up projection groups eight rows at a time and sums two vectors per pair. A fixed routing table maps each local code to a physical slot, so several groups can read a common vector. A scalar scale applies to groups of 64 reconstructed weights. For domain adaptation we freeze the tables, routes, scales and all other base tensors.
+
+For each address, let $c_i$ be the current two-dimensional vector. We optimize a temporary residual $r$ using AdamW. The forward pass uses $c_i$ exactly, with an identity surrogate gradient for $r$. After an update, let $c_j$ be a nearest entry to $c_i+r$ in the same table and define $\delta=c_j-c_i$. We accept a change when
+\begin{equation}
+ 2\langle r,\delta\rangle>(1+\lambda)\|\delta\|_2^2,\qquad \lambda=0.05 .
+\end{equation}
+On acceptance, $i\leftarrow j$ and $r\leftarrow r-\delta$. We then clip each residual coordinate to 0.6 times the root mean square deviation of the table entries from their centroid.
+
+\textbf{Local guarantee.} Before clipping, an accepted change preserves the target $c_i+r$ and reduces its squared distance to the selected code by more than $\lambda\|\delta\|_2^2$. This follows by expanding $\|r\|^2-\|r-\delta\|^2$. This guarantee concerns a single projection step. It imposes no monotonicity on the language-model loss.
+
+\sub{2.3\quad What the patch costs}
+The four $96\times48$ projections contain 9,216 pairs. Two addresses per pair require 9,216 bytes in total. The patch adds a 77-byte header including integrity information. Applying a patch replaces the packed address section. Restoring the original section recovers the base bit for bit. The optimizer residuals occupy training memory and are discarded at export.
+
+\newpage
+\sect{3}{Q11 \quad Early composition at fixed cost}
+\textbf{Protocol.} We trained a six-block causal Transformer (width 256, MLP width 1,024) on 445 WikiText-103 training articles \cite{wiki}, about 1.85M original tokens. A reversible 512-symbol encoding retains 447 frequent tokens and represents each remaining token with four symbols. We trained on batches of 128 sequences of 128 symbols using AdamW, a peak learning rate of 0.002, cosine decay and dropout 0.15 on one RTX 5070 Ti.
+
+Early assembly starts at initialization. Late assembly switches from dense weights to Eq.~(1) at 75\% of the budget and resets AdamW. The scalar control learns four-bit weights, one scale per 16 weights and row offsets. Each arm exports 5,479,167 bytes including the shared embedding and tokenizer metadata. Each time budget has its own schedule. Initialization, development probes and conversion count toward training time. Full export and final scoring occur afterward.
+
+\sub{3.1\quad Time-matched evidence}
+We measured perplexity (PPL) over 563,297 original-token targets on 128 additional articles from the training release, held apart from fitting and model selection. We aggregate log losses over targets and seeds before exponentiating. The prespecified primary endpoint was the terminal state at 1,200 seconds against each control.
+
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Budget & Seeds & Early & Scalar & Late & Gain vs.\ scalar & Gain vs.\ late \\
+\midrule
+300 s   &3&335.31&345.32&345.63&2.90\%&2.99\%\\
+600 s   &3&367.32&387.31&380.76&5.16\%&3.53\%\\
+\textbf{1,200 s}&5&\pos{405.28}&426.48&419.88&\pos{4.97\%}&\pos{3.48\%}\\
+2,400 s &3&439.08&475.46&445.60&7.65\%&1.46\%\\
+\bottomrule
+\end{tabular*}}
+\note{\textbf{Table 1.} Terminal PPL, lower is better. Gain equals $100(1-\mathrm{PPL}_{\rm early}/\mathrm{PPL}_{\rm control})$. Each row compares independently trained triples on the same panel.}
+
+Early assembly won all five primary pairs against each control. Both one-sided exact paired sign-flip tests gave $p=0.03125$ before correction and $p=0.0625$ after Holm correction. With five pairs this is the smallest attainable adjusted value for the first rejection. Our design could not pass the familywise 0.05 threshold.
+
+At 2,400 seconds, early assembly won two of three pairs against late assembly. The descriptive joint 95\% bootstrap interval over articles and seeds spans $-0.81$ to $+3.43$\% gain. Selecting by validation loss at 80, 90 or 100\% of the budget gave a secondary 2.43\% gain. All three early models selected their first available checkpoint.
+
+\sub{3.2\quad Exposure and optimization confounds}
+From 300 to 2,400 seconds, the early models averaged 72 to 568 passes through the training pool. Their final logged training loss fell from 2.055 to 1.826 per symbol while held-out PPL rose from 335.31 to 439.08. At 2,400 seconds the early and late arms processed 1.044B and 1.161B original-token starts on average. Repeated exposure and the optimizer reset could explain part of the time-matched gap.
+
+A separate validation diagnostic matched batch hashes across 8,192 updates, about 63M original-token starts per arm. Early won one pair and lost one. Geometric mean PPL was 225.10 early, 222.19 scalar and 222.05 late. The early arm took 145.45 seconds versus 129.55 late. A long equal-token comparison on a fresh panel remains open.
+
+\sub{3.3\quad What can be frozen or shared?}
+In a single-seed diagnostic at matched updates, fixing the tables at initialization improved validation PPL from 229.24 to 222.58. Fixing the addresses instead raised it to 324.87. The local maps remained trainable. This observation motivates replication across seeds.
+
+Separately, an adaptive shared bank saved 0.45--0.49\% of file size relative to private tables. Its corrected upper bound on PPL degradation was 0.912\%, above the prespecified 0.5\% non-inferiority margin. In an independent Qwen3 comparison against mixed scalar precision, the observed 0.32\% gain cost 84,216 additional bytes and fell short of the 1\% target.
+
+\newpage
+\sect{4}{S19 \quad Address-only domain adaptation}
+\textbf{Backbone.} A two-block byte Transformer (width 48, MLP width 96) trained on WikiText with a 48-byte context. We selected a base for each of three seeds using validation loss before domain adaptation. The selected models had frozen edges, a static graph and a graph with multiple update rates, respectively. All methods for a seed use the same donor. We held out complete PostgreSQL documentation chapters and Brown prose documents within previously available training sources.
+
+\sub{4.1\quad What has to remain plastic?}
+One schedule updates addresses at every step, the bank at one quarter of the base learning rate and edges every 16 steps. At 12,288 updates this schedule increased loss by 0.00044 bits per byte (bpb) relative to equal update rates. Freezing addresses instead increased loss by 0.04271 bpb relative to the multi-rate model (paired 95\% interval over three seeds, 0.00344 to 0.08197). A static graph gave lower mean loss than the multi-rate model at all three time budgets. These interventions support a role for trainable addresses. The benefit of changing the graph remains uncertain.
+
+\sub{4.2\quad A common storage budget}
+Each domain receives a 9,293-byte patch for a 234,635-byte base. The low-rank control stores 4,608 half-precision factor entries plus the same header cost. It can modify attention, MLP and output matrices, whereas addresses affect gate and up projections. Full fine-tuning updates a materialized model. We report fixed-budget outcomes rather than selecting the best endpoint per method.
+
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{1,179,648 target bytes} & 24 seconds\\
+\cmidrule(lr){2-4}\cmidrule(l){5-5}
+Domain & Gain vs.\ base & Fraction of full & Gain vs.\ low-rank & Gain vs.\ low-rank\\
+\midrule
+PostgreSQL SQL &0.93205&66.71\%&0.04935&0.02545\\
+PostgreSQL administration &0.86729&68.36\%&\pos{0.10271}&\pos{0.07521}\\
+Brown prose &0.30733&61.47\%&$-0.01881$&$-0.02132$\\
+\bottomrule
+\end{tabular*}}
+\note{\textbf{Table 2.} Gain in bpb equals control loss minus address loss. Fraction of full divides the mean improvement over the base by that of full fine-tuning. None reached the 80\% target.}
+
+On administration text the paired 95\% interval for the fixed-target gain over low-rank was $[0.01644,0.18898]$ across seeds and $[0.09903,0.12481]$ across chapters. Only two chapters per PostgreSQL profile were held out. For SQL the chapter interval includes zero. We measured next-byte prediction on documentation. SQL execution was outside this experiment.
+
+One base plus three patches occupies 262,514 bytes with either method. For fixed targets the median training time across nine jobs was 39.18 seconds for address projection and 30.55 seconds for low-rank. AdamW state occupied 294,928 versus 36,952 bytes. Compact deployment therefore coexists with a substantial training cost.
+
+In a post hoc transfer check on the held-out split, applying the SQL patch to administration text recovered 88.0\% of the gain of its own patch. The reverse direction recovered 86.6\%. We divided mean gains over the base using validation-selected patches. Low-rank recovered 83.8\% and 90.0\%, respectively. Shared subject matter is a plausible explanation for both.
+
+\sub{4.3\quad A limited pretrained-model check}
+On Qwen3-0.6B \cite{qwen} we quantized the first 256 rows of gate and up projections in the final block using a single table of 16 four-dimensional entries. With 4,096 SQL training targets, updating addresses reduced PPL by 25.26\% relative to frozen VQ. VQ plus rank-12 LoRA reduced it by 25.34\%. The paired loss difference was $+0.00110$ nats per token with a 95\% seed interval of $[-0.05450,0.05669]$. The address patch was 6.64\% larger. Equivalence remains unestablished.
+
+\newpage
+\sect{5}{Does early assembly improve adaptation?}
+Q11 and S19 differ in scale, tokenization and codebook sharing. Q11 found a time-matched gain from local composition. S19 found a domain-dependent gain from changing addresses. Neither crossed pretraining choice with adaptation choice. That missing comparison is the main target of the follow-up studies.
+
+\sub{5.1\quad A paired interaction test}
+For each seed, train an early base $E$ and a late-converted base $L$ with the same final layout. Match data order, pretraining targets and optimizer resets. On each frozen base, fit both an address patch and a low-rank patch, matching active projections and serialized bytes. Define $L_{m}(b)$ as the held-out loss of method $m$ on base $b$. Our proposed primary contrast is
+\begin{equation}
+ I=\big[\Lrank(E)-\Laddr(E)\big]-\big[\Lrank(L)-\Laddr(L)\big].
+\end{equation}
+A positive $I$ means that address adaptation gains more relative to low-rank on the early base. Report all four absolute losses and the two unadapted losses. For example, a drop in the performance of low-rank on $E$ could produce $I>0$ even if early assembly has no benefit for the address patch.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\sffamily\small,line width=.5pt]
+\node[slate] at (2.1,2.2) {Pretraining};
+\node[slate] at (7.15,2.2) {Frozen base + patch};
+\node[slate] at (12.1,2.2) {Paired losses};
+\foreach \y/\name/\x in {1.45/Early/E,0.22/Late/L}{
+\draw[slate] (0.66,\y-.32) rectangle (3.54,\y+.32);
+\node at (2.10,\y) {\name\enspace $\x$};
+\foreach \h/\lab/\clr in {.25/Addresses/teal,-.25/Low-rank/slate}{
+\draw[->,\clr] (3.54,\y) -- (5.45,\y+\h);
+\node[\clr] at (7.15,\y+\h) {\lab};
+\draw[->,\clr] (8.78,\y+\h) -- (10.29,\y);
+}
+\node at (12.10,\y) {$\Lrank(\x)-\Laddr(\x)$};
+}
+\end{tikzpicture}
+\end{center}
+\note{\textbf{Figure 3.} Proposed design. The two differences are paired within each seed before averaging. No follow-up scores enter the present study.}
+
+\sub{5.2\quad What would change our interpretation?}
+The primary domain is PostgreSQL administration. An independent CPU implementation uses different chapter groups. Both evaluations are internal resplits. We will distinguish effects under equal target counts from effects under equal time, report both training and deployment costs, and track retention on general text. A gain confined to severely repeated data would favor an exposure or regularization explanation. A gain confined to a single documentation profile would narrow the scope of the method.
+
+\sub{Data and reproducibility}
+The companion repository contains the serialized byte accounting, seed-level results, estimator code and synthetic round-trip checks. The verification script recomputes both tables without training models. Repeating the original training requires the corresponding corpus partitions and model files. Development panels were reused across earlier studies. We make no claim of external benchmark performance.
+
+\sub{References}
+\begingroup\small\setlength\parskip{2pt}
+\makeatletter\renewcommand{\section}[2]{}\makeatother
+\begin{thebibliography}{9}
+\setlength\itemsep{1.5pt}
+\bibitem{aqlm} V. Egiazarian et al. \href{https://arxiv.org/abs/2401.06118}{Extreme Compression of Large Language Models via Additive Quantization}. 2024.
+\bibitem{pv} V. Malinovskii et al. \href{https://papers.nips.cc/paper_files/paper/2024/hash/091166620a04a289c555f411d8899049-Abstract-Conference.html}{PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression}. NeurIPS, 2024.
+\bibitem{tvq} A. Prutianova et al. \href{https://arxiv.org/abs/2610.41822}{Trainable Vector Quantization for Large Language Models}. 2026.
+\bibitem{sketch} T. Zhang et al. \href{https://arxiv.org/abs/2410.06364}{Sketch to Adapt: Fine-Tunable Sketches for Efficient LLM Adaptation}. 2025.
+\bibitem{lora} E. J. Hu et al. \href{https://arxiv.org/abs/2106.09685}{LoRA: Low-Rank Adaptation of Large Language Models}. 2021.
+\bibitem{wiki} S. Merity et al. \href{https://arxiv.org/abs/1609.07843}{Pointer Sentinel Mixture Models}. 2016.
+\bibitem{qwen} A. Yang et al. \href{https://arxiv.org/abs/2505.09388}{Qwen3 Technical Report}. 2025.
+\end{thebibliography}\endgroup
+\end{document}
