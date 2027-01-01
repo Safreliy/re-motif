@@ -1,0 +1,29 @@
+{
+ "a11-32123-1200-postvq": {
+  "seed": 32123,
+  "arms": [
+   "postvq"
+  ],
+  "seconds": 1200,
+  "steps": 0,
+  "confirm": true
+ },
+ "a11-32123-1200-private": {
+  "seed": 32123,
+  "arms": [
+   "private"
+  ],
+  "seconds": 1200,
+  "steps": 0,
+  "confirm": true
+ },
+ "a11-32123-1200-scalar": {
+  "seed": 32123,
+  "arms": [
+   "scalar"
+  ],
+  "seconds": 1200,
+  "steps": 0,
+  "confirm": true
+ }
+}

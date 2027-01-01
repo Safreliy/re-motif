@@ -1,0 +1,42 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "model_sha256": {
+    "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "layer_zero_based": 27,
+  "projections": ["gate_proj", "up_proj"],
+  "rows_per_projection": 256,
+  "tile_width": 4,
+  "bank_entries": 16,
+  "bank_fit_seed": 19300,
+  "bank_fit_iterations": 18,
+  "bank_fit_sample_tiles": 32768,
+  "lora_rank_per_projection": 12,
+  "train_domain": "pg_sql",
+  "score_domains": ["pg_sql", "wt"],
+  "seeds": [19301, 19307, 19313],
+  "pilot_seed": 19300,
+  "pilot_updates": 4,
+  "window_targets": 32,
+  "batch_windows": 2,
+  "dev_windows_per_domain": 48,
+  "eval_windows_per_domain": 96,
+  "adamw_betas": [0.9, 0.999],
+  "weight_decay": 0.0,
+  "lr_grid": {
+    "address": [0.015, 0.045],
+    "vq_lora": [0.0015, 0.0045],
+    "native_lora": [0.0015, 0.0045]
+  },
+  "checkpoints_updates": [4, 8, 16, 24, 32, 48, 64],
+  "position_primary_updates": 64,
+  "time_selection": "Per seed, the common paid cap is the minimum of the 64-update paid time across both settings of address and VQ LoRA. Under the cap, select a checkpoint and setting separately per arm by PG SQL dev token-weighted NLL, then earlier checkpoint then grid index. Native LoRA uses the same cap as a supplemental comparator. Compare exported and decoded deployments.",
+  "position_selection": "At exactly 64 updates, select the setting separately per arm and seed by PG SQL dev token-weighted NLL, then grid index. Report the best dev intermediate at uncapped positions separately. Score WT dev on the frozen baselines and selected checkpoints. WT does not select D patches. No tuning on eval.",
+  "time_currency": "Wall time of the common pinned-input startup, panel prep and bank export, per-arm setup, training steps and cumulative checkpoint exports plus reconstruction/verified inference restore. Every arm pays the measured uncached frozen-prefix capture for each training batch it uses; actual shared-cache wall is also logged. Dev scoring excluded from this deployment currency and reported separately. Timing uses warm OS cache with sequential arms and actual measured operations.",
+  "duplicate_policy": "Scan width 33 windows at token stride 32, without added special tokens. Exclude complete exact token windows shared with earlier splits and score panel-wide unique windows. Score capped chapter/document round-robin windows, ordered by a fixed hash. Shifted, partial, and semantic overlap, including Qwen supplier pretraining, is unresolved.",
+  "bootstrap_reps": 5000,
+  "deadline_utc": "2027-01-01T22:53:37+00:00"
+}

@@ -1,0 +1,73 @@
+{
+  "stage": "inner",
+  "source": "883ed1ee7661f39b1b4a88e13eaa370e77206d79de262e5192fa2fc05b49b05e",
+  "dim": 256,
+  "depth": 6,
+  "batch": 128,
+  "settings": {
+    "private": {
+      "lr": 0.002,
+      "addr": 1.0,
+      "drop": 0.15,
+      "convert": 0.75,
+      "scale": 0.125,
+      "grid": true,
+      "rms": false
+    },
+    "shared": {
+      "lr": 0.002,
+      "addr": 1.0,
+      "drop": 0.125,
+      "convert": 0.65,
+      "scale": 0.125,
+      "grid": true,
+      "rms": true
+    },
+    "dense": {
+      "lr": 0.002,
+      "addr": 1.0,
+      "drop": 0.15,
+      "convert": 0.75,
+      "scale": 0.125,
+      "grid": true,
+      "rms": false
+    },
+    "scalar": {
+      "lr": 0.002,
+      "addr": 1.0,
+      "drop": 0.15,
+      "convert": 0.75,
+      "scale": 0.125,
+      "grid": true,
+      "rms": false
+    },
+    "post": {
+      "lr": 0.002,
+      "addr": 1.0,
+      "drop": 0.125,
+      "convert": 0.65,
+      "scale": 0.125,
+      "grid": true,
+      "rms": true
+    },
+    "postvq": {
+      "lr": 0.002,
+      "addr": 1.0,
+      "drop": 0.15,
+      "convert": 0.75,
+      "scale": 0.125,
+      "grid": true,
+      "rms": false
+    }
+  },
+  "seconds": 300,
+  "steps": 0,
+  "orders": {
+    "32001": [
+      "private",
+      "scalar",
+      "postvq"
+    ]
+  },
+  "subset": "duration"
+}

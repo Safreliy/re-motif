@@ -21,3 +21,10 @@ mosaic26/** -text whitespace=cr-at-eol
 link_transfer/q9/v10/*.py text eol=lf
 link_transfer/q9/evidence/*.csv -text
 link_transfer/q9/**/*.json text eol=lf
+
+# Preserve the byte-for-byte study manifests on every platform.
+experiments/Q11/** -text
+experiments/S19/** -text
+paper/*.tex text eol=lf
+paper/*.py text eol=lf
+paper/*.pdf binary
