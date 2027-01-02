@@ -1,0 +1,183 @@
+{
+  "scope": "S20 B open selection, fixed factorial, and one joint A-D held score",
+  "input_manifest_sha256": "296cd29e3c3bf4df9a92437643fa97851fa0af7ee82f93673b8097be08b8d9b4",
+  "seeds": [
+    20703,
+    20707,
+    20713,
+    20717,
+    20719,
+    20723,
+    20729,
+    20731
+  ],
+  "arms": [
+    "early_reset",
+    "late_reset"
+  ],
+  "domain_order": [
+    "pg_ops",
+    "pg_sql",
+    "brown"
+  ],
+  "methods": [
+    "address",
+    "lowrank",
+    "ste"
+  ],
+  "primary": "(lowrank - address)_early_reset - (lowrank - address)_late_reset in PG Ops bits per target byte",
+  "support": {
+    "batch_size": 8,
+    "context": 48,
+    "steps": 512,
+    "pool": "source-order unique 49-byte windows, stride 48, without crossing documents",
+    "ordering": "NumPy PCG64 seed sequence [20270101, seed, domain ordinal] with a fresh permutation per epoch"
+  },
+  "pilot": {
+    "seed": 20703,
+    "steps": 256,
+    "selection": "per domain and method, lowest equal-arm mean dev bpb after physical reload, ties by smaller learning rate",
+    "learning_rates": {
+      "address": [
+        0.04,
+        0.12,
+        0.3
+      ],
+      "lowrank": [
+        0.0007,
+        0.002,
+        0.006
+      ],
+      "ste": [
+        0.03,
+        0.1,
+        0.25
+      ]
+    },
+    "max_dev_windows_per_document": 32,
+    "one_boundary_extension": {
+      "rule": "if first-pass two-arm dev winner is the lowest or highest initial rate, fit one additional lower or upper candidate on both arms; freeze the best over all measured candidates, with no further search",
+      "rates": {
+        "address": [
+          0.015,
+          0.5
+        ],
+        "lowrank": [
+          0.0003,
+          0.012
+        ],
+        "ste": [
+          0.012,
+          0.4
+        ]
+      },
+      "recorded_utc": "2027-01-01T13:59:07+00:00",
+      "evidence_visible_when_added": "PG Ops first-pass open dev winners; PG SQL and Brown first-pass dev grids had not completed; held panels sealed"
+    }
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.0,
+    "clip_global_norm": 1.0,
+    "warmup_fraction": 0.05,
+    "cosine_floor_factor": 0.1
+  },
+  "projected_addresses": {
+    "sweeps_per_step": 2,
+    "hysteresis": 0.05,
+    "residual_clip_tile_spread": 1.5,
+    "space": "mapped 2D reconstruction"
+  },
+  "plain_ste": {
+    "initial_winner_logit": 0.5,
+    "temperature": 1.0
+  },
+  "lowrank": {
+    "factor_storage": "little-endian FP16, simulated on every forward",
+    "delta_scale": 2,
+    "ranks_in_layer_and_projection_order": [
+      26,
+      25,
+      25,
+      26
+    ],
+    "additional_term": "rank one on first 128 output rows of block-0 up projection"
+  },
+  "patch": {
+    "metadata_bytes": 40,
+    "payload_bytes": 131072,
+    "append_bytes": 131112,
+    "base_bytes": 545023
+  },
+  "secondary": {
+    "wider_seeds": [
+      20703,
+      20707
+    ],
+    "full_seeds": [
+      20703,
+      20707
+    ],
+    "full_lr": 0.0003,
+    "wider_factor_rank": 16,
+    "timed_seed": 20703,
+    "timed_seconds": 12,
+    "timed_finalization_reserve_seconds": 0.75,
+    "full_and_wider_support": "pg_ops"
+  },
+  "scoring": {
+    "frozen": [
+      "pg_ops",
+      "pg_sql",
+      "brown",
+      "wt"
+    ],
+    "pg_ops": [
+      "pg_ops",
+      "brown",
+      "wt"
+    ],
+    "pg_sql": [
+      "pg_sql",
+      "wt"
+    ],
+    "brown": [
+      "brown",
+      "wt"
+    ],
+    "batch_size": 32,
+    "cluster": "PG chapter, otherwise document",
+    "bootstrap_reps": 20000,
+    "bootstrap_seed": 2027010120,
+    "interval": "paired percentile, resample seeds and clusters independently, token-weight within each resampled seed, then mean across seeds",
+    "max_wt_windows_per_document": 32,
+    "wt_sampling": "after filtering, smallest SHA-256 of S20/B/wt/key/offset, restore source order; cap affects byte scoring only"
+  },
+  "historical_main_cutoff": "2027-01-02T10:03:08+00:00",
+  "limits": {
+    "rss_bytes": 4294967296,
+    "scratch_bytes": 2147483648
+  },
+  "shared_overlap": {
+    "version": 1,
+    "held_domain_order": [
+      "pg_ops",
+      "pg_sql",
+      "brown",
+      "wt"
+    ],
+    "candidate_order": "domain order, panel source order, ascending byte offset within source",
+    "window_bytes": 49,
+    "stride_bytes": 48,
+    "open_comparison": "all contiguous exact 49-byte spans at all offsets in every S20 train or dev document across all four domains",
+    "open_exclusion": "discard candidate if any byte intersects an open-matched span. A contiguous exact match of at least 49 bytes necessarily contains one or more excluded spans",
+    "held_exclusion": "after open filtering, retain first SHA-256 of each raw 49-byte candidate across held domains",
+    "index": "bounded to 1048576 held input bytes per chunk, rolling uint64 fingerprint followed by exact memcmp, no span crosses any source boundary",
+    "qwen_source": "union adjacent retained windows in each document, return contiguous spans with original byte offsets before Qwen's separate locked sampling and tokenization"
+  }
+}

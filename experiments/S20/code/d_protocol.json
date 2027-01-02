@@ -1,0 +1,138 @@
+{
+  "scope": "S20 D CPU deployment comparison, independent of the A/B pretraining contrast",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "model": "Qwen/Qwen3-0.6B",
+  "model_sha256": {
+    "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+    "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "configurations": {
+    "one": [
+      27
+    ],
+    "two": [
+      25,
+      27
+    ]
+  },
+  "row_start_by_layer": {
+    "25": 768,
+    "27": 384
+  },
+  "projections": [
+    "gate_proj",
+    "up_proj"
+  ],
+  "rows": 256,
+  "columns": 1024,
+  "tile_width": 4,
+  "bank_entries": 16,
+  "bank_fit_seed": 2027010127,
+  "bank_fit_sample_tiles": 24576,
+  "bank_fit_iterations": 12,
+  "address_optimizer": "AdamW on FP32 tile proxy initialized at restored centers, hard nearest-center forward with identity STE, fixed decoded FP16 dictionary and scales",
+  "lowrank": {
+    "dense_rank": 12,
+    "additional_rank": 1,
+    "additional_columns": 768,
+    "scale": 2.0,
+    "dtype_on_disk": "float16"
+  },
+  "common_optimizer": {
+    "name": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0,
+    "gradient_clip": 1.0
+  },
+  "linear_backward": "Native BF16 linear forward; explicit FP32 gradient matrix multiplies with return rounded to the corresponding BF16 operand, shared by all trainable arms",
+  "support": {
+    "domain": "pg_ops",
+    "split": "train",
+    "targets_per_window": 48,
+    "batch_windows": 1,
+    "order": "PCG64 SeedSequence([20270101, 20, 4, seed]), each epoch a permutation, no repeats before exhaustion"
+  },
+  "pilot": {
+    "seed": 20701,
+    "updates": 64,
+    "configuration": "two",
+    "rates": {
+      "address": [
+        0.01,
+        0.04,
+        0.12
+      ],
+      "lowrank": [
+        0.0003,
+        0.001,
+        0.003
+      ]
+    },
+    "selection": "Lowest paired-mask full-model PG Ops open-dev nats/target by method; ties use smaller rate. For address, restrict selection to physically changed candidates when one exists. Use the chosen rate for both layer configurations."
+  },
+  "pilot_extension": {
+    "announced_utc": "2027-01-01T18:17:00+00:00",
+    "initial_updates": 12,
+    "initial_protocol": "d_protocol_initial.json",
+    "initial_receipt": "d_pilot_initial.json",
+    "trigger": "Two rates left addresses byte-identical on the shorter open-only pilot. The third changed 32778 addresses and increased open dev loss.",
+    "rule": "Run one extension to the full matched update budget, with the original seed, six rates, support ordering and open development mask. The initial diagnostic is retained for context and excluded from selection. The main fitting seeds and arm inventory remain as planned."
+  },
+  "main": {
+    "seeds": [
+      20703,
+      20707,
+      20713
+    ],
+    "updates": 64,
+    "methods": [
+      "address",
+      "lowrank"
+    ],
+    "controls": [
+      "native",
+      "frozen"
+    ]
+  },
+  "scoring": {
+    "engine": "Full faithful transformers Qwen3 CPU BF16 causal forward, no prefix or KV cache, scored with FP32 CE",
+    "domain_order": [
+      "pg_ops",
+      "pg_sql",
+      "brown",
+      "wt"
+    ],
+    "dev_short_windows": {
+      "pg_ops": 12,
+      "pg_sql": 8,
+      "brown": 8,
+      "wt": 8
+    },
+    "eval_short_windows": {
+      "pg_ops": 24,
+      "pg_sql": 16,
+      "brown": 12,
+      "wt": 12
+    },
+    "eval_long_windows": {
+      "pg_ops": 12,
+      "pg_sql": 8
+    },
+    "long_window_targets": 192,
+    "sampling": "Use B clean raw-byte spans before tokenization on held, then per-span nonoverlapping strides of target width; remove exact uint32 token-window hashes found in open grids, then deterministic first occurrence across scored domains at each width; hash-rank within document, round-robin chapters and documents; never join spans",
+    "open_dev": "Apply the same raw 49-byte filter against all train sources before selection; exclusions match train token grids at each width",
+    "coverage_rule": "Use the available clean windows up to the locked cap. Zero windows produce coverage-only with null score and no contingency panel. With one cluster, suppress cluster and crossed intervals. With one seed, suppress seed and crossed intervals. Retain point estimates and eligible/scored counts.",
+    "analysis": "Nats per Qwen target token and exp(nats) from physical reload, weighted by targets; fixed-seed paired percentile bootstrap over training seeds and chapter clusters, Brown and WT resampled by document; references shared across seeds; 20000 draws, RNG seed 2027010124"
+  },
+  "storage": "Fixed binary header includes parent SHA, layer mask and schema identity. Exactly 32768 bytes per projection for either patch. Native BF16 is unloaded user-local reference. VQ replaces only the named rows in RAM. Whole-file size and equivalent replacement ledger are both reported.",
+  "compute_cutoff": "2027-01-02T10:03:08+00:00",
+  "limits": {
+    "rss_bytes": 4294967296,
+    "scratch_bytes": 2147483648
+  }
+}

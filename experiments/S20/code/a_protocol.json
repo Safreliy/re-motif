@@ -1,0 +1,111 @@
+{
+  "input_manifest_sha256": "296cd29e3c3bf4df9a92437643fa97851fa0af7ee82f93673b8097be08b8d9b4",
+  "scope": "A train/dev only",
+  "architecture": {
+    "blocks": 2,
+    "dimension": 128,
+    "ffn": 512,
+    "context": 48,
+    "vocabulary": 256,
+    "dropout": 0.0
+  },
+  "pool": {
+    "domain": "wt",
+    "train_partition": "train",
+    "dev_partition": "dev",
+    "stride": 48,
+    "window_bytes": 49,
+    "exact_dedup": "first SHA-256 in source order, train before dev",
+    "max_dev_windows_per_document": 32
+  },
+  "batch_size": 8,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.01,
+    "clip_global_norm": 1.0,
+    "warmup_fraction": 0.05,
+    "cosine_floor_factor": 0.1
+  },
+  "assembly": {
+    "format": "pinned causal.py v3 private grid",
+    "dictionary_count_per_tile": 2,
+    "dictionary_entries": 16,
+    "dictionary_vector_size": 2,
+    "tile_rows": 4,
+    "map_size": [
+      2,
+      2
+    ],
+    "conversion_fraction": 0.75
+  },
+  "pilot": {
+    "seed": 20701,
+    "steps": 128
+  },
+  "main": {
+    "seed_order": [
+      20703,
+      20707,
+      20713,
+      20717,
+      20719,
+      20723,
+      20729,
+      20731
+    ],
+    "minimum_pairs": 5,
+    "target_pairs": 8,
+    "step_choices": [
+      4096,
+      8192
+    ],
+    "max_pool_passes_for_larger_choice": 0.25,
+    "max_projected_main_pair_wall_seconds": 1800,
+    "arms": [
+      "early_reset",
+      "late_reset"
+    ],
+    "donor_rule": "final step of each completed main pair at a common budget"
+  },
+  "optimizer_control": {
+    "arms": [
+      "early_continuous",
+      "late_carry"
+    ],
+    "seed_count": 3
+  },
+  "mechanism": {
+    "arms": [
+      "early_frozen_book",
+      "early_fixed_map"
+    ],
+    "seed_count": 1
+  },
+  "time_companion": {
+    "seed": 20701,
+    "time_cap_seconds": 60,
+    "training_fraction_of_cap": 0.9,
+    "arms": [
+      "early_reset",
+      "late_reset"
+    ],
+    "note": "Input preparation amortized per invocation, conversion and export+disk+reload charged, dev scoring excluded from the budget and reported separately."
+  },
+  "order": {
+    "algorithm": "numpy.default_rng(seed + 20_000_000) epoch permutation without replacement, concatenate full permutations",
+    "bytes": "little-endian uint32 document ordinal and byte offset for each example in batch-major order",
+    "batch_byte_hash": "raw 49-byte input-target windows in batch-major order"
+  },
+  "limits": {
+    "scratch_bytes": 2147483648,
+    "rss_bytes": 4294967296,
+    "historical_main_cutoff": "2027-01-02T10:03:08+00:00",
+    "historical_verification_cutoff": "2027-01-02T12:33:08+00:00"
+  }
+}
