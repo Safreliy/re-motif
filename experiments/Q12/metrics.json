@@ -1,5 +1,5 @@
 {
-  "status": "in_progress_snapshot",
+  "status": "development_aggregates",
   "snapshot_utc_date": "2027-01-02",
   "feature_revisions": {
     "scratch": "74164ec028977dd5dc88223cdcb3f36186a78e30",
@@ -1271,5 +1271,6 @@
     },
     "first_recovery_seconds": 79.90600000007544,
     "original_fit_control_seconds": 7.781000000075437
-  }
+  },
+  "held_aggregates": "held_metrics.json"
 }

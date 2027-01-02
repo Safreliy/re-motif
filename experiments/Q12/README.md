@@ -1,48 +1,73 @@
 # Q12 · Learning local weight compositions and adapting Qwen3
 
-This is an interim record from 2 January 2027. Stage A training and the Stage D structural study finished. The Qwen3 development fit finished. Qwen3 held evaluation and SQL execution results were pending when this snapshot was captured.
+GPU training and the single held scoring pass finished on 2 January 2027. This record uses the sealed numerical receipts checked by the GPU operator. The integrated Factory report and its final audit were still in progress when these tables were published.
+
+## Address adaptation on Qwen3-0.6B
+
+The experiment froze Qwen3-0.6B and overlaid quantized blocks on six gate and up slices in layers 16, 22 and 27. The address arm held the bank vectors and scales fixed and exported new addresses. LoRA updated low-rank factors on the same VQ base and projections. Evaluation used one training seed and separately held PostgreSQL SQL, PostgreSQL Ops and Brown. After filtering overlaps, 252 SQL windows from four chapters, 290 Ops windows from four chapters and 111 Brown windows from 14 documents remained.
+
+| Model | Adaptation budget | SQL NLL ↓ | Ops NLL ↓ | Brown NLL ↓ | Pooled PPL ↓ |
+|---|---|---:|---:|---:|---:|
+| Frozen BF16 | — | 3.10588 | 3.44061 | 4.32973 | 31.89887 |
+| Frozen VQ | — | 3.58290 | 3.92459 | 5.08923 | 54.09279 |
+| VQ + addresses | 32,768 targets | 3.02004 | 3.40139 | 4.67581 | 32.16427 |
+| VQ + LoRA | 32,768 targets | 3.05056 | 3.42822 | 4.66074 | 32.85111 |
+| BF16 + LoRA | 32,768 targets | 2.90703 | 3.28378 | 4.33609 | 27.58480 |
+| VQ + addresses | 60 s of training | 2.93066 | 3.32889 | 4.67364 | 30.07801 |
+| VQ + LoRA | 60 s of training | 2.99919 | 3.38815 | 4.72182 | 31.96854 |
+| BF16 + LoRA | 60 s of training | 2.89284 | 3.27778 | 4.46209 | 27.95351 |
+
+NLL is in nats per target token. Pooled PPL weights the three evaluated domains by their 83,584 target tokens. PostgreSQL accounts for 83% of that mixture. Brown provides a separate check of general-text retention.
+
+| LoRA minus addresses on the VQ base | SQL | Ops | Brown |
+|---|---:|---:|---:|
+| Same target count | +0.03051 [0.02234, 0.04090] | +0.02683 [0.01537, 0.04428] | −0.01507 [−0.03956, 0.00959] |
+| Same training time | +0.06853 [0.06083, 0.07682] | +0.05927 [0.05303, 0.06991] | +0.04818 [0.02843, 0.06795] |
+
+At matched training time, address tuning reduced PPL relative to VQ + LoRA by 6.62% on SQL, 5.75% on Ops and 4.70% on Brown. Pooled PPL fell by 5.91%. On Brown its PPL was 107.09 versus 75.92 for frozen BF16, a 41.0% increase. BF16 + LoRA also had lower absolute loss on all three panels. The intervals use paired groups and are conditional on a single training seed. The separate [S20](../S20/README.md) Qwen3 test found that LoRA led on short PostgreSQL held contexts.
+
+| Adapter | Export size | Optimizer state | Active training | Total arm time |
+|---|---:|---:|---:|---:|
+| VQ + addresses | 147,554 B | 37,748,760 B | 60.031 s | 63.92 s |
+| VQ + LoRA | 147,042 B | 587,824 B | 60.058 s | 63.63 s |
+| BF16 + LoRA | 147,042 B | 587,824 B | 60.007 s | 63.59 s |
+
+Each adapter passed the export, reload and disabled-forward checks. The address artifact was 512 B larger than LoRA and its full arm took 0.29 s longer. Deployment used the 1,503,300,328-byte parent and a 740,450-byte VQ overlay. These are adapter costs for partial model coverage. The three panels took 168.04 s to score on the RTX 5070 Ti.
+
+### Functional SQL evaluation
+
+The isolated scorer used eight tasks and two synthetic database fixtures per task. Both fixtures had to agree for a task to count. Frozen BF16 executed 6/8 tasks and returned equivalent results on 1/8. Frozen VQ executed 4/8 with equivalent results on 0/8. The third temporary PostgreSQL instance failed its required isolation probe and the scorer stopped. Every adapted arm therefore has a missing functional SQL result. Text prediction loss gives no measurement of SQL execution accuracy.
 
 ## Train the weights as compositions
 
-Each group of four FFN rows has two tables of 16 two-dimensional vectors. To reconstruct a pair of weights, the model reads one vector from each table, sums the vectors and applies a learned map of size 2 × 2. Early composition uses this representation from the first step. Late VQ trains the FFN in floating point for 75% of the budget, then switches to the same representation. The scalar QAT control uses the same exported model size.
+Each group of four FFN rows uses two tables of 16 two-dimensional vectors. The decoder sums the two addressed vectors and applies a learned 2 × 2 map. Early composition uses that representation from the first step. Late VQ switches from floating-point FFN weights at 75% of the budget. Early composition, late VQ and scalar QAT export at 5,479,167 bytes per model.
 
-Across 12 paired starts on the expanded WikiText-103 corpus, late VQ had lower average development NLL at every reported budget. Each model occupied 5,479,167 bytes on disk. NLL below is in nats per original target token.
+All 36 terminal models from the 544 s comparison scored on 144 held WikiText-103 documents with 580,152 original targets. Every paired early model lost to both controls.
 
-| Training budget | Early composition | Late VQ | Scalar QAT | Early wins over late |
-|---|---:|---:|---:|---:|
-| 2,048 updates | 6.17346 | 6.15732 | 6.17209 | 2/12 |
-| 8,192 updates | 5.40990 | 5.36625 | — | 0/12 |
-| 32,768 updates | 5.10306 | 5.08570 | — | 0/12 |
-| 34 s | 6.26370 | 6.12360 | 6.15227 | 0/12 |
-| 136 s | 5.43179 | 5.34555 | 5.40230 | 0/12 |
-| 544 s | 5.16099 | 5.10841 | 5.07474 | 0/12 |
+| 544 s held result | NLL, nats per original token | PPL |
+|---|---:|---:|
+| Early composition | 4.97611 | 144.91 |
+| Late VQ | 4.92416 | 137.57 |
+| Scalar QAT | 4.88961 | 132.90 |
+| Early minus late | +0.05195 [0.03343, 0.08197] | — |
+| Early minus scalar QAT | +0.08650 [0.03223, 0.18963] | — |
 
-The development panel contains 49 articles and 242,593 targets. The 196 training jobs, including control jobs, used 44,210 s of executor time before adaptation, recovery and optimizer pilots. Active time includes conversion for late VQ and excludes queue waits. The first 544 s triplet encountered a change in GPU load between arms. Across the remaining 11 seeds the early and late averages are 5.11094 and 5.07238. These are descriptive development results. The favorable equal-time result in [Q11](../Q11/README.md) did not replicate here.
+The first triplet encountered a change in GPU load and completed 4,881/5,466/34,508 updates across the three arms. The registered interval retains all pairs. In the other 11 pairs, mean early and late losses were 4.92584 and 4.88716. The earlier favorable equal-time result in [Q11](../Q11/README.md) did not replicate here.
 
-An additional 2,048-update GPU pilot compared H123, an optimizer that combines scaled address steps, neighborhood selection and state correction after a bank change, against ordinary early composition on four development seeds. H123 averaged 6.42829 nats per token versus 6.1736 for early composition and took about 48.73 s versus 35.84 s. The longer optimizer pilot was still in progress.
+Development records remain available for the other 160 models. At 32,768 updates the early and late means were 5.10306 and 5.08570, with late VQ winning all 12 pairs. The 196 training jobs including controls used 43,332.49 s of active time and 44,210.016 s of executor time. This accounting includes the late VQ conversion and excludes adaptation, recovery and the optimizer pilots.
 
-## Adapt Qwen3 by changing addresses
+## Optimizer and shared-bank controls
 
-The GPU experiment froze Qwen3-0.6B and overlaid quantized blocks on selected gate and up rows of layers 16, 22 and 27. In the address arm the base vectors and scales stayed frozen, and the export stores new addresses. The comparable LoRA arm updates low-rank factors on the same VQ base and projections.
+The geometry optimizer was tested on four paired development seeds. At 2,048 updates H2 and H123 increased NLL relative to ordinary early training by 0.09631 and 0.25474. At 8,192 updates the increases were 0.04123 [0.01073, 0.07174] and 0.23043 [0.20691, 0.25693]. H2 selects neighboring addresses. H123 also adapts the coordinate scale and transports optimizer state as the bank changes. The 26 completed jobs including smoke tests used 2,419.328 executor seconds. The equal-time optimizer comparison remained unrun.
 
-| Run at about 60 s of optimizer work | PostgreSQL SQL dev NLL | PostgreSQL Ops dev NLL | Patched bytes | Total arm time |
-|---|---:|---:|---:|---:|
-| Frozen BF16 | 3.30967 | 3.31181 | — | — |
-| Frozen VQ | 3.82568 | 3.75199 | — | — |
-| VQ + addresses | 3.15860 | 3.16675 | 147,554 | 63.92 s |
-| VQ + LoRA | 3.20735 | 3.21841 | 147,042 | 63.63 s |
-| BF16 + LoRA | 3.07318 | 3.14310 | 147,042 | 63.59 s |
+Across two development seeds, physically sharing the bank reduced the file from 5,479,217 to 5,282,993 bytes and reduced NLL by 0.01269 relative to independently trained dictionary copies initialized with the same forward pass. Freezing the addresses while training other parameters increased NLL by 0.52209. Holding the bank fixed while training addresses and other parameters had mixed effects. The sharing comparison materialized dense weights during forward passes and measured no native inference speedup.
 
-Address tuning reduced perplexity versus VQ + LoRA by 4.76% on SQL and 5.03% on Ops. These are language-model losses on a development split with one seed. The baseline differs by 512 patch bytes and 0.29 s of arm time. The test retained the 1,503,300,328-byte parent model and added a 740,450-byte VQ overlay. The assembled deployment needs the full parent. Address tuning used 37.75 MB of optimizer state versus 0.59 MB for LoRA. [S20](../S20/README.md) observed a LoRA advantage in its separate Qwen3 held evaluation. Neither comparison establishes functional SQL accuracy.
+## Primary PG Ops comparison B
 
-## Share the bank physically
+All 40 adaptation jobs finished fitting. A worker retry removed the temporary copy of 235 distinct base exports and 212 patch objects after the original copies were pruned. Recovery on one seed reconstructed both base files and both terminal address patches to their original SHA-256. The two low-rank terminal files diverged on re-execution. The two recovery procedures consumed 87.687 executor seconds. The original test had 12 planned pairs, and zero complete pairs were available for held evaluation. The primary effect remains missing. The Qwen3 result measures a different intervention on a different base.
 
-Across two development seeds, two groups sharing a single physical dictionary reduced the file size from 5,479,217 to 5,282,993 bytes. Mean NLL was lower by 0.01269 nats per token than separately learned dictionary copies from the same initial forward pass. Freezing the addresses while the other trainable parameters still learned increased NLL by 0.52209. Holding the bank and map fixed while learning addresses and other parameters produced mixed effects. These controls isolate useful mechanisms on small models and a development panel.
+## Code and verification
 
-## Availability of the primary PG Ops evaluation
+Run `python -B experiments/Q12/verify.py` from the repository root to recompute the figures using [the held aggregates](held_metrics.json) and [the development aggregates](metrics.json). Confidence intervals that depend on individual documents or chapters come from the sealed scoring summaries. The public verifier independently checks means, paired point estimates, coverage and missingness. Run `python -B experiments/Q12/code/qwen/check_cpu.py` with PyTorch for synthetic forward parity, gradient and patch round-trip checks.
 
-All 40 adaptation jobs finished fitting. A worker retry removed the temporary copy of 235 distinct Stage A exports and 212 Stage B patch objects after the original copies had been pruned. The primary comparison required 12 complete seed pairs. Recovery of seed 12001 yielded four verified files out of six. Early and late bases and both address patches matched the original SHA-256. Both terminal low-rank patches produced different bytes even with the original fit command. The recovery cost 87.687 s of executor time across both procedures. The remaining eleven pairs were not replayed, leaving zero complete primary pairs. The primary held effect is recorded as missing.
-
-## Reproduce the reported comparisons
-
-Run `python -B experiments/Q12/verify.py` from the repository root to recompute the published headline figures from [Q12](metrics.json) and [S20](../S20/metrics.json) numeric aggregates. Run `python -B experiments/Q12/code/qwen/check_cpu.py` with PyTorch for synthetic forward parity, gradient, export and reload checks. Start with [the trainer](code/scratch/q12a.py), [the address and low-rank codec](code/adapt/patch.py) or [the Qwen3 overlays](code/qwen/mount.py). The CLI argument lists are available with `--help`. Training requires the corresponding pinned model and prepared train and development inputs. No checkpoints or input texts are included.
+The [training loop](code/scratch/q12a.py), [address and low-rank codec](code/adapt/patch.py) and [Qwen3 overlay](code/qwen/mount.py) provide the implementation. The [Qwen3 training entry point](code/qwen/experiment.py) takes the corresponding pinned model and prepared inputs. The repository contains aggregate metrics and no held text, generated queries or weights.

@@ -107,6 +107,67 @@ def s20():
     print(f"S20 historical AdamW gap {hist['early_reset']-hist['late_reset']:.5f} bpb")
 
 
+
+def q12_held():
+    published = json.loads((EXPERIMENTS / "Q12/held_metrics.json").read_bytes())
+    training = published["training_544_seconds_held"]
+    if len(training["seeds"]) != 12 or training["export_count"] != 36:
+        raise ValueError("Unexpected held coverage of the 544-second comparison")
+    for arm in ("E", "L", "S"):
+        v = training["arms"][arm]
+        close(mean(v["per_seed"]), v["mean"], f"held 544s {arm}")
+        close(math.exp(v["mean"]), v["ppl"], f"held 544s {arm} PPL")
+        print(f"Q12 held 544s {arm}: {v['mean']:.5f} nats/token, PPL {v['ppl']:.2f}")
+    for baseline in ("L", "S"):
+        training_arms = training["arms"]
+        differences = [
+            a - b for a, b in zip(training_arms["E"]["per_seed"], training_arms[baseline]["per_seed"], strict=True)
+        ]
+        close(mean(differences), training_arms[f"E-{baseline}"]["mean"], f"held early minus {baseline}")
+        if min(differences) <= 0:
+            raise ValueError("Expected every paired early model to have higher held NLL")
+    print("Q12 held 544s means after removing the first triplet",
+          *[f"{mean(training['arms'][arm]['per_seed'][1:]):.5f}" for arm in ("E", "L")])
+    result = published["qwen_held"]
+    for arm, domains in result["arms"].items():
+        total_loss, tokens = sum(d["sum_nll"] for d in domains.values()), sum(d["targets"] for d in domains.values())
+        if tokens != 83584:
+            raise ValueError(f"Unexpected held Qwen3 token count for {arm}")
+        for name, d in domains.items():
+            if d["targets"] != 128 * result["domains"][name]["windows_after_filtering"]:
+                raise ValueError("Unexpected held Qwen3 domain window length")
+            close(d["sum_nll"] / d["targets"], d["nll_per_token"], f"{arm} {name}")
+        print(f"Q12 held Qwen3 {arm}: pooled PPL {math.exp(total_loss / tokens):.5f}")
+    for group in ("positions", "time"):
+        for panel in ("pg_sql", "pg_ops", "brown"):
+            address = result["arms"][f"{group}-address"][panel]["nll_per_token"]
+            lowrank = result["arms"][f"{group}-vq_lora"][panel]["nll_per_token"]
+            receipt = result["paired"][group][panel]["vq_lora_minus_address"]
+            delta = lowrank - address
+            close(delta, receipt["estimate"], f"held {group}/{panel}")
+            print(f"Q12 held {group}/{panel}: {delta:+.5f} [{receipt['lo']:+.5f}, {receipt['hi']:+.5f}], "
+                  f"address PPL change {math.expm1(-delta)*100:+.2f}%")
+    for horizon, table in published["optimizer_dev"]["tables"].items():
+        for label in ("E-H2", "E-H123"):
+            early, variant = label.split("-")
+            a = table["absolute"][early]["dev_nll"]
+            b = table["absolute"][variant]["dev_nll"]
+            if a["seeds"] != b["seeds"]:
+                raise ValueError("Optimizer comparison must preserve seed pairing")
+            receipt = table["contrasts"][label]
+            close(mean(x-y for x, y in zip(a["individual"], b["individual"], strict=True)),
+                  receipt["mean"], f"optimizer {horizon} {label}")
+            print(f"Q12 optimizer {horizon} {variant} minus E: {-receipt['mean']:+.5f}")
+    sql = published["isolated_sql"]
+    if sql["adapted_arms_execution"] is not None or sql["tasks_per_arm"] != 8:
+        raise ValueError("Adapted SQL evaluation must remain missing")
+    print("Q12 functional SQL, equivalent/executed/total",
+          *[f"{k} {cell['correct']}/{cell['executed']}/{sql['tasks_per_arm']}" for k, cell in sql["completed"].items()])
+    if published["primary_b_held"]["estimate"] is not None or published["primary_b_held"]["complete_seed_pairs"] != 0:
+        raise ValueError("Q12 B contrast must remain missing")
+
+
 if __name__ == "__main__":
     q12()
+    q12_held()
     s20()
