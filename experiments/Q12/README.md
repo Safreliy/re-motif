@@ -1,6 +1,6 @@
 # Q12 · Learning local weight compositions and adapting Qwen3
 
-GPU training and the single held scoring pass finished on 2 January 2027. This record uses the sealed numerical receipts checked by the GPU operator. The integrated Factory report and its final audit were still in progress when these tables were published.
+GPU training and the single held scoring pass finished on 2 January 2027. This record uses the sealed numerical receipts checked by the GPU operator. The independent CPU audit reproduced five intervals for A, all 30 paired intervals for C, seven contrasts for D and both pilot summaries. It used the sealed records. [Download the Russian HTML report](report.ru.html) for the detailed tables and limitations.
 
 ## Address adaptation on Qwen3-0.6B
 
